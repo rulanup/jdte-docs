@@ -37,7 +37,7 @@ generate_page() {
                     <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" alt="logo" class="logo">
                     <span>JDT Extras</span>
                 </a>
-                <span class="version">v0.3.0</span>
+                <span class="version">v0.5.2</span>
             </div>
             
             <nav class="sidebar-nav">

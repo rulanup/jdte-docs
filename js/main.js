@@ -253,7 +253,7 @@ if ('IntersectionObserver' in window) {
 
 // ===== Console Welcome Message =====
 console.log(`
-%c🎮 JDT Extras v0.3.0 %c
+%c🎮 JDT Extras v0.5.2 %c
 %c感谢使用 JDT Extras！
 如有问题，请访问: https://github.com/rulanup/JDTE/issues
 `,

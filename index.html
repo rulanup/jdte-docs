@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JDT Extras - Just Dire Things 的终极扩展模组，为 Minecraft 1.21.1 带来升级卡、时间加速器和自动化机器">
+    <meta name="keywords" content="Minecraft, NeoForge, Just Dire Things, JDT, 模组, 升级, 自动化">
+    <meta name="author" content="JDTE">
+    
+    <title>JDT Extras - Just Dire Things 扩展模组</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="bg-effects">
+        <div class="bg-grid"></div>
+    </div>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="#" class="logo">
+                    <div class="logo-icon">JDTE</div>
+                    <span class="logo-text">JDT Extras</span>
+                </a>
+                
+                <nav class="nav">
+                    <ul class="nav-links">
+                        <li><a href="#features" class="nav-link">功能特性</a></li>
+                        <li><a href="#upgrades" class="nav-link">升级卡</a></li>
+                        <li><a href="#installation" class="nav-link">安装说明</a></li>
+                        <li><a href="#download" class="nav-link">下载</a></li>
+                        <li><a href="docs.html" class="nav-link">📖 文档</a></li>
+                    </ul>
+                    
+                    <a href="https://github.com/rulanup/JDTE" target="_blank" rel="noopener noreferrer" class="github-link">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        GitHub
+                    </a>
+                    
+                    <button class="mobile-toggle" aria-label="Toggle menu">☰</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="hero-badge-dot"></span>
+                        <span class="hero-badge-text">当前版本 v0.3.0</span>
+                    </div>
+                    
+                    <h1 class="hero-title">JDT Extras</h1>
+                    
+                    <p class="hero-desc">
+                        Just Dire Things 的终极扩展模组，为你的 Minecraft 1.21.1 机器自动化体验带来全新升级
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#download" class="btn btn-primary">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="7 10 12 15 17 10"/>
+                                <line x1="12" y1="15" x2="12" y2="3"/>
+                            </svg>
+                            立即下载
+                        </a>
+                        <a href="docs.html" class="btn btn-secondary">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                                <line x1="16" y1="13" x2="8" y2="13"/>
+                                <line x1="16" y1="17" x2="8" y2="17"/>
+                                <polyline points="10 9 9 9 8 9"/>
+                            </svg>
+                            查看文档
+                        </a>
+                        <a href="https://github.com/rulanup/JDTE" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                            </svg>
+                            查看源码
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-icon">⚡</span>
+                        <div class="stat-number" data-count="9">0</div>
+                        <div class="stat-label">升级卡类型</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">🔧</span>
+                        <div class="stat-number" data-count="8">0</div>
+                        <div class="stat-label">扩展机器</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">⏰</span>
+                        <div class="stat-number" data-count="3">0</div>
+                        <div class="stat-label">时间加速器</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">🤖</span>
+                        <div class="stat-number" data-count="20" data-suffix="+">0</div>
+                        <div class="stat-label">自动化机器</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Features Section -->
+        <section class="features section" id="features">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">✨ 核心功能</span>
+                    <h2 class="section-title">为 Just Dire Things 带来全面扩展</h2>
+                    <p class="section-desc">强大的升级系统、时间加速器和自动化机器，让你的 Minecraft 体验更上一层楼</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3 class="feature-title">升级卡系统</h3>
+                        <p class="feature-desc">9 种独特的升级卡，包括容量、超频、降频、流体、发电机、范围、过滤和创造升级，让机器性能大幅提升</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">⏰</div>
+                        <h3 class="feature-title">时间加速器</h3>
+                        <p class="feature-desc">初级、高级和扩展三种时间加速器，最高可达 256 倍加速，支持范围配置和红石控制</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🔧</div>
+                        <h3 class="feature-title">扩展机器</h3>
+                        <p class="feature-desc">使用扩展升级将 JDT T2 机器转换为扩展版本，获得 8 个升级槽，大幅提升自动化能力</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h3 class="feature-title">自动化机器</h3>
+                        <p class="feature-desc">粘胶激活器、凝胶发生器、流体稳定器、物品/流体发送接收器等多种自动化机器</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">💀</div>
+                        <h3 class="feature-title">生物粉碎机</h3>
+                        <p class="feature-desc">自动击杀生物获取掉落物和经验流体，支持抢夺和锋利升级，可放置在刷怪笼上方</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">✨</div>
+                        <h3 class="feature-title">BOSS 精华</h3>
+                        <p class="feature-desc">粉碎凋灵、末影龙和远古守卫者获得独特精华，用于高级合成和强化</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Upgrades Section -->
+        <section class="upgrades section" id="upgrades">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">🎴 升级卡</span>
+                    <h2 class="section-title">升级卡详情</h2>
+                    <p class="section-desc">为你的机器添加强大的升级效果</p>
+                </div>
+                
+                <div class="table-wrapper">
+                    <div class="table-header">
+                        <span class="table-title">升级卡列表</span>
+                        <span class="table-count">共 9 种</span>
+                    </div>
+                    <table class="upgrades-table">
+                        <thead>
+                            <tr>
+                                <th>升级卡</th>
+                                <th>效果</th>
+                                <th>上限</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="upgrade-name-cell">
+                                        <span class="upgrade-icon">📦</span>
+                                        <span class="upgrade-name">容量升级</span>
+                                    </div>
+                                </td>
+                                <td class="upgrade-effect">机器 FE 容量和流体容量翻倍</td>
+                                <td class="upgrade-max">3</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="upgrade-name-cell">
+                                        <span class="upgrade-icon">⚡</span>
+                                        <span class="upgrade-name">超频升级</span>
+                                    </div>
+                                </td>
+                                <td class="upgrade-effect">强制 1 tick 运行并每 tick 执行两次，耗电变为 3 倍</td>
+                                <td class="upgrade-max">1</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="upgrade-name-cell">
+                                        <span class="upgrade-icon">🐢</span>
+                                        <span class="upgrade-name">降频升级</span>
+                                    </div>
+                                </td>
+                                <td class="upgrade-effect">强制 40 tick 运行，耗电降低 80%</td>
+                                <td class="upgrade-max">1</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="upgrade-name-cell">
+                                        <span class="upgrade-icon">💧</span>
+                                        <span class="upgrade-name">流体升级</span>
+                                    </div>
+                                </td>
+                                <td class="upgrade-effect">仅使流体容量翻倍</td>
+                                <td class="upgrade-max">3</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="upgrade-name-cell">
+                                        <span class="upgrade-icon">🫧</span>
+                                        <span class="upgrade-name">存储流体升级</span>
+                                    </div>
+                                </td>
+                                <td class="upgrade-effect">仅限点击器，添加内部流体储罐并自动填充槽位内的流体容器</td>
+                                <td class="upgrade-max">1</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="upgrade-name-cell">
+                                        <span class="upgrade-icon">🔋</span>
+                                        <span class="upgrade-name">发电机升级</span>
+                                    </div>
+                                </td>
+                                <td class="upgrade-effect">仅限发电机，消耗 2 倍燃料输入，获得 3 倍发电量</td>
+                                <td class="upgrade-max">1</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="upgrade-name-cell">
+                                        <span class="upgrade-icon">📏</span>
+                                        <span class="upgrade-name">范围升级</span>
+                                    </div>
+                                </td>
+                                <td class="upgrade-effect">仅限范围机器，使可调范围上限翻倍</td>
+                                <td class="upgrade-max">2</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="upgrade-name-cell">
+                                        <span class="upgrade-icon">🔍</span>
+                                        <span class="upgrade-name">过滤升级</span>
+                                    </div>
+                                </td>
+                                <td class="upgrade-effect">为可过滤机器添加额外过滤槽，每张增加 9 个槽位</td>
+                                <td class="upgrade-max">2</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="upgrade-name-cell">
+                                        <span class="upgrade-icon">🌟</span>
+                                        <span class="upgrade-name">创造升级</span>
+                                    </div>
+                                </td>
+                                <td class="upgrade-effect">机器无需消耗 FE；时间加速器无需消耗时间流体；自带超频效果</td>
+                                <td class="upgrade-max">1</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Installation Section -->
+        <section class="installation section" id="installation">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">📥 安装说明</span>
+                    <h2 class="section-title">简单几步即可开始</h2>
+                    <p class="section-desc">按照以下步骤安装 JDT Extras</p>
+                </div>
+                
+                <div class="install-grid">
+                    <div class="install-card">
+                        <div class="install-step">1</div>
+                        <div class="install-content">
+                            <h3 class="install-title">安装 Minecraft</h3>
+                            <p class="install-desc">确保安装了 <code>Minecraft 1.21.1</code> 版本</p>
+                        </div>
+                    </div>
+                    
+                    <div class="install-card">
+                        <div class="install-step">2</div>
+                        <div class="install-content">
+                            <h3 class="install-title">安装 NeoForge</h3>
+                            <p class="install-desc">安装 <code>NeoForge 21.1.230+</code> 或更高版本</p>
+                        </div>
+                    </div>
+                    
+                    <div class="install-card">
+                        <div class="install-step">3</div>
+                        <div class="install-content">
+                            <h3 class="install-title">安装前置模组</h3>
+                            <p class="install-desc">安装 <code>Just Dire Things 1.5.7+</code> 前置模组</p>
+                        </div>
+                    </div>
+                    
+                    <div class="install-card">
+                        <div class="install-step">4</div>
+                        <div class="install-content">
+                            <h3 class="install-title">放入模组文件</h3>
+                            <p class="install-desc">将 <code>jdte-x.x.x.jar</code> 放入客户端和服务器的 <code>mods</code> 文件夹</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Requirements Section -->
+        <section class="requirements section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">⚙️ 系统要求</span>
+                    <h2 class="section-title">运行环境配置</h2>
+                    <p class="section-desc">运行 JDT Extras 所需的环境配置</p>
+                </div>
+                
+                <div class="req-grid">
+                    <div class="req-card">
+                        <span class="req-icon">🎮</span>
+                        <h4 class="req-name">Minecraft</h4>
+                        <p class="req-version">1.21.1</p>
+                    </div>
+                    
+                    <div class="req-card">
+                        <span class="req-icon">⚙️</span>
+                        <h4 class="req-name">NeoForge</h4>
+                        <p class="req-version">21.1.230+</p>
+                    </div>
+                    
+                    <div class="req-card">
+                        <span class="req-icon">📦</span>
+                        <h4 class="req-name">Just Dire Things</h4>
+                        <p class="req-version">1.5.7+</p>
+                    </div>
+                    
+                    <div class="req-card">
+                        <span class="req-icon">☕</span>
+                        <h4 class="req-name">Java</h4>
+                        <p class="req-version">21</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Download Section -->
+        <section class="download section" id="download">
+            <div class="container">
+                <div class="download-card">
+                    <div class="download-content">
+                        <h2 class="download-title">立即下载 JDT Extras</h2>
+                        <p class="download-desc">体验更强大的 Just Dire Things 自动化能力</p>
+                        
+                        <div class="download-buttons">
+                            <a href="https://github.com/rulanup/JDTE/releases" target="_blank" rel="noopener noreferrer" class="btn btn-download">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                    <polyline points="7 10 12 15 17 10"/>
+                                    <line x1="12" y1="15" x2="12" y2="3"/>
+                                </svg>
+                                GitHub 下载
+                            </a>
+                            
+                            <a href="https://pan.guili.fun/f/O7Fg/jdte-0.3.0.jar" target="_blank" rel="noopener noreferrer" class="btn btn-cn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                    <polyline points="7 10 12 15 17 10"/>
+                                    <line x1="12" y1="15" x2="12" y2="3"/>
+                                </svg>
+                                国内下载
+                            </a>
+                            
+                            <a href="https://github.com/rulanup/JDTE/releases" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                    <polyline points="14 2 14 8 20 8"/>
+                                    <line x1="16" y1="13" x2="8" y2="13"/>
+                                    <line x1="16" y1="17" x2="8" y2="17"/>
+                                    <polyline points="10 9 9 9 8 9"/>
+                                </svg>
+                                查看所有版本
+                            </a>
+                        </div>
+                        
+                        <p class="download-note">
+                            当前最新版本: <a href="https://github.com/rulanup/JDTE/releases/tag/v0.3.0">v0.3.0</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <span class="footer-logo-icon">JDTE</span>
+                        <span>JDT Extras</span>
+                    </div>
+                    <p class="footer-copyright">© 2024 JDT Extras. 基于 MIT 许可证开源。</p>
+                </div>
+                
+                <ul class="footer-links">
+                    <li><a href="https://github.com/rulanup/JDTE" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a></li>
+                    <li><a href="https://github.com/rulanup/JDTE/issues" target="_blank" rel="noopener noreferrer" class="footer-link">问题反馈</a></li>
+                    <li><a href="https://github.com/rulanup/JDTE/releases" target="_blank" rel="noopener noreferrer" class="footer-link">版本发布</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" aria-label="Scroll to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+    
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

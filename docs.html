@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JDT Extras 文档</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/vitepress.css">
+</head>
+<body>
+    <div class="layout">
+        <div class="backdrop" id="backdrop"></div>
+        
+        <!-- Sidebar -->
+        <aside class="VPSidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a class="title" href="index.html">
+                    <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" alt="logo" class="logo">
+                    <span>JDT Extras</span>
+                </a>
+                <span class="version">v0.3.0</span>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <div class="group">
+                    <div class="group-title">入门</div>
+                    <ul class="items">
+                        <li><a href="#介绍" class="link active">介绍</a></li>
+                        <li><a href="#安装" class="link">安装</a></li>
+                        <li><a href="#系统要求" class="link">系统要求</a></li>
+                    </ul>
+                </div>
+                
+                <div class="group">
+                    <div class="group-title">升级系统</div>
+                    <ul class="items">
+                        <li><a href="#升级卡" class="link">升级卡概述</a></li>
+                        <li><a href="machines/capacity-upgrade.html" class="link">📦 容量升级</a></li>
+                        <li><a href="machines/overclock-upgrade.html" class="link">⚡ 超频升级</a></li>
+                        <li><a href="machines/underclock-upgrade.html" class="link">🐢 降频升级</a></li>
+                        <li><a href="machines/fluid-upgrade.html" class="link">💧 流体升级</a></li>
+                        <li><a href="machines/fluid-storage-upgrade.html" class="link">🫧 存储流体升级</a></li>
+                        <li><a href="machines/generator-upgrade.html" class="link">🔋 发电机升级</a></li>
+                        <li><a href="machines/range-upgrade.html" class="link">📏 范围升级</a></li>
+                        <li><a href="machines/filter-upgrade.html" class="link">🔍 过滤升级</a></li>
+                        <li><a href="machines/creative-upgrade.html" class="link">🌟 创造升级</a></li>
+                    </ul>
+                </div>
+                
+                <div class="group">
+                    <div class="group-title">时间加速器</div>
+                    <ul class="items">
+                        <li><a href="machines/basic-time-accelerator.html" class="link">⏱️ 初级时间加速器</a></li>
+                        <li><a href="machines/advanced-time-accelerator.html" class="link">⚡ 高级时间加速器</a></li>
+                        <li><a href="machines/extended-time-accelerator.html" class="link">🔮 扩展时间加速器</a></li>
+                    </ul>
+                </div>
+                
+                <div class="group">
+                    <div class="group-title">扩展机器</div>
+                    <ul class="items">
+                        <li><a href="machines/extended-machines.html" class="link">扩展机器概述</a></li>
+                        <li><a href="machines/extended-clicker.html" class="link">🖱️ 扩展点击器</a></li>
+                        <li><a href="machines/extended-block-breaker.html" class="link">⛏️ 扩展方块破坏器</a></li>
+                    </ul>
+                </div>
+                
+                <div class="group">
+                    <div class="group-title">自动化机器</div>
+                    <ul class="items">
+                        <li><a href="machines/bio-crusher.html" class="link">💀 生物粉碎机</a></li>
+                        <li><a href="machines/fluid-stabilizer.html" class="link">🧪 流体稳定器</a></li>
+                        <li><a href="machines/glue-activator.html" class="link">🫠 粘胶激活器</a></li>
+                        <li><a href="machines/gel-generator.html" class="link">🧴 凝胶发生器</a></li>
+                        <li><a href="machines/item-sender.html" class="link">📤 物品发送器</a></li>
+                        <li><a href="machines/fluid-sender.html" class="link">💧 流体发送器</a></li>
+                        <li><a href="machines/item-receiver.html" class="link">📥 物品接收器</a></li>
+                        <li><a href="machines/fluid-receiver.html" class="link">🫧 流体接收器</a></li>
+                    </ul>
+                </div>
+                
+                <div class="group">
+                    <div class="group-title">其他</div>
+                    <ul class="items">
+                        <li><a href="machines/boss-essences.html" class="link">✨ BOSS 精华</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="VPContent has-sidebar">
+            <header class="VPNav">
+                <div class="VPNavBar">
+                    <div class="container">
+                        <button class="menu" id="menuBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+                        <div class="title"><a href="index.html"><img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" alt="logo" class="logo"><span>JDT Extras</span></a></div>
+                        <div class="content">
+                            <nav class="menu-links">
+                                <a href="index.html" class="link">首页</a>
+                                <a href="docs.html" class="link active">文档</a>
+                                <a href="https://github.com/rulanup/JDTE" target="_blank" class="link">GitHub</a>
+                            </nav>
+                            <div class="actions">
+                                <button class="theme-switch" id="themeSwitch" aria-label="Toggle theme">
+                                    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                                    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                                </button>
+                                <a href="https://github.com/rulanup/JDTE" target="_blank" class="github-link" aria-label="GitHub">
+                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="VPDoc has-sidebar">
+                <div class="container">
+                    <div class="aside">
+                        <div class="aside-container">
+                            <nav class="outline">
+                                <div class="outline-title">目录</div>
+                                <ul class="outline-nav">
+                                    <li><a href="#介绍" class="active">介绍</a></li>
+                                    <li><a href="#安装">安装</a></li>
+                                    <li><a href="#系统要求">系统要求</a></li>
+                                    <li><a href="#功能概览">功能概览</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                    
+                    <div class="content">
+                        <div class="vp-doc">
+                            <h1>JDT Extras 文档</h1>
+                            <p class="description">Just Dire Things 的终极扩展模组，为你的 Minecraft 机器自动化体验带来全面升级</p>
+                            
+                            <div class="tip custom-block">
+                                <p class="custom-block-title">💡 提示</p>
+                                <p>当前版本：<strong>v0.3.0</strong> | Minecraft：<strong>1.21.1</strong> | NeoForge：<strong>21.1.230+</strong></p>
+                            </div>
+                            
+                            <h2 id="介绍">介绍</h2>
+                            <p>JDT Extras (jdte) 是 Just Dire Things 的 NeoForge 扩展模组，围绕 JDT 机器系统增加升级卡、时间加速器、扩展机器和额外自动化机器。</p>
+                            
+                            <h2 id="安装">安装</h2>
+                            <ol>
+                                <li>安装 Minecraft <code>1.21.1</code></li>
+                                <li>安装 NeoForge <code>21.1.230+</code></li>
+                                <li>安装 Just Dire Things <code>1.5.7+</code></li>
+                                <li>将 <code>jdte-0.3.0.jar</code> 放入 <code>mods</code> 文件夹</li>
+                            </ol>
+                            
+                            <h2 id="系统要求">系统要求</h2>
+                            <table>
+                                <thead>
+                                    <tr><th>依赖</th><th>版本</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Minecraft</td><td><code>1.21.1</code></td></tr>
+                                    <tr><td>NeoForge</td><td><code>21.1.230+</code></td></tr>
+                                    <tr><td>Just Dire Things</td><td><code>1.5.7+</code></td></tr>
+                                    <tr><td>Java</td><td><code>21</code></td></tr>
+                                </tbody>
+                            </table>
+                            
+                            <h2 id="功能概览">功能概览</h2>
+                            
+                            <h3>⚡ 升级系统</h3>
+                            <p>9 种升级卡，可安装到支持的机器中。普通机器 4 个升级槽，扩展机器 8 个升级槽。</p>
+                            <div class="features-grid">
+                                <a href="machines/capacity-upgrade.html" class="feature-item">
+                                    <div class="feature-icon">📦</div>
+                                    <div class="feature-title">容量升级</div>
+                                    <div class="feature-desc">FE 和流体容量翻倍</div>
+                                </a>
+                                <a href="machines/overclock-upgrade.html" class="feature-item">
+                                    <div class="feature-icon">⚡</div>
+                                    <div class="feature-title">超频升级</div>
+                                    <div class="feature-desc">1 tick 运行，耗电 3x</div>
+                                </a>
+                                <a href="machines/underclock-upgrade.html" class="feature-item">
+                                    <div class="feature-icon">🐢</div>
+                                    <div class="feature-title">降频升级</div>
+                                    <div class="feature-desc">40 tick 运行，耗电 0.2x</div>
+                                </a>
+                                <a href="machines/creative-upgrade.html" class="feature-item">
+                                    <div class="feature-icon">🌟</div>
+                                    <div class="feature-title">创造升级</div>
+                                    <div class="feature-desc">无消耗运行</div>
+                                </a>
+                            </div>
+                            
+                            <h3>⏰ 时间加速器</h3>
+                            <p>3 种时间加速器，最高可达 256 倍加速。</p>
+                            <div class="features-grid">
+                                <a href="machines/basic-time-accelerator.html" class="feature-item">
+                                    <div class="feature-icon">⏱️</div>
+                                    <div class="feature-title">初级时间加速器</div>
+                                    <div class="feature-desc">仅需时间流体，最高 16x</div>
+                                </a>
+                                <a href="machines/advanced-time-accelerator.html" class="feature-item">
+                                    <div class="feature-icon">⚡</div>
+                                    <div class="feature-title">高级时间加速器</div>
+                                    <div class="feature-desc">需要 FE，最高 256x</div>
+                                </a>
+                                <a href="machines/extended-time-accelerator.html" class="feature-item">
+                                    <div class="feature-icon">🔮</div>
+                                    <div class="feature-title">扩展时间加速器</div>
+                                    <div class="feature-desc">8 个升级槽版本</div>
+                                </a>
+                            </div>
+                            
+                            <h3>🔧 扩展机器</h3>
+                            <p>9 种 JDT T2 机器的扩展版本，拥有 8 个升级槽。</p>
+                            <div class="features-grid">
+                                <a href="machines/extended-machines.html" class="feature-item">
+                                    <div class="feature-icon">🔧</div>
+                                    <div class="feature-title">扩展机器概述</div>
+                                    <div class="feature-desc">查看所有扩展机器</div>
+                                </a>
+                            </div>
+                            
+                            <h3>🤖 自动化机器</h3>
+                            <p>20+ 种自动化机器，实现全自动生产线。</p>
+                            <div class="features-grid">
+                                <a href="machines/bio-crusher.html" class="feature-item">
+                                    <div class="feature-icon">💀</div>
+                                    <div class="feature-title">生物粉碎机</div>
+                                    <div class="feature-desc">自动击杀生物获取掉落物</div>
+                                </a>
+                                <a href="machines/fluid-stabilizer.html" class="feature-item">
+                                    <div class="feature-icon">🧪</div>
+                                    <div class="feature-title">流体稳定器</div>
+                                    <div class="feature-desc">自动转换源流体</div>
+                                </a>
+                                <a href="machines/glue-activator.html" class="feature-item">
+                                    <div class="feature-icon">🫠</div>
+                                    <div class="feature-title">粘胶激活器</div>
+                                    <div class="feature-desc">粘胶自动化处理</div>
+                                </a>
+                                <a href="machines/gel-generator.html" class="feature-item">
+                                    <div class="feature-icon">🧴</div>
+                                    <div class="feature-title">凝胶发生器</div>
+                                    <div class="feature-desc">凝胶生成</div>
+                                </a>
+                            </div>
+                            
+                            <div class="prev-next">
+                                <a href="index.html" class="prev">
+                                    <span class="label">返回</span>
+                                    <span class="title">项目首页</span>
+                                </a>
+                                <a href="machines/capacity-upgrade.html" class="next">
+                                    <span class="label">下一页</span>
+                                    <span class="title">📦 容量升级</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/vitepress.js"></script>
+</body>
+</html>

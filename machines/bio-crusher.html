@@ -138,7 +138,7 @@
                             <p class="description">自动击杀生物获取掉落物和经验流体</p>
                             
                             <h2 id="概述">概述</h2>
-                            <p>生物粉碎机是一种强大的自动化机器，可以自动击杀范围内的生物并产生掉落物和经验流体。支持抢夺和锋利升级。</p>
+                            <p>生物粉碎机自动击杀范围内生物并产生完整战利品与经验流体，支持敌对、友好和全部三种目标模式，以及最多 6 张抢夺和 6 张锋利升级。</p>
                             
                             <h2 id="规格参数">规格参数</h2>
                             <div class="stats-grid">
@@ -154,6 +154,8 @@
                                 <div class="feature-item"><div class="feature-icon">🎒</div><div class="feature-title">掉落物收集</div><div class="feature-desc">自动收集掉落物</div></div>
                                 <div class="feature-item"><div class="feature-icon">💧</div><div class="feature-title">经验流体</div><div class="feature-desc">产生经验流体</div></div>
                             </div>
+                            <p>高级版会在目标死亡位置通过原版掉落路径生成物品；扩展版优先把战利品写入分页输出库存，容量升级可继续扩展有效输出空间。经验流体按实体最终修正后的经验奖励计算，并且不会额外生成经验球。</p>
+                            <p>放在原版或神化刷怪笼上方时，机器会在实体创建前接管刷怪周期；机器缺少资源或无法处理时，刷怪笼会继续执行原逻辑。可选的龙之研究兼容还可处理混沌守卫战。</p>
                             
                             <div class="prev-next">
                                 <a href="extended-block-breaker.html" class="prev">

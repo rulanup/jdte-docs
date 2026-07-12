@@ -5,6 +5,39 @@ const menuBtn = document.getElementById('menuBtn');
 const sidebar = document.getElementById('sidebar');
 const backdrop = document.getElementById('backdrop');
 
+// Keep the duplicated static sidebars aligned with the current release.
+document.querySelectorAll('.sidebar-header .version').forEach(version => {
+    version.textContent = 'v0.5.3';
+});
+
+const automationItems = [...document.querySelectorAll('.sidebar-nav .group')]
+    .find(group => group.querySelector('.group-title')?.textContent.trim() === '自动化机器')
+    ?.querySelector('.items');
+if (automationItems) {
+    const currentPage = location.pathname.split('/').pop();
+    const newMachines = [
+        ['advanced-potion-brewer.html', '🧪 高级炼药机'],
+        ['loot-fabricator.html', '🎁 战利品制造机']
+    ];
+    newMachines.forEach(([href, label]) => {
+        if (!automationItems.querySelector(`a[href="${href}"]`)) {
+            const item = document.createElement('li');
+            item.innerHTML = `<a href="${href}" class="link${currentPage === href ? ' active' : ''}">${label}</a>`;
+            automationItems.appendChild(item);
+        }
+    });
+}
+
+const otherItems = [...document.querySelectorAll('.sidebar-nav .group')]
+    .find(group => group.querySelector('.group-title')?.textContent.trim() === '其他')
+    ?.querySelector('.items');
+if (otherItems && !otherItems.querySelector('a[href="eclipsealloy-wrench.html"]')) {
+    const item = document.createElement('li');
+    const active = location.pathname.endsWith('/eclipsealloy-wrench.html') ? ' active' : '';
+    item.innerHTML = `<a href="eclipsealloy-wrench.html" class="link${active}">🔧 蚀空合金扳手</a>`;
+    otherItems.prepend(item);
+}
+
 // Theme
 const savedTheme = localStorage.getItem('theme') || 'auto';
 const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;

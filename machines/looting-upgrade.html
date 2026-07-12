@@ -135,15 +135,16 @@
                     <div class="content">
                         <div class="vp-doc">
                             <h1>🗡️ 抢夺升级</h1>
-                            <p class="description">增加生物粉碎机的额外掉落概率</p>
+                            <p class="description">增加生物粉碎机和战利品制造机的额外掉落</p>
                             
                             <h2 id="概述">概述</h2>
-                            <p>抢夺升级是生物粉碎机的专用升级卡，可以显著增加生物被击杀时的额外掉落概率。每一级抢夺升级都能提升掉落数量和几率，最高可安装 6 张。</p>
+                            <p>抢夺升级适用于生物粉碎机和战利品制造机。生物粉碎机最多安装 6 张，用真实抢夺上下文影响生物掉落；战利品制造机最多安装 3 张，每张默认有 50% 概率额外复制一次本轮基础掉落列表。</p>
+                            <p>战利品制造机中的每张抢夺升级还会使生命流体和时间流体消耗默认增加 50%。额外复制概率与流体费用增幅均可在服务端配置中调整。</p>
                             
                             <h2 id="规格参数">规格参数</h2>
                             <div class="stats-grid">
-                                <div class="stat-card"><div class="stat-value">6</div><div class="stat-label">最大数量</div></div>
-                                <div class="stat-card"><div class="stat-value">生物粉碎机</div><div class="stat-label">适用范围</div></div>
+                                <div class="stat-card"><div class="stat-value">6 / 3</div><div class="stat-label">粉碎机 / 制造机上限</div></div>
+                                <div class="stat-card"><div class="stat-value">2 种机器</div><div class="stat-label">适用范围</div></div>
                                 <div class="stat-card"><div class="stat-value">每级↑</div><div class="stat-label">掉落概率</div></div>
                                 <div class="stat-card"><div class="stat-value">专用</div><div class="stat-label">限制类型</div></div>
                             </div>
@@ -151,8 +152,8 @@
                             <h2 id="功能特性">功能特性</h2>
                             <div class="features-grid">
                                 <div class="feature-item"><div class="feature-icon">🗡️</div><div class="feature-title">额外掉落</div><div class="feature-desc">增加掉落概率</div></div>
-                                <div class="feature-item"><div class="feature-icon">📈</div><div class="feature-title">可叠加</div><div class="feature-desc">最多 6 张</div></div>
-                                <div class="feature-item"><div class="feature-icon">🔒</div><div class="feature-title">专用升级</div><div class="feature-desc">仅生物粉碎机</div></div>
+                                <div class="feature-item"><div class="feature-icon">📈</div><div class="feature-title">可叠加</div><div class="feature-desc">粉碎机 6 张，制造机 3 张</div></div>
+                                <div class="feature-item"><div class="feature-icon">🔒</div><div class="feature-title">专用升级</div><div class="feature-desc">生物粉碎机与战利品制造机</div></div>
                             </div>
                             
                             <div class="prev-next">

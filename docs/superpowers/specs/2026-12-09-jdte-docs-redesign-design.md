@@ -70,21 +70,25 @@
 
 ### 2.5 配置项（来源：`setup/config/*.java` + lang）
 
-- **33 个配置节、298 个配置项**（lang 中 427 个 `config.jdte.jdte.*` 键 = 298 项 + 129 个 `.desc` 兄弟键 + 节标题）。
+- **32 个配置节、267 个配置项**（以 `define*` 调用点为准）。lang 中 427 个 `config.jdte.jdte.*` 键 = 33 个节标题 + 260 个选项键 + 129 个 `.desc` + 5 个 `.tooltip`；**lang 选项键与代码选项不是一一对应**，差异见下方关键坑 2 / 3。
 - 另有 4 个 `config.jade.plugin_jdte.*` 键属 Jade 插件，不属于玩家配置，不收录。
-- **三个配置文件**（`JDTE.java` 第 74 行注册 COMMON；`JDTEConfig` 另有 `SERVER_SPEC` 与 `LOCAL_SPEC`）：
+- **三个配置文件**（`JDTE.java:74-76` 注册；`JDTEConfig` 暴露 `COMMON_SPEC` / `LOCAL_SPEC` / `SERVER_SPEC`）：
 
 | 文件 | 作用域 | 顶层节 | 内容 |
 |---|---|---|---|
-| `config/jdte/jdte.toml` | COMMON | `jdte` | 31 个机器/系统节 |
-| `world/serverconfig/jdte/time-accelerator-server.toml` | SERVER | `jdte.server` | `timeAccelerator` 2 项（服务器权威，世界运行期只读） |
-| 本地单人（主菜单可编辑） | LOCAL | `jdte.local` | `timeAccelerator` 2 项 + `timeMultitool` 1 项 |
+| `config/jdte/jdte.toml` | COMMON | `jdte` | 29 个机器/系统节、262 项 |
+| `config/jdte/time-accelerator-local.toml` | CLIENT（`LOCAL_SPEC`，主菜单可编辑） | `jdte` | `timeAccelerator` 2 项 + `timeMultitool` 1 项 |
+| `world/serverconfig/jdte/time-accelerator-server.toml` | SERVER（世界运行期只读） | `jdte` | `timeAccelerator` 2 项 |
 
-- `local` / `server` **不是**独立配置节，而是另外两个配置文件的顶层节；`localTimeAccelerator` / `serverTimeAccelerator` / `localTimeMultitool` 是 lang 里的节标题键。文档必须按「文件 → 顶层节 → 子节」三级呈现，不能当成平铺的节。
-- 部分配置项有第三个 lang 键 `.tooltip`（如 `localTimeAccelerator.timeAcceleratorAccelerateAllMachines.tooltip`），内容是操作说明而非数值描述——渲染时作为该行的「备注」列。
-- **关键坑**：Java 字段名、配置文件键名、lang 键名三者不总一致。例如字段 `bioCrusherExperienceFluidMultiplier` → lang 键 `...bioCrusherExperienceFluidMultiplier` → 配置文件键 `experienceFluidPerPoint`。提取器必须以 Java 字段声明为主键，同时记录配置文件键名，**渲染时显示配置文件键名**。
-- 默认值与范围来自 `defineInRange(键, 默认, 最小, 最大)` / `define(键, 默认)`。
-- 最大的节：`senderReceiver` 47 项、`timeAccelerator` 43 项、`bioCrusher` 31 项、`advancedEnergyTransmitter` 29 项、`greenhouse` 21 项。
+- **三个文件的顶层节都叫 `jdte`**（`JDTEConfig.Server` / `Local` 均 `push("jdte")`），因此 LOCAL / SERVER 的 `timeAccelerator` 与 COMMON 的 `timeAccelerator` **在 TOML 里路径完全相同、只是所在文件不同**。快照与页面必须用「文件 + 节」作唯一键（如 `common/timeAccelerator`、`local/timeAccelerator`、`server/timeAccelerator`），不能只用节名。
+- lang 的 `server` / `local` 是这两个文件根节点的注释标题键；`serverTimeAccelerator` / `localTimeAccelerator` / `localTimeMultitool` 是这三个节的 lang 标题键（与 COMMON 的 `timeAccelerator` 区分）。文档按「文件 → 节」两级呈现。
+- **5 个** `.tooltip` 键，全部落在 LOCAL / SERVER 三节（`serverTimeAccelerator` 2、`localTimeAccelerator` 2、`localTimeMultitool` 1），内容是操作说明而非数值描述——渲染时作为该行的「备注」列。
+- **关键坑 1（键名三者不一致）**：Java 字段名、配置文件键名、lang 键名不总一致。**9 个选项的配置文件键与 lang 键尾段不同**：字段 `bioCrusherExperienceFluidMultiplier` → 配置文件键 `experienceFluidPerPoint` → lang 键 `...bioCrusherExperienceFluidMultiplier`；其余 8 个在 `entitySuppressor`（`removeExistingEntities` → `removeExisting`）、`greenhouse`（`energyPerHarvestV2` → `energyPerHarvest`、`maxHarvestsPerSettlementV2` → `maxHarvestsPerSettlement`）、`lifeBreeder`（`fluidCostMultiplierV3` → `fluidCostMultiplier`）、`lootFabricator`（`lifeFluidCostV2` → `lifeFluidCost`）。提取器以 **`define*` 调用点** 为主键（字段声明不可靠：`ContentConfig` 8 个字段只有 5 个 `define`，`SolarPanelConfig` 8 个字段由私有助手方法创建），同时记录字段名、配置文件键名、lang 键三者；**渲染时显示配置文件键名**。
+- **关键坑 2（缺翻译）**：21 个选项没有可用中文名——`entityAccelerator` 全部 13 项在 `zh_cn.json` 与 `en_us.json` 中**都没有任何键**（含节标题）；`mineralExtractor` 2 项与 `timeAccelerator` 6 项（`ultimateTimeWand*`）**语句里没有 `.translation()` 调用**，但 lang 里有对应键，可按 `config.jdte.jdte.<lang 节>.<配置文件键>` 兜底取名。这 13 项由 `content/config-overrides.yaml` 人工补写；快照记录 `nameSource`（`lang` / `lang-by-key` / `override` / `missing`）。
+- **关键坑 3（lang 残留键）**：`senderReceiver` 有 6 个 lang 选项键（`basicItemSenderRate`、`basicItemSenderDelay`、`advancedItemSenderRate`、`basicFluidSenderRate`、`basicFluidSenderDelay`、`advancedFluidSenderRate`）在代码里**已无对应 `define`**，属历史残留，**不得出现在文档里**；快照记入 `staleLangKeys` 供校验核对。
+- 默认值与范围来自 `defineInRange(键, 默认, 最小, 最大)` / `define(键, 默认)` / `defineListAllowEmpty(键, 默认)`（4 处列表项，默认 `List.of()`）。解析必须处理：下划线数字字面量（20 处，如 `268_435_456`、`67_108_864L`）、`L` / `D` 后缀、`Integer.MAX_VALUE` / `Long.MAX_VALUE` 范围上界、以及**符号常量默认值**（13 个，全部在 `EntityAcceleratorConfig` 的 `static final` 声明里，如 `EXTENDED_MAX_MULTIPLIER = 512`）。
+- 说明覆盖：267 项中约 **121 项有中文 `.desc`**（按语句里的 `.translation()` 键计；另有 8 项走 lang-by-key 兜底，实现时复核）；146 项没有，其中 40 项在 Java 语句里带英文 `.comment()`（快照存为 `commentEn`，仅供人工补写参考，**不渲染**），106 项两者皆无。补写任务见交付计划。
+- 最大的节：`timeAccelerator` 28 项（COMMON 24 + LOCAL 2 + SERVER 2）、`factoryPacker` 17、`senderReceiver` 17、`lifeBreeder` 16、`bioCrusher` 15、`bioFactory` 15。
 
 ### 2.6 图标素材
 
@@ -146,8 +150,8 @@ machines.html         自动化机器
 extended.html         扩展机器（12）+ 扩展升级
 logistics.html        物流与能量
 items.html            工具与材料
-config.html           配置项总表：33 节 298 项折叠总表 + 三个配置文件路径与作用域
-changelog.html        完整更新日志（26 个版本）
+config.html           配置项总表：3 个文件 / 32 节 / 267 项折叠总表 + 三个配置文件路径与作用域
+changelog.html        完整更新日志（29 个版本文件：26 个正式版 + 3 个 pre/fix）
 404.html              搜索框 + 分类入口（Pages 自动接管）
 machines/<slug>.html  约 50 个详情页
 ```
@@ -267,11 +271,12 @@ JDTEDOCS/
 │  ├─ site.yaml                版本、依赖、导航、分类定义、源码路径
 │  ├─ entries.yaml             132 条注册清单
 │  ├─ pages/*.md               约 50 篇正文
+│  ├─ config-overrides.yaml    人工补写的配置名/说明（entityAccelerator 等）
 │  └─ generated/               ← 提取快照（提交，勿手改）
 │     ├─ names.json            132 条中文名
 │     ├─ icons.json            图标映射
 │     ├─ recipes.json          200 个配方
-│     ├─ config/<section>.yaml 33 个配置节
+│     ├─ config/<file>/<section>.yaml 32 个配置节（按文件分目录）
 │     └─ meta.json             版本与依赖
 ├─ tools/
 │  ├─ build.mjs                生成器（--refresh 时重新提取）
@@ -324,6 +329,21 @@ stats:
 
 配方与配置项由生成器按 `entries` 自动注入，正文不写。
 
+### 5.3.1 `content/config-overrides.yaml`（配置人工补写）
+
+提取器无法从 lang 取得的配置名与说明在此补写，键为「文件 + 节」：
+
+```yaml
+common/entityAccelerator:
+  title: 实体加速器设置          # lang 里连节标题都缺
+  options:
+    advancedEnergyCapacity:
+      name: 高级实体加速器能量容量
+      desc: 高级实体加速器内部能量缓冲上限（FE）
+```
+
+校验：快照中每个选项的 `nameSource` 不得为 `missing`（lang 与 overrides 必须覆盖全部 267 项）；`desc` 缺失只警告并统计数量。
+
 ### 5.4 软依赖策略
 
 `content/generated/` 提交进仓库。生成器默认读快照，任何人无需源码即可生成 HTML；`node tools/build.mjs --refresh` 从 `site.yaml` 的 `source` 段（默认 `D:\mc-mod\JDTE`，可用环境变量 `JDTE_SRC` 覆盖）重新提取并更新快照。源码是事实来源，快照是分发载体。
@@ -362,9 +382,10 @@ stats:
 | 分类覆盖 | 每个条目属于且仅属于 6 个分类之一；分类页列出其全部条目（卡片链接带 `#<id>` 锚点） |
 | 锚点存在 | `search-index.json` 中每个带 `#<id>` 的 `page` 字段，目标页必须存在 `id="<id>"` 的元素 |
 | 导航序列 | 上一条/下一条的目标页必须存在且**不等于当前页**（无页内自跳）；序列覆盖全部详情页且无重复、无遗漏；合并详情页在序列中只出现一次 |
-| 配置节归属 | 每个配置节必须出现在 `config.html`；若 `entries.yaml` 声明了 `config` 归属，则该节还必须出现在对应条目页。**不允许「未归属」白名单** |
-| 配置文件完整性 | 三个配置文件（COMMON / SERVER / LOCAL）的路径与作用域必须在 `config.html` 顶部列出；SERVER 与 LOCAL 的顶层节不得混入 COMMON 的节列表 |
-| 配置键真实性 | 每个键能在 Java 源码找到对应 `define*` 调用；lang 键存在；保留字段名↔配置文件键名映射 |
+| 配置节归属 | 32 个配置节（按文件分组）必须全部出现在 `config.html`；若 `entries.yaml` 声明了 `config` 归属，则该节还必须出现在对应条目页。**不允许「未归属」白名单** |
+| 配置文件完整性 | 三个配置文件（COMMON / CLIENT / SERVER）的路径与作用域必须在 `config.html` 顶部列出；三者顶层节同为 `jdte`，页面必须按文件分组，LOCAL / SERVER 的 `timeAccelerator` 不得与 COMMON 的混在一张表里 |
+| 配置键真实性 | 快照每个选项都能在 Java 源码找到对应 `define*` 调用点，主键 = 文件 + 节 + 配置文件键；每个选项的 `nameSource` 不得为 `missing`；`staleLangKeys` 里的键不得出现在任何页面；字段名 ↔ 配置文件键名 ↔ lang 键三者映射保留在快照里 |
+| 配置说明覆盖 | 统计 `descSource` 为 `none` 的选项数量并**警告**（不失败）；`config.html` 每行必须有名称与默认值，范围缺失显示 `—` |
 | 版本同源 | `site.yaml` 版本 == `gradle.properties` 的 `mod_version`；依赖版本同源 |
 | 无孤儿文件 | 产出目录不允许存在未登记的 `machines/*.html` |
 
@@ -375,7 +396,7 @@ stats:
 - **贴图裁切**：所有贴图在使用前检查 `height > width`，是则取首帧 `crop(0, 0, width, width)`。判断是动态的，不依赖 2.6 的清单或计数（清单仅供人工核对与验收时目视抽查）。当前 9 张条目动画条贴图适用，其中 4 张是方块贴图，会进入等距合成。
 - **等距合成**：变换固定为原版 `rotation [30, 225, 0]` + `scale 0.625`，可见面为 `up` + `east`（左）+ `north`（右）。
 - **配方**：按 `result.id` 归到条目；保留 `type`、`pattern`、`key`、`ingredients`、`result`；标签材料保留 tag 字符串。
-- **配置**：解析配置类，串起「Java 字段名 → `define*` 里的配置文件键名 → lang 键」，取默认值与范围。
+- **配置**：以 `define*` 调用点为主键解析配置类（字段声明不可靠，见 2.5 关键坑 1），串起「Java 字段名 → 配置文件键名 → lang 键」，取默认值、范围与 `.comment()` 英文原注；节唯一键 = 文件 + 节名；`SolarPanelConfig` 的私有助手 `intValue(builder, name, default)` 需单独识别（8 项，范围固定 `1..Integer.MAX_VALUE`）。
 - **元数据**：从 `gradle.properties` 与 `neoforge.mods.toml` 取版本与依赖。
 
 ## 7. 搜索
@@ -384,7 +405,7 @@ stats:
 
 ## 8. 更新日志
 
-`changelog.html` 收录 0.6.0 → 0.6.5.9 全部 26 个版本（来源：`JDTE/docs/releases/*.md` 与 `CHANGELOG.md`），按版本倒序，每条带版本号、日期、要点；重大功能项链接到对应条目页。入门页只展示最近 3 个版本并链向完整日志。旧版本号（0.6.0-pre6、0.6.0-fix1、0.6.0.2-fix1）按原样保留。
+`changelog.html` 收录 0.6.0 → 0.6.5.9 全部 29 个版本文件（26 个正式版 + `0.6.0-pre6` / `0.6.0-fix1` / `0.6.0.2-fix1`；来源：`JDTE/docs/releases/*.md`，`CHANGELOG.md` 无 `## ` 版本标题），按版本倒序，每条带版本号、日期、要点；重大功能项链接到对应条目页。入门页只展示最近 3 个版本并链向完整日志。旧版本号（0.6.0-pre6、0.6.0-fix1、0.6.0.2-fix1）按原样保留。
 
 ## 9. 旧地址处理与路径基准
 

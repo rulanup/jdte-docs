@@ -1,0 +1,382 @@
+# JDT Extras 文档站重做设计规格
+
+日期：2026-12-09
+状态：待用户审查
+范围：`D:\mc-mod\JDTEDOCS`（GitHub: rulanup/jdte-docs，分支 main）
+
+## 1. 背景与目标
+
+文档站当前停留在 JDTE **v0.5.3**，只有 32 个页面，每页手写一份约 90 行侧边栏，版本号在页面间互相矛盾（`docs.html` 写 v0.5.3，机器页写 v0.3.0）。本地源码 `D:\mc-mod\JDTE` 已到 **0.6.5.9**，注册条目 132 个，是现有文档的四倍。
+
+目标：
+
+1. 内容覆盖 0.6.5.9 的全部 132 个注册条目。
+2. 视觉重做为「官方文档质感」：浅蓝主色、明暗双主题、真实像素图标、等距立方体、站内搜索、配方与配置项展示。
+3. 维护方式从「手写每页」改为「内容源 + 生成器」，消除版本号与侧边栏脱节。
+
+非目标（YAGNI）：英文版、服务端搜索、评论反馈、多版本文档切换、前端框架、CI 构建。
+
+## 2. 事实基线
+
+实现必须以以下核实过的事实为准，不得凭印象改写。
+
+### 2.1 版本与依赖（来源：`JDTE/gradle.properties`、`neoforge.mods.toml`）
+
+| 项 | 值 |
+|---|---|
+| 模组版本 | `0.6.5.9` |
+| Minecraft | `1.21.1`（范围 `[1.21,1.22)`） |
+| NeoForge | `21.1.216+`（`neo_version_range=[21.1.216,)`） |
+| Just Dire Things | `1.5.7+`（必需） |
+| Java | 21 |
+| 附属模组 | `jdte-ae`（可选，AE 加速） |
+| 可选依赖 | AE2 `19.2.17+`、Applied Flux `1.0+`、Productive Bees `1.21.1-13.13.5+`、Curios `9.0.0+` |
+
+开发构建用 NeoForge `21.1.233`，发布兼容下限是 `21.1.216`；文档写兼容下限。
+
+### 2.2 条目总数（来源：`assets/jdte/lang/zh_cn.json`）
+
+- `block.jdte.*` 77 个 + `item.jdte.*` 55 个，去重后 **132 个**注册条目。
+- 三个非条目键不收录：`item.jdte.guide.tooltip`、`item.jdte.patchouli_guide.name`、`item.jdte.patchouli_guide.landing`（游戏内指南书）。
+- 4 个方块无对应物品（结构部件与装饰玩偶），仍作为条目收录。
+
+### 2.3 指南覆盖（来源：`assets/jdte/guides/jdte/guide/*.md`）
+
+45 篇中文 GuideME 指南覆盖 **120/132** 条目。12 个未覆盖：
+
+| 条目 | 处理 |
+|---|---|
+| `advanced_bio_extractor` / `extended_bio_extractor` | 新写（依据 `BioExtractorBE`、CHANGELOG 0.6.2.0） |
+| `charged_lightning_rod` / `thunderstorm_upgrade` | 新写（依据 `ChargedLightningRodBE`、0.6.4.3 release notes） |
+| `large_greenhouse_part` / `large_mineral_extractor_part` / `life_synthesis_part` | 不建独立页，在所属家族页内展开 |
+| `xingye_fumo` / `cainiaoyo_fumo` / `maiqilin_fumo` | 不建独立页，在「工具与材料」页展开，注明默认隐藏与 `showFumoDolls` 开关 |
+| `life_fluid_block` | 在生命提取器页展开 |
+
+指南首页写「当前版本 0.6.0」，与实际 0.6.5.9 不符——站点不使用指南里的版本号。
+
+### 2.4 配方（来源：`data/jdte/recipe/`，200 个 JSON）
+
+| 类型 | 数量 |
+|---|---:|
+| `minecraft:crafting_shaped` | 100 |
+| `minecraft:crafting_shapeless` | 8 |
+| `minecraft:smithing_transform` | 2 |
+| `jdte:ae_extraction_smithing` / `entity_acceleration_smithing` / `ultimate_time_wand_entity_upgrade` | 各 1 |
+| 机器配方（`life_synthesis` 30、`bio_factory` 20、`greenhouse` 17、`bio_extractor` 9、`infusion` 5、`large_portable_container` 3、`fluid_mixer` 1、`mineral_extractor_resources` 1、`justdirethings:fluiddrop` 1） | 87 |
+
+- **110 个**条目有工作台/锻造配方；3 个条目（`large_fuel_canister`、`large_pocket_generator`、`large_potion_canister`）只有机器配方。
+- 11 个配方含标签材料（`c:crops`、`c:dyes`、`c:mushrooms`、`c:seeds`、`minecraft:bee_food`、`minecraft:cat_food`、`minecraft:chicken_food`、`minecraft:leaves`、`minecraft:saplings`、`minecraft:small_flowers`）——渲染为文字筹码，不解析具体物品。
+- 站点只渲染工作台与锻造配方；机器配方留在游戏内 JEI。
+
+### 2.5 配置项（来源：`setup/config/*.java` + lang）
+
+- **33 个配置节、298 个配置项**（lang 中 427 个 `config.jdte.jdte.*` 键 = 298 项 + 129 个 `.desc` 兄弟键 + 节标题）。
+- 另有 4 个 `config.jade.plugin_jdte.*` 键属 Jade 插件，不属于玩家配置，不收录。
+- **关键坑**：Java 字段名、配置文件键名、lang 键名三者不总一致。例如字段 `bioCrusherExperienceFluidMultiplier` → lang 键 `...bioCrusherExperienceFluidMultiplier` → 配置文件键 `experienceFluidPerPoint`。提取器必须以 Java 字段声明为主键，同时记录配置文件键名，**渲染时显示配置文件键名**。
+- 默认值与范围来自 `defineInRange(键, 默认, 最小, 最大)` / `define(键, 默认)`。
+- 最大的节：`senderReceiver` 47 项、`timeAccelerator` 43 项、`bioCrusher` 31 项、`advancedEnergyTransmitter` 29 项、`greenhouse` 21 项。
+
+### 2.6 图标素材
+
+- JDTE 物品贴图 51 张（16×16 为主；5 张 32×32；3 张 16×128 动画条；2 张 16×32），方块贴图 94 张 16×16、8 张 64×64、6 张 32×32。
+- 模型：`models/item/*.json` 137 个、`models/block/*.json` 119 个。
+- **5 个条目借用外部贴图**：
+  - `looting_upgrade` → `justdirethings:item/abilityupgrades/potionarrow`
+  - `sharpness_upgrade` → `justdirethings:item/abilityupgrades/negatefalldamage`
+  - `time_multitool` → parent `justdirethings:item/eclipsealloy_paxel`（该模型在本地 JDT 源码中不存在，直接取 `textures/item/eclipsealloy_paxel.png`）
+  - `crafting_pattern` → `minecraft:item/paper`
+  - `thunderstorm_upgrade` → `jdte:item/overclock_upgrade` + `minecraft:block/lightning_rod`（双层）
+- 外部素材本地可得：JDT 源码 `D:\mc-mod\JustDireThings-1.21.1\JustDireThings-1.21.1`（936 张 PNG）；原版资源 `JDTE\build\moddev\artifacts\neoforge-21.1.233-client-extra-aka-minecraft-resources.jar`（605 物品 + 1012 方块贴图、1754 物品模型、2137 方块模型）。
+- 非立方体模型（`greenhouse`、`large_greenhouse`、`mineral_extractor`、`large_mineral_extractor`、`life_synthesis_vat`、`time_freezer`、`factory_packer`、`bio_factory`）用正面贴图，不做等距合成。
+- `extended_*` 系列的贴图在 `textures/block/<machine>t3/` 子目录（如 `clickert3/clickert3_top`）。
+
+### 2.7 文档站现状
+
+- HEAD `3c6adb1`（2026-07-12），4 个提交，仓库约 87 KB。
+- 站点已发布：`https://rulanup.github.io/jdte-docs/`，Pages 来源为 `main` 根目录，`build_type: legacy`（直接服务仓库文件），`custom_404: false`，HTTPS 强制。
+- 每页外链 `fonts.googleapis.com`（国内访问不稳定，首屏变慢主因）——新版移除。
+- `machines/generate.sh` 模板停留在 v0.3.0，重跑会覆盖出旧页面，**不复用**。
+
+### 2.8 冲突裁定
+
+`README.md` 第 259 行称分级太阳能板「已迁移至 JDTE-Matrix」，但源码 `JDTEItems.java` 仍注册五级太阳能板，CHANGELOG 0.6.5.6 写「从 JDTE-MoreContent 迁回」。**以源码为准**：太阳能板收录在「时间机器」分类。README 该行属于过期描述，不作为站点内容来源。
+
+### 2.9 环境约束
+
+- Node v24.12.0、npm 可联网、Python 3.12.7 + Pillow 12.2.0、`curl.exe` 8.13.0、`gh` 已登录 `rulanup`（含 `repo` / `workflow` 权限）。
+- **Lightpanda MCP 运行在远端**：可访问公网与 `data:` URL；本机 `127.0.0.1` 连接被拒、`file://` 不支持、局域网 IP 全部超时。浏览器级验证只能在推送并发布后对线上地址进行。
+
+## 3. 信息架构
+
+### 3.1 页面清单
+
+```
+index.html            落地页：版本、依赖、下载、分类入口
+docs.html             入门：介绍 / 安装 / 依赖表 / 系统要求 / 分类入口 / 最近 3 个版本
+upgrades.html         升级卡总览（39 种）+ 可排序总览表
+time.html             时间机器：加速器 3 / 定格器 2 / 实体加速器 2 / 太阳能板 5
+machines.html         自动化机器
+extended.html         扩展机器（12）+ 扩展升级
+logistics.html        物流与能量
+items.html            工具与材料
+changelog.html        完整更新日志（26 个版本）
+404.html              搜索框 + 分类入口（Pages 自动接管）
+machines/<slug>.html  约 50 个详情页
+```
+
+### 3.2 详情页粒度
+
+- 升级卡：**每张一页**（39 页）。
+- 机器：按**家族一页**，把初级/高级/扩展变体合并（例如 `bio-crusher.html` 覆盖 `advanced_bio_crusher` 与 `extended_bio_crusher`）。
+- 结构部件、玩偶、生命流体方块：不建独立页，在所属家族页内展开。
+- 132 个条目全部出现在所属分类页；约 50 个有独立页，其余在分类页内以卡片展开（图标 + 注册 ID + 说明）。
+
+### 3.3 分类归属
+
+| 分类 | 内容 |
+|---|---|
+| `upgrades` 升级卡 | 39 种升级卡 + 升级存储器 2 种 |
+| `time` 时间机器 | 时间加速器 3、实体加速器 2、时间定格器 2、太阳能板 5 |
+| `machines` 自动化机器 | 生物粉碎机、生物提取机、凝胶发生器、粘胶激活器、流体稳定器、流体混合器、灌注机、高级炼药机、战利品制造机、生命提取器、生命繁育器、生命合成舱、温室 2、矿物提取机 2、生物工厂、水晶培育机、带电引雷针 |
+| `extended` 扩展机器 | 12 种 8 槽变体 + 扩展升级 |
+| `logistics` 物流与能量 | 物品/流体发送器 6、物品/流体接收器 6、物品拾取器、能量传输器 2、工厂打包机、实体抑制器、范围屏蔽器、高级物品放置器 |
+| `items` 工具与材料 | 蚀空合金扳手、顶级时间手杖、时间多功能工具、顶级传送枪、大型储罐/罐/发电机 4、矿物清单、合成样板、时间流体催化剂、生命苹果、生命流体桶、BOSS 精华 3 + 刷怪蛋 2、修复护符、高级机器设置复制器、工厂包裹、玩偶 3 |
+
+### 3.4 导航
+
+侧边栏按上述 6 个分类分组，条目页挂到所属分类下。每个条目页有面包屑（文档 › 分类 › 条目）、页内目录、上一条/下一条。顶栏含 Logo、首页/文档/GitHub、版本徽章 `v0.6.5.9`、搜索触发框、主题切换。
+
+## 4. 视觉体系
+
+### 4.1 配色（定稿）
+
+| 角色 | 浅色主题 | 深色主题 |
+|---|---|---|
+| 品牌主色 | `#2f9fe0` | `#5cb8f0` |
+| 品牌亮（悬停/链接） | `#5cb8f0` | `#8fd0f7` |
+| 品牌深（按下/描边） | `#1b7fc0` | `#2f9fe0` |
+| 品牌浅底（选中态） | `#eaf5fd` | `#12283a` |
+| 强调色（顶级标记） | `#e0a020` | `#fbe553` |
+| 语义：成功 | `#10b981` | `#34d399` |
+| 语义：注意 | `#d97706` | `#fbbf24` |
+| 语义：危险 | `#dc143c` | `#f87171` |
+| 页面底 | `#f7f9fb` | `#0d1117` |
+| 卡片/侧栏底 | `#ffffff` | `#161b22` |
+| 描边 | `#e3e8ee` | `#2a323c` |
+| 正文 | `#1f2933` | `#e6edf3` |
+| 次级文字 | `#5b6b7a` | `#9aa7b4` |
+| 中性辅色（取自蚀空合金贴图 `#516a73`） | 代码块边框、次级徽章、表头 | 同左 |
+
+对比度要求：正文链接在浅色下用 `#1b7fc0`（对 `#f7f9fb` ≥ 4.5:1）；深色下品牌色 `#5cb8f0` 对 `#0d1117` ≥ 4.5:1。
+
+金色只用于「顶级」徽章与稀有标记（顶级容量、顶级超频、顶级精华转化、顶级混合并行、顶级时间手杖、顶级传送枪），不参与常规交互。
+
+### 4.2 字体
+
+- 中文：`"PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Noto Sans SC", sans-serif`；西文与数字用 Inter（系统字体栈降级）。
+- 等宽：`"JetBrains Mono", ui-monospace, Consolas`——用于注册 ID、配置键、数值。
+- **移除 `fonts.googleapis.com` 外链**，不使用外部字体 CDN。
+
+### 4.3 布局
+
+- 三栏：左侧导航 272px（固定）｜正文最大 860px｜右侧页内目录 224px（sticky，随滚动高亮当前节）。
+- 顶栏 64px。
+- 断点：<1100px 隐藏右栏；<900px 侧栏变抽屉（遮罩 + 滑动）。
+
+### 4.4 组件（条目页自上而下）
+
+1. 面包屑
+2. 页头：64px 图标槽 + 标题 + 注册 ID 芯片（点击复制）+ 一句话说明 + 元信息行
+3. 关键参数卡：2–4 个数字卡
+4. 正文：Markdown 渲染
+5. 配方：3×3 工作台格 / 无序格 / 锻造三格 + 箭头 + 产物格
+6. 配置项表格：**默认折叠**（`<details>`，标题显示「配置项 · N 项」）
+7. 提示框：tip / warning / danger
+8. 上下条
+9. 页脚：版本、生成时间、「内容基于 JDTE 0.6.5.9 源码」
+
+分类页：分类说明 + 筛选（全部 / 有独立页 / 无独立页）+ 条目卡片网格。升级卡页额外给可排序总览表（升级 / 效果 / 上限 / 适用机器）。
+
+### 4.5 图标
+
+- 统一 `image-rendering: pixelated`，显示尺寸取 16 的整数倍（32 / 48 / 64），禁止非整数倍缩放。
+- 图标放在仿游戏物品栏的槽位里（浅灰内凹底 + 1px 内阴影）。
+- 物品：原贴图直接用。
+- 方块：构建期用 Pillow 合成**等距立方体**（顶面 + 左侧面 + 右侧面，Minecraft 物品栏的 30°/45° 投影），最近邻放大 4 倍输出。
+- 非立方体模型用正面贴图。
+- 5 个借用外部贴图的条目：取外部贴图后按同样规则处理（双层的按 layer0 为主，layer1 叠加）。
+
+### 4.6 动效
+
+只保留 150ms 的颜色/背景过渡与侧栏抽屉滑动；`prefers-reduced-motion` 下全部关闭。
+
+## 5. 内容模型
+
+### 5.1 仓库结构
+
+```
+JDTEDOCS/
+├─ index.html  docs.html  upgrades.html  time.html  machines.html
+│  extended.html  logistics.html  items.html  changelog.html  404.html   ← 生成产物（提交）
+├─ machines/<slug>.html                                ← 生成产物（提交）
+├─ assets/
+│  ├─ icons/<id>.png            方块等距立方体 / 物品原图
+│  ├─ icons/ext/<id>.png        外部（JDT / 原版）贴图
+│  └─ search-index.json                                 ← 生成产物（提交）
+├─ css/site.css  js/site.js                            ← 手写
+├─ content/                                             ← 唯一手写内容源
+│  ├─ site.yaml                版本、依赖、导航、分类定义、源码路径
+│  ├─ entries.yaml             132 条注册清单
+│  ├─ pages/*.md               约 50 篇正文
+│  └─ generated/               ← 提取快照（提交，勿手改）
+│     ├─ names.json            132 条中文名
+│     ├─ icons.json            图标映射
+│     ├─ recipes.json          200 个配方
+│     ├─ config/<section>.yaml 33 个配置节
+│     └─ meta.json             版本与依赖
+├─ tools/
+│  ├─ build.mjs                生成器（--refresh 时重新提取）
+│  ├─ extract.mjs              源码 → content/generated/
+│  ├─ build-icons.py           贴图 → 等距立方体
+│  ├─ validate.mjs             校验
+│  └─ templates/*.html         页面骨架
+├─ package.json                仅 marked + yaml（版本锁定）
+└─ README.md                   如何改内容、如何重新生成
+```
+
+### 5.2 `content/entries.yaml`
+
+每条只存事实，不含长文：
+
+```yaml
+- id: advanced_bio_crusher      # 校验：必须在 zh_cn.json 中存在
+  category: machines
+  page: bio-crusher             # 所属详情页 slug；无独立页则省略
+  icon: auto                    # auto = 由生成器解析模型；也可显式指定
+  summary: 使用假玩家击杀范围内生物，产出战利品与经验流体
+  meta: { slots: 4, energy: 100000 }
+  config: [bioCrusher]          # 关联配置节
+  tier: ultimate                # 有则渲染金色徽章
+```
+
+`name` 由生成器从 `zh_cn.json` 自动补全，不手写。
+
+### 5.3 `content/pages/<slug>.md`
+
+```markdown
+---
+title: 生物粉碎机
+category: machines
+entries: [advanced_bio_crusher, extended_bio_crusher]
+description: 使用假玩家击杀范围内生物，产出战利品与经验流体
+stats:
+  - { value: 4, label: 标准升级槽 }
+  - { value: 8, label: 扩展版升级槽 }
+---
+
+## 概述
+正文用普通 Markdown：段落、列表、表格、提示框（::: tip / warning / danger）。
+
+## 变体
+| 机器 | 标准升级槽 | 专用升级槽 | 战利品去向 |
+|---|---|---|---|
+| 高级生物粉碎机 | 4 | 2 | 在被击杀生物的原位置掉落 |
+```
+
+配方与配置项由生成器按 `entries` 自动注入，正文不写。
+
+### 5.4 软依赖策略
+
+`content/generated/` 提交进仓库。生成器默认读快照，任何人无需源码即可生成 HTML；`node tools/build.mjs --refresh` 从 `site.yaml` 的 `source` 段（默认 `D:\mc-mod\JDTE`，可用环境变量 `JDTE_SRC` 覆盖）重新提取并更新快照。源码是事实来源，快照是分发载体。
+
+### 5.5 依赖
+
+`marked`（Markdown → HTML）+ `yaml`（YAML 解析），版本锁定在 `package.json`；`node_modules` 不提交。Python + Pillow 仅在重做图标时需要，生成 HTML 不需要 Python。
+
+## 6. 生成器与校验
+
+### 6.1 `node tools/build.mjs` 流程
+
+1. 读 `site.yaml` / `entries.yaml` / `pages/*.md`
+2. 读 `content/generated/`（或 `--refresh` 时重新提取）
+3. Markdown → HTML（`marked`），标题加锚点，收集页内目录
+4. 套模板产出全部 HTML + `search-index.json`
+5. 自检；失败则非零退出且不写文件
+
+### 6.2 校验规则
+
+| 规则 | 说明 |
+|---|---|
+| 条目完整性 | `entries.yaml` 的 ID 集合 == `zh_cn.json` 的 `block.jdte.*` ∪ `item.jdte.*` 去掉 3 个非条目键；多一个少一个都报错 |
+| 名称一致 | 清单 `name` 若手写则必须与 lang 一致 |
+| 图标存在 | 每个条目图标文件必须存在；`icon: auto` 解析失败报错并列出条目 |
+| 页面双向引用 | `page` 指向的 md 必须存在；md 的 `entries` 必须与清单 `page` 一致 |
+| 内部链接 | 所有本地 `href` 目标文件必须存在；锚点必须能在目标页找到 |
+| 分类覆盖 | 每个条目属于且仅属于 6 个分类之一；分类页列出其全部条目 |
+| 配置节归属 | 每个配置节被某页引用，或显式标为「未归属」（`local` / `server` 等客户端/服务端分流节） |
+| 配置键真实性 | 每个键能在 Java 源码找到对应 `define*` 调用；lang 键存在；保留字段名↔配置文件键名映射 |
+| 版本同源 | `site.yaml` 版本 == `gradle.properties` 的 `mod_version`；依赖版本同源 |
+| 无孤儿文件 | 产出目录不允许存在未登记的 `machines/*.html` |
+
+### 6.3 提取器要点
+
+- **名称**：从 `zh_cn.json` 读 `block.jdte.<id>` / `item.jdte.<id>`。
+- **图标**：解析 `models/item/<id>.json`；parent 为 `minecraft:item/generated` 时取 `textures.layer0`；parent 为 `jdte:block/*` 时读对应方块模型，取 `top` + `side` 贴图（`cube_column` 取 `end` + `side`，`orientable` 取 `top` + `front` + `side`）；parent 指向 `justdirethings:item/eclipsealloy_paxel` 时直接取该贴图文件。
+- **配方**：按 `result.id` 归到条目；保留 `type`、`pattern`、`key`、`ingredients`、`result`；标签材料保留 tag 字符串。
+- **配置**：解析配置类，串起「Java 字段名 → `define*` 里的配置文件键名 → lang 键」，取默认值与范围。
+- **元数据**：从 `gradle.properties` 与 `neoforge.mods.toml` 取版本与依赖。
+
+## 7. 搜索
+
+生成器产出 `assets/search-index.json`：每个条目一条 `{ id, name, category, summary, page, icon }`，外加每个页面的标题。页面内 `/` 或 `Ctrl+K` 唤起搜索框，即时筛选（名称、注册 ID、分类、一句话），支持键盘上下选择与回车跳转。纯前端实现，无服务端依赖；索引约 40 KB。
+
+## 8. 更新日志
+
+`changelog.html` 收录 0.6.0 → 0.6.5.9 全部 26 个版本（来源：`JDTE/docs/releases/*.md` 与 `CHANGELOG.md`），按版本倒序，每条带版本号、日期、要点；重大功能项链接到对应条目页。入门页只展示最近 3 个版本并链向完整日志。旧版本号（0.6.0-pre6、0.6.0-fix1、0.6.0.2-fix1）按原样保留。
+
+## 9. 旧地址处理
+
+不保留旧 `machines/*.html` 文件名。新增全站 `404.html`（搜索框 + 分类入口 + 热门条目），GitHub Pages 自动用它接管所有不存在的地址（当前 `custom_404: false`，新增后生效）。已分享的旧链接会落到 404 页并可通过搜索找到目标。
+
+## 10. 验收
+
+### 10.1 本地静态验证（`curl.exe` + 临时本地静态服务）
+
+- `node tools/build.mjs` 零错误零警告，退出码 0。
+- `node tools/validate.mjs` 全部规则通过。
+- 全部生成页面返回 200；静态资源 MIME 类型正确（HTML/CSS/JS/JSON/PNG）。
+- HTML 结构断言：每页含侧栏且分类条目数正确；条目页含图标 `<img>`、配方格、配置表（若有）、上下条；`search-index.json` 条目数 == 132。
+- 全站内部链接爬取：每个本地 `href` 返回 200，锚点有效。
+- CSS 文本核对：设计令牌（色值、字号、间距、圆角、阴影、断点）与本规格第 4 节一致。
+
+### 10.2 远端浏览器验证（Lightpanda，发布后）
+
+Lightpanda 运行在远端，只能访问公网，因此此层必须在推送并发布后进行：
+
+1. `git push` 到 `main`
+2. 轮询 `gh api repos/rulanup/jdte-docs/pages` 直到 `status` 为 `built`
+3. 用 Lightpanda 打开线上地址逐页检查：`index.html`、`docs.html`、`upgrades.html`、`time.html`、`machines.html`、`extended.html`、`logistics.html`、`items.html`、`changelog.html`、`404.html`（访问一个不存在的地址）、至少 3 个详情页
+4. 检查项：侧栏导航可达、图标加载、配方格渲染、配置表折叠、搜索交互、明暗主题类名切换、窄屏抽屉
+5. 发现问题则修正后重新推送，重复本流程
+
+### 10.3 视觉观感
+
+Lightpanda 的截图不是像素级渲染（无图片、字体、颜色），无法据此判断「美观」。本地用 CSS 文本核对与 HTML 骨架打印替代；真实观感由用户在浏览器中确认，推送后给出线上地址。
+
+## 11. 交付
+
+- 生成产物 + `content/` + `tools/` + `assets/` + `css/` + `js/` 全部提交到 `main`。
+- 推送后 GitHub Pages 自动发布到 `https://rulanup.github.io/jdte-docs/`。
+- 仓库 `README.md` 写明：改内容只动 `content/`，然后 `npm install && node tools/build.mjs`；版本升级时跑 `--refresh`。
+- 删除 `machines/generate.sh`（模板过期、不可复用）以及旧 `css/docs.css`、`css/machine.css`、`css/style.css`、`css/vitepress.css`、旧 `js/*.js`（被 `css/site.css`、`js/site.js` 取代）。
+
+## 12. 风险与应对
+
+| 风险 | 应对 |
+|---|---|
+| 等距立方体合成效果与游戏内不一致 | 先出 3–5 个样本图标人工确认投影与明暗，再批量生成 |
+| 配置提取的字段名/键名错配 | 校验规则要求每个键能在源码找到 `define*`，并保留映射供人工抽查 |
+| 5 个借用外部贴图的条目解析失败 | 提取器内置显式覆盖表，校验阶段单独报告 |
+| 详尽版导致页面过长 | 配置表默认折叠；正文与参数卡始终展开 |
+| 远端验证滞后于本地验证 | 先本地全量验证再推送，减少推送次数 |
+| 指南内容有笔误（如「认认」应为「默认」） | 改写时统一纠正，并在改写规则中列为检查项 |

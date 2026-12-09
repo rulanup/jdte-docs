@@ -196,7 +196,7 @@ test('parseLiteral 处理下划线、后缀、布尔、列表、常量与 MAX_VA
   assert.deepEqual(parseLiteral('List.of()', c), { value: [], kind: 'list', raw: 'List.of()' });
   assert.deepEqual(parseLiteral('MAX_MULT', c), { value: 64, kind: 'const', raw: 'MAX_MULT' });
   assert.deepEqual(parseLiteral('Integer.MAX_VALUE', c), { value: 2147483647, kind: 'max-value', raw: 'Integer.MAX_VALUE' });
-  assert.deepEqual(parseLiteral('Long.MAX_VALUE', c), { value: 9223372036854775807, kind: 'max-value', raw: 'Long.MAX_VALUE' });
+  assert.deepEqual(parseLiteral('Long.MAX_VALUE', c), { value: '9223372036854775807', kind: 'max-value', raw: 'Long.MAX_VALUE' });
   assert.equal(parseLiteral('someExpr(1)', c).kind, 'unparsed');
 });
 
@@ -226,7 +226,7 @@ test('findDefines 把助手方法体内的非字面量键标记为 keyIsLiteral=
 
 - [ ] **步骤 3：实现 `tools/lib/java-scan.mjs`**
 
-要点（签名与测试已钉死，算法自定）：字符串字面量与转义要正确处理；`readCallArgs` 用深度计数找到配对右括号；`statementBounds` 向前回溯到最近的 `;` 或 `{`，向后到最近的 `;`；`field` 从语句起点到调用点之间取最后一个 `标识符 =`；`comments` 用 `readCallArgs` 读取每个 `.comment(` 的参数并把相邻字符串字面量（`"a" + "b"`）拼成一段；`parseLiteral` 的 `Long.MAX_VALUE` 用 `Number.MAX_SAFE_INTEGER` 之外的精确值 `9223372036854775807`（JSON 序列化时会被 `JSON.stringify` 保留为数字，YAML 写盘时用字符串兜底由任务 7 处理）。
+要点（签名与测试已钉死，算法自定）：字符串字面量与转义要正确处理；`readCallArgs` 用深度计数找到配对右括号；`statementBounds` 向前回溯到最近的 `;` 或 `{`，向后到最近的 `;`；`field` 从语句起点到调用点之间取最后一个 `标识符 =`；`comments` 用 `readCallArgs` 读取每个 `.comment(` 的参数并把相邻字符串字面量（`"a" + "b"`）拼成一段；`parseLiteral` 的 `Integer.MAX_VALUE` 返回数字 `2147483647`；`Long.MAX_VALUE` 返回**字符串** `'9223372036854775807'`（超出 `Number.MAX_SAFE_INTEGER`，用数字会丢精度）。任务 7 的 `min` / `max` 字段类型因此是 `number | string | null`。
 
 - [ ] **步骤 4：运行测试验证通过**
 
@@ -429,6 +429,7 @@ git commit -m "feat: 稳定写盘、版本元数据与提取入口骨架"
 **文件：**
 - 创建：`tools/lib/png.mjs`、`tools/lib/models.mjs`
 - 创建：`tools/test/fixtures/assets/`（最小模型与贴图集，见步骤 1）
+- 修改：`content/site.yaml`（追加 `icons.overrides` 段，内容见步骤 3）
 - 测试：`tools/test/models.test.mjs`
 
 **接口（供后续任务使用）：**
@@ -530,7 +531,19 @@ test('无法解析时给出 unresolved 原因而不是抛错', () => {
 - [ ] **步骤 3：实现 `tools/lib/png.mjs` 与 `tools/lib/models.mjs`**
 
 规则（规格 §4.5 / §6.3）：
-1. `overrides` 命中时直接按 `命名空间:路径` 解析为 `assets/<命名空间>/textures/<路径>.png`，`borrowed` = 命名空间 ≠ `jdte`；`overrides` 值为数组时按顺序产出多层。
+1. `overrides` 命中时直接按 `命名空间:路径` 解析为 `assets/<命名空间>/textures/<路径>.png`，`borrowed` = 命名空间 ≠ `jdte`；`overrides` 值为数组时按顺序产出多层。`overrides` 由调用方从 `content/site.yaml` 的 `icons.overrides` 读入，本任务在该文件追加（键为条目 id，值为 `命名空间:路径` 或其数组）：
+
+```yaml
+icons:
+  overrides:
+    looting_upgrade: justdirethings:item/abilityupgrades/potionarrow
+    sharpness_upgrade: justdirethings:item/abilityupgrades/negatefalldamage
+    time_multitool: justdirethings:item/eclipsealloy_paxel
+    crafting_pattern: minecraft:item/paper
+    thunderstorm_upgrade:
+      - jdte:item/overclock_upgrade
+      - minecraft:block/lightning_rod
+```
 2. 否则读 `assets/jdte/models/item/<id>.json`（`kind==='block'` 时读 `models/block/<id>.json`）；沿 `parent` 链向上解析（父模型在 `assets/jdte/models/` 或原版 jar 里时，父链只用于判定形状，原版父模型按名称内置判定：`minecraft:block/cube_column` / `minecraft:block/orientable` / `minecraft:block/cube_all` / `minecraft:block/cube_bottom_top` / `minecraft:item/generated`）。
 3. 形状判定：`item/generated` → `item`（取 `textures.layer0`，数组则多层）；`cube_column` → `end` + `side`；`orientable` → `top` + `front` + `side`；模型自带 `elements` → `noncube`（取 `textures.front`，缺则取第一个贴图）；其余含 `top` + `side` 的立方体 → `cube`（取 `top` + `side`）。
 4. 每张贴图用 `readPngSize` 量尺寸：`height > width` 时 `strip = true`、`frame = [width, width]`，否则 `strip = false`、`frame = null`。**判断必须是动态的**，不得读规格 §2.6 的清单或写死计数。
@@ -646,7 +659,7 @@ git commit -m "feat: 配方提取"
 
 **文件：**
 - 创建：`tools/lib/config.mjs`、`content/config-overrides.yaml`（本任务只写空骨架 `{}` 与注释，内容由内容计划补写）
-- 创建：`tools/test/fixtures/config/`（`JDTEConfig.java`、两个配置类、`lang/zh_cn.json`、`overrides.yaml`）
+- 创建：`tools/test/fixtures/config/`（`JDTEConfig.java` + 5 个配置类 + `lang/zh_cn.json` + `overrides.yaml`，确切构成见步骤 1）
 - 测试：`tools/test/config.test.mjs`
 - 修改：`content/site.yaml`（追加 `config.langSectionMap` 段）
 
@@ -674,7 +687,7 @@ export function extractConfig(sourceRoot: string, lang: Record<string, string>, 
 //   name: string | null; desc: string | null; tooltip: string | null; commentEn: string[];
 //   type: 'int' | 'double' | 'boolean' | 'list';
 //   default: number | boolean | [] | string;   // 列表默认值用字符串保存原始表达式
-//   min: number | null; max: number | null;
+//   min: number | string | null; max: number | string | null;   // Long.MAX_VALUE 为字符串
 //   nameSource: 'lang' | 'lang-by-key' | 'override' | 'missing';
 //   descSource: 'lang' | 'override' | 'none'
 // }
@@ -682,7 +695,17 @@ export function extractConfig(sourceRoot: string, lang: Record<string, string>, 
 
 - [ ] **步骤 1：编写失败的测试**
 
-fixture 必须复现真实源码的 6 个坑：`common` / `server` / `local` 三个 `push("jdte")` 根节；`common/timeAccelerator` 与 `server/timeAccelerator` 与 `local/timeAccelerator` 三者并存；一个「配置文件键 ≠ lang 键尾段」的选项（如 `defineInRange("shortKey", 5, 1, 10).translation("config.jdte.jdte.sample.longKey")`）；一个无 `.translation()` 但 lang 里有 `config.jdte.jdte.sample.byKey` 的选项；一个 lang 有键但代码无 define 的残留键；一个由助手方法创建的选项。`overrides.yaml` 覆盖其中一个 `missing` 选项的名字与说明。
+fixture 必须复现真实源码的 7 个坑：`common` / `server` / `local` 三个 `push("jdte")` 根节；`common/timeAccelerator` 与 `server/timeAccelerator` 与 `local/timeAccelerator` 三者并存；一个「配置文件键 ≠ lang 键尾段」的选项（如 `defineInRange("shortKey", 5, 1, 10).translation("config.jdte.jdte.sample.longKey")`）；一个无 `.translation()` 但 lang 里有 `config.jdte.jdte.sample.byKey` 的选项；一个 lang 有键但代码无 define 的残留键；一个由助手方法创建的选项；一个范围上界为 `Long.MAX_VALUE` 的选项（`defineInRange("bigMax", 1L, 1L, Long.MAX_VALUE)`）。`overrides.yaml` 覆盖其中一个 `missing` 选项的名字与说明。
+
+fixture 确切构成（测试断言依赖这些值，不得增删）：
+- `JDTEConfig.java`：`class Common` 构造器 `builder.comment("JDT Extras Settings").translation("config.jdte.jdte").push("jdte")` 后依次 `new SampleConfig(builder)`、`new TimeAcceleratorConfig(builder)`、`new SolarLikeConfig(builder)`；`class Local` 构造器 `push("jdte")` + `.translation("config.jdte.jdte.local")` 后 `new TimeAcceleratorLocalConfig(builder)`；`class Server` 构造器 `push("jdte")` + `.translation("config.jdte.jdte.server")` 后 `new TimeAcceleratorServerConfig(builder)`。
+- `SampleConfig`（节 `sample`）：`shortKey`（配置文件键与 lang 键尾段不同）、`byKey`（无 `.translation()`）、`noLang`（lang 也没有，靠 overrides 补）、`bigMax`（`Long.MAX_VALUE` 上界）。
+- `TimeAcceleratorConfig`（节 `timeAccelerator`）：1 个选项，lang 键 `config.jdte.jdte.timeAccelerator.alpha`。
+- `SolarLikeConfig`（节 `solar`）：私有助手 `intValue(builder, name, def)` 与调用 `concentratedGeneration = intValue(builder, "concentratedGeneration", 46_080)`。
+- `TimeAcceleratorLocalConfig`（节 `timeAccelerator`）：1 个选项，lang 键 `config.jdte.jdte.localTimeAccelerator.beta`。
+- `TimeAcceleratorServerConfig`（节 `timeAccelerator`）：**恰好 2 个**选项，lang 键 `config.jdte.jdte.serverTimeAccelerator.*`。
+- `lang/zh_cn.json`：`config.jdte.jdte.sample`（节标题）、`sample.longKey`、`sample.longKey.desc`、`sample.byKey`、`sample.ghostKey`（残留键）、`config.jdte.jdte.solar`、`config.jdte.jdte.timeAccelerator` + `timeAccelerator.alpha`、`config.jdte.jdte.localTimeAccelerator` + `localTimeAccelerator.beta`、`config.jdte.jdte.serverTimeAccelerator` + 两个选项键。
+- `overrides.yaml`：`common/sample.options.noLang.name` 与 `.desc`。
 
 ```js
 // tools/test/config.test.mjs
@@ -748,6 +771,12 @@ test('助手方法创建的选项拿到键、默认值与固定范围', () => {
   assert.equal(opt.type, 'int');
 });
 
+test('Long.MAX_VALUE 上界以字符串保存', () => {
+  const opt = snap.sections.find(s => s.id === 'common/sample').options.find(o => o.key === 'bigMax');
+  assert.equal(opt.max, '9223372036854775807');
+  assert.equal(opt.min, 1);
+});
+
 test('统计字段与实际一致', () => {
   assert.equal(snap.stats.sections, snap.sections.length);
   assert.equal(snap.stats.options, snap.sections.reduce((n, s) => n + s.options.length, 0));
@@ -763,7 +792,7 @@ test('统计字段与实际一致', () => {
 - [ ] **步骤 3：实现 `tools/lib/config.mjs`**
 
 实现要点（接口与断言已钉死）：
-1. **文件与节归属**：解析 `<sourceRoot>/src/main/java/com/jdte/setup/JDTEConfig.java`，在 `class Common` / `class Server` / `class Local` 各自构造器里按出现顺序收集 `new XxxConfig(builder)`；`Common` → `common`（`config/jdte/jdte.toml`）、`Local` → `client`（`config/jdte/time-accelerator-local.toml`）、`Server` → `server`（`world/serverconfig/jdte/time-accelerator-server.toml`）；`scope` 分别写 `COMMON` / `CLIENT` / `SERVER`；`titleKey` 取根节 `.translation()`（`config.jdte.jdte.server` / `config.jdte.jdte.local` / COMMON 无根标题时为 `""`）。
+1. **文件与节归属**：解析 `<sourceRoot>/src/main/java/com/jdte/setup/JDTEConfig.java`，在 `class Common` / `class Server` / `class Local` 各自构造器里按出现顺序收集 `new XxxConfig(builder)`；`Common` → `common`（`config/jdte/jdte.toml`）、`Local` → `client`（`config/jdte/time-accelerator-local.toml`）、`Server` → `server`（`world/serverconfig/jdte/time-accelerator-server.toml`）；`scope` 分别写 `COMMON` / `CLIENT` / `SERVER`；`titleKey` 取根节 `.translation()`：COMMON = `config.jdte.jdte`、CLIENT = `config.jdte.jdte.local`、SERVER = `config.jdte.jdte.server`（三个类都 `push("jdte")`；根标题键只有 3 段，不参与节标题分类）。
 2. **节**：对每个配置类读 `push("name")` 建立时间线，`findDefines` 的每个调用点用「该点之前最近的 push」定节；`id = <file>/<name>`、`tomlPath = jdte.<name>`；`langSection = langSectionMap[id] ?? name`。
 3. **助手方法**：先识别 `private static ModConfigSpec.<T> <helper>(ModConfigSpec.Builder, String, <基本类型>)`，把其方法体内的 `define*` 调用排除在普通扫描之外（它们的 `keyIsLiteral` 为 false），再扫描 `<field> = <helper>(builder, "<key>", <default>)` 调用点，用助手体里的 `.translation("前缀" + name)` 与 `defineInRange(name, def, min, max)` 补齐 `langKey` / `min` / `max` / `type`。
 4. **名称解析顺序**：语句有 `.translation()` 且该键在 lang 里 → `nameSource: 'lang'`；无 `.translation()` 但 `config.jdte.jdte.<langSection>.<key>` 在 lang 里 → `lang-by-key`；`overrides[<sectionId>].options[<key>].name` 存在 → `override`；否则 `missing`（`name: null`）。`desc`/`tooltip` 同理（`descSource` 只有 `lang` / `override` / `none`）。
@@ -771,11 +800,20 @@ test('统计字段与实际一致', () => {
 6. **`commentEn`**：取语句里每个 `.comment()` 的文本，原样保留，**不参与名称/说明解析**。
 7. **`staleLangKeys`**：`classifyConfigKeys(lang).options` 中所有 `<langSection>.<key>`，若既不是某选项的 `langKey` 尾段组合、也不是某选项的 `<langSection>.<key>` 兜底键，则计入。
 8. **写盘由入口负责**：本模块只返回对象。
+9. 本任务在 `content/site.yaml` 追加：
+
+```yaml
+config:
+  langSectionMap:
+    client/timeAccelerator: localTimeAccelerator
+    client/timeMultitool: localTimeMultitool
+    server/timeAccelerator: serverTimeAccelerator
+```
 
 - [ ] **步骤 4：运行测试验证通过**
 
 运行：`node --test tools/test/config.test.mjs`
-预期：PASS（8 个测试全绿）
+预期：PASS（9 个测试全绿）
 
 - [ ] **步骤 5：Commit**
 
@@ -826,7 +864,8 @@ maybe('真实源码：配置结构不变量', async () => {
     ['client/timeAccelerator', 'common/timeAccelerator', 'server/timeAccelerator'],
   );
   assert.ok(opts.every(o => o.key && o.type && o.nameSource));
-  assert.equal(opts.filter(o => o.nameSource === 'missing').length, 0, 'overrides 必须覆盖全部缺名选项');
+  const missing = snap.config.sections.flatMap(s => s.options.filter(o => o.nameSource === 'missing').map(() => s.id));
+  assert.ok(missing.every(id => id === 'common/entityAccelerator'), '缺名选项只允许出现在 entityAccelerator（内容计划补写 overrides）');
   assert.ok(snap.config.staleLangKeys.every(k => !opts.some(o => k.endsWith('.' + o.key))));
 });
 
@@ -837,7 +876,7 @@ maybe('真实源码：图标全部解析且条带贴图被标记', async () => {
   assert.deepEqual(unresolved, []);
   const strips = ids.filter(id => snap.icons[id].layers.some(l => l.strip));
   assert.ok(strips.length > 0, '源码中存在动画条贴图，必须被标记');
-  for (const id of ids) for (const l of snap.icons[id].layers) if (l.strip) assert.deepEqual(l.frame, [16, 16].slice(0, 0).concat([l.frame[0], l.frame[0]]));
+  for (const id of ids) for (const l of snap.icons[id].layers) if (l.strip) assert.equal(l.frame[0], l.frame[1]);
 });
 
 maybe('真实源码：配方归属完整', async () => {
@@ -873,14 +912,12 @@ export async function extractAll(sourceRoot: string): Promise<{
 
 写盘：`names.json`、`icons.json`、`recipes.json`、`meta.json`、`config-index.json`（`files` + `sections` 概要 + `staleLangKeys` + `stats`）以及 `config/<file>/<section>.yaml`（每节一个文件，内容为该节 `Section` 对象）。写盘前 `clearGenerated(generatedDir())`。`--check` 模式只打印 `stats` 与 `missing` 列表，不写盘。
 
-`extractAll` 内部图标覆盖表来自 `content/site.yaml` 的 `icons.overrides`（本任务写入规格 §4.5 的 5 个借用贴图条目，其中 `thunderstorm_upgrade` 为两层数组）。
+`extractAll` 从 `content/site.yaml` 读三段配置：`lang.excludeEntryKeys`（条目键排除）、`icons.overrides`（借用贴图）、`config.langSectionMap`（节名 → lang 节名）；三段缺任一段时抛错并指出缺失的键名。
 
 - [ ] **步骤 4：运行真实提取并验证通过**
 
-运行：`node tools/extract.mjs --check`（预期：打印统计，`missingName` 为 13 且全部属于 `common/entityAccelerator`），然后 `node --test tools/test/`
-预期：`--check` 退出码 0；全部测试 PASS
-
-若 `missingName` 不为 0，先在 `content/config-overrides.yaml` 补齐（内容计划的交付物），再重跑。
+运行：`node tools/extract.mjs --check`，然后 `node --test tools/test/`
+预期：`--check` 退出码 0，打印的 `missingName` 条目全部属于 `common/entityAccelerator`（内容计划补写 `content/config-overrides.yaml` 后重跑 `node tools/extract.mjs`，该数字应降为 0）；全部测试 PASS
 
 - [ ] **步骤 5：生成并提交快照**
 

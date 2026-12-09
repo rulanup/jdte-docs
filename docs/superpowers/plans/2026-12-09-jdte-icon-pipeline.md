@@ -410,9 +410,10 @@ class RenderTest(unittest.TestCase):
         self.assertEqual(out.getpixel((0, 0)), RED)
         self.assertEqual(out.getpixel((63, 63)), RED)
         centre = out.getpixel((32, 32))
-        self.assertEqual(centre[2], 255)          # 蓝通道来自顶层
-        self.assertGreater(centre[0], 0)          # 红通道来自底层（半透明混合）
-        self.assertLess(centre[0], 255)
+        self.assertEqual(centre[3], 255)          # 合成后不透明
+        self.assertGreater(centre[2], 100)        # 蓝来自顶层（半透明混合后约 128）
+        self.assertGreater(centre[0], 100)        # 红来自底层（约 127）
+        self.assertLess(centre[0], 200)           # 顶层盖住了一部分红
 
     def test_未知_shape_抛错(self):
         with self.assertRaises(ValueError):
@@ -497,6 +498,8 @@ class CliTest(unittest.TestCase):
 - [ ] **步骤 3：实现 `tools/build-icons.py`**
 
 要点：
+- **校验顺序固定**：先确定源码根（环境变量 `JDTE_SRC` 优先，否则读 `content/generated/icon-sources.json` 的 `jdte` 键），目录不存在 → 打印含 `JDTE_SRC` 的错误并 `sys.exit(1)`；**然后**才读 `icons.json` 与 `icon-sources.json`，缺失 → 提示先运行 `node tools/extract.mjs` 并 `sys.exit(1)`。
+- `render_icon` 只接收贴图对象：`[img for img, _ in load_layers(spec, sources)]`；`manifest` 的 `strip` 取 `any(layer['strip'] for layer in spec['layers'])`。
 - 开头把仓库根加入 `sys.path`（`sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))`），使 `from tools.icons...` 可用。
 - 读 `content/generated/icons.json`（`Record<id, IconSpec>`）与 `content/generated/icon-sources.json`；任一缺失 → 打印「先运行 `node tools/extract.mjs`」并 `sys.exit(1)`。
 - 源码根校验：`JDTE_SRC` 环境变量优先，否则读 `icon-sources.json` 的 `jdte` 键；目录不存在 → 报错信息含 `JDTE_SRC` 并 `sys.exit(1)`。
@@ -595,13 +598,17 @@ class ManifestTest(unittest.TestCase):
 
     def test_抽样图标无插值(self):
         import random
+        from tools.icons.sources import load_sources, open_texture, crop_strip
+        sources = load_sources(os.path.join(ROOT, 'content', 'generated', 'icon-sources.json'))
         random.seed(20261209)
-        sample = random.sample(sorted(self.manifest), 5)
-        for i in sample:
+        for i in random.sample(sorted(self.manifest), 5):
+            allowed = {(0, 0, 0, 0)}
+            for layer in self.icons[i]['layers']:
+                tex, _ = crop_strip(open_texture(layer['texture'], sources))
+                allowed |= palette_of(tex)
             with Image.open(os.path.join(ROOT, self.manifest[i]['file'])) as im:
                 out_palette = palette_of(im.convert('RGBA'))
-            self.assertTrue(out_palette, i)
-            self.assertLessEqual(len(out_palette), 512, i)   # 调色板膨胀说明发生了插值
+            self.assertTrue(out_palette <= allowed, i)
 ```
 
 - [ ] **步骤 2：运行测试验证失败**

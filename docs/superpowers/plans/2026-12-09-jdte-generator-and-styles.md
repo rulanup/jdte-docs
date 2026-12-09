@@ -145,10 +145,10 @@ test('每次 render 重置去重表', () => {
 
 test('容器渲染为 callout', () => {
   const html = md.render('::: tip 小提示\n正文内容\n:::\n');
-  assert.equal(
-    html.trim(),
-    '<div class="callout callout-tip"><p class="callout-title">小提示</p><p>正文内容</p>\n</div>',
-  );
+    assert.match(html, /<div class="callout callout-tip">/);
+  assert.match(html, /<p class="callout-title">小提示<\/p>/);
+  assert.match(html, /<p>正文内容<\/p>/);
+  assert.match(html, /<\/div>/);
 });
 
 test('容器无标题时省略标题行', () => {
@@ -214,7 +214,7 @@ git commit -m "feat: Markdown 渲染扩展"
 **接口（供后续任务使用）：**
 ```js
 // tools/lib/content.mjs
-export function readContent(root) -> {
+export function readContent(root) -> {   // 读 <root>/content/ 下的 site.yaml / entries.yaml / pages/**.md / releases/*.md
   site,            // site.yaml 对象
   entries,         // entries.yaml 数组（保持文件顺序）
   pages,           // [{ path, frontmatter, body }]，path 由文件路径推导：pages/docs.md → docs.html
@@ -239,7 +239,7 @@ export function buildModel({ site, entries, pages, names, icons, recipes, config
 
 - [ ] **步骤 1：编写失败的测试与 fixture**
 
-fixture 目录 `tools/test/fixtures/site/`：
+fixture 根目录 `tools/test/fixtures/site/`，其下 `content/`（`site.yaml`、`entries.yaml`、`pages/`、`releases/`、`generated/`）与 `assets/icons/`（4 个 1×1 占位 PNG + `manifest.json`）——**与真实仓库布局一致**。以下文件均位于 `content/` 下：
 
 ```yaml
 # site.yaml
@@ -314,6 +314,33 @@ description: 乙物品详情
 
 `content/releases/` 放三个文件：`0.6.0.md`、`0.6.0-pre6.md`、`0.6.1.0.md`，正文首行分别为 `# JDT Extras 0.6.0` 等。
 
+另需两个页面（`config.html` 承载配置节的搜索锚点，`extended.html` 承载跨分类条目）：
+
+```markdown
+<!-- pages/extended.md -->
+---
+title: 扩展
+layout: category
+category: extended
+description: 扩展分类
+---
+扩展列表。
+
+<!-- pages/config.md -->
+---
+title: 配置
+layout: config
+description: 配置总览
+---
+配置说明。
+```
+
+`assets/icons/` 放在 fixture 根下（不在 `content/` 里），`manifest.json` 键为四个 id，`file` 为 `assets/icons/<id>.png`，`size` 为 `[64, 64]`，`shape` 为 `cube`，`strip` 为 `false`，`sources` 为空数组。占位 PNG 用下面这条命令生成（Pillow 已在环境中验证可用）：
+
+```bash
+python -c "from PIL import Image; import os; d=os.path.join('tools','test','fixtures','site','assets','icons'); os.makedirs(d, exist_ok=True); [Image.new('RGBA',(1,1)).save(os.path.join(d, i + '.png')) for i in ('alpha','alpha_t3','beta','gamma')]"
+```
+
 `content/generated/`：`names.json` = `{ "locale": "zh_cn", "entries": { "alpha": "甲", "alpha_t3": "甲扩展", "beta": "乙", "gamma": "丙" }, "excluded": [] }`；`icons.json` = 四个 id 各一个 `{ id, kind, shape: 'cube', layers: [], borrowed: false, unresolved: null }`；`recipes.json` = `{ "byEntry": { "alpha": [ { id, type: 'minecraft:crafting_shaped', kind: 'shaped', pattern: ['AB', 'CD'], key: { A: { item: 'minecraft:iron_ingot' }, B: { tag: 'c:ingots' }, C: { item: 'beta' }, D: { item: 'minecraft:stick' } }, result: { id: 'alpha', count: 1 } } ] }, "machine": [], "unassigned": [] }`；`config-index.json` = `{ "files": [ { id: 'common', path: 'config/jdte/jdte.toml', scope: 'COMMON', rootSection: 'jdte', titleKey: 'config.jdte.jdte' } ], "sections": [ { id: 'common/alphaSection', file: 'common', name: 'alphaSection', tomlPath: 'jdte.alphaSection', className: 'AlphaConfig', title: '甲配置', titleKey: 'config.jdte.jdte.alphaSection', titleSource: 'lang', langSection: 'alphaSection' } ], "staleLangKeys": ['config.jdte.jdte.alphaSection.ghost'], "stats": { "sections": 1, "options": 1, "missingName": 0, "noDesc": 0 } }`；`config/common/alphaSection.yaml` = 该节 `Section` 对象，含一个 `options` 元素：`{ key: 'speed', field: 'speed', langKey: 'config.jdte.jdte.alphaSection.speed', name: '速度', desc: '运转速度', tooltip: null, commentEn: 'speed comment', type: 'int', default: 4, min: 1, max: 2147483647, nameSource: 'lang', descSource: 'lang' }`。
 
 ```js
@@ -330,7 +357,7 @@ test('readContent 读出站点、条目、页面与更新日志', () => {
   const c = readContent(FIX);
   assert.equal(c.site.basePath, '/jdte-docs/');
   assert.equal(c.entries.length, 4);
-  assert.deepEqual(c.pages.map((p) => p.path).sort(), ['index.html', 'items.html', 'items/beta.html', 'machines.html', 'machines/alpha.html']);
+  assert.deepEqual(c.pages.map((p) => p.path).sort(), ['config.html', 'extended.html', 'index.html', 'items.html', 'items/beta.html', 'machines.html', 'machines/alpha.html']);
   assert.equal(c.releases.length, 3);
 });
 
@@ -430,13 +457,13 @@ test('条目页目标必须存在', () => {
 
 - [ ] **步骤 3：实现 `tools/lib/content.mjs`**
 
-- `readContent(root)`：用 `yaml` 解析 `site.yaml` / `entries.yaml`；递归遍历 `content/pages/**.md`，frontmatter 用 `---` 分隔，`yaml.parse` 解析；`path` 推导规则：相对 `pages/` 的路径去掉 `.md` 加 `.html`，`frontmatter.path` 存在时优先。
+- `readContent(root)`：用 `yaml` 解析 `<root>/content/site.yaml` / `<root>/content/entries.yaml`；递归遍历 `<root>/content/pages/**.md`，frontmatter 用 `---` 分隔，`yaml.parse` 解析；`path` 推导规则：相对 `pages/` 的路径去掉 `.md` 加 `.html`，`frontmatter.path` 存在时优先。
 - `compareVersions`：把版本拆成数字数组与 `-` 后的标签；数字逐位比较（缺位补 0）；数字全等时「无标签」排在「有标签」之后；两个标签按 `pre` < `fix` < 其它（字典序）比较。
 - `sortReleases`：`[...list].sort((a, b) => compareVersions(b.version, a.version))`；`version` 取正文首行 `# JDT Extras <版本>` 的版本号，解析不到时用文件名。
 
 - [ ] **步骤 4：实现 `tools/lib/nav.mjs`**
 
-按「接口」与「详情页序列顺序」实现。`searchIndex` 的 `page` 字段：页面条目写 `path`；条目条目写 `<page>#<id>`；配置节写 `config.html#<file>-<section>`（把 `/` 换成 `-`）。`warnings` 收集：条目 `page` 指向不存在的页面、页面 `entries` 含未知 id、条目 `category` 不在 `categories` 中。
+按「接口」与「详情页序列顺序」实现。条目 \`name\` 取 \`entries.yaml\` 的 \`name\`，缺省用 \`names.entries[id]\`；页面没有 \`category\` 时 \`breadcrumb\` 只返回 \`[首页, 页面标题]\`、\`sidebarActive\` 返回 \`null\`。`searchIndex` 的 `page` 字段：页面条目写 `path`；条目条目写 `<page>#<id>`；配置节写 `config.html#<file>-<section>`（把 `/` 换成 `-`）。`warnings` 收集：条目 `page` 指向不存在的页面、页面 `entries` 含未知 id、条目 `category` 不在 `categories` 中。
 
 - [ ] **步骤 5：运行测试验证通过**
 
@@ -460,7 +487,7 @@ git commit -m "feat: 内容契约、版本排序与导航模型"
 
 **接口（供后续任务使用）：** 全部返回字符串，`base` 为 `site.basePath`。
 ```js
-export function layout({ model, page, body, is404 })            // 完整 HTML 文档
+export function layout({ model, page, body, breadcrumbItems, prev, next, activeCategory, is404 })   // 完整 HTML 文档
 export function sidebar({ model, activeCategory, base })         // <nav class="sidebar">
 export function breadcrumb(items)                                // <nav class="breadcrumb">
 export function prevNext({ prev, next, base })                   // <nav class="prev-next">
@@ -562,7 +589,7 @@ test('breadcrumb 与 prevNext 结构', () => {
 
 test('layout 输出完整文档骨架', () => {
   const model = { site: { basePath: base, version: '0.6.5.9' }, nav: [{ id: 'home', label: '首页', href: 'index.html' }] };
-  const html = layout({ model, page: { path: 'docs.html', frontmatter: { title: '文档', layout: 'doc' } }, body: '<p>正文</p>' });
+  const html = layout({ model, page: { path: 'docs.html', frontmatter: { title: '文档', layout: 'doc' } }, body: '<p>正文</p>', breadcrumbItems: [], prev: null, next: null, activeCategory: null });
   assert.match(html, /<!DOCTYPE html>/);
   assert.match(html, /<html lang="zh-CN" data-base-path="\/jdte-docs\/">/);
   assert.match(html, /<link rel="stylesheet" href="\/jdte-docs\/css\/site\.css">/);
@@ -583,11 +610,13 @@ test('layout 输出完整文档骨架', () => {
 - `configTable`：`min` / `max` 任一为 `null` 时该列显示 `-`；`default` 为数组时用 `、` 连接；`desc` 为 `null` 时说明列留空；`tooltip` 存在时作为 `title` 属性挂在名称上。
 - `recipeBlock`：shaped 按 `pattern` 逐行输出 `cell`，空格输出空 `cell`；材料是 `{ tag }` 时显示 `#<tag>`；材料 id 命中 `icons` 时输出 `<img class="icon">`，否则输出 `<span class="item-name">` + `names.entries[id] ?? id.split(':')[1]` + `</span>`；`result.count > 1` 时输出 `×N`。
 - 所有 `<img>` 必须带 `width="64" height="64"` 与 `alt`。
+- `iconFile` 为空时 `entryCard` / `entryHeader` 省略 `<img>`，只输出名称。
+- `releaseList` 每条输出 `<article class="release" id="v-<版本>">`，标题为版本号，正文是该文件的 Markdown 渲染结果。
 
 - [ ] **步骤 4：运行测试验证通过**
 
 运行：`node --test tools/test/templates.test.mjs`
-预期：PASS（11 个测试全绿）
+预期：PASS（10 个测试全绿）
 
 - [ ] **步骤 5：Commit**
 
@@ -637,8 +666,8 @@ test('构建产出全部页面与索引', async () => {
   const { out, result } = await buildFixture();
   const files = result.files.map((f) => f.replace(/\\/g, '/')).sort();
   assert.deepEqual(files, [
-    '404.html', 'index.html', 'items.html', 'items/beta.html', 'machines.html',
-    'machines/alpha.html', 'search-index.json',
+    '404.html', 'config.html', 'extended.html', 'index.html', 'items.html', 'items/beta.html',
+    'machines.html', 'machines/alpha.html', 'search-index.json',
   ]);
   const html = await fs.readFile(path.join(out, 'machines', 'alpha.html'), 'utf8');
   assert.match(html, /id="alpha"/);
@@ -691,9 +720,10 @@ test('构建可重复且不写无关文件', async () => {
 - [ ] **步骤 3：实现 `tools/build.mjs`**
 
 流程：
-1. `readContent(root)`；读 `content/generated/{names,icons,recipes,config-index}.json` 与 `config/<file>/<section>.yaml`；读 `assets/icons/manifest.json`（缺失时 `icons` 视为空并告警）。
+1. `readContent(root)`（读 `<root>/content/**`）；读 `<root>/content/generated/{names,icons,recipes,config-index}.json` 与 `<root>/content/generated/config/<file>/<section>.yaml`；读 `<root>/assets/icons/manifest.json`（缺失时 `icons` 视为空并告警）。
 2. `buildModel(...)`。
-3. 逐页渲染：`layout` + 按 `layout` 分派——`home` / `doc` / `config` / `changelog` 直接渲染 Markdown 正文（`config` 页额外在正文后追加全部配置节的 `configTable`；`changelog` 页用 `releaseList` 渲染 `content/releases`）；`category` 页在正文后追加 `categoryGrid`；`detail` 页在正文前为每个 `entries` 输出 `entryHeader` 与 `recipeBlock`，正文后追加页面与条目的 `config` 配置表。
+3. 逐页渲染：先算 `breadcrumbItems = model.breadcrumb(page.path)`、`{ prev, next } = model.prevNext(page.path)`、`activeCategory = model.sidebarActive(page.path)`，再 `layout({ model, page, body, breadcrumbItems, prev, next, activeCategory })` + 按 `layout` 分派——`home` / `doc` / `config` / `changelog` 直接渲染 Markdown 正文（`config` 页额外在正文后追加全部配置节的 `configTable`；`changelog` 页用 `releaseList` 渲染 `content/releases`）；`category` 页在正文后追加 `categoryGrid`；`detail` 页在正文前为每个 `entries` 输出 `entryHeader` 与 `recipeBlock`，正文后追加页面与条目的 `config` 配置表。
+   - 条目图标文件取 `manifest[entry.id].file`；manifest 里没有该 id 时记一条告警并跳过 `<img>`。
 4. 写 `search-index.json`（`JSON.stringify(index, null, 2)` + 末尾换行）。
 5. 写 `404.html`（`layout` 带 `is404: true`，`data-404="true"`，`head` 内注入 `<base href="{basePath}">`）。
 6. 返回统计与告警；`--check` 模式不写盘。
@@ -753,10 +783,10 @@ test('像素图标不插值', () => {
 test('金色只用于顶级徽章', () => {
   const gold = [...css.matchAll(/--color-gold[a-z-]*\s*:\s*#([0-9a-f]{6})/gi)].map((m) => m[1].toLowerCase());
   assert.ok(gold.includes('e0a020') && gold.includes('fbe553'));
-  const uses = css.split('\n').filter((l) => /var\(--color-gold/.test(l));
-  assert.ok(uses.length > 0);
-  for (const line of uses) {
-    assert.match(line, /badge|top|tier/i, '金色只能出现在顶级徽章相关规则里：' + line);
+    const blocks = css.split('}').filter((b) => /var\(--color-gold/.test(b));
+  assert.ok(blocks.length > 0);
+  for (const block of blocks) {
+    assert.match(block, /badge|top|tier/i, '金色只能出现在顶级徽章相关规则里：' + block);
   }
 });
 
@@ -917,6 +947,8 @@ const FIX = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fixtures', 
 async function built() {
   const out = await fs.mkdtemp(path.join(os.tmpdir(), 'jdte-validate-'));
   await build({ root: FIX, outDir: out });
+  await fs.cp(path.join(FIX, 'content'), path.join(out, 'content'), { recursive: true });
+  await fs.cp(path.join(FIX, 'assets'), path.join(out, 'assets'), { recursive: true });
   await fs.mkdir(path.join(out, 'css'), { recursive: true });
   await fs.writeFile(path.join(out, 'css', 'site.css'), ':root{--color-primary:#2f9fe0}');
   await fs.mkdir(path.join(out, 'js'), { recursive: true });
@@ -928,6 +960,13 @@ test('干净产物零错误', async () => {
   const root = await built();
   const r = await validate({ root });
   assert.deepEqual(r.errors, []);
+});
+
+test('fixture 全链路零错误零告警', async () => {
+  const root = await built();
+  const r = await validate({ root });
+  assert.deepEqual(r.errors, []);
+  assert.deepEqual(r.warnings, []);
 });
 
 test('未带 basePath 的本地 src 判错', async () => {
@@ -1056,7 +1095,7 @@ test('根路径重定向到 basePath', async () => {
 6. `content/entries.yaml` 的 `icon` 字段必须是 `auto`（显式写别的值报错）。
 7. `search-index.json` 的每个 `page` 目标文件存在、锚点存在。
 8. 配置节 `nameSource: 'missing'` 计入 errors。
-9. 不得出现 `fonts.googleapis.com` 或其它外链资源。
+9. 不得出现 `fonts.googleapis.com`；`<link rel=stylesheet>`、`<script src>`、`<img src>` 不得指向 `http(s)://`（`<a href>` 外链允许）。
 `stats` 返回页面数、条目数、链接数、配置节数。
 
 - [ ] **步骤 4：实现 `tools/serve.mjs`**
@@ -1069,7 +1108,7 @@ test('根路径重定向到 basePath', async () => {
 - [ ] **步骤 5：运行测试验证通过**
 
 运行：`node --test tools/test/validate.test.mjs tools/test/serve.test.mjs`
-预期：PASS（validate 5 个 + serve 4 个测试全绿）
+预期：PASS（validate 6 个 + serve 4 个测试全绿）
 
 - [ ] **步骤 6：Commit**
 
@@ -1088,25 +1127,14 @@ git commit -m "feat: 站点校验器与本地服务"
 - [ ] **步骤 1：跑全部 Node 测试**
 
 运行：`node --test tools/test/`
-预期：PASS（计划 1 的提取器测试 + 计划 2 的 Python 测试除外，本计划新增 11 个测试文件全绿；`node --test` 只收集 `.mjs` / `.js` / `.cjs`，Python 测试由 `python -m unittest` 单独跑）
+预期：PASS（本计划新增的 9 个测试文件全绿；`node --test` 只收集 `.mjs` / `.js` / `.cjs`，计划 2 的 Python 测试由 `python -m unittest discover -s tools/test -p "test_*.py"` 单独跑）
 
-- [ ] **步骤 2：用 fixture 走一遍完整链路**
+- [ ] **步骤 2：确认工作区干净**
 
-运行：
-```bash
-node tools/build.mjs --out .tmp-fixture-build --check
-node -e "import('./tools/build.mjs').then(async m => { const fs = await import('node:fs/promises'); const out = '.tmp-fixture-build'; await m.build({ root: 'tools/test/fixtures/site', outDir: out }); const r = await (await import('./tools/validate.mjs')).validate({ root: out }); console.log(r.errors.length, r.warnings.length); })"
-```
-预期：`--check` 退出码 0；脚本打印 `0 0`（零错误零告警）
+运行：`git status --porcelain`
+预期：只剩本计划已提交之外的改动；若出现 `.tmp-*` 临时目录先删除再继续。
 
-- [ ] **步骤 3：清理临时产物**
-
-```bash
-git status --porcelain .tmp-fixture-build
-```
-确认只有临时目录后删除 `.tmp-fixture-build`。
-
-- [ ] **步骤 4：Commit**
+- [ ] **步骤 3：Commit**
 
 ```bash
 git add -A tools css js

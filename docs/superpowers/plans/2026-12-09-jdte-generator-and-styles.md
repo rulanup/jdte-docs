@@ -19,6 +19,9 @@
 - 不使用图标字体或 SVG 图标库；图标一律是 `assets/icons/<id>.png`，且 `<img>` 必须同时写 `width` / `height`。
 - `Long.MAX_VALUE` 一类字符串范围值原样输出，不转数字。
 - 计划 4 才写真实内容与删除旧站点文件；本计划**不得**改动仓库根的 `index.html`、`docs.html`、`machines/`、旧 `css/*.css`、旧 `js/*.js`。
+- 条目**必须有锚点可达**：有 `page` 的条目锚点由详情页 `entryHeader` 提供；没有 `page` 的条目（3 个玩偶、`life_fluid_block`）锚点由**分类页卡片**提供，`search-index.json` 的 `page` 相应写 `<分类页>#<id>`。
+- `hidden: true` 的条目默认不可见但**必须**在同页提供 `data-toggle-show-when` 开关；`hidden` 只影响可见性，不影响搜索索引与分类聚合。
+- 金色（`--color-gold*`）只允许出现在 `.badge-tier` 一类徽章规则里，不得用于正文、边框或强调色。
 
 ## 内容契约（计划 4 按此撰写内容）
 
@@ -67,6 +70,8 @@ categories:                           # 分类页（layout: category 的页面�
   config: [common/bioCrusher]      # 可选：注入该页的配置表
   hidden: false              # 可选：默认隐藏（fumo 玩偶）
   showWhen: showFumoDolls    # 可选：配合 hidden 使用
+  tier: ultimate             # 可选：渲染金色「顶级」徽章
+  meta: { slots: 4 }         # 可选：详情页条目头右侧的键值小标签
 ```
 
 ```yaml
@@ -78,10 +83,22 @@ category: machines           # 页面所属分类（面包屑用）
 entries: [bio_crusher]       # 该页承载的条目 id
 description: 页面摘要（写入 meta description 与搜索索引）
 config: [common/bioCrusher]  # 页面级配置表（与条目级合并去重）
+stats:                       # 可选：详情页标题下方的指标条
+  - { value: 4, label: 标准升级槽 }
+  - { value: 8, label: 扩展版升级槽 }
 ---
 ```
 
 `content/releases/*.md`：更新日志源文件（从 `JDTE/docs/releases/` 原样复制，首行 `# JDT Extras <版本>`）。
+
+**四个渲染契约（任务 2 / 3 / 4 / 5 / 7 必须实现，各有测试）：**
+
+1. **无独立页的条目仍要有锚点**：`hidden` 或无 `page` 的条目（3 个玩偶、`life_fluid_block`）在**分类页**的卡片上必须输出 `id="<条目 id>"`，卡片 `href` 为 `<分类页>#<id>`（自引用锚点）；`search-index.json` 中该条目的 `page` 写 `<分类页>#<id>`。详情页里的条目锚点由 `entryHeader` 提供（`id="<id>"`），分类页里的由 `categoryGrid` 提供。
+2. **`hidden` 与 `showWhen`**：条目 `hidden: true` 时**不进入 `detailSequence`、不生成详情页**（它本来就没有 `page`）；分类页卡片照常渲染，但外包一层 `<div class="card-hidden" data-show-when="showFumoDolls" hidden>`，`js/site.js` 在 `localStorage['jdte-show-fumo-dolls'] === '1'` 时移除 `hidden` 属性，并在分类页正文顶部渲染一个「显示彩蛋内容」开关（`data-toggle-show-when="showFumoDolls"`）。默认状态下玩偶不出现在页面上。
+3. **`tier: ultimate` 金色徽章**：`entryCard` 与 `entryHeader` 在 `entry.tier === 'ultimate'` 时输出 `<span class="badge badge-tier">顶级</span>`；CSS 里 `.badge-tier` 使用 `var(--color-gold)`（任务 5 的金色断言已经允许 `badge|tier|top` 规则）。
+4. **页面 frontmatter `stats`**：`detail` 页在标题下方输出 `<dl class="stats">`，每项 `<div class="stat"><dt>label</dt><dd>value</dd></div>`；`stats` 缺省时不输出该元素。
+
+配置表锚点仍是 `<file>-<section>`（`/` 换成 `-`），与条目锚点不冲突。
 
 ## 审查重点（Review Focus）
 
@@ -90,6 +107,7 @@ config: [common/bioCrusher]  # 页面级配置表（与条目级合并去重）
 3. **导航序列错乱**（自跳 / 漏页 / 重复 / 合并页占两位）——上下页错乱。测试：任务 2 `nav` 测试断言序列覆盖全部 detail 页、无重复、`prev`/`next` 不等于自身、合并页只占一位。
 4. **配置表渲染出不该出现的内容**（stale 键、英文 `commentEn`、缺失名称）——文档给出错误信息。测试：任务 3 `configTable` 测试；任务 7 `validate` 扫描生成 HTML 断言 stale 键不出现。
 5. **搜索索引指向不存在的页面或锚点**——搜索结果点进去 404。测试：任务 4 端到端断言 `search-index.json` 每个 `page` 的文件存在且锚点在对应 HTML 中出现。
+6. **无独立页条目的锚点丢失 / 彩蛋内容永久不可见**——4 个无详情页的条目搜索后点不进去，或 3 个玩偶被 `hidden` 藏住却没有任何开关能打开。测试：任务 2 `nav` 断言无 `page` 条目的索引 `page` 落在分类页；任务 3 `entryCard` / `categoryGrid` 断言 `id` 与 `card-hidden`；任务 6 `showWhenKey` / `shouldReveal` 断言开关逻辑；任务 7 校验规则 10 与 11。
 
 ---
 
@@ -257,10 +275,12 @@ categories:
 
 ```yaml
 # entries.yaml
-- { id: alpha, kind: block, category: machines, page: machines/alpha.html, summary: 甲, tags: [机器], icon: auto }
+- { id: alpha, kind: block, category: machines, page: machines/alpha.html, summary: 甲, tags: [机器], icon: auto, tier: ultimate }
 - { id: alpha_t3, kind: block, category: extended, page: machines/alpha.html, summary: 甲扩展, tags: [扩展], icon: auto }
 - { id: beta, kind: item, category: items, page: items/beta.html, summary: 乙, tags: [物品], icon: auto }
 - { id: gamma, kind: block, category: machines, page: machines/alpha.html, summary: 丙, tags: [机器], icon: auto }
+- { id: delta, kind: item, category: items, summary: 丁（无独立页）, tags: [物品], icon: auto }
+- { id: epsilon, kind: item, category: items, summary: 戊（彩蛋）, tags: [物品], icon: auto, hidden: true, showWhen: showFumoDolls }
 ```
 
 ```markdown
@@ -335,13 +355,13 @@ description: 配置总览
 配置说明。
 ```
 
-`assets/icons/` 放在 fixture 根下（不在 `content/` 里），`manifest.json` 键为四个 id，`file` 为 `assets/icons/<id>.png`，`size` 为 `[64, 64]`，`shape` 为 `cube`，`strip` 为 `false`，`sources` 为空数组。占位 PNG 用下面这条命令生成（Pillow 已在环境中验证可用）：
+`assets/icons/` 放在 fixture 根下（不在 `content/` 里），`manifest.json` 键为六个 id（`alpha`、`alpha_t3`、`beta`、`gamma`、`delta`、`epsilon`），`file` 为 `assets/icons/<id>.png`，`size` 为 `[64, 64]`，`shape` 为 `cube`，`strip` 为 `false`，`sources` 为空数组。占位 PNG 用下面这条命令生成（Pillow 已在环境中验证可用）：
 
 ```bash
-python -c "from PIL import Image; import os; d=os.path.join('tools','test','fixtures','site','assets','icons'); os.makedirs(d, exist_ok=True); [Image.new('RGBA',(1,1)).save(os.path.join(d, i + '.png')) for i in ('alpha','alpha_t3','beta','gamma')]"
+python -c "from PIL import Image; import os; d=os.path.join('tools','test','fixtures','site','assets','icons'); os.makedirs(d, exist_ok=True); [Image.new('RGBA',(1,1)).save(os.path.join(d, i + '.png')) for i in ('alpha','alpha_t3','beta','gamma','delta','epsilon')]"
 ```
 
-`content/generated/`：`names.json` = `{ "locale": "zh_cn", "entries": { "alpha": "甲", "alpha_t3": "甲扩展", "beta": "乙", "gamma": "丙" }, "excluded": [] }`；`icons.json` = 四个 id 各一个 `{ id, kind, shape: 'cube', layers: [], borrowed: false, unresolved: null }`；`recipes.json` = `{ "byEntry": { "alpha": [ { id, type: 'minecraft:crafting_shaped', kind: 'shaped', pattern: ['AB', 'CD'], key: { A: { item: 'minecraft:iron_ingot' }, B: { tag: 'c:ingots' }, C: { item: 'beta' }, D: { item: 'minecraft:stick' } }, result: { id: 'alpha', count: 1 } } ] }, "machine": [], "unassigned": [] }`；`config-index.json` = `{ "files": [ { id: 'common', path: 'config/jdte/jdte.toml', scope: 'COMMON', rootSection: 'jdte', titleKey: 'config.jdte.jdte' } ], "sections": [ { id: 'common/alphaSection', file: 'common', name: 'alphaSection', tomlPath: 'jdte.alphaSection', className: 'AlphaConfig', title: '甲配置', titleKey: 'config.jdte.jdte.alphaSection', titleSource: 'lang', langSection: 'alphaSection' } ], "staleLangKeys": ['config.jdte.jdte.alphaSection.ghost'], "stats": { "sections": 1, "options": 1, "missingName": 0, "noDesc": 0 } }`；`config/common/alphaSection.yaml` = 该节 `Section` 对象，含一个 `options` 元素：`{ key: 'speed', field: 'speed', langKey: 'config.jdte.jdte.alphaSection.speed', name: '速度', desc: '运转速度', tooltip: null, commentEn: 'speed comment', type: 'int', default: 4, min: 1, max: 2147483647, nameSource: 'lang', descSource: 'lang' }`。
+`content/generated/`：`names.json` = `{ "locale": "zh_cn", "entries": { "alpha": "甲", "alpha_t3": "甲扩展", "beta": "乙", "gamma": "丙", "delta": "丁", "epsilon": "戊" }, "excluded": [] }`；`icons.json` = 六个 id 各一个 `{ id, kind, shape: 'cube', layers: [], borrowed: false, unresolved: null }`；`recipes.json` = `{ "byEntry": { "alpha": [ { id, type: 'minecraft:crafting_shaped', kind: 'shaped', pattern: ['AB', 'CD'], key: { A: { item: 'minecraft:iron_ingot' }, B: { tag: 'c:ingots' }, C: { item: 'beta' }, D: { item: 'minecraft:stick' } }, result: { id: 'alpha', count: 1 } } ] }, "machine": [], "unassigned": [] }`；`config-index.json` = `{ "files": [ { id: 'common', path: 'config/jdte/jdte.toml', scope: 'COMMON', rootSection: 'jdte', titleKey: 'config.jdte.jdte' } ], "sections": [ { id: 'common/alphaSection', file: 'common', name: 'alphaSection', tomlPath: 'jdte.alphaSection', className: 'AlphaConfig', title: '甲配置', titleKey: 'config.jdte.jdte.alphaSection', titleSource: 'lang', langSection: 'alphaSection' } ], "staleLangKeys": ['config.jdte.jdte.alphaSection.ghost'], "stats": { "sections": 1, "options": 1, "missingName": 0, "noDesc": 0 } }`；`config/common/alphaSection.yaml` = 该节 `Section` 对象，含一个 `options` 元素：`{ key: 'speed', field: 'speed', langKey: 'config.jdte.jdte.alphaSection.speed', name: '速度', desc: '运转速度', tooltip: null, commentEn: 'speed comment', type: 'int', default: 4, min: 1, max: 2147483647, nameSource: 'lang', descSource: 'lang' }`。
 
 ```js
 // tools/test/content.test.mjs
@@ -445,8 +465,22 @@ test('搜索索引覆盖页面、条目与配置节', () => {
 
 test('条目页目标必须存在', () => {
   for (const e of c.entries) {
+    if (e.page === undefined) continue;   // delta / epsilon 无独立页
     assert.ok(model.pageByPath.has(e.page), e.id);
   }
+});
+
+test('无独立页条目的锚点落在分类页', () => {
+  const delta = model.searchIndex.find((s) => s.kind === 'entry' && s.title === '丁');
+  assert.equal(delta.page, 'items.html#delta');
+});
+
+test('hidden 条目仍进搜索索引与分类，但不进详情页序列', () => {
+  assert.ok(!model.detailSequence.includes('items/epsilon.html'));
+  const eps = model.searchIndex.find((s) => s.kind === 'entry' && s.title === '戊');
+  assert.equal(eps.page, 'items.html#epsilon');
+  const items = model.categories.find((x) => x.id === 'items');
+  assert.deepEqual(items.entries.map((e) => e.id), ['beta', 'delta', 'epsilon']);
 });
 ```
 
@@ -463,12 +497,12 @@ test('条目页目标必须存在', () => {
 
 - [ ] **步骤 4：实现 `tools/lib/nav.mjs`**
 
-按「接口」与「详情页序列顺序」实现。条目 \`name\` 取 \`entries.yaml\` 的 \`name\`，缺省用 \`names.entries[id]\`；页面没有 \`category\` 时 \`breadcrumb\` 只返回 \`[首页, 页面标题]\`、\`sidebarActive\` 返回 \`null\`。`searchIndex` 的 `page` 字段：页面条目写 `path`；条目条目写 `<page>#<id>`；配置节写 `config.html#<file>-<section>`（把 `/` 换成 `-`）。`warnings` 收集：条目 `page` 指向不存在的页面、页面 `entries` 含未知 id、条目 `category` 不在 `categories` 中。
+按「接口」与「详情页序列顺序」实现。条目 \`name\` 取 \`entries.yaml\` 的 \`name\`，缺省用 \`names.entries[id]\`；页面没有 \`category\` 时 \`breadcrumb\` 只返回 \`[首页, 页面标题]\`、\`sidebarActive\` 返回 \`null\`。`searchIndex` 的 `page` 字段：页面条目写 `path`；条目条目写 `<page>#<id>`（**条目没有 `page` 时写 `<分类页路径>#<id>`**，分类页路径取 `categories` 里该 `category` 的 `page`）；配置节写 `config.html#<file>-<section>`（把 `/` 换成 `-`）。`hidden: true` 的条目照常进 `searchIndex` 与 `categories`，只是不产生详情页；`detailSequence` 只由 `layout: detail` 的页面构成，与条目 `hidden` 无关。`warnings` 收集：条目 `page` 指向不存在的页面、页面 `entries` 含未知 id、条目 `category` 不在 `categories` 中。
 
 - [ ] **步骤 5：运行测试验证通过**
 
 运行：`node --test tools/test/content.test.mjs tools/test/nav.test.mjs`
-预期：PASS（content 4 个 + nav 8 个测试全绿）
+预期：PASS（content 4 个 + nav 10 个测试全绿）
 
 - [ ] **步骤 6：Commit**
 
@@ -491,9 +525,11 @@ export function layout({ model, page, body, breadcrumbItems, prev, next, activeC
 export function sidebar({ model, activeCategory, base })         // <nav class="sidebar">
 export function breadcrumb(items)                                // <nav class="breadcrumb">
 export function prevNext({ prev, next, base })                   // <nav class="prev-next">
-export function entryCard({ entry, base, iconFile })             // <a class="card" …>
-export function categoryGrid({ entries, base, icons })           // <div class="card-grid">…</div>
-export function entryHeader({ entry, base, iconFile })           // 详情页条目头（含 id 锚点）
+export function entryCard({ entry, base, iconFile, categoryPage })   // <a class="card" …>（tier → badge；无 page → 分类页自锚点）
+export function categoryGrid({ entries, base, icons, categoryPage })   // <div class="card-grid">…</div>（hidden 条目包 card-hidden）
+export function entryHeader({ entry, base, iconFile })           // 详情页条目头（含 id 锚点 + tier 徽章 + meta 标签）
+export function statsBar({ stats })                              // <dl class="stats">…</dl>，stats 为空/缺省时返回 ''
+export function showWhenToggle({ key })                          // 分类页「显示彩蛋内容」开关骨架
 export function recipeBlock({ recipe, base, icons, names })      // 配方渲染
 export function configTable({ section, base })                   // <details class="config-section">
 export function searchBox()                                      // 搜索框骨架
@@ -507,7 +543,7 @@ export function releaseList({ releases, render })                // 更新日志
 // tools/test/templates.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { entryCard, categoryGrid, entryHeader, recipeBlock, configTable, breadcrumb, prevNext, layout } from '../lib/templates.mjs';
+import { entryCard, categoryGrid, entryHeader, recipeBlock, configTable, breadcrumb, prevNext, layout, statsBar, showWhenToggle } from '../lib/templates.mjs';
 
 const base = '/jdte-docs/';
 const icons = { alpha: { file: 'assets/icons/alpha.png' } };
@@ -518,6 +554,37 @@ test('entryCard 带 basePath、图标尺寸与锚点', () => {
   assert.match(html, /<a class="card" href="\/jdte-docs\/machines\/alpha\.html#alpha">/);
   assert.match(html, /<img class="icon" src="\/jdte-docs\/assets\/icons\/alpha\.png" width="64" height="64" alt="甲">/);
   assert.match(html, /甲说明/);
+});
+
+test('tier 为 ultimate 时渲染金色徽章', () => {
+  const html = entryCard({ entry: { ...entry, tier: 'ultimate' }, base, iconFile: icons.alpha.file });
+  assert.match(html, /<span class="badge badge-tier">顶级<\/span>/);
+  const plain = entryCard({ entry, base, iconFile: icons.alpha.file });
+  assert.doesNotMatch(plain, /badge-tier/);
+});
+
+test('无独立页条目的卡片自锚定分类页', () => {
+  const html = entryCard({ entry: { ...entry, id: 'delta', name: '丁', page: undefined }, base, categoryPage: 'items.html', iconFile: '' });
+  assert.match(html, /<a class="card" id="delta" href="\/jdte-docs\/items\.html#delta">/);
+  assert.doesNotMatch(html, /<img/);
+});
+
+test('categoryGrid 包裹 hidden 条目并保留 id 锚点', () => {
+  const html = categoryGrid({
+    entries: [{ ...entry, id: 'epsilon', name: '戊', page: undefined, hidden: true, showWhen: 'showFumoDolls' }],
+    base, icons: {}, categoryPage: 'items.html',
+  });
+  assert.match(html, /<div class="card-hidden" data-show-when="showFumoDolls" hidden>/);
+  assert.match(html, /id="epsilon"/);
+});
+
+test('statsBar 输出指标条，缺省时为空串', () => {
+  assert.equal(statsBar({}), '');
+  assert.equal(statsBar({ stats: [] }), '');
+  const html = statsBar({ stats: [{ value: 4, label: '标准升级槽' }, { value: 8, label: '扩展版升级槽' }] });
+  assert.match(html, /<dl class="stats">/);
+  assert.equal((html.match(/class="stat"/g) || []).length, 2);
+  assert.match(html, /<dt>标准升级槽<\/dt><dd>4<\/dd>/);
 });
 
 test('categoryGrid 包裹所有条目', () => {
@@ -611,12 +678,17 @@ test('layout 输出完整文档骨架', () => {
 - `recipeBlock`：shaped 按 `pattern` 逐行输出 `cell`，空格输出空 `cell`；材料是 `{ tag }` 时显示 `#<tag>`；材料 id 命中 `icons` 时输出 `<img class="icon">`，否则输出 `<span class="item-name">` + `names.entries[id] ?? id.split(':')[1]` + `</span>`；`result.count > 1` 时输出 `×N`。
 - 所有 `<img>` 必须带 `width="64" height="64"` 与 `alt`。
 - `iconFile` 为空时 `entryCard` / `entryHeader` 省略 `<img>`，只输出名称。
+- `entry.tier === 'ultimate'` 时在名称后输出 `<span class="badge badge-tier">顶级</span>`；`entry.meta` 存在时输出 `<ul class="meta">`，每项 `<li><span class="meta-key">键</span><span class="meta-value">值</span></li>`（键用中文标签映射，未知键原样输出）。
+- 条目没有 `page` 时，`entryCard` 输出 `id="<entry.id>"` 且 `href` 为 `{base}{categoryPage}#{id}`；有 `page` 时 `href` 为 `{base}{page}#{id}` 且**不**输出 `id`（详情页已有 `entryHeader` 提供锚点）。
+- `categoryGrid` 对 `hidden: true` 的条目把卡片包进 `<div class="card-hidden" data-show-when="<showWhen>" hidden>`；`showWhen` 缺省时用 `hidden` 字面量。
+- `statsBar({ stats })`：`stats` 不是非空数组时返回空串；否则输出 `<dl class="stats">` + 每项 `<div class="stat"><dt>label</dt><dd>value</dd></div>`。
+- `showWhenToggle({ key })` 输出 `<button type="button" class="show-when-toggle" data-toggle-show-when="<key>" aria-pressed="false">显示彩蛋内容</button>`。
 - `releaseList` 每条输出 `<article class="release" id="v-<版本>">`，标题为版本号，正文是该文件的 Markdown 渲染结果。
 
 - [ ] **步骤 4：运行测试验证通过**
 
 运行：`node --test tools/test/templates.test.mjs`
-预期：PASS（10 个测试全绿）
+预期：PASS（14 个测试全绿）
 
 - [ ] **步骤 5：Commit**
 
@@ -676,6 +748,23 @@ test('构建产出全部页面与索引', async () => {
   assert.match(html, /<details class="config-section" id="common-alphaSection">/);
 });
 
+test('hidden 条目默认不出现在页面上但保留锚点', async () => {
+  const html = await fs.readFile(path.join(out, 'items.html'), 'utf8');
+  assert.match(html, /data-show-when="showFumoDolls"/);
+  assert.match(html, /hidden/);
+  assert.match(html, /id="epsilon"/);
+  assert.match(html, /data-toggle-show-when="showFumoDolls"/);
+});
+
+test('tier 徽章与 stats 条按数据渲染', async () => {
+  const alpha = await fs.readFile(path.join(out, 'machines/alpha.html'), 'utf8');
+  assert.match(alpha, /<span class="badge badge-tier">顶级<\/span>/);
+  assert.match(alpha, /<dl class="stats">/);
+  const beta = await fs.readFile(path.join(out, 'items/beta.html'), 'utf8');
+  assert.doesNotMatch(beta, /<dl class="stats">/);
+  assert.doesNotMatch(beta, /badge-tier/);
+});
+
 test('404 页注入 base 标签', async () => {
   const { out } = await buildFixture();
   const html = await fs.readFile(path.join(out, '404.html'), 'utf8');
@@ -720,10 +809,13 @@ test('构建可重复且不写无关文件', async () => {
 - [ ] **步骤 3：实现 `tools/build.mjs`**
 
 流程：
+0. **所有 JSON 读取走共享 `readJson`**（`JSON.parse(fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, ''))`，与计划 1 全局约束一致；`content/generated/*.json` 由计划 1 写出、格式固定，但 `content/` 下手写的 JSON 将来可能带 BOM，统一剥离最省事）。
 1. `readContent(root)`（读 `<root>/content/**`）；读 `<root>/content/generated/{names,icons,recipes,config-index}.json` 与 `<root>/content/generated/config/<file>/<section>.yaml`；读 `<root>/assets/icons/manifest.json`（缺失时 `icons` 视为空并告警）。
 2. `buildModel(...)`。
 3. 逐页渲染：先算 `breadcrumbItems = model.breadcrumb(page.path)`、`{ prev, next } = model.prevNext(page.path)`、`activeCategory = model.sidebarActive(page.path)`，再 `layout({ model, page, body, breadcrumbItems, prev, next, activeCategory })` + 按 `layout` 分派——`home` / `doc` / `config` / `changelog` 直接渲染 Markdown 正文（`config` 页额外在正文后追加全部配置节的 `configTable`；`changelog` 页用 `releaseList` 渲染 `content/releases`）；`category` 页在正文后追加 `categoryGrid`；`detail` 页在正文前为每个 `entries` 输出 `entryHeader` 与 `recipeBlock`，正文后追加页面与条目的 `config` 配置表。
    - 条目图标文件取 `manifest[entry.id].file`；manifest 里没有该 id 时记一条告警并跳过 `<img>`。
+   - `category` 页：若该分类下存在 `showWhen` 条目，先在正文后输出 `showWhenToggle({ key: <唯一的 showWhen 值> })`，再输出 `categoryGrid({ entries, base, icons, categoryPage: page.path })`（**`categoryPage` 必须传**，否则无独立页条目的锚点会退化成相对链接）。
+   - `detail` 页：`entryHeader` 之前先输出 `statsBar({ stats: page.frontmatter.stats })`；`stats` 缺省时 `statsBar` 返回空串，不产生空标签。
 4. 写 `search-index.json`（`JSON.stringify(index, null, 2)` + 末尾换行）。
 5. 写 `404.html`（`layout` 带 `is404: true`，`data-404="true"`，`head` 内注入 `<base href="{basePath}">`）。
 6. 返回统计与告警；`--check` 模式不写盘。
@@ -732,7 +824,7 @@ test('构建可重复且不写无关文件', async () => {
 - [ ] **步骤 4：运行测试验证通过**
 
 运行：`node --test tools/test/build.test.mjs`
-预期：PASS（5 个测试全绿）
+预期：PASS（7 个测试全绿）
 
 - [ ] **步骤 5：Commit**
 
@@ -791,7 +883,7 @@ test('金色只用于顶级徽章', () => {
 });
 
 test('关键组件选择器齐全', () => {
-  for (const sel of ['.sidebar', '.breadcrumb', '.prev-next', '.card', '.card-grid', '.callout-tip', '.callout-warning', '.callout-danger', '.config-section', '.recipe', '.cell', '#search-results', '.entry', '.release']) {
+  for (const sel of ['.sidebar', '.breadcrumb', '.prev-next', '.card', '.card-grid', '.card-hidden', '.badge-tier', '.stats', '.stat', '.meta', '.show-when-toggle', '.callout-tip', '.callout-warning', '.callout-danger', '.config-section', '.recipe', '.cell', '#search-results', '.entry', '.release']) {
     assert.ok(css.includes(sel), sel);
   }
 });
@@ -815,7 +907,7 @@ test('不引用外部资源', () => {
 - [ ] **步骤 3：编写 `css/site.css`**
 
 结构顺序：变量（`:root` / `[data-theme="dark"]`）→ 基础排版（`body`、`a`、`code`、`pre`、`table`、`h1`–`h4`）→ 布局（`.layout`、`.sidebar`、`.main`、`.header`）→ 组件（面包屑、上下页、卡片网格、条目头、配方网格、配置表 `<details>`、callout、徽章、搜索结果、主题按钮、发布列表）→ 响应式（1024px、640px）。
-要点：正文最大宽度 `--content-max: 860px`；侧栏宽 `--sidebar-w: 260px`；代码块与表格横向可滚动；`prefers-color-scheme` 仅作默认值，实际主题由 `js/site.js` 写 `data-theme`；所有颜色走 CSS 变量，不写散装十六进制（调色板变量除外）。
+要点：正文最大宽度 `--content-max: 860px`；侧栏宽 `--sidebar-w: 260px`；`.badge-tier` 用 `background: var(--color-gold-light)` / `color: var(--color-gold)`（**全站只有这一个规则可以用金色变量**）；`.stats` 为横向 flex、`.stat` 为居中小卡片；`.card-hidden[hidden]` 保持 `display: none`（**不得**写 `.card-hidden { display: block }` 覆盖 `hidden` 属性）；`.show-when-toggle` 为次要按钮样式；`.meta` 为行内小标签列表；代码块与表格横向可滚动；`prefers-color-scheme` 仅作默认值，实际主题由 `js/site.js` 写 `data-theme`；所有颜色走 CSS 变量，不写散装十六进制（调色板变量除外）。
 
 - [ ] **步骤 4：运行测试验证通过**
 
@@ -846,6 +938,9 @@ export function normalizeQuery(raw)                     // trim → 折叠空白
 export function scoreEntry(item, query)                 // 0 表示不匹配；标题前缀 3、标题包含 2、摘要包含 1
 export function searchIndex(index, query, limit = 20)   // 过滤 + 排序 + 截断
 export function highlight(text, query)                  // 先 HTML 转义，再给命中片段包 <mark>
+export function showWhenKey(storage)                    // storage 里读 'jdte-show-fumo-dolls'，返回 boolean（缺省 false）
+export function shouldReveal(key, storage)               // showWhenKey(storage) || key !== 'showFumoDolls' 的占位：给定 key 与 storage 决定是否显示
+export function revealSelector(key)                      // `[data-show-when="${key}"]`
 ```
 
 - [ ] **步骤 1：编写失败的测试**
@@ -854,7 +949,7 @@ export function highlight(text, query)                  // 先 HTML 转义，再
 // tools/test/site-js.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { indexUrl, normalizeQuery, scoreEntry, searchIndex, highlight } from '../../js/site.js';
+import { indexUrl, normalizeQuery, scoreEntry, searchIndex, highlight, showWhenKey, shouldReveal, revealSelector } from '../../js/site.js';
 
 test('indexUrl 拼接 basePath 与查询', () => {
   assert.equal(indexUrl('/jdte-docs/'), '/jdte-docs/index.html');
@@ -889,6 +984,18 @@ test('highlight 转义并标记命中', () => {
   assert.equal(highlight('<b>流体</b>', '流体'), '&lt;b&gt;<mark>流体</mark>&lt;/b&gt;');
   assert.equal(highlight('无命中', '流体'), '无命中');
 });
+
+test('showWhenKey 缺省为关闭，开启后为 true', () => {
+  assert.equal(showWhenKey({ getItem: () => null }), false);
+  assert.equal(showWhenKey({ getItem: () => '0' }), false);
+  assert.equal(showWhenKey({ getItem: () => '1' }), true);
+});
+
+test('revealSelector 与 shouldReveal 给出可复用的选择器与判定', () => {
+  assert.equal(revealSelector('showFumoDolls'), '[data-show-when="showFumoDolls"]');
+  assert.equal(shouldReveal('showFumoDolls', { getItem: () => null }), false);
+  assert.equal(shouldReveal('showFumoDolls', { getItem: () => '1' }), true);
+});
 ```
 
 - [ ] **步骤 2：运行测试验证失败**
@@ -905,11 +1012,12 @@ test('highlight 转义并标记命中', () => {
 - 配置表：`data-expand-all` 按钮切换全部 `<details class="config-section">` 的 `open`。
 - 锚点高亮：`location.hash` 变化时给对应 `.entry` 加 `is-active`。
 - 404：`document.documentElement.dataset.notFound === 'true'` 时 `location.replace(indexUrl(basePath, q))`，`q` 取 `?q=` 参数。
+- 彩蛋开关：启动时读 `shouldReveal(key, localStorage)`，为真则对 `revealSelector(key)` 命中的元素移除 `hidden` 属性并把对应 `[data-toggle-show-when]` 的 `aria-pressed` 置 `true`；点击开关时翻转 `localStorage['jdte-show-fumo-dolls']`（`showFumoDolls` → 键名 `jdte-show-fumo-dolls`，规则为 `jdte-` + 驼峰转连字符）并同步 DOM。**`js/site.js` 不得为彩蛋内容单独写样式**，只切换属性。
 
 - [ ] **步骤 4：运行测试验证通过**
 
 运行：`node --test tools/test/site-js.test.mjs`
-预期：PASS（5 个测试全绿）
+预期：PASS（7 个测试全绿）
 
 - [ ] **步骤 5：Commit**
 
@@ -994,6 +1102,24 @@ test('stale 配置键出现在页面里判错', async () => {
   await fs.writeFile(file, html.replace('</main>', '<p>ghost</p></main>'));
   const r = await validate({ root });
   assert.ok(r.errors.some((e) => /ghost/.test(e)));
+});
+
+test('hidden 条目的 showWhen 开关缺失判错', async () => {
+  const root = await built();
+  const file = path.join(root, 'items.html');
+  const html = await fs.readFile(file, 'utf8');
+  await fs.writeFile(file, html.replace(/<button[^>]*data-toggle-show-when="showFumoDolls"[^>]*>[^<]*<\/button>/, ''));
+  const r = await validate({ root });
+  assert.ok(r.errors.some((e) => /showFumoDolls/.test(e)));
+});
+
+test('搜索索引锚点在目标页面里缺失判错', async () => {
+  const root = await built();
+  const file = path.join(root, 'items.html');
+  const html = await fs.readFile(file, 'utf8');
+  await fs.writeFile(file, html.replace(/id="epsilon"/, 'id="epsilon-x"'));
+  const r = await validate({ root });
+  assert.ok(r.errors.some((e) => /epsilon/.test(e) && /items\.html/.test(e)));
 });
 
 test('缺少 width/height 的图标判错', async () => {
@@ -1096,6 +1222,8 @@ test('根路径重定向到 basePath', async () => {
 7. `search-index.json` 的每个 `page` 目标文件存在、锚点存在。
 8. 配置节 `nameSource: 'missing'` 计入 errors。
 9. 不得出现 `fonts.googleapis.com`；`<link rel=stylesheet>`、`<script src>`、`<img src>` 不得指向 `http(s)://`（`<a href>` 外链允许）。
+10. 每个含 `[data-show-when="<key>"]` 的页面必须同时含 `[data-toggle-show-when="<key>"]`（否则彩蛋内容永远无法显示）。
+11. `search-index.json` 里每个 `page` 的 `#锚点` 必须在目标 HTML 中以 `id="<锚点>"` 形式出现（规则 2/7 的锚点检查统一按 `id="…"` 匹配，不要用宽松的子串匹配）。
 `stats` 返回页面数、条目数、链接数、配置节数。
 
 - [ ] **步骤 4：实现 `tools/serve.mjs`**
@@ -1108,7 +1236,7 @@ test('根路径重定向到 basePath', async () => {
 - [ ] **步骤 5：运行测试验证通过**
 
 运行：`node --test tools/test/validate.test.mjs tools/test/serve.test.mjs`
-预期：PASS（validate 6 个 + serve 4 个测试全绿）
+预期：PASS（validate 8 个 + serve 4 个测试全绿）
 
 - [ ] **步骤 6：Commit**
 

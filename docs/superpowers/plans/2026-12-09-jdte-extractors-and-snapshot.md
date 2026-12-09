@@ -19,6 +19,7 @@
 - 源码缺失时 `node tools/extract.mjs` 以退出码 1 报错并提示 `JDTE_SRC`；依赖真实源码的测试用 `test.skip` 跳过而不是失败。
 - 快照里的中文名/说明原样取自 lang，不改写、不翻译。
 - `content/generated/` 由提取器独占：写盘前清空该目录（先校验解析出的绝对路径以 `content\\generated` 结尾再删）。
+- **所有 JSON 读取必须剥离前导 UTF-8 BOM**：统一用 `JSON.parse(fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, ''))`。真实配方 JSON 带 BOM（实测抛 `SyntaxError: Unexpected token '\uFEFF'`），`lang/*.json` 无 BOM 但剥离无害。`tools/lib/` 内放一个共享 `readJson(file)`（`paths.mjs` 或 `json.mjs` 均可），`lang.mjs` / `meta.mjs` / `models.mjs` / `recipes.mjs` 一律复用，不各自 `JSON.parse`。
 
 ## 审查重点（Review Focus）
 
@@ -309,7 +310,7 @@ test('classifyConfigKeys 区分节标题、选项、desc 与 tooltip', () => {
 
 - [ ] **步骤 3：实现 `tools/lib/lang.mjs`**
 
-`classifyConfigKeys` 规则：只处理 `config.jdte.jdte.` 前缀；按 `.` 分段——4 段为节标题、5 段为选项名、6 段且第 6 段为 `desc` 或 `tooltip` 时归入对应选项；其它前缀（如 `config.jade.*`）一律忽略。
+读文件用共享 `readJson`（见全局约束的 BOM 规则）。`classifyConfigKeys` 规则：只处理 `config.jdte.jdte.` 前缀；按 `.` 分段——4 段为节标题、5 段为选项名、6 段且第 6 段为 `desc` 或 `tooltip` 时归入对应选项；其它前缀（如 `config.jade.*`）一律忽略。
 
 - [ ] **步骤 4：运行测试验证通过**
 
@@ -549,7 +550,7 @@ icons:
 ```
 
 `icons.sources` 只声明**借用命名空间**的贴图根目录；`jdte` 自身由 `resolveSource()` 推导，不写进配置。
-2. 否则读 `assets/jdte/models/item/<id>.json`（`kind==='block'` 时读 `models/block/<id>.json`）；沿 `parent` 链向上解析（父模型在 `assets/jdte/models/` 或原版 jar 里时，父链只用于判定形状，原版父模型按名称内置判定：`minecraft:block/cube_column` / `minecraft:block/orientable` / `minecraft:block/cube_all` / `minecraft:block/cube_bottom_top` / `minecraft:item/generated`）。
+2. 否则用共享 `readJson` 读 `assets/jdte/models/item/<id>.json`（`kind==='block'` 时读 `models/block/<id>.json`；JSON 读取同样走 BOM 剥离）；沿 `parent` 链向上解析（父模型在 `assets/jdte/models/` 或原版 jar 里时，父链只用于判定形状，原版父模型按名称内置判定：`minecraft:block/cube_column` / `minecraft:block/orientable` / `minecraft:block/cube_all` / `minecraft:block/cube_bottom_top` / `minecraft:item/generated`）。
 3. 形状判定：`item/generated` → `item`（取 `textures.layer0`，数组则多层）；`cube_column` → `end` + `side`；`orientable` → `top` + `front` + `side`；模型自带 `elements` → `noncube`（取 `textures.front`，缺则取第一个贴图）；其余含 `top` + `side` 的立方体 → `cube`（取 `top` + `side`）。
 4. 每张贴图用 `readPngSize` 量尺寸：`height > width` 时 `strip = true`、`frame = [width, width]`，否则 `strip = false`、`frame = null`。**判断必须是动态的**，不得读规格 §2.6 的清单或写死计数。
 5. 贴图文件缺失或模型不存在时返回 `unresolved` 原因字符串，`layers` 为空数组，不抛错。
@@ -594,7 +595,7 @@ export function readRecipes(sourceRoot: string, entryIds: Set<string>): {
 
 - [ ] **步骤 1：编写失败的测试**
 
-fixture `tools/test/fixtures/recipes/` 放 5 个 JSON：`sample_shaped.json`（`minecraft:crafting_shaped`，`result: { id: "jdte:sample_item", count: 2 }`，`key` 同时含 `{"item": "minecraft:iron_ingot"}` 与 `{"tag": "c:crops"}`）；`sample_shapeless.json`（`minecraft:crafting_shapeless`，`ingredients` 含一个 tag、`result.id = "jdte:sample_machine"`）；`sample_smithing.json`（`minecraft:smithing_transform`，含 `template`/`base`/`addition`，`result.id = "jdte:sample_item"`）；`sample_custom.json`（`jdte:entity_acceleration_smithing`，`result` 为**纯字符串** `"jdte:sample_machine"`）；`sample_machine.json`（`type: "jdte:life_synthesis"`，**无 `result`**）。
+fixture `tools/test/fixtures/recipes/` 放 6 个 JSON（**`sample_bom.json` 必须以 UTF-8 BOM `EF BB BF` 开头**，内容为 `minecraft:crafting_shapeless`，`result.id = "jdte:sample_item"`）：`sample_shaped.json`（`minecraft:crafting_shaped`，`result: { id: "jdte:sample_item", count: 2 }`，`key` 同时含 `{"item": "minecraft:iron_ingot"}` 与 `{"tag": "c:crops"}`）；`sample_shapeless.json`（`minecraft:crafting_shapeless`，`ingredients` 含一个 tag、`result.id = "jdte:sample_machine"`）；`sample_smithing.json`（`minecraft:smithing_transform`，含 `template`/`base`/`addition`，`result.id = "jdte:sample_item"`）；`sample_custom.json`（`jdte:entity_acceleration_smithing`，`result` 为**纯字符串** `"jdte:sample_machine"`）；`sample_machine.json`（`type: "jdte:life_synthesis"`，**无 `result`**）。
 
 ```js
 // tools/test/recipes.test.mjs
@@ -635,6 +636,13 @@ test('无 result 的机器配方进入 machine 列表', () => {
   assert.deepEqual(r.machine.map(m => m.type), ['jdte:life_synthesis']);
   assert.equal(r.unassigned.length, 0);
 });
+
+test('带 UTF-8 BOM 的配方文件照常解析', () => {
+  const r = readRecipes(root, ids);
+  const bom = r.byEntry.sample_item.find(x => x.id.endsWith('sample_bom'));
+  assert.ok(bom, 'BOM 文件应被解析而不是抛 SyntaxError');
+  assert.equal(bom.kind, 'shapeless');
+});
 ```
 
 - [ ] **步骤 2：运行测试验证失败**
@@ -644,12 +652,12 @@ test('无 result 的机器配方进入 machine 列表', () => {
 
 - [ ] **步骤 3：实现 `tools/lib/recipes.mjs`**
 
-规则：遍历 `<sourceRoot>/src/main/resources/data/jdte/recipe/*.json`（递归）；`kind` 判定：`crafting_shaped` → `shaped`、`crafting_shapeless` → `shapeless`、`smithing_transform` 与 `jdte:*_smithing` → `smithing`、其它 → `custom`；`result` 为对象取 `{ id, count }`（`count` 缺省 1），为字符串取 `{ id, count: 1 }`，缺失则进 `machine`；归属键 = `result.id` 去掉 `jdte:` 前缀后若在 `entryIds` 内则进 `byEntry`，否则进 `unassigned`；tag 材料原样保留 `{ tag }`，不解析成物品。输出按 `id` 升序、每个条目的配方数组按 `id` 升序。
+规则：**所有 JSON 读取统一走 `readJson(file)` = `JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, ''))`**（真实配方文件带 UTF-8 BOM，不剥离会抛 `SyntaxError: Unexpected token '\uFEFF'`；`lang/*.json` 与指南 `.md` 无 BOM，剥离对它们无害）；遍历 `<sourceRoot>/src/main/resources/data/jdte/recipe/*.json`（递归）；`kind` 判定：`crafting_shaped` → `shaped`、`crafting_shapeless` → `shapeless`、`smithing_transform` 与 `jdte:*_smithing` → `smithing`、其它 → `custom`；`result` 为对象取 `{ id, count }`（`count` 缺省 1），为字符串取 `{ id, count: 1 }`，缺失则进 `machine`；归属键 = `result.id` 去掉 `jdte:` 前缀后若在 `entryIds` 内则进 `byEntry`，否则进 `unassigned`；tag 材料原样保留 `{ tag }`，不解析成物品。输出按 `id` 升序、每个条目的配方数组按 `id` 升序。
 
 - [ ] **步骤 4：运行测试验证通过**
 
 运行：`node --test tools/test/recipes.test.mjs`
-预期：PASS（4 个测试全绿）
+预期：PASS（5 个测试全绿）
 
 - [ ] **步骤 5：Commit**
 

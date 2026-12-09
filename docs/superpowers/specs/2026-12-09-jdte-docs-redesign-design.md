@@ -72,13 +72,35 @@
 
 - **33 个配置节、298 个配置项**（lang 中 427 个 `config.jdte.jdte.*` 键 = 298 项 + 129 个 `.desc` 兄弟键 + 节标题）。
 - 另有 4 个 `config.jade.plugin_jdte.*` 键属 Jade 插件，不属于玩家配置，不收录。
+- **三个配置文件**（`JDTE.java` 第 74 行注册 COMMON；`JDTEConfig` 另有 `SERVER_SPEC` 与 `LOCAL_SPEC`）：
+
+| 文件 | 作用域 | 顶层节 | 内容 |
+|---|---|---|---|
+| `config/jdte/jdte.toml` | COMMON | `jdte` | 31 个机器/系统节 |
+| `world/serverconfig/jdte/time-accelerator-server.toml` | SERVER | `jdte.server` | `timeAccelerator` 2 项（服务器权威，世界运行期只读） |
+| 本地单人（主菜单可编辑） | LOCAL | `jdte.local` | `timeAccelerator` 2 项 + `timeMultitool` 1 项 |
+
+- `local` / `server` **不是**独立配置节，而是另外两个配置文件的顶层节；`localTimeAccelerator` / `serverTimeAccelerator` / `localTimeMultitool` 是 lang 里的节标题键。文档必须按「文件 → 顶层节 → 子节」三级呈现，不能当成平铺的节。
+- 部分配置项有第三个 lang 键 `.tooltip`（如 `localTimeAccelerator.timeAcceleratorAccelerateAllMachines.tooltip`），内容是操作说明而非数值描述——渲染时作为该行的「备注」列。
 - **关键坑**：Java 字段名、配置文件键名、lang 键名三者不总一致。例如字段 `bioCrusherExperienceFluidMultiplier` → lang 键 `...bioCrusherExperienceFluidMultiplier` → 配置文件键 `experienceFluidPerPoint`。提取器必须以 Java 字段声明为主键，同时记录配置文件键名，**渲染时显示配置文件键名**。
 - 默认值与范围来自 `defineInRange(键, 默认, 最小, 最大)` / `define(键, 默认)`。
 - 最大的节：`senderReceiver` 47 项、`timeAccelerator` 43 项、`bioCrusher` 31 项、`advancedEnergyTransmitter` 29 项、`greenhouse` 21 项。
 
 ### 2.6 图标素材
 
-- JDTE 物品贴图 51 张（16×16 为主；5 张 32×32；3 张 16×128 动画条；2 张 16×32），方块贴图 94 张 16×16、8 张 64×64、6 张 32×32。
+- JDTE 物品贴图 51 张、方块贴图 94 张 16×16（另有 8 张 64×64、6 张 32×32）。
+- **10 张贴图高大于宽（动画条）**，必须裁切首帧后才能使用，否则会被压扁：
+
+| 贴图 | 尺寸 | 帧数 | 引用者 |
+|---|---|---:|---|
+| `block/advanced_bio_crusher_top` | 16×160 | 10 | 高级 + 扩展生物粉碎机 |
+| `block/sensort3/sensort3_top` | 16×160 | 10 | 扩展传感器 |
+| `block/sensort3/sensort3_side` | 16×64 | 4 | 扩展传感器 |
+| `block/sensort3/sensort3_bottom` | 16×128 | 8 | 扩展传感器 |
+| `item/wither_essence` / `ender_dragon_essence` / `elder_guardian_essence` | 16×128 | 8 | 三种 BOSS 精华 |
+| `item/life_apple` / `life_fluid_bucket` | 16×32 | 2 | 生命苹果、生命流体桶 |
+
+  前 4 张是方块贴图，会进入等距合成——不裁切会直接压扁。
 - 模型：`models/item/*.json` 137 个、`models/block/*.json` 119 个。
 - **5 个条目借用外部贴图**：
   - `looting_upgrade` → `justdirethings:item/abilityupgrades/potionarrow`
@@ -89,6 +111,9 @@
 - 外部素材本地可得：JDT 源码 `D:\mc-mod\JustDireThings-1.21.1\JustDireThings-1.21.1`（936 张 PNG）；原版资源 `JDTE\build\moddev\artifacts\neoforge-21.1.233-client-extra-aka-minecraft-resources.jar`（605 物品 + 1012 方块贴图、1754 物品模型、2137 方块模型）。
 - 非立方体模型（`greenhouse`、`large_greenhouse`、`mineral_extractor`、`large_mineral_extractor`、`life_synthesis_vat`、`time_freezer`、`factory_packer`、`bio_factory`）用正面贴图，不做等距合成。
 - `extended_*` 系列的贴图在 `textures/block/<machine>t3/` 子目录（如 `clickert3/clickert3_top`）。
+- **朝向按原版物品栏变换复刻**：原版 `models/block/block.json` 的 GUI 显示为 `rotation: [30, 225, 0]`、`scale: 0.625`（`gui_light: side`）。按此变换实测可见面为 **顶面 `up` + 左侧 `east` + 右侧 `north`**；`south` / `west` / `down` 背向观察者。
+- `orientable` 模型的 `front` 贴图在原版定义中位于 `north` 面，因此按原版变换，**机器正面面板出现在图标右侧**。这是刻意的选择：图标与游戏内物品栏完全一致，玩家按记忆找机器。`cube_column` 类（发送器、接收器、稳定器等，`end` = 顶面、`side` = 侧面）无正反面之分，不受影响。
+- 原版物品栏 14 个物品模型自带 `display.gui.rotation` 覆盖（盾牌、三叉戟、头颅等），JDTE 无此类模型，不需处理。
 
 ### 2.7 文档站现状
 
@@ -119,6 +144,7 @@ machines.html         自动化机器
 extended.html         扩展机器（12）+ 扩展升级
 logistics.html        物流与能量
 items.html            工具与材料
+config.html           配置项总表：33 节 298 项折叠总表 + 三个配置文件路径与作用域
 changelog.html        完整更新日志（26 个版本）
 404.html              搜索框 + 分类入口（Pages 自动接管）
 machines/<slug>.html  约 50 个详情页
@@ -130,6 +156,11 @@ machines/<slug>.html  约 50 个详情页
 - 机器：按**家族一页**，把初级/高级/扩展变体合并（例如 `bio-crusher.html` 覆盖 `advanced_bio_crusher` 与 `extended_bio_crusher`）。
 - 结构部件、玩偶、生命流体方块：不建独立页，在所属家族页内展开。
 - 132 个条目全部出现在所属分类页；约 50 个有独立页，其余在分类页内以卡片展开（图标 + 注册 ID + 说明）。
+- **允许跨分类共享详情页**：`extended_bio_crusher` 等 12 个扩展变体的 `category` 为 `extended`，但 `page` 指向基础机器的详情页（如 `bio-crusher`）。这是设计意图，不是错误。
+  - 面包屑按**详情页所属分类**渲染（自动化机器 › 生物粉碎机），并在页内用小节区分变体。
+  - 侧边栏高亮按条目的 `category`（扩展机器）。
+  - 分类页的条目卡片链接到详情页并带 `#<id>` 锚点，点击后直接定位到该变体小节。
+- **锚点直达**：无独立页的条目（3 个玩偶、3 个结构部件、生命流体方块）与合并变体，在详情页与分类页中各自拥有 `id="<注册 ID>"` 的卡片或小节；`search-index.json` 的 `page` 字段带 `#<id>` 锚点，搜索结果点击后直达。
 
 ### 3.3 分类归属
 
@@ -201,9 +232,12 @@ machines/<slug>.html  约 50 个详情页
 
 - 统一 `image-rendering: pixelated`，显示尺寸取 16 的整数倍（32 / 48 / 64），禁止非整数倍缩放。
 - 图标放在仿游戏物品栏的槽位里（浅灰内凹底 + 1px 内阴影）。
-- 物品：原贴图直接用。
-- 方块：构建期用 Pillow 合成**等距立方体**（顶面 + 左侧面 + 右侧面，Minecraft 物品栏的 30°/45° 投影），最近邻放大 4 倍输出。
-- 非立方体模型用正面贴图。
+- **裁切前置**：任何贴图进入合成或复制前，若 `height > width` 则 `crop(0, 0, width, width)` 取首帧。10 张动画条贴图全部适用（见 2.6）。
+- 物品：原贴图（裁切后）直接用。
+- 方块：构建期用 Pillow 合成**等距立方体**，变换严格复刻原版 `models/block/block.json` 的 GUI 设置（`rotation [30, 225, 0]`、`scale 0.625`）：可见面为顶面 `up` + 左侧 `east` + 右侧 `north`，各面按法线方向做明暗着色（顶面最亮、左侧次之、右侧最暗），最近邻放大 4 倍输出。
+- `orientable` 模型取 `top` + `front` + `side`；`front` 贴图贴在 `north` 面，因此出现在图标右侧（与游戏内物品栏一致）。
+- `cube_column` 模型取 `end`（顶面）+ `side`（四个侧面）。
+- 非立方体模型用正面贴图（同样先裁切）。
 - 5 个借用外部贴图的条目：取外部贴图后按同样规则处理（双层的按 layer0 为主，layer1 叠加）。
 
 ### 4.6 动效
@@ -217,7 +251,7 @@ machines/<slug>.html  约 50 个详情页
 ```
 JDTEDOCS/
 ├─ index.html  docs.html  upgrades.html  time.html  machines.html
-│  extended.html  logistics.html  items.html  changelog.html  404.html   ← 生成产物（提交）
+│  extended.html  logistics.html  items.html  config.html  changelog.html  404.html   ← 生成产物（提交）
 ├─ machines/<slug>.html                                ← 生成产物（提交）
 ├─ assets/
 │  ├─ icons/<id>.png            方块等距立方体 / 物品原图
@@ -291,7 +325,15 @@ stats:
 
 ### 5.5 依赖
 
-`marked`（Markdown → HTML）+ `yaml`（YAML 解析），版本锁定在 `package.json`；`node_modules` 不提交。Python + Pillow 仅在重做图标时需要，生成 HTML 不需要 Python。
+`marked@18.4.1`（Markdown → HTML）+ `yaml@2.9.1`（YAML 解析），版本锁定在 `package.json`；`node_modules` 不提交。Python + Pillow 仅在重做图标时需要，生成 HTML 不需要 Python。
+
+**marked 需要注册三个自定义扩展**（原生 marked 不解析 `:::` 容器，也不生成标题锚点）：
+
+1. **容器扩展**（block 级）：把 `::: tip 标题` … `:::` 转成 `<div class="custom-block tip">`，内部 Markdown 正常解析（调用 `this.lexer.blockTokens` 填充 `tokens`，渲染时 `this.parser.parse(token.tokens)`）。支持 `tip` / `warning` / `danger` 三种，标题可省略。
+2. **标题锚点**（覆盖 `renderer.heading`）：生成 `id`，中文标题保留原字符（`## 概述` → `id="概述"`），同页重名自动加 `-2`、`-3` 后缀。
+3. **内部链接改写**（覆盖 `renderer.link`）：`href` 以 `/` 开头或指向 `machines/*.html` 时按站点基准路径改写，保证 404 页与深层路径下同样有效（见 9.2）。
+
+以上三项已在 `marked@18.4.1` 下实测可用。
 
 ## 6. 生成器与校验
 
@@ -310,10 +352,12 @@ stats:
 | 条目完整性 | `entries.yaml` 的 ID 集合 == `zh_cn.json` 的 `block.jdte.*` ∪ `item.jdte.*` 去掉 3 个非条目键；多一个少一个都报错 |
 | 名称一致 | 清单 `name` 若手写则必须与 lang 一致 |
 | 图标存在 | 每个条目图标文件必须存在；`icon: auto` 解析失败报错并列出条目 |
-| 页面双向引用 | `page` 指向的 md 必须存在；md 的 `entries` 必须与清单 `page` 一致 |
+| 页面双向引用 | `page` 指向的 md 必须存在；md 的 `entries` 必须与清单 `page` 一致。**允许 `category` 与详情页所属分类不同**（跨分类共享详情页），但详情页必须在页内为每个 `category` 不同的条目提供独立小节或卡片 |
 | 内部链接 | 所有本地 `href` 目标文件必须存在；锚点必须能在目标页找到 |
-| 分类覆盖 | 每个条目属于且仅属于 6 个分类之一；分类页列出其全部条目 |
-| 配置节归属 | 每个配置节被某页引用，或显式标为「未归属」（`local` / `server` 等客户端/服务端分流节） |
+| 分类覆盖 | 每个条目属于且仅属于 6 个分类之一；分类页列出其全部条目（卡片链接带 `#<id>` 锚点） |
+| 锚点存在 | `search-index.json` 中每个带 `#<id>` 的 `page` 字段，目标页必须存在 `id="<id>"` 的元素 |
+| 配置节归属 | 每个配置节必须出现在 `config.html`；若 `entries.yaml` 声明了 `config` 归属，则该节还必须出现在对应条目页。**不允许「未归属」白名单** |
+| 配置文件完整性 | 三个配置文件（COMMON / SERVER / LOCAL）的路径与作用域必须在 `config.html` 顶部列出；SERVER 与 LOCAL 的顶层节不得混入 COMMON 的节列表 |
 | 配置键真实性 | 每个键能在 Java 源码找到对应 `define*` 调用；lang 键存在；保留字段名↔配置文件键名映射 |
 | 版本同源 | `site.yaml` 版本 == `gradle.properties` 的 `mod_version`；依赖版本同源 |
 | 无孤儿文件 | 产出目录不允许存在未登记的 `machines/*.html` |
@@ -322,21 +366,41 @@ stats:
 
 - **名称**：从 `zh_cn.json` 读 `block.jdte.<id>` / `item.jdte.<id>`。
 - **图标**：解析 `models/item/<id>.json`；parent 为 `minecraft:item/generated` 时取 `textures.layer0`；parent 为 `jdte:block/*` 时读对应方块模型，取 `top` + `side` 贴图（`cube_column` 取 `end` + `side`，`orientable` 取 `top` + `front` + `side`）；parent 指向 `justdirethings:item/eclipsealloy_paxel` 时直接取该贴图文件。
+- **贴图裁切**：所有贴图在使用前检查 `height > width`，是则取首帧 `crop(0, 0, width, width)`。10 张动画条贴图（见 2.6）全部适用，其中 4 张是方块贴图，会进入等距合成。
+- **等距合成**：变换固定为原版 `rotation [30, 225, 0]` + `scale 0.625`，可见面为 `up` + `east`（左）+ `north`（右）。
 - **配方**：按 `result.id` 归到条目；保留 `type`、`pattern`、`key`、`ingredients`、`result`；标签材料保留 tag 字符串。
 - **配置**：解析配置类，串起「Java 字段名 → `define*` 里的配置文件键名 → lang 键」，取默认值与范围。
 - **元数据**：从 `gradle.properties` 与 `neoforge.mods.toml` 取版本与依赖。
 
 ## 7. 搜索
 
-生成器产出 `assets/search-index.json`：每个条目一条 `{ id, name, category, summary, page, icon }`，外加每个页面的标题。页面内 `/` 或 `Ctrl+K` 唤起搜索框，即时筛选（名称、注册 ID、分类、一句话），支持键盘上下选择与回车跳转。纯前端实现，无服务端依赖；索引约 40 KB。
+生成器产出 `assets/search-index.json`：每个条目一条 `{ id, name, category, summary, page, icon }`，外加每个页面的标题。`page` 字段对无独立页的条目与合并变体带 `#<id>` 锚点（如 `machines/bio-crusher.html#extended_bio_crusher`、`items.html#xingye_fumo`），点击搜索结果直接定位到对应卡片或小节。页面内 `/` 或 `Ctrl+K` 唤起搜索框，即时筛选（名称、注册 ID、分类、一句话），支持键盘上下选择与回车跳转。纯前端实现，无服务端依赖；索引约 40 KB。
 
 ## 8. 更新日志
 
 `changelog.html` 收录 0.6.0 → 0.6.5.9 全部 26 个版本（来源：`JDTE/docs/releases/*.md` 与 `CHANGELOG.md`），按版本倒序，每条带版本号、日期、要点；重大功能项链接到对应条目页。入门页只展示最近 3 个版本并链向完整日志。旧版本号（0.6.0-pre6、0.6.0-fix1、0.6.0.2-fix1）按原样保留。
 
-## 9. 旧地址处理
+## 9. 旧地址处理与路径基准
+
+### 9.1 旧地址
 
 不保留旧 `machines/*.html` 文件名。新增全站 `404.html`（搜索框 + 分类入口 + 热门条目），GitHub Pages 自动用它接管所有不存在的地址（当前 `custom_404: false`，新增后生效）。已分享的旧链接会落到 404 页并可通过搜索找到目标。
+
+### 9.2 深层路径下的资源加载（关键）
+
+GitHub Pages（`build_type: legacy`）遇到不存在的**深层**地址（如 `/jdte-docs/old/dir/machine.html`）时，会在**原 URL 原地渲染**根目录的 `404.html`，**不做 301 跳转**。此时浏览器的相对路径基准变成 `/jdte-docs/old/dir/`，因此：
+
+- `href="css/site.css"` 会解析到 `/jdte-docs/old/dir/css/site.css` → 404
+- `fetch("assets/search-index.json")` 同理 → 搜索不可用
+- `href="docs.html"` 会链到不存在的地址 → 死链
+
+**规定**：
+
+1. **全站资源与内部链接统一使用根相对路径**（`/jdte-docs/css/site.css`、`/jdte-docs/assets/search-index.json`、`/jdte-docs/machines/bio-crusher.html`）。站点基准路径 `/jdte-docs/` 写在 `site.yaml` 的 `basePath` 段，生成器与 `js/site.js` 共用。
+2. **`404.html` 额外注入 `<base href="/jdte-docs/">`** 作为兜底——即使模板里漏了根相对路径，也能被 `<base>` 纠正。
+3. `js/site.js` 里的搜索索引地址、主题脚本等一律从 `basePath` 拼装，不写相对字面量。
+4. **校验规则**：`validate.mjs` 扫描全部产出 HTML，禁止出现不含 `basePath` 前缀的本地 `href` / `src` / `fetch` 字面量；`404.html` 必须含 `<base>`。
+5. **远端验收**必须实际访问一个深层不存在地址（如 `https://rulanup.github.io/jdte-docs/a/b/c.html`），确认样式与搜索可用。
 
 ## 10. 验收
 
@@ -355,9 +419,10 @@ Lightpanda 运行在远端，只能访问公网，因此此层必须在推送并
 
 1. `git push` 到 `main`
 2. 轮询 `gh api repos/rulanup/jdte-docs/pages` 直到 `status` 为 `built`
-3. 用 Lightpanda 打开线上地址逐页检查：`index.html`、`docs.html`、`upgrades.html`、`time.html`、`machines.html`、`extended.html`、`logistics.html`、`items.html`、`changelog.html`、`404.html`（访问一个不存在的地址）、至少 3 个详情页
-4. 检查项：侧栏导航可达、图标加载、配方格渲染、配置表折叠、搜索交互、明暗主题类名切换、窄屏抽屉
-5. 发现问题则修正后重新推送，重复本流程
+3. 用 Lightpanda 打开线上地址逐页检查：`index.html`、`docs.html`、`upgrades.html`、`time.html`、`machines.html`、`extended.html`、`logistics.html`、`items.html`、`config.html`、`changelog.html`、至少 3 个详情页
+4. **深层 404 专项**：访问 `https://rulanup.github.io/jdte-docs/a/b/c.html`，确认页面样式已加载（`site.css` 生效）、搜索框可用（索引请求 200）、分类入口链接指向正确地址
+5. 检查项：侧栏导航可达、图标加载（无压扁的动画条）、配方格渲染、配置表折叠、搜索交互与锚点直达、明暗主题类名切换、窄屏抽屉
+6. 发现问题则修正后重新推送，重复本流程
 
 ### 10.3 视觉观感
 
@@ -367,7 +432,7 @@ Lightpanda 的截图不是像素级渲染（无图片、字体、颜色），无
 
 - 生成产物 + `content/` + `tools/` + `assets/` + `css/` + `js/` 全部提交到 `main`。
 - 推送后 GitHub Pages 自动发布到 `https://rulanup.github.io/jdte-docs/`。
-- 仓库 `README.md` 写明：改内容只动 `content/`，然后 `npm install && node tools/build.mjs`；版本升级时跑 `--refresh`。
+- 仓库 `README.md` 写明：改内容只动 `content/`，然后 `npm install && node tools/build.mjs`；版本升级时跑 `--refresh`；站点部署到子路径时改 `site.yaml` 的 `basePath`。
 - 删除 `machines/generate.sh`（模板过期、不可复用）以及旧 `css/docs.css`、`css/machine.css`、`css/style.css`、`css/vitepress.css`、旧 `js/*.js`（被 `css/site.css`、`js/site.js` 取代）。
 
 ## 12. 风险与应对
@@ -380,3 +445,6 @@ Lightpanda 的截图不是像素级渲染（无图片、字体、颜色），无
 | 详尽版导致页面过长 | 配置表默认折叠；正文与参数卡始终展开 |
 | 远端验证滞后于本地验证 | 先本地全量验证再推送，减少推送次数 |
 | 指南内容有笔误（如「认认」应为「默认」） | 改写时统一纠正，并在改写规则中列为检查项 |
+| 动画条贴图未裁切导致图标压扁 | 10 张贴图清单写入 2.6；裁切为合成与复制的前置步骤；验收时逐个目视检查生物粉碎机、扩展传感器、三种 BOSS 精华、生命苹果、生命流体桶 |
+| 深层 404 路径下样式与搜索失效 | 根相对路径 + `<base>` 兜底 + 校验规则禁止相对字面量 + 远端专项验收（见 9.2） |
+| 跨分类共享详情页导致面包屑与高亮错乱 | 面包屑按详情页分类、侧边栏高亮按条目分类，规则写入 3.2 与 6.2；验收时检查 `extended_bio_crusher` 等 12 个变体 |

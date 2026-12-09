@@ -429,7 +429,7 @@ git commit -m "feat: 稳定写盘、版本元数据与提取入口骨架"
 **文件：**
 - 创建：`tools/lib/png.mjs`、`tools/lib/models.mjs`
 - 创建：`tools/test/fixtures/assets/`（最小模型与贴图集，见步骤 1）
-- 修改：`content/site.yaml`（追加 `icons.overrides` 段，内容见步骤 3）
+- 修改：`content/site.yaml`（追加 `icons.overrides` 与 `icons.sources` 两段，内容见步骤 3）
 - 测试：`tools/test/models.test.mjs`
 
 **接口（供后续任务使用）：**
@@ -543,7 +543,12 @@ icons:
     thunderstorm_upgrade:
       - jdte:item/overclock_upgrade
       - minecraft:block/lightning_rod
+  sources:
+    justdirethings: D:\mc-mod\JustDireThings-1.21.1\JustDireThings-1.21.1\src\main\resources\assets\justdirethings
+    minecraftJarGlob: D:\mc-mod\JDTE\build\moddev\artifacts\*client-extra*.jar
 ```
+
+`icons.sources` 只声明**借用命名空间**的贴图根目录；`jdte` 自身由 `resolveSource()` 推导，不写进配置。
 2. 否则读 `assets/jdte/models/item/<id>.json`（`kind==='block'` 时读 `models/block/<id>.json`）；沿 `parent` 链向上解析（父模型在 `assets/jdte/models/` 或原版 jar 里时，父链只用于判定形状，原版父模型按名称内置判定：`minecraft:block/cube_column` / `minecraft:block/orientable` / `minecraft:block/cube_all` / `minecraft:block/cube_bottom_top` / `minecraft:item/generated`）。
 3. 形状判定：`item/generated` → `item`（取 `textures.layer0`，数组则多层）；`cube_column` → `end` + `side`；`orientable` → `top` + `front` + `side`；模型自带 `elements` → `noncube`（取 `textures.front`，缺则取第一个贴图）；其余含 `top` + `side` 的立方体 → `cube`（取 `top` + `side`）。
 4. 每张贴图用 `readPngSize` 量尺寸：`height > width` 时 `strip = true`、`frame = [width, width]`，否则 `strip = false`、`frame = null`。**判断必须是动态的**，不得读规格 §2.6 的清单或写死计数。
@@ -910,7 +915,9 @@ export async function extractAll(sourceRoot: string): Promise<{
 }>
 ```
 
-写盘：`names.json`、`icons.json`、`recipes.json`、`meta.json`、`config-index.json`（`files` + `sections` 概要 + `staleLangKeys` + `stats`）以及 `config/<file>/<section>.yaml`（每节一个文件，内容为该节 `Section` 对象）。写盘前 `clearGenerated(generatedDir())`。`--check` 模式只打印 `stats` 与 `missing` 列表，不写盘。
+写盘：`names.json`、`icons.json`、`recipes.json`、`meta.json`、`config-index.json`（`files` + `sections` 概要 + `staleLangKeys` + `stats`）、`icon-sources.json` 以及 `config/<file>/<section>.yaml`（每节一个文件，内容为该节 `Section` 对象）。写盘前 `clearGenerated(generatedDir())`。
+
+`icon-sources.json` 结构：`{ "jdte": "<绝对路径>", "justdirethings": "<绝对路径或 null>", "minecraftJar": "<绝对路径或 null>", "missing": ["<键名>", ...] }`。解析规则：`jdte` = `<resolveSource()>/src/main/resources/assets/jdte`；`justdirethings` 取 `icons.sources.justdirethings`（路径不存在时置 `null` 并记入 `missing`）；`minecraftJar` 把 `icons.sources.minecraftJarGlob` 展开后取**修改时间最新**的一个（展开为空时置 `null` 并记入 `missing`）。图标脚本（计划 2）只读这个 JSON，不解析 YAML。`--check` 模式只打印 `stats` 与 `missing` 列表，不写盘。
 
 `extractAll` 从 `content/site.yaml` 读三段配置：`lang.excludeEntryKeys`（条目键排除）、`icons.overrides`（借用贴图）、`config.langSectionMap`（节名 → lang 节名）；三段缺任一段时抛错并指出缺失的键名。
 

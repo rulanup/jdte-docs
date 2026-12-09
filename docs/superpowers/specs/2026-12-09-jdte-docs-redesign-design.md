@@ -42,7 +42,7 @@
 
 ### 2.3 指南覆盖（来源：`assets/jdte/guides/jdte/guide/*.md`）
 
-45 篇中文 GuideME 指南覆盖 **120/132** 条目。12 个未覆盖：
+45 篇中文 GuideME 指南覆盖 **121/132** 条目（按条目 id 或中文名在指南正文中出现计）。11 个未覆盖：
 
 | 条目 | 处理 |
 |---|---|
@@ -50,7 +50,9 @@
 | `charged_lightning_rod` / `thunderstorm_upgrade` | 新写（依据 `ChargedLightningRodBE`、0.6.4.3 release notes） |
 | `large_greenhouse_part` / `large_mineral_extractor_part` / `life_synthesis_part` | 不建独立页，在所属家族页内展开 |
 | `xingye_fumo` / `cainiaoyo_fumo` / `maiqilin_fumo` | 不建独立页，在「工具与材料」页展开，注明默认隐藏与 `showFumoDolls` 开关 |
-| `life_fluid_block` | 在生命提取器页展开 |
+| `guide`（JDT Extras 指南书） | 新写：独立详情页 `items/guide.html`，说明获取方式与用途 |
+
+`life_fluid_block` 已被指南覆盖（`life-extractor` 篇提及），不列入未覆盖清单。 |
 
 指南首页写「当前版本 0.6.0」，与实际 0.6.5.9 不符——站点不使用指南里的版本号。
 
@@ -144,30 +146,31 @@
 ```
 index.html            落地页：版本、依赖、下载、分类入口
 docs.html             入门：介绍 / 安装 / 依赖表 / 系统要求 / 分类入口 / 最近 3 个版本
-upgrades.html         升级卡总览（39 种）+ 可排序总览表
-time.html             时间机器：加速器 3 / 定格器 2 / 实体加速器 2 / 太阳能板 5
-machines.html         自动化机器
-extended.html         扩展机器（12）+ 扩展升级
-logistics.html        物流与能量
-items.html            工具与材料
+upgrades.html         升级卡总览（31 张升级卡 + 2 种升级存储器 = 33 项）+ 可排序总览表
+time.html             时间机器：加速器 3 / 定格器 2 / 实体加速器 2 / 太阳能板 5（共 12 项）
+machines.html         自动化机器（25 项）
+extended.html         扩展机器（27 个 extended_* 机器 + 1 张扩展升级 = 28 项）
+logistics.html        物流与能量（13 项）
+items.html            工具与材料（25 项，含 3 个默认隐藏的玩偶）
 config.html           配置项总表：3 个文件 / 32 节 / 267 项折叠总表 + 三个配置文件路径与作用域
 changelog.html        完整更新日志（29 个版本文件：26 个正式版 + 3 个 pre/fix）
 404.html              搜索框 + 分类入口（Pages 自动接管）
-machines/<slug>.html  约 50 个详情页
+machines/<slug>.html  83 个详情页（实际按分类目录存放：upgrades/ time/ machines/ extended/ logistics/ items/）
 ```
 
 ### 3.2 详情页粒度
 
-- 升级卡：**每张一页**（39 页）。
+- 升级卡：**每张一页**（31 张升级卡各 1 页，另加 `upgrade-storage` 页承载 `upgrade_storage` 与 `advanced_upgrade_storage` 2 项）。
 - 机器：按**家族一页**，把初级/高级/扩展变体合并（例如 `bio-crusher.html` 覆盖 `advanced_bio_crusher` 与 `extended_bio_crusher`）。
-- 结构部件、玩偶、生命流体方块：不建独立页，在所属家族页内展开。
-- 132 个条目全部出现在所属分类页；约 50 个有独立页，其余在分类页内以卡片展开（图标 + 注册 ID + 说明）。
-- **允许跨分类共享详情页**：`extended_bio_crusher` 等 12 个扩展变体的 `category` 为 `extended`，但 `page` 指向基础机器的详情页（如 `bio-crusher`）。这是设计意图，不是错误。
+- 结构部件（3 个）、玩偶（3 个）、生命流体方块：不建独立页，在所属家族页或分类页内展开；其中 3 个结构部件已挂在对应家族详情页的 `entries` 里（`large_greenhouse_part` → `machines/large-greenhouse.html`、`large_mineral_extractor_part` → `machines/large-mineral-extractor.html`、`life_synthesis_part` → `machines/life-synthesis-vat.html`），只有 3 个玩偶与 `life_fluid_block` 没有详情页。
+- 132 个条目全部出现在所属分类页；**128 个有独立详情页（分布在 83 个详情页里）**，其余 4 个（3 个玩偶、`life_fluid_block`）只在分类页内以卡片展开（图标 + 注册 ID + 说明）。
+- **允许跨分类共享详情页**：`extended_bio_crusher` 等 **17 个扩展变体**的 `category` 为 `extended`，但 `page` 指向基础机器的详情页（如 `machines/bio-crusher.html`）。这是设计意图，不是错误。
+  - 其余 11 个 `extended_*` 机器（无基础机器可挂靠的 8 槽变体）归入 `extended/extended-machines.html`，`extended_upgrade` 归入 `extended/extended-upgrade.html`；这两个页面的 `category` 就是 `extended`。
   - 面包屑按**详情页所属分类**渲染（自动化机器 › 生物粉碎机），并在页内用小节区分变体。
   - 侧边栏高亮按条目的 `category`（扩展机器）。
   - 分类页的条目卡片链接到详情页并带 `#<id>` 锚点，点击后直接定位到该变体小节。
 - **锚点直达**：无独立页的条目（3 个玩偶、3 个结构部件、生命流体方块）与合并变体，在详情页与分类页中各自拥有 `id="<注册 ID>"` 的卡片或小节；`search-index.json` 的 `page` 字段带 `#<id>` 锚点，搜索结果点击后直达。
-- **上一条 / 下一条按详情页序列**：底部导航按**约 50 个详情页的固定序列**串联，不按 132 个条目遍历。合并详情页（如 `bio-crusher.html` 同时收录高级与扩展变体）在序列中**只占一个位置**，避免按条目遍历时出现「当前页 → 当前页」的页内自跳。
+- **上一条 / 下一条按详情页序列**：底部导航按**83 个详情页的固定序列**串联，不按 132 个条目遍历。合并详情页（如 `bio-crusher.html` 同时收录高级与扩展变体）在序列中**只占一个位置**，避免按条目遍历时出现「当前页 → 当前页」的页内自跳。
   - 序列顺序由 `content/site.yaml` 的导航定义决定，与侧边栏分组顺序一致。
   - 跨分类共享的详情页在序列中只出现一次，位置按详情页所属分类。
 
@@ -175,10 +178,10 @@ machines/<slug>.html  约 50 个详情页
 
 | 分类 | 内容 |
 |---|---|
-| `upgrades` 升级卡 | 39 种升级卡 + 升级存储器 2 种 |
-| `time` 时间机器 | 时间加速器 3、实体加速器 2、时间定格器 2、太阳能板 5 |
+| `upgrades` 升级卡 | 31 种升级卡 + 升级存储器 2 种（33 项 / 32 页） |
+| `time` 时间机器 | 时间加速器 3、实体加速器 2、时间定格器 2、太阳能板 5（12 项 / 4 页） |
 | `machines` 自动化机器 | 生物粉碎机、生物提取机、凝胶发生器、粘胶激活器、流体稳定器、流体混合器、灌注机、高级炼药机、战利品制造机、生命提取器、生命繁育器、生命合成舱、温室 2、矿物提取机 2、生物工厂、水晶培育机、带电引雷针 |
-| `extended` 扩展机器 | 12 种 8 槽变体 + 扩展升级 |
+| `extended` 扩展机器 | 27 个 `extended_*` 机器（11 个独立成页 + 17 个跨分类挂在基础机器页）+ 扩展升级 1 张（28 项 / 2 页） |
 | `logistics` 物流与能量 | 物品/流体发送器 6、物品/流体接收器 6、物品拾取器、能量传输器 2、工厂打包机、实体抑制器、范围屏蔽器、高级物品放置器 |
 | `items` 工具与材料 | 蚀空合金扳手、顶级时间手杖、时间多功能工具、顶级传送枪、大型储罐/罐/发电机 4、矿物清单、合成样板、时间流体催化剂、生命苹果、生命流体桶、BOSS 精华 3 + 刷怪蛋 2、修复护符、高级机器设置复制器、工厂包裹、玩偶 3 |
 
@@ -232,7 +235,7 @@ machines/<slug>.html  约 50 个详情页
 5. 配方：3×3 工作台格 / 无序格 / 锻造三格 + 箭头 + 产物格
 6. 配置项表格：**默认折叠**（`<details>`，标题显示「配置项 · N 项」）
 7. 提示框：tip / warning / danger
-8. 上下条：按详情页导航序列（约 50 页）串联，合并详情页只占一个位置，不出现页内自跳
+8. 上下条：按详情页导航序列（83 页）串联，合并详情页只占一个位置，不出现页内自跳
 9. 页脚：版本、生成时间、「内容基于 JDTE 0.6.5.9 源码」
 
 分类页：分类说明 + 筛选（全部 / 有独立页 / 无独立页）+ 条目卡片网格。升级卡页额外给可排序总览表（升级 / 效果 / 上限 / 适用机器）。
@@ -270,7 +273,7 @@ JDTEDOCS/
 ├─ content/                                             ← 唯一手写内容源
 │  ├─ site.yaml                版本、依赖、导航、分类定义、源码路径
 │  ├─ entries.yaml             132 条注册清单
-│  ├─ pages/*.md               约 50 篇正文
+│  ├─ pages/*.md               83 篇详情正文 + 10 篇站点页正文
 │  ├─ config-overrides.yaml    人工补写的配置名/说明（entityAccelerator 等）
 │  └─ generated/               ← 提取快照（提交，勿手改）
 │     ├─ names.json            132 条中文名
@@ -294,13 +297,16 @@ JDTEDOCS/
 
 ```yaml
 - id: advanced_bio_crusher      # 校验：必须在 zh_cn.json 中存在
-  category: machines
-  page: bio-crusher             # 所属详情页 slug；无独立页则省略
-  icon: auto                    # auto = 由生成器解析模型；也可显式指定
+  kind: block                   # block | item（由提取器给出，写入清单防漂移）
+  category: machines            # 必须是 site.yaml categories 里的 id
+  page: machines/bio-crusher.html   # 详情页路径；无独立页则省略
+  icon: auto                    # auto = 由生成器解析模型
   summary: 使用假玩家击杀范围内生物，产出战利品与经验流体
-  meta: { slots: 4, energy: 100000 }
-  config: [bioCrusher]          # 关联配置节
+  tags: [机器, 自动化]
+  config: [common/bioCrusher]   # 关联配置节，键为「文件/节」
   tier: ultimate                # 有则渲染金色徽章
+  # hidden: true                # 可选：默认隐藏（3 个玩偶）
+  # showWhen: showFumoDolls     # 可选：配合 hidden 使用
 ```
 
 `name` 由生成器从 `zh_cn.json` 自动补全，不手写。
@@ -310,6 +316,7 @@ JDTEDOCS/
 ```markdown
 ---
 title: 生物粉碎机
+layout: detail
 category: machines
 entries: [advanced_bio_crusher, extended_bio_crusher]
 description: 使用假玩家击杀范围内生物，产出战利品与经验流体
@@ -480,4 +487,4 @@ Lightpanda 的截图不是像素级渲染（无图片、字体、颜色），无
 | 指南内容有笔误（如「认认」应为「默认」） | 改写时统一纠正，并在改写规则中列为检查项 |
 | 动画条贴图未裁切导致图标压扁 | 裁切为合成与复制的前置步骤且按 `height > width` 动态判断；2.6 的 9 张清单仅供人工核对；验收时逐个目视检查生物粉碎机、扩展传感器、三种 BOSS 精华、生命苹果、生命流体桶；**验收脚本禁止写死数量断言** |
 | 深层 404 路径下样式与搜索失效 | 根相对路径 + `<base>` 兜底 + 校验规则禁止相对字面量 + 远端专项验收（见 9.2） |
-| 跨分类共享详情页导致面包屑与高亮错乱 | 面包屑按详情页分类、侧边栏高亮按条目分类，规则写入 3.2 与 6.2；验收时检查 `extended_bio_crusher` 等 12 个变体 |
+| 跨分类共享详情页导致面包屑与高亮错乱 | 面包屑按详情页分类、侧边栏高亮按条目分类，规则写入 3.2 与 6.2；验收时检查 `extended_bio_crusher` 等 17 个跨分类变体 |

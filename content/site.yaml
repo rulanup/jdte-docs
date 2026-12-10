@@ -6,3 +6,15 @@ lang:
     - item.jdte.guide.tooltip
     - item.jdte.patchouli_guide.name
     - item.jdte.patchouli_guide.landing
+icons:
+  overrides:
+    looting_upgrade: justdirethings:item/abilityupgrades/potionarrow
+    sharpness_upgrade: justdirethings:item/abilityupgrades/negatefalldamage
+    time_multitool: justdirethings:item/eclipsealloy_paxel
+    crafting_pattern: minecraft:item/paper
+    thunderstorm_upgrade:
+      - jdte:item/overclock_upgrade
+      - minecraft:block/lightning_rod
+  sources:
+    justdirethings: D:\mc-mod\JustDireThings-1.21.1\JustDireThings-1.21.1\src\main\resources\assets\justdirethings
+    minecraftJarGlob: D:\mc-mod\JDTE\build\moddev\artifacts\*client-extra*.jar

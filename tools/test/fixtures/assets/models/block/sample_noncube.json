@@ -1,0 +1,27 @@
+{
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        6,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#front"
+        },
+        "south": {
+          "texture": "#front"
+        }
+      }
+    }
+  ],
+  "textures": {
+    "front": "jdte:block/sample_noncube_front"
+  }
+}

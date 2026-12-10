@@ -240,6 +240,49 @@ test('readZipEntry 读取 store 与 deflate 条目、缺失条目抛错且不落
   assert.deepEqual(fs.readdirSync(dir), before);
 });
 
+test('noncube 取层：model 键优先于其他非 particle 键，但仍让位于面键', () => {
+  const spec = resolveIcon(sources, 'sample_model_key', 'item', {});
+  assert.equal(spec.shape, 'noncube');
+  assert.deepEqual(spec.layers.map((l) => l.texture), ['assets/jdte/textures/item/sample_item.png']);
+});
+
+test('noncube 取层：「其他非 particle 键」按模型插入序兜底', () => {
+  const spec = resolveIcon(sources, 'sample_other_key', 'block', {});
+  assert.equal(spec.shape, 'noncube');
+  assert.deepEqual(spec.layers.map((l) => l.texture), ['assets/jdte/textures/item/a.png']);
+});
+
+test('模型 JSON 畸形时降级为 unresolved 而不是抛错', () => {
+  const entry = resolveIcon(sources, 'bad', 'item', {});
+  assert.match(entry.unresolved, /模型 JSON 解析失败：assets\/jdte\/models\/item\/bad\.json/);
+  assert.deepEqual(entry.layers, []);
+  const parent = resolveIcon(sources, 'badparent', 'item', {});
+  assert.match(parent.unresolved, /模型 JSON 解析失败：assets\/jdte\/models\/item\/bad\.json/);
+  assert.deepEqual(parent.layers, []);
+});
+
+test('unresolved 原因串用逻辑路径，不含本机绝对路径', () => {
+  const missingModel = resolveIcon(sources, 'does_not_exist', 'item', {});
+  assert.match(missingModel.unresolved, /^模型不存在：assets\/jdte\/models\/item\/does_not_exist\.json$/);
+  const missingTexture = resolveIcon(sources, 'sample_missing_texture', 'item', {});
+  assert.match(missingTexture.unresolved, /贴图不存在：assets\/jdte\/textures\/item\/no_such_texture\.png/);
+  for (const spec of [missingModel, missingTexture]) {
+    assert.equal(spec.unresolved.includes(root), false, '不应含 fixture 根的绝对路径');
+    assert.equal(spec.unresolved.includes('\\'), false, '不应含反斜杠路径分隔符');
+  }
+});
+
+test('带 BOM 的模型 JSON 剥 BOM 后可解析', (t) => {
+  const dir = tmpDir(t, 'jdte-bom-');
+  const bomRoot = path.join(dir, 'assets');
+  fs.cpSync(root, bomRoot, { recursive: true });
+  const file = path.join(bomRoot, 'models', 'item', 'sample_item.json');
+  fs.writeFileSync(file, Buffer.concat([Buffer.from([0xef, 0xbb, 0xbf]), fs.readFileSync(file)]));
+  const spec = resolveIcon({ ...sources, jdte: bomRoot }, 'sample_item', 'item', {});
+  assert.equal(spec.unresolved, null);
+  assert.deepEqual(spec.layers.map((l) => l.texture), ['assets/jdte/textures/item/sample_item.png']);
+});
+
 test('resolveIconSources 解析三个来源，glob 无匹配时 minecraftJar 为 null', (t) => {
   const dir = tmpDir(t, 'jdte-sources-');
   const jar = path.join(dir, 'fake-client-extra.jar');
@@ -258,6 +301,28 @@ test('resolveIconSources 解析三个来源，glob 无匹配时 minecraftJar 为
     justdirethings: null,
     minecraftJar: null,
   });
+});
+
+test('resolveIconSources 的 minecraftJar 取 mtime 最新的匹配，并列时取路径字典序最小', (t) => {
+  const dir = tmpDir(t, 'jdte-newest-');
+  const jarA = path.join(dir, 'a-client-extra.jar');
+  const jarB = path.join(dir, 'b-client-extra.jar');
+  const jarZ = path.join(dir, 'z-client-extra.jar');
+  const payload = buildZip([{ name: 'assets/minecraft/textures/item/paper.png', data: fs.readFileSync(textures('item', 'sample_item.png')), method: 0 }]);
+  for (const jar of [jarA, jarB, jarZ]) fs.writeFileSync(jar, payload);
+  const past = new Date(Date.now() - 60_000);
+  const now = new Date();
+  const glob = path.join(dir, '*client-extra*.jar');
+  const pick = () => resolveIconSources('D:/fake-src', { icons: { sources: { minecraftJarGlob: glob } } }).minecraftJar;
+  // b 最新 → 选 b，与 glob 的返回顺序无关。
+  fs.utimesSync(jarA, past, past);
+  fs.utimesSync(jarZ, past, past);
+  fs.utimesSync(jarB, now, now);
+  assert.equal(pick(), jarB);
+  // 三个 mtime 完全相同 → 取路径字典序最小的 a。
+  fs.utimesSync(jarB, past, past);
+  fs.utimesSync(jarZ, past, past);
+  assert.equal(pick(), jarA);
 });
 
 test('override 指向 minecraft 时从 jar 条目读取贴图，jar 为 null 时 unresolved', (t) => {

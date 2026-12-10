@@ -19,7 +19,10 @@ const BUILTIN_SHAPES = {
   'block/block': 'block',
 };
 
-/** 各形状按顺序取用的贴图键；noncube 只取一层，另有优先级链。 */
+/**
+ * 各形状按顺序取用的贴图键；noncube 只取一层，另有优先级链：
+ * 面键 front → top → side → end → all → model → 其他非 particle 键（模型内插入序）→ particle。
+ */
 const SHAPE_KEYS = {
   item: ['layer0'],
   cube_column: ['end', 'side'],
@@ -27,7 +30,7 @@ const SHAPE_KEYS = {
   cube_all: ['all'],
   cube: ['top', 'side'],
 };
-const NONCUBE_PRIORITY = ['front', 'top', 'side', 'end', 'all'];
+const NONCUBE_PRIORITY = ['front', 'top', 'side', 'end', 'all', 'model'];
 
 function isRecord(value) {
   return value !== null && typeof value === 'object' && !Array.isArray(value);
@@ -45,13 +48,24 @@ function assetFile(root, folder, ref, ext) {
   return path.join(root, folder, ...p.split('/')) + ext;
 }
 
-/** 读模型 JSON：文件不存在返回 null，解析失败抛错并点名文件。 */
-function loadModelFile(file) {
+/** 与磁盘路径对应的逻辑资产路径 assets/<命名空间>/<folder>/<路径><ext>（POSIX 斜杠）。 */
+function logicalAsset(ref, folder, ext) {
+  const [namespace, p] = splitRef(ref);
+  return `assets/${namespace}/${folder}/${p}${ext}`;
+}
+
+/** 已配置的命名空间资产根；只看自有属性，避免 constructor 之类取到原型属性。 */
+function sourceRoot(sources, namespace) {
+  return Object.hasOwn(sources, namespace) ? sources[namespace] : null;
+}
+
+/** 读模型 JSON：文件不存在返回 null，解析失败抛错并点名逻辑路径。 */
+function loadModelFile(file, logical) {
   if (!fs.existsSync(file)) return null;
   try {
     return readJson(file);
   } catch (err) {
-    throw new Error(`模型 JSON 解析失败：${file}（${err.message}）`);
+    throw new Error(`模型 JSON 解析失败：${logical}（${err.message}）`);
   }
 }
 
@@ -78,8 +92,10 @@ function collectChain(sources, entry) {
       break;
     }
     visited.add(parent);
-    const root = sources[namespace];
-    const parentModel = root ? loadModelFile(assetFile(root, 'models', parent, '.json')) : null;
+    const root = sourceRoot(sources, namespace);
+    const parentModel = root
+      ? loadModelFile(assetFile(root, 'models', parent, '.json'), logicalAsset(parent, 'models', '.json'))
+      : null;
     if (parentModel === null) {
       broken = true;
       break;
@@ -152,15 +168,20 @@ function readTextureBytes(sources, ref, texture) {
     if (!sources.minecraftJar) {
       throw new Error(`贴图源未配置：${texture}（icons.sources.minecraftJarGlob 无匹配）`);
     }
-    return readZipEntry(sources.minecraftJar, texture);
+    try {
+      return readZipEntry(sources.minecraftJar, texture);
+    } catch (err) {
+      // zip.mjs 的错误信息带 jar 的本机路径；原因串只留 jar 内条目路径，jar 用来源键名代替。
+      throw new Error(err.message.replaceAll(sources.minecraftJar, 'minecraftJar'));
+    }
   }
-  const root = sources[namespace];
+  const root = sourceRoot(sources, namespace);
   if (!root) {
     throw new Error(`贴图源未配置：${texture}（未配置 ${namespace} 资产根）`);
   }
   const file = assetFile(root, 'textures', ref, '.png');
   if (!fs.existsSync(file)) {
-    throw new Error(`贴图不存在：${file}`);
+    throw new Error(`贴图不存在：${texture}`);
   }
   return fs.readFileSync(file);
 }
@@ -168,7 +189,7 @@ function readTextureBytes(sources, ref, texture) {
 /** 逐张量贴图尺寸：height > width 判为动画条（strip），首帧为 [宽, 宽]。 */
 function buildLayers(sources, refs) {
   return refs.map((ref) => {
-    const texture = `assets/${splitRef(ref)[0]}/textures/${splitRef(ref)[1]}.png`;
+    const texture = logicalAsset(ref, 'textures', '.png');
     const { width, height } = readPngSize(readTextureBytes(sources, ref, texture));
     const strip = height > width;
     return { texture, strip, frame: strip ? [width, width] : null };
@@ -190,9 +211,24 @@ function finish(id, kind, shape, sources, refs) {
   }
 }
 
+/** glob 匹配里修改时间最新的一个（mtimeMs 最大）；mtime 并列时取路径字典序最小，保证可复现。 */
+function newestJar(matches) {
+  let best = null;
+  let bestMtime = -Infinity;
+  for (const file of matches) {
+    const mtime = fs.statSync(file).mtimeMs;
+    if (best === null || mtime > bestMtime || (mtime === bestMtime && file < best)) {
+      best = file;
+      bestMtime = mtime;
+    }
+  }
+  return best;
+}
+
 /**
  * 解析图标来源：jdte 命名空间资产根、借用命名空间资产根、原版贴图 jar。
- * 未配置的来源为 null；minecraftJar 取 glob 的第一个匹配。
+ * 未配置的来源为 null；minecraftJar 取 glob 展开后修改时间最新的一个
+ * （mtime 并列时取路径字典序最小）。三个来源键都是本机绝对路径。
  */
 export function resolveIconSources(sourceRoot, siteConfig) {
   const config = siteConfig?.icons?.sources ?? {};
@@ -200,7 +236,7 @@ export function resolveIconSources(sourceRoot, siteConfig) {
   return {
     jdte: path.join(sourceRoot, 'src', 'main', 'resources', 'assets', 'jdte'),
     justdirethings: config.justdirethings ?? null,
-    minecraftJar: matches[0] ?? null,
+    minecraftJar: newestJar(matches),
   };
 }
 
@@ -210,40 +246,43 @@ export function resolveIconSources(sourceRoot, siteConfig) {
  * 并沿父链合并后按形状取层。无法解析时返回 unresolved 原因与空 layers，不抛错。
  * IconSpec = { id, kind, shape, layers: [{ texture, strip, frame }], borrowed, unresolved }，
  * texture 为逻辑路径 assets/<命名空间>/textures/<路径>.png；unresolved 非 null 时 shape 为 null。
+ * unresolved 原因串只含逻辑路径（模型、贴图、jar 内条目），不含本机绝对路径。
  */
 export function resolveIcon(sources, id, kind, overrides = {}) {
-  const override = overrides?.[id];
-  if (override !== undefined) {
-    return finish(id, kind, 'override', sources, Array.isArray(override) ? override : [override]);
-  }
-  const dirs = kind === 'block' ? ['block', 'item'] : ['item'];
-  let entryFile = null;
-  let entry = null;
-  for (const dir of dirs) {
-    const file = path.join(sources.jdte, 'models', dir, `${id}.json`);
-    entry = loadModelFile(file);
-    if (entry !== null) {
-      entryFile = file;
-      break;
+  try {
+    const override = overrides?.[id];
+    if (override !== undefined) {
+      return finish(id, kind, 'override', sources, Array.isArray(override) ? override : [override]);
     }
+    const dirs = kind === 'block' ? ['block', 'item'] : ['item'];
+    const entryLogical = (dir) => logicalAsset(`jdte:${id}`, `models/${dir}`, '.json');
+    let entry = null;
+    let entryPath = null;
+    for (const dir of dirs) {
+      entryPath = entryLogical(dir);
+      entry = loadModelFile(path.join(sources.jdte, 'models', dir, `${id}.json`), entryPath);
+      if (entry !== null) break;
+    }
+    if (entry === null) {
+      return unresolved(id, kind, `模型不存在：${entryLogical(dirs[0])}`);
+    }
+    const { textures, hasElements, builtin, broken } = collectChain(sources, entry);
+    let shape = null;
+    if (!broken) {
+      if (hasElements) shape = 'noncube';
+      else if (builtin !== null && builtin !== 'block') shape = builtin;
+    }
+    if (shape === null) shape = inferShape(textures);
+    if (shape === null) {
+      const keys = Object.keys(textures).join(' / ') || '无';
+      return unresolved(id, kind, `无法判定形状（${broken ? '父链不可解析，' : ''}贴图键 ${keys}）：${entryPath}`);
+    }
+    const refs = pickTextures(shape, textures);
+    if (refs.length === 0) {
+      return unresolved(id, kind, `形状 ${shape} 没有可用贴图键：${entryPath}`);
+    }
+    return finish(id, kind, shape, sources, refs);
+  } catch (err) {
+    return unresolved(id, kind, `${err.message}（条目 ${id}）`);
   }
-  if (entry === null) {
-    return unresolved(id, kind, `模型不存在：${path.join(sources.jdte, 'models', dirs[0], `${id}.json`)}`);
-  }
-  const { textures, hasElements, builtin, broken } = collectChain(sources, entry);
-  let shape = null;
-  if (!broken) {
-    if (hasElements) shape = 'noncube';
-    else if (builtin !== null && builtin !== 'block') shape = builtin;
-  }
-  if (shape === null) shape = inferShape(textures);
-  if (shape === null) {
-    const keys = Object.keys(textures).join(' / ') || '无';
-    return unresolved(id, kind, `无法判定形状（${broken ? '父链不可解析，' : ''}贴图键 ${keys}）：${entryFile}`);
-  }
-  const refs = pickTextures(shape, textures);
-  if (refs.length === 0) {
-    return unresolved(id, kind, `形状 ${shape} 没有可用贴图键：${entryFile}`);
-  }
-  return finish(id, kind, shape, sources, refs);
 }

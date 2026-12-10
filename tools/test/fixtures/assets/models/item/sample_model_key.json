@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "zzz": "jdte:item/a",
+    "particle": "jdte:item/b",
+    "model": "jdte:item/sample_item",
+    "front": "#missing"
+  }
+}

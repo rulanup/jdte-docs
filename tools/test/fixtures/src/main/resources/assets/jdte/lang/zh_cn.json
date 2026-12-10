@@ -1,0 +1,14 @@
+{
+  "block.jdte.sample_machine": "示例机器",
+  "item.jdte.sample_item": "示例物品",
+  "item.jdte.guide.tooltip": "指南提示",
+  "item.jdte.patchouli_guide.name": "示例指南",
+  "item.jdte.patchouli_guide.landing": "指南首页",
+  "config.jdte.jdte.sample": "示例设置",
+  "config.jdte.jdte.sample.alpha": "阿尔法",
+  "config.jdte.jdte.sample.alpha.desc": "阿尔法说明",
+  "config.jdte.jdte.sample.alpha.tooltip": "阿尔法提示",
+  "config.jdte.jdte.sample.beta": "贝塔",
+  "config.jdte.jdte.other": "其它设置",
+  "config.jade.plugin_jdte.sample": "Jade 插件示例"
+}

@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "extract": "node tools/extract.mjs",
-    "test": "node --test tools/test/"
+    "test": "node --test tools/test/*.test.mjs"
   },
   "dependencies": {
     "marked": "18.4.1",

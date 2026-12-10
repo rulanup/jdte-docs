@@ -1,3 +1,8 @@
 basePath: /jdte-docs/
 source:
   root: D:\mc-mod\JDTE
+lang:
+  excludeEntryKeys:
+    - item.jdte.guide.tooltip
+    - item.jdte.patchouli_guide.name
+    - item.jdte.patchouli_guide.landing

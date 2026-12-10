@@ -101,6 +101,12 @@ function isListOf(text) {
   return text.slice(0, open).trim() === 'List.of' && matchingParen(text, open) === text.length - 1;
 }
 
+/** .comment(...) 的文本：参数全是字符串字面量时按顺序用单个空格拼成一段，否则返回整段参数原文。 */
+function commentText(raw) {
+  const parts = splitArgs(raw).map(literalText);
+  return parts.every(part => part !== null) ? parts.join(' ') : raw;
+}
+
 /** src[start, end) 内代码部分最后一个 "标识符 =" 的标识符；没有则返回 null。 */
 function lastAssignment(src, mask, start, end) {
   let field = null;
@@ -130,11 +136,11 @@ function callArgsIn(src, mask, re, start, end) {
   return calls;
 }
 
-/** index 所在语句的边界：start 为前一个 ";" 或 "{" 之后，end 为终止 ";" 的偏移（含），text 为原文。 */
+/** index 所在语句的边界：start 为前一个 ";"、"{" 或 "}" 之后，end 为终止 ";" 的偏移（含），text 为原文。 */
 function boundsIn(src, mask, index) {
   let start = 0;
   for (let i = Math.min(index, src.length) - 1; i >= 0; i--) {
-    if (mask[i] && (src[i] === ';' || src[i] === '{')) {
+    if (mask[i] && (src[i] === ';' || src[i] === '{' || src[i] === '}')) {
       start = i + 1;
       break;
     }
@@ -180,7 +186,7 @@ export function splitArgs(argText) {
   return args;
 }
 
-/** index 所在语句的范围：start 为前一个 ";" 或 "{" 之后的偏移，end 为终止 ";" 的偏移（含），text 为这段原文。 */
+/** index 所在语句的范围：start 为前一个 ";"、"{" 或 "}" 之后的偏移，end 为终止 ";" 的偏移（含），text 为这段原文。 */
 export function statementBounds(src, index) {
   return boundsIn(src, codeMask(src), index);
 }
@@ -206,7 +212,9 @@ export function parseLiteral(raw, consts) {
   if (text === 'true' || text === 'false') return { value: text === 'true', kind: 'boolean', raw: text };
   if (Object.hasOwn(MAX_VALUES, text)) return { value: MAX_VALUES[text], kind: 'max-value', raw: text };
   const num = NUMBER_RE.exec(text);
-  if (num && /\d/.test(num[2])) {
+  const digits = num ? num[2].replace(/_/g, '') : '';
+  // 前导 0 后跟数字的是八进制字面量（如 017），不按十进制读
+  if (num && /\d/.test(digits) && !/^0\d/.test(digits)) {
     const isDecimal = num[2].includes('.') || /[eE]/.test(text) || (num[3] !== undefined && !/[lL]/.test(num[3]));
     const value = Number(text.replace(/[lLfFdD]$/, '').replace(/_/g, ''));
     return { value, kind: isDecimal ? 'decimal' : 'integer', raw: text };
@@ -218,8 +226,9 @@ export function parseLiteral(raw, consts) {
 
 /**
  * 找出源码里所有 define* 调用点，按出现顺序返回。
- * key / translation / comments 只收字面量；translationRaw 是语句内第一个 .translation(...) 的原始参数文本
- * （没有 .translation 时为 null）；comments 为每个 .comment(...) 一条（字面量拼接后的文本，否则为原始参数文本）。
+ * key / translation 只收字面量；translationRaw 是语句内第一个 .translation(...) 的原始参数文本
+ * （没有 .translation 时为 null）；comments 为每个 .comment(...) 一条（参数全是字符串字面量时按顺序用单个空格
+ * 拼成一段，否则为整段参数原文）。
  */
 export function findDefines(src) {
   const mask = codeMask(src);
@@ -240,7 +249,7 @@ export function findDefines(src) {
       statement: text.replace(/\s+/g, ' ').trim(),
       translation: translationRaw === null ? null : literalText(translationRaw),
       translationRaw,
-      comments: callArgsIn(src, mask, COMMENT_RE, start, end).map(raw => literalText(raw) ?? raw),
+      comments: callArgsIn(src, mask, COMMENT_RE, start, end).map(commentText),
       index,
     });
   }

@@ -94,7 +94,7 @@ test('requireSource 对不存在的目录抛错并提示 JDTE_SRC', () => {
 
 - [ ] **步骤 3：实现 `package.json`、`content/site.yaml`、`tools/lib/paths.mjs`、`.gitignore`**
 
-`package.json` 精确内容：`"name": "jdte-docs"`、`"private": true`、`"type": "module"`、`scripts` 含 `"extract": "node tools/extract.mjs"` 与 `"test": "node --test tools/test/"`、`dependencies` 为 `"marked": "18.4.1"` 与 `"yaml": "2.9.1"`（精确版本）。
+`package.json` 精确内容：`"name": "jdte-docs"`、`"private": true`、`"type": "module"`、`scripts` 含 `"extract": "node tools/extract.mjs"` 与 `"test": "node --test tools/test/*.test.mjs"`、`dependencies` 为 `"marked": "18.4.1"` 与 `"yaml": "2.9.1"`（精确版本）。
 
 `content/site.yaml` 本任务只写两段（后续计划在此文件上扩展，不得删除这两段）：
 
@@ -413,7 +413,7 @@ test('readMeta 从 gradle.properties 与 mods.toml 取版本与依赖', () => {
 
 - [ ] **步骤 4：运行测试验证通过**
 
-运行：`node --test tools/test/`
+运行：`node --test tools/test/*.test.mjs`
 预期：PASS（任务 1–4 全部测试绿）
 
 - [ ] **步骤 5：Commit**
@@ -932,7 +932,7 @@ export async function extractAll(sourceRoot: string): Promise<{
 
 - [ ] **步骤 4：运行真实提取并验证通过**
 
-运行：`node tools/extract.mjs --check`，然后 `node --test tools/test/`
+运行：`node tools/extract.mjs --check`，然后 `node --test tools/test/*.test.mjs`
 预期：`--check` 退出码 0，打印的 `missingName` 条目只出现在 `common/entityAccelerator`、`common/mineralExtractor`、`common/timeAccelerator` 三节（内容计划补写 `content/config-overrides.yaml` 后重跑 `node tools/extract.mjs`，该数字应降为 0）；全部测试 PASS
 
 - [ ] **步骤 5：生成并提交快照**

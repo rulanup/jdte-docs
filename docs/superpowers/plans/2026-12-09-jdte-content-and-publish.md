@@ -266,7 +266,7 @@
 
 `GUIDE_LINK_MAP` 只含这两项；出现表外的 `.md` 链接一律抛错。输出**不写** `basePath`（`marked-ext` 会补前缀）。第 25 行的指令在行中间，指令正则必须位置无关，不能只匹配行首。
 
-**前置条件：** 计划 1–3 已执行完毕——`content/generated/`（`names.json`、`icons.json`、`recipes.json`、`meta.json`、`config-index.json`）、`assets/icons/`（含 `manifest.json`）、`tools/lib/{paths,content,nav,templates,marked-ext}.mjs`、`tools/build.mjs`、`tools/validate.mjs`、`tools/serve.mjs`、`css/site.css`、`js/site.js` 均已存在，且 `node --test tools/test` 全绿。缺任何一项就先执行对应计划，不要在本计划里补写。
+**前置条件：** 计划 1–3 已执行完毕——`content/generated/`（`names.json`、`icons.json`、`recipes.json`、`meta.json`、`config-index.json`）、`assets/icons/`（含 `manifest.json`）、`tools/lib/{paths,content,nav,templates,marked-ext}.mjs`、`tools/build.mjs`、`tools/validate.mjs`、`tools/serve.mjs`、`css/site.css`、`js/site.js` 均已存在，且 `node --test tools/test/*.test.mjs` 全绿。缺任何一项就先执行对应计划，不要在本计划里补写。
 
 ---
 
@@ -1345,7 +1345,7 @@ node --test tools/test/site-js.test.mjs tools/test/templates.test.mjs tools/test
 - [ ] **步骤 4：运行测试验证通过**
 
 ```bash
-node --test tools/test
+node --test tools/test/*.test.mjs
 ```
 
 预期：全部 PASS（含计划 1–3 的既有测试）。
@@ -1471,7 +1471,7 @@ node --test tools/test/site-js.test.mjs tools/test/content-integrity.test.mjs
 - [ ] **步骤 4：运行测试验证通过**
 
 ```bash
-node --test tools/test
+node --test tools/test/*.test.mjs
 ```
 
 预期：全部 PASS。
@@ -1560,7 +1560,7 @@ node tools/extract.mjs --check
 - [ ] **步骤 6：运行测试验证通过**
 
 ```bash
-node --test tools/test
+node --test tools/test/*.test.mjs
 node tools/import-guides.mjs --check
 ```
 
@@ -1791,7 +1791,7 @@ node tools/extract.mjs
 node tools/import-guides.mjs --check
 node tools/build.mjs
 node tools/validate.mjs
-node --test tools/test
+node --test tools/test/*.test.mjs
 ```
 
 预期：`--check` 退出码 0；`validate` 打印 `0 errors`（warnings 允许存在）；测试全绿。任一步失败就按 `systematic-debugging` 定位，修完**重跑全部四步**，不要跳过 `validate`。

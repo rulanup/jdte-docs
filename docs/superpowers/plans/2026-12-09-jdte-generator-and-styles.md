@@ -1254,7 +1254,7 @@ git commit -m "feat: 站点校验器与本地服务"
 
 - [ ] **步骤 1：跑全部 Node 测试**
 
-运行：`node --test tools/test/`
+运行：`node --test tools/test/*.test.mjs`
 预期：PASS（本计划新增的 9 个测试文件全绿；`node --test` 只收集 `.mjs` / `.js` / `.cjs`，计划 2 的 Python 测试由 `python -m unittest discover -s tools/test -p "test_*.py"` 单独跑）
 
 - [ ] **步骤 2：确认工作区干净**

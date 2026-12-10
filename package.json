@@ -1,0 +1,13 @@
+{
+  "name": "jdte-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "extract": "node tools/extract.mjs",
+    "test": "node --test tools/test/"
+  },
+  "dependencies": {
+    "marked": "18.4.1",
+    "yaml": "2.9.1"
+  }
+}

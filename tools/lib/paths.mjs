@@ -35,3 +35,8 @@ export function requireSource() {
 export function generatedDir() {
   return path.join(REPO_ROOT, 'content', 'generated');
 }
+
+/** 读取并解析 JSON，剥离前导 UTF-8 BOM。 */
+export function readJson(file) {
+  return JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, ''));
+}

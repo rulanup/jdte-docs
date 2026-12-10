@@ -43,7 +43,7 @@
 // tools/lib/paths.mjs
 export function repoRoot(): string                 // 仓库根绝对路径（由 import.meta.url 向上解析）
 export function readSiteConfig(): object           // 解析 content/site.yaml
-export function resolveSource(): string            // JDTE_SRC > site.source.root > 默认 D:mc-modJDTE
+export function resolveSource(): string            // JDTE_SRC > site.source.root > 默认 D:\mc-mod\JDTE
 export function requireSource(): string            // resolveSource() + 目录存在校验，缺失抛错（消息含 "JDTE_SRC"）
 export function generatedDir(): string             // <repo>/content/generated
 ```

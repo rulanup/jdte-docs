@@ -878,7 +878,8 @@ maybe('真实源码：配置结构不变量', async () => {
   );
   assert.ok(opts.every(o => o.key && o.type && o.nameSource));
   const missing = snap.config.sections.flatMap(s => s.options.filter(o => o.nameSource === 'missing').map(() => s.id));
-  assert.ok(missing.every(id => id === 'common/entityAccelerator'), '缺名选项只允许出现在 entityAccelerator（内容计划补写 overrides）');
+  const allowed = new Set(['common/entityAccelerator', 'common/mineralExtractor', 'common/timeAccelerator']);
+  assert.ok(missing.every(id => allowed.has(id)), '缺名选项只允许出现在已知缺翻译的三个节（内容计划补写 overrides）');
   assert.ok(snap.config.staleLangKeys.every(k => !opts.some(o => k.endsWith('.' + o.key))));
 });
 
@@ -932,7 +933,7 @@ export async function extractAll(sourceRoot: string): Promise<{
 - [ ] **步骤 4：运行真实提取并验证通过**
 
 运行：`node tools/extract.mjs --check`，然后 `node --test tools/test/`
-预期：`--check` 退出码 0，打印的 `missingName` 条目全部属于 `common/entityAccelerator`（内容计划补写 `content/config-overrides.yaml` 后重跑 `node tools/extract.mjs`，该数字应降为 0）；全部测试 PASS
+预期：`--check` 退出码 0，打印的 `missingName` 条目只出现在 `common/entityAccelerator`、`common/mineralExtractor`、`common/timeAccelerator` 三节（内容计划补写 `content/config-overrides.yaml` 后重跑 `node tools/extract.mjs`，该数字应降为 0）；全部测试 PASS
 
 - [ ] **步骤 5：生成并提交快照**
 

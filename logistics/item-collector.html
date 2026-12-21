@@ -16,7 +16,7 @@
 <header><div class="bar">
 <button class="hamburger" aria-label="打开导航" aria-expanded="false" aria-controls="sidebar"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-menu" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 <a class="brand" href="/jdte-docs/index.html"><img class="pixel" width="36" height="36" src="/jdte-docs/assets/icons/advanced_time_accelerator.png" alt="">JDT Extras</a>
-<a class="version" href="/jdte-docs/changelog.html">v1.0.0.0 · 未发布</a>
+<a class="version" href="/jdte-docs/changelog.html">v1.0.0.0</a>
 <button class="search-button" data-search aria-label="搜索文档"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-search" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20.5 20.5 16 16 M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0"/></svg><span>搜索文档</span><kbd>Ctrl K</kbd></button>
 <nav class="topnav"><a  href="/jdte-docs/index.html">首页</a><a  href="/jdte-docs/docs.html">文档</a><a  href="/jdte-docs/changelog.html">更新日志</a><a href="https://github.com/rulanup/JDTE">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" class="i i-external" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></nav>
 <button class="theme" aria-label="切换主题"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-sun" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-moon" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></button>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td>支持升级</td>
-<td>范围、过滤、AE 输出（需在无线访问点绑定）</td>
+<td>范围、过滤、AE 合成读取、AE 输出、高级 AE 输出</td>
 </tr>
 <tr>
 <td>大堆叠保护</td>
@@ -97,7 +97,7 @@
 </ol>
 <p>玩家破坏范围内的容器时，如果某个槽位达到配置阈值（默认 10,000,000 件），拾取器会在生成掉落实体前通过物品能力直接转移该超大堆叠，从而避免一次创建数十万个物品实体。触发后的超大槽位必须完整转移。若目标容器或过滤器无法全部接收，本次破坏会被取消并显示提示。该功能默认开启，可在 <code>jdte.advancedItemCollector</code> 配置分类中关闭或调整阈值。</p>
 <p>超大堆叠阈值只用于破坏容器前的安全保护。面对 AE2 ME 接口或 ExtendedAE 扩展/超大接口时，普通掉落物和超大堆叠都会先模拟接口普通物品能力。如果不能一次完整接收，拾取器才查询一次 <code>ME_STORAGE</code>，并在网络容量充足时用一次长整型操作原子直传。ME 网络也无法完整接收时会回退普通部分插入，剩余数量继续留在世界中。该逻辑与物品数量无关，可通过 <code>meDirectTransferEnabled</code> 关闭。</p>
-<p>高级物品拾取器接受范围升级、过滤升级，以及 AE 输出升级和高级 AE 输出升级。容量、流体、速度、创造及其他对事件驱动拾取没有实际作用的升级不能放入。八个升级槽使用 JDTE 的左右双列布局。机器本身没有内部物品缓存，也不生成物品流动粒子。</p>
+<p>安装 <a href="/jdte-docs/upgrades/ae-crafting-read-upgrade.html">AE 合成读取升级</a>后，拾取器只在绑定网络有活动合成任务时工作。容量、流体、速度、创造及其他对事件驱动拾取没有实际作用的升级不能放入。八个升级槽使用 JDTE 的左右双列布局。机器本身没有内部物品缓存，也不生成物品流动粒子。</p>
 <p>在无线访问点 UI 中绑定过的 AE 输出升级会让拾取器把每一叠收集到的物品直接送入该网络：网络能一次接收整叠时优先走网络，此时不需要朝向容器。网络拒绝或只能接收部分时，回退到朝向容器与 ME 直传的既有路径。两种 AE 输出升级行为一致，且只能安装一张。</p>
 </div><h2 id="recipes">获取方式<a class="hash" aria-label="本节链接" href="#recipes">#</a></h2><section class="variant" ><div class="recipe">
     <div><strong>工作台 · 有序</strong>
@@ -116,8 +116,8 @@
     <td>10</td><td>1 – 1200</td></tr><tr data-option="existingItemScanLimit" id="common-advancedItemCollector-existingItemScanLimit">
     <td><b>已有掉落物扫描上限</b><code>existingItemScanLimit</code><small>每台拾取器单次扫描最多处理的已有掉落实体数量</small></td>
     <td>256</td><td>1 – 4096</td></tr></tbody></table></div>
-    </details><nav class="pager"><a href="/jdte-docs/logistics/fluid-receiver.html"><small>上一篇</small>流体接收器</a><a href="/jdte-docs/logistics/energy-transmitter.html"><small>下一篇</small>高级能量传输器</a></nav>
-<footer><span>JDT Extras · v1.0.0.0 · 未发布</span><a href="https://github.com/rulanup/JDTE">项目主页 <svg aria-hidden="true" viewBox="0 0 24 24" class="i i-external" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+    <a class="source-link" href="https://github.com/rulanup/JDTE/blob/518c20abeb1d42b2f167869f1664ce9e1a156a00/src/main/java/com/jdte/setup/config/AdvancedItemCollectorConfig.java">查看定义 <svg aria-hidden="true" viewBox="0 0 24 24" class="i i-external" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></details><nav class="pager"><a href="/jdte-docs/logistics/fluid-receiver.html"><small>上一篇</small>流体接收器</a><a href="/jdte-docs/logistics/energy-transmitter.html"><small>下一篇</small>高级能量传输器</a></nav>
+<footer><span>JDT Extras · v1.0.0.0</span><a href="https://github.com/rulanup/JDTE/tree/518c20abeb1d42b2f167869f1664ce9e1a156a00">源码 518c20ab <svg aria-hidden="true" viewBox="0 0 24 24" class="i i-external" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
 </main><aside class="toc"><strong>本页目录</strong><a class="depth-2" href="#使用方法">使用方法</a><a class="depth-2" href="#recipes">获取方式</a><a class="depth-2" href="#settings">相关配置</a></aside></div>
 <dialog aria-label="搜索文档"><div class="search-line"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-search" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20.5 20.5 16 16 M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0"/></svg><input type="search" role="combobox" aria-label="搜索关键词" aria-controls="results" aria-expanded="true" autocomplete="off" placeholder="输入中文名称、注册 ID 或配置键"><button data-dismiss aria-label="关闭搜索"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-close" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
 <div role="listbox" id="results"></div><div class="tips">↑ ↓ 选择　 Enter 打开　 Esc 关闭</div></dialog>

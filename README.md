@@ -1,6 +1,6 @@
 # JDT Extras 中文文档
 
-本站面向 Minecraft 1.21.1 的 JDT Extras 玩家。当前文档对应 **JDTE 1.0.0.0（未发布）**，基于本地源码、配方、配置、物品注册表和凝胶工程手记整理。站点顶部会标出预览状态，下载按钮通往已发布版本列表。旧版设计记录保留在 `docs/superpowers/`。
+本站面向 Minecraft 1.21.1 的 JDT Extras 玩家。当前文档对应 [JDTE 1.0.0.0](https://github.com/rulanup/JDTE/releases/tag/v1.0.0.0)，基于本地源码、配方、配置、物品注册表和凝胶工程手记整理。首页下载按钮指向对应版本的 GitHub 发布页。旧版设计记录保留在 `docs/superpowers/`。
 
 ## 本地运行
 

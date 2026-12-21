@@ -12,7 +12,7 @@ export function home(s) {
     <h1>JDT <em>Extras</em></h1>
     <p>Just Dire Things 扩展模组文档</p>
     <div class="hero-deps">Minecraft ${s.meta.minecraftVersion}<i></i>NeoForge ${s.meta.neoVersionRange.slice(1,-2)}+<i></i>JDT ${s.meta.jdtModVersion}+</div>
-    <div class="buttons"><a class="primary" href="${s.base}docs.html">阅读文档 ${svg('arrow')}</a><a href="${s.site.repository}/releases">${svg('download')}已发布版本</a></div>
+    <div class="buttons"><a class="primary" href="${s.base}docs.html">阅读文档 ${svg('arrow')}</a><a href="${s.site.repository}/releases${s.site.preview?'':'/tag/v'+s.site.version}">${svg('download')}${s.site.preview?'已发布版本':'下载 v'+s.site.version}</a></div>
     </div><div class="cover"><img src="${s.base}assets/factory.png" alt="由大型矿物提取机、大型温室和自动化设备组成的像素工厂"></div>
   </section>
   <section class="browse"><div class="section-bar"><h2>浏览分类</h2><span>${Object.keys(s.items).length-s.byCategory.fluids.length} 个物品 · ${s.byCategory.fluids.length} 种流体</span></div>${categoryGrid(s)}</section>
@@ -43,8 +43,8 @@ function docs(s,toc) {
   const requirements = heading(toc,'requirements','版本与依赖');
   toc.push(...s.intro.docs.toc);
   return `<h1>入门指南</h1><p class="lead">JDT Extras 给 Just Dire Things 加入了凝胶工程、机器升级和克隆体。你可以从一块铁矿石开始，培育母岩，再用凝胶网络把收获送进工厂。</p>
-    ${s.site.preview ? `<aside class="advice warning"><strong>v${s.site.version} 尚未发布</strong><p>本页按 Minecraft 1.21.1 的开发版编写。发布页当前提供旧版下载，部分物品、配方和操作会有差异。</p></aside>` : ''}
-    <img class="showcase" src="${s.base}assets/showcase.webp" alt="凝胶工程展台，前排是四档凝胶、土壤和太阳能板，后排是自动化机器和大型温室" width="1380" height="805">
+${s.site.preview ? `    <aside class="advice warning"><strong>v${s.site.version} 尚未发布</strong><p>本页按 Minecraft 1.21.1 的开发版编写。发布页当前提供旧版下载，部分物品、配方和操作会有差异。</p></aside>
+` : ''}    <img class="showcase" src="${s.base}assets/showcase.webp" alt="凝胶工程展台，前排是四档凝胶、土壤和太阳能板，后排是自动化机器和大型温室" width="1380" height="805">
     ${requirements}<div class="scroll"><table><thead><tr><th>组件</th><th>版本</th><th>要求</th></tr></thead><tbody>
     <tr><td>Minecraft</td><td>${s.meta.minecraftVersion}</td><td>必需</td></tr><tr><td>Java</td><td>21</td><td>必需</td></tr>${rows}</tbody></table></div>
     ${s.intro.docs.html}${heading(toc,'browse','按分类浏览')}${categoryGrid(s)}

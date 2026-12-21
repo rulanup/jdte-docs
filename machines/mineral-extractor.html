@@ -16,7 +16,7 @@
 <header><div class="bar">
 <button class="hamburger" aria-label="打开导航" aria-expanded="false" aria-controls="sidebar"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-menu" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 <a class="brand" href="/jdte-docs/index.html"><img class="pixel" width="36" height="36" src="/jdte-docs/assets/icons/advanced_time_accelerator.png" alt="">JDT Extras</a>
-<a class="version" href="/jdte-docs/changelog.html">v1.0.0.0 · 未发布</a>
+<a class="version" href="/jdte-docs/changelog.html">v1.0.0.0</a>
 <button class="search-button" data-search aria-label="搜索文档"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-search" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20.5 20.5 16 16 M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0"/></svg><span>搜索文档</span><kbd>Ctrl K</kbd></button>
 <nav class="topnav"><a  href="/jdte-docs/index.html">首页</a><a  href="/jdte-docs/docs.html">文档</a><a  href="/jdte-docs/changelog.html">更新日志</a><a href="https://github.com/rulanup/JDTE">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" class="i i-external" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></nav>
 <button class="theme" aria-label="切换主题"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-sun" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-moon" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></button>
@@ -93,7 +93,7 @@
 </tr>
 <tr>
 <td>速度</td>
-<td>1x 等于旧 64x 产能。无超频升级可调至 32x，安装超频或创造升级后可调至 64x</td>
+<td>默认最高 32 倍，超频或创造升级为 64 倍，顶级超频为 640 倍</td>
 </tr>
 <tr>
 <td>输出</td>
@@ -124,7 +124,7 @@
 </ul>
 <h2 id="过滤与自动化">过滤与自动化<a class="hash" aria-label="本节链接" href="#过滤与自动化">#</a></h2>
 <ul>
-<li>支持容量、流体、过滤、超频、创造升级，以及最多 1 张 JDT 原版烧炼升级。</li>
+<li>支持容量、流体、过滤、超频、创造、顶级容量、顶级超频、AE 合成读取和两档 AE 输出。每台还可安装 1 张 JDT 烧炼升级。</li>
 <li>烧炼结果在矿物来源、过滤条件或升级状态变化时统一缓存。生产结算不会逐批查询配方。</li>
 <li>黑白名单匹配最终矿石方块。过滤后会重新归一化剩余矿物权重。</li>
 <li>自动 I/O 和管道可输入矿物清单、两种角色流体（默认分别为 JDT 经验流体与 JDT 时间流体）和 FE，并从输出仓提取产物。</li>
@@ -162,8 +162,8 @@
     <td>65536</td><td>1 – 10000000</td></tr><tr data-option="maxPendingWork" id="common-mineralExtractor-maxPendingWork">
     <td><b>最大待处理工作量</b><code>maxPendingWork</code></td>
     <td>20000000</td><td>1 – 9223372036854775807</td></tr></tbody></table></div>
-    </details><nav class="pager"><a href="/jdte-docs/machines/large-greenhouse.html"><small>上一篇</small>大型温室大棚</a><a href="/jdte-docs/machines/large-mineral-extractor.html"><small>下一篇</small>大型矿物提取机</a></nav>
-<footer><span>JDT Extras · v1.0.0.0 · 未发布</span><a href="https://github.com/rulanup/JDTE">项目主页 <svg aria-hidden="true" viewBox="0 0 24 24" class="i i-external" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+    <a class="source-link" href="https://github.com/rulanup/JDTE/blob/518c20abeb1d42b2f167869f1664ce9e1a156a00/src/main/java/com/jdte/setup/config/MineralExtractorConfig.java">查看定义 <svg aria-hidden="true" viewBox="0 0 24 24" class="i i-external" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></details><nav class="pager"><a href="/jdte-docs/machines/large-greenhouse.html"><small>上一篇</small>大型温室大棚</a><a href="/jdte-docs/machines/large-mineral-extractor.html"><small>下一篇</small>大型矿物提取机</a></nav>
+<footer><span>JDT Extras · v1.0.0.0</span><a href="https://github.com/rulanup/JDTE/tree/518c20abeb1d42b2f167869f1664ce9e1a156a00">源码 518c20ab <svg aria-hidden="true" viewBox="0 0 24 24" class="i i-external" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
 </main><aside class="toc"><strong>本页目录</strong><a class="depth-2" href="#第一次开机">第一次开机</a><a class="depth-2" href="#生产与资源">生产与资源</a><a class="depth-2" href="#KubeJS-资源流体与重载">KubeJS 资源流体与重载</a><a class="depth-2" href="#过滤与自动化">过滤与自动化</a><a class="depth-2" href="#recipes">获取方式</a><a class="depth-2" href="#settings">相关配置</a></aside></div>
 <dialog aria-label="搜索文档"><div class="search-line"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-search" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20.5 20.5 16 16 M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0"/></svg><input type="search" role="combobox" aria-label="搜索关键词" aria-controls="results" aria-expanded="true" autocomplete="off" placeholder="输入中文名称、注册 ID 或配置键"><button data-dismiss aria-label="关闭搜索"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-close" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
 <div role="listbox" id="results"></div><div class="tips">↑ ↓ 选择　 Enter 打开　 Esc 关闭</div></dialog>

@@ -75,7 +75,7 @@ export function updateList(s,limit) {
     const preview = s.site.preview && version===s.site.version;
     const rev = s.site.preview ? s.site.publishedRevision : s.site.revision;
     const title = preview ? 'v'+version : `<a href="${s.site.repository}/blob/${rev}/docs/releases/${version}.md">v${version} ${svg('external')}</a>`;
-    const migration = preview ? `<a href="${s.base}docs.html#升级旧存档">升级旧存档前请先阅读迁移说明 →</a>` : '';
+    const migration = version===s.site.version ? `<a href="${s.base}docs.html#升级旧存档">升级旧存档前请先阅读迁移说明 →</a>` : '';
     const stamp = preview ? '<span>未发布</span>' : `<time datetime="${date}">${date}${datedByCommit?' · 说明提交':''}</time>`;
     return `<section class="update" id="v${version}"><div><h3>${title}</h3>${stamp}</div><div><p>${esc(summary)} ${migration}</p>${ids.map(id=>link(s,id)).join(' ')}</div></section>`;
   }).join('');

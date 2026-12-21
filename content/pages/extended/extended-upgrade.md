@@ -43,4 +43,4 @@ guide:
 | 高级流体混合器 | 扩展流体混合器 |
 | 高级生物提取机 | 扩展生物提取机 |
 
-其他扩展机型请查看各自的工作台配方。例如[扩展实体加速器](/time/entity-accelerator.html#extended_entity_accelerator)还需要苍穹晶、星棱锭和拴绳。
+物品与流体发送器、接收器、粘胶激活器、实体加速器和生物粉碎机的扩展版要在工作台合成。例如[扩展实体加速器](/time/entity-accelerator.html#extended_entity_accelerator)还需要苍穹晶、星棱锭和拴绳。

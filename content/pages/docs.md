@@ -1,11 +1,11 @@
 ## 安装与检查
 
 1. 使用 Java 21 启动 Minecraft 1.21.1，选择 NeoForge 实例。
-2. 先安装 [Just Dire Things](https://www.curseforge.com/minecraft/mc-mods/just-dire-things)，再从 [JDTE 发布页](https://github.com/rulanup/JDTE/releases)下载主模组。将两个模组的运行用 JAR 放入实例的 `mods` 目录。
-3. 多人游戏的客户端和服务端都需要安装。启动后在模组列表中查找 **JDT Extras**。若装有 JEI，可搜索 `@jdte` 查找物品和配方。
+2. 先安装 [Just Dire Things](https://www.curseforge.com/minecraft/mc-mods/just-dire-things)，再从 [JDTE 发布页](https://github.com/rulanup/JDTE/releases/tag/v1.0.0.0)下载 `jdte-1.0.0.0.jar`。将两个模组放进实例的 `mods` 目录。文件名带 `-sources` 的包只含源码。
+3. 多人游戏的客户端和服务端要安装同一版本。启动后在模组列表中查找 **JDT Extras**。若装有 JEI，可搜索 `@jdte` 查找物品和配方。
 
 ::: tip 关于 AE2 加速
-主模组可以独立于 AE2 运行。要加速整个 ME 网络，需要在两端额外安装 AE2 和同版本的 JDTE-AE 附属。单独安装主模组时，[AE 加速升级](/upgrades/ae-acceleration-upgrade.html)仍能加速兼容的单个设备。
+主模组可以独立于 AE2 运行。要加速整个 ME 网络，需要在两端额外安装 AE2 19.2.17 或更高版本和 `jdte-ae-1.0.0.0.jar`。单独安装主模组时，[AE 加速升级](/upgrades/ae-acceleration-upgrade.html)仍能加速兼容的单个设备。
 :::
 
 ## 升级旧存档
@@ -16,7 +16,7 @@
 
 ## 从一块矿石开始
 
-1. 用一本书和一个黏液球合成[凝胶工程手记](/items/guide.html)。随身携带手记，在背包里悬停 JDTE 物品，按住 H 查阅。
+1. 用一本书和一个黏液球合成[凝胶工程手记](/items/guide.html)。随身携带手记，在背包里悬停 JDTE 物品，按住 H 直到进度条填满。手持手记时，也可以潜行右键机器，直接翻到对应页面。
 2. 准备三个黏液球、一个核源铁锭和一团原初浆凝胶，制成[岩髓凝胶](/goo/rockmarrow-goo.html)。放在铁矿石旁，用糖或腐肉喂醒。矿石变成母岩后，留出空面让晶簇生长，采下成熟晶簇即可反复收矿。
 3. 把核源铁块放到岩髓凝胶旁，得到粗岩纹铁矿簇。用石镐采收，烧出岩纹铁锭，就能制作初级机器。继续制作[烬花金和星棱锭](/goo/alloys.html)，再升级产线。
 
@@ -53,5 +53,5 @@
 ## 找不到配方时
 
 - 先检查需要的联动模组是否已安装。配方图旁会标出来自模组条件的要求。
-- 机器加工、动态战利品和整合包修改后的配方以游戏中加载的 JEI 数据为准。
+- 在 JEI 中查看机器配方和产物概率。温室、生物工厂、矿物提取机和战利品制造机的产物较多时，装有 EMI 的玩家可以点击产物网格旁的滚动条翻阅。
 - 如果服务器禁用了机器或配方，请查看[通用配置](/config.html#common-content)中的禁用清单。

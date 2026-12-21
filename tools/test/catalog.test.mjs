@@ -103,7 +103,7 @@ test('流体源使用独立图标与条目，流动状态、方块和桶能找�
   }
 });
 
-test('目录排除机器占位方块，预览版不链接未公开的提交或发行文件',()=>{
+test('目录排除机器占位方块，版本标记和链接符合发布状态',()=>{
   const search=JSON.parse(output.get('assets/search-index.json'));
   assert(search.some(e=>e.id==='rockmarrow_goo_fluid_bucket'));
   for (const id of Object.keys(site.items)) assert.doesNotMatch(id,/_part$|_fluid_block$|^guide$|^extended_energy_transmitter$/);
@@ -116,6 +116,17 @@ test('目录排除机器占位方块，预览版不链接未公开的提交或�
     }
   }
   if (site.site.preview) assert.match(output.get('index.html'),/未发布/);
+  else {
+    const {repository,version,revision} = site.site;
+    assert(output.get('index.html').includes(repository+'/releases/tag/v'+version));
+    assert(output.get('config.html').includes(repository+'/blob/'+revision+'/src/main/java/'));
+    const log = output.get('changelog.html');
+    assert(log.includes(repository+'/blob/'+revision+'/docs/releases/'+version+'.md'));
+    assert.match(site.releases[0][1],/^\d{4}-\d{2}-\d{2}$/);
+    assert(log.includes('datetime="'+site.releases[0][1]+'"'));
+    assert(log.includes('docs.html#升级旧存档'));
+    for (const html of output.values()) assert.doesNotMatch(html,/未发布|开发版|datetime="null"/);
+  }
 });
 
 test('KubeJS 示例的 JavaScript 语法有效',()=>{

@@ -16,7 +16,7 @@
 <header><div class="bar">
 <button class="hamburger" aria-label="打开导航" aria-expanded="false" aria-controls="sidebar"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-menu" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 <a class="brand" href="/jdte-docs/index.html"><img class="pixel" width="36" height="36" src="/jdte-docs/assets/icons/advanced_time_accelerator.png" alt="">JDT Extras</a>
-<a class="version" href="/jdte-docs/changelog.html">v1.0.0.0 · 未发布</a>
+<a class="version" href="/jdte-docs/changelog.html">v1.0.0.0</a>
 <button class="search-button" data-search aria-label="搜索文档"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-search" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20.5 20.5 16 16 M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0"/></svg><span>搜索文档</span><kbd>Ctrl K</kbd></button>
 <nav class="topnav"><a  href="/jdte-docs/index.html">首页</a><a  href="/jdte-docs/docs.html">文档</a><a  href="/jdte-docs/changelog.html">更新日志</a><a href="https://github.com/rulanup/JDTE">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" class="i i-external" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></nav>
 <button class="theme" aria-label="切换主题"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-sun" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-moon" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg></button>
@@ -91,7 +91,7 @@
 </tr>
 <tr>
 <td>单槽上限</td>
-<td>基础 64。安装 1/2/3 张容量升级后为 2048/4096/8192</td>
+<td>基础 64。安装 1/2/3 张容量升级后为 2,048、4,096、8,192。顶级容量升级为 6,400,000</td>
 </tr>
 </tbody></table></div>
 <p>输出堵塞时生产会自动暂停，不会将物品丢到世界中。横向相邻的温室只会连接外观，库存和升级仍各自独立。</p>
@@ -123,9 +123,11 @@
 <p><code>fluid</code> 可省略，默认值为 <code>justdirethings:time_fluid_source</code>。<code>time_fluid</code> 仍表示每次收获消耗的数量，而不是流体 ID。普通温室只有一个储罐，因此不会混装流体。<code>/reload</code> 后旧流体仍可抽出，但只能驱动仍要求该流体的配方。</p>
 <h2 id="升级与自动化">升级与自动化<a class="hash" aria-label="本节链接" href="#升级与自动化">#</a></h2>
 <ul>
-<li>支持：容量、流体、时运、超频、创造升级。</li>
+<li>支持容量、流体、时运、超频、创造、顶级容量和顶级超频升级。</li>
+<li>三档精华转化卡共用一个安装名额。用铁砧绑定<a href="/jdte-docs/items/crafting-pattern.html">合成样板</a>即可指定配方。种子转化卡可先将神秘农业种子转为精华。</li>
+<li>支持 AE 合成读取和两档 AE 输出。温室先合成再向网络输出，暂时凑不齐的原料留在机器中。</li>
 <li>每张时运升级使最终平均产量增加 10%，最多 3 张。</li>
-<li>超频或创造升级将倍率固定为 64x。创造升级免除资源消耗。</li>
+<li>超频或创造升级将倍率固定为 64 倍，顶级超频为 640 倍。创造升级免除资源消耗。</li>
 <li>自动 I/O 支持模板与配方所需流体（默认时间流体）输入、产物输出。高倍率产物会在 Tick 末合并后直推相邻库存。</li>
 </ul>
 </div><h2 id="recipes">获取方式<a class="hash" aria-label="本节链接" href="#recipes">#</a></h2><section class="variant" ><div class="recipe">
@@ -171,8 +173,8 @@
     <td>16</td><td>1 – 64</td></tr><tr data-option="dynamicHarvestCallsPerTick" id="common-greenhouse-dynamicHarvestCallsPerTick">
     <td><b>每刻动态收获提供器调用上限</b><code>dynamicHarvestCallsPerTick</code></td>
     <td>128</td><td>1 – 4096</td></tr></tbody></table></div>
-    </details><nav class="pager"><a href="/jdte-docs/machines/life-synthesis-vat.html"><small>上一篇</small>生命合成舱</a><a href="/jdte-docs/machines/large-greenhouse.html"><small>下一篇</small>大型温室大棚</a></nav>
-<footer><span>JDT Extras · v1.0.0.0 · 未发布</span><a href="https://github.com/rulanup/JDTE">项目主页 <svg aria-hidden="true" viewBox="0 0 24 24" class="i i-external" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+    <a class="source-link" href="https://github.com/rulanup/JDTE/blob/518c20abeb1d42b2f167869f1664ce9e1a156a00/src/main/java/com/jdte/setup/config/GreenhouseConfig.java">查看定义 <svg aria-hidden="true" viewBox="0 0 24 24" class="i i-external" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></details><nav class="pager"><a href="/jdte-docs/machines/life-synthesis-vat.html"><small>上一篇</small>生命合成舱</a><a href="/jdte-docs/machines/large-greenhouse.html"><small>下一篇</small>大型温室大棚</a></nav>
+<footer><span>JDT Extras · v1.0.0.0</span><a href="https://github.com/rulanup/JDTE/tree/518c20abeb1d42b2f167869f1664ce9e1a156a00">源码 518c20ab <svg aria-hidden="true" viewBox="0 0 24 24" class="i i-external" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
 </main><aside class="toc"><strong>本页目录</strong><a class="depth-2" href="#快速使用">快速使用</a><a class="depth-2" href="#生产与容量">生产与容量</a><a class="depth-2" href="#植物兼容">植物兼容</a><a class="depth-2" href="#KubeJS可配置流体">KubeJS：可配置流体</a><a class="depth-2" href="#升级与自动化">升级与自动化</a><a class="depth-2" href="#recipes">获取方式</a><a class="depth-2" href="#settings">相关配置</a></aside></div>
 <dialog aria-label="搜索文档"><div class="search-line"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-search" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M20.5 20.5 16 16 M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0"/></svg><input type="search" role="combobox" aria-label="搜索关键词" aria-controls="results" aria-expanded="true" autocomplete="off" placeholder="输入中文名称、注册 ID 或配置键"><button data-dismiss aria-label="关闭搜索"><svg aria-hidden="true" viewBox="0 0 24 24" class="i i-close" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
 <div role="listbox" id="results"></div><div class="tips">↑ ↓ 选择　 Enter 打开　 Esc 关闭</div></dialog>

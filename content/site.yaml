@@ -1,9 +1,8 @@
 basePath: /jdte-docs/
 version: 1.0.0.0
-preview: true
+preview: false
 repository: https://github.com/rulanup/JDTE
-revision: ac92fdea1bccdcc07cdf2106cc0a186c8dd7c6d4
-publishedRevision: 4931cb7f3de0c9612549be8b290ad8ab1c180163
+revision: 518c20abeb1d42b2f167869f1664ce9e1a156a00
 categories:
   goo: 凝胶工程
   fluids: 流体

@@ -3,7 +3,13 @@ import { pathToFileURL } from 'node:url';
 import { requireSource, readSiteConfig, generatedDir } from './lib/paths.mjs';
 import { readLang, entryNames } from './lib/lang.mjs';
 import { readMeta } from './lib/meta.mjs';
-import { clearGenerated, writeJson } from './lib/write.mjs';
+import fs from 'node:fs';
+import { parse } from 'yaml';
+import { writeJson } from './lib/write.mjs';
+import { collectConfig } from './lib/config.mjs';
+import { collectConstants } from './lib/java-scan.mjs';
+import { collectRecipes } from './lib/recipes.mjs';
+import { resolveIconSources, resolveIcon } from './lib/models.mjs';
 
 const LOCALE = 'zh_cn';
 
@@ -23,33 +29,64 @@ function namesStats(value) {
   return { 条目: Object.keys(value.entries).length, 排除键: value.excluded.length };
 }
 
-function collectMeta(sourceRoot) {
-  return readMeta(sourceRoot);
+function collectMeta(sourceRoot, site) {
+  const meta = readMeta(sourceRoot);
+  if (meta.modVersion !== site.version) throw Error('源码 ' + meta.modVersion + ' 与站点 ' + site.version + ' 不一致，请核对 JDTE_SRC 和 site.yaml');
+  const toml = fs.readFileSync(path.join(sourceRoot, 'src/main/resources/META-INF/neoforge.mods.toml'), 'utf8');
+  const deps = [...toml.matchAll(/modId\s*=\s*"(\w+)"[\s\S]*?versionRange\s*=\s*"([^"]+)"/g)];
+  meta.dependencies = Object.fromEntries(deps.map(([,id,range])=>[id,range
+    .replace('${jdt_mod_version}',meta.jdtModVersion).replace('${neo_version_range}',meta.neoVersionRange)]));
+  if (!meta.dependencies.justdirethings || !meta.dependencies.neoforge) throw Error('未找到模组依赖');
+  delete meta.dependencies.minecraft;
+  return meta;
 }
 
-/** 提取步骤，按顺序执行：collect 返回要写盘的值，stats 返回打印的统计；后续任务在数组末尾追加。 */
-const STEPS = [
-  { file: 'names.json', collect: collectNames, stats: namesStats },
-  { file: 'meta.json', collect: collectMeta, stats: (meta) => meta },
-];
+function collectIcons(root, site, names) {
+  const sources = resolveIconSources(root, site);
+  const specs = Object.entries(names.kinds).map(([id,kind])=>resolveIcon(sources,id,kind,site.icons.overrides));
+  const errors = specs.filter(s => s.unresolved);
+  if (errors.length) throw Error(errors.map(s => s.id + ' ' + s.unresolved).join('\n'));
+  return Object.fromEntries(specs.map(s => [s.id, s]));
+}
 
-/** 依次执行提取步骤：write 为 true 时先清空 content/generated 再写盘，否则只打印统计。 */
-function runSteps(sourceRoot, site, write) {
-  if (write) clearGenerated(generatedDir());
-  for (const step of STEPS) {
-    const value = step.collect(sourceRoot, site);
-    if (write) writeJson(path.join(generatedDir(), step.file), value);
-    const stats = Object.entries(step.stats(value)).map(([key, val]) => `${key} ${val}`).join('，');
-    console.log(`${write ? '写入' : '检查'} ${step.file}：${stats}`);
+/** 直接读取机型常量。历史发行说明的参数可能与当前实现不同。 */
+function collectFacts(root) {
+  const folder = path.join(root,'src/main/java/com/jdte/common');
+  const facts = {};
+  for (const type of ['AdvancedBioExtractor','ExtendedBioExtractor']) {
+    const code = fs.readFileSync(path.join(folder,'blockentities',type+'BE.java'),'utf8');
+    const values = collectConstants(code);
+    for (const key of ['OUTPUT_SLOTS','BASE_ENERGY_CAPACITY','BASE_FLUID_CAPACITY','BASE_RADIUS']) {
+      if (!Number.isFinite(values[key])) throw Error(type+' 缺少常量 '+key);
+      facts[type+'.'+key] = values[key];
+    }
   }
+  return facts;
 }
 
-/** 命令行入口：--check 只打印统计；无参数时清空 content/generated 并写盘。 */
+/** 全部提取成功才更新已知快照，保留目录中的其他文件。 */
+export function extract(root = requireSource(), site = readSiteConfig(), write = true) {
+  const meta = collectMeta(root, site);
+  const names = collectNames(root, site);
+  const icons = collectIcons(root, site, names);
+  const recipes = collectRecipes(root, names.entries);
+  const overrides = parse(fs.readFileSync(path.join(generatedDir(),'../config-overrides.yaml'),'utf8'));
+  const config = collectConfig(root, readLang(root), overrides);
+  const data = { meta, names, icons, recipes, config, facts:collectFacts(root) };
+  if (write) for (const [key,value] of Object.entries(data)) writeJson(path.join(generatedDir(),key+'.json'),value);
+  console.log(write ? '写入快照' : '检查快照', meta.modVersion, namesStats(names), {
+    图标: Object.keys(icons).length, 配方产物: Object.keys(recipes.byResult).length, 其他配方: recipes.special.length,
+    配置节: config.sections.length, 配置项: config.sections.flatMap(s=>s.options).length, 已排除旧键: config.staleLangKeys.length,
+  });
+  return data;
+}
+
+/** 命令行入口：--check 只打印统计。 */
 function main() {
   try {
     const sourceRoot = requireSource();
     const site = readSiteConfig();
-    runSteps(sourceRoot, site, !process.argv.includes('--check'));
+    extract(sourceRoot, site, !process.argv.includes('--check'));
   } catch (err) {
     console.error(`提取失败：${err.message}`);
     process.exitCode = 1;

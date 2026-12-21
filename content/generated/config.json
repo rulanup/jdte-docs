@@ -1,0 +1,4198 @@
+{
+  "files": {
+    "common": {
+      "path": "config/jdte/jdte.toml",
+      "scope": "COMMON"
+    },
+    "local": {
+      "path": "config/jdte/time-accelerator-local.toml",
+      "scope": "CLIENT"
+    },
+    "server": {
+      "path": "world/serverconfig/jdte/time-accelerator-server.toml",
+      "scope": "SERVER"
+    }
+  },
+  "sections": [
+    {
+      "filename": "UpgradesConfig.java",
+      "id": "common/upgrades",
+      "key": "upgrades",
+      "options": [
+        {
+          "commentEn": "Number of extra filter slots per filter upgrade card",
+          "default": 9,
+          "desc": "每个过滤升级卡增加的额外过滤槽数量",
+          "field": "filterSlotsPerUpgrade",
+          "key": "filterSlotsPerUpgrade",
+          "langKey": "upgrades.filterSlotsPerUpgrade",
+          "name": "每个升级过滤槽数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            27
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Underclock energy cost multiplier (0.2 = 20% of original)",
+          "default": 0.2,
+          "desc": "降频能耗倍率（0.2 = 原始的 20%）",
+          "field": "underclockEnergyMultiplier",
+          "key": "underclockEnergyMultiplier",
+          "langKey": "upgrades.underclockEnergyMultiplier",
+          "name": "降频能耗倍率",
+          "nameSource": "lang",
+          "range": [
+            0.01,
+            1
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Overclock energy cost multiplier (3 = 3x original)",
+          "default": 3,
+          "desc": "超频能耗倍率（3 = 原始的 3 倍）",
+          "field": "overclockEnergyMultiplier",
+          "key": "overclockEnergyMultiplier",
+          "langKey": "upgrades.overclockEnergyMultiplier",
+          "name": "超频能耗倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            10
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Underclock tick speed (locks machine to this tick interval)",
+          "default": 40,
+          "desc": "降频 tick 速度（锁定机器到此 tick 间隔）",
+          "field": "underclockTickSpeed",
+          "key": "underclockTickSpeed",
+          "langKey": "upgrades.underclockTickSpeed",
+          "name": "降频 Tick 速度",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Overclock tick speed (locks machine to this tick interval)",
+          "default": 1,
+          "desc": "超频 tick 速度（锁定机器到此 tick 间隔）",
+          "field": "overclockTickSpeed",
+          "key": "overclockTickSpeed",
+          "langKey": "upgrades.overclockTickSpeed",
+          "name": "超频 Tick 速度",
+          "nameSource": "lang",
+          "range": [
+            1,
+            10
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Base area radius for range upgrade",
+          "default": 5,
+          "desc": "范围升级的基础区域半径",
+          "field": "baseAreaRadius",
+          "key": "baseAreaRadius",
+          "langKey": "upgrades.baseAreaRadius",
+          "name": "基础区域半径",
+          "nameSource": "lang",
+          "range": [
+            1,
+            50
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Base area offset for range upgrade",
+          "default": 9,
+          "desc": "范围升级的基础区域偏移",
+          "field": "baseAreaOffset",
+          "key": "baseAreaOffset",
+          "langKey": "upgrades.baseAreaOffset",
+          "name": "基础区域偏移",
+          "nameSource": "lang",
+          "range": [
+            0,
+            50
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "升级系统设置"
+    },
+    {
+      "filename": "TimeAcceleratorConfig.java",
+      "id": "common/timeAccelerator",
+      "key": "timeAccelerator",
+      "options": [
+        {
+          "commentEn": "Base fluid capacity for time accelerators (mB)",
+          "default": 1000,
+          "desc": "时间加速器的基础流体容量（mB）",
+          "field": "timeAcceleratorBaseFluidCapacity",
+          "key": "timeAcceleratorBaseFluidCapacity",
+          "langKey": "timeAccelerator.timeAcceleratorBaseFluidCapacity",
+          "name": "基础流体容量",
+          "nameSource": "lang",
+          "range": [
+            100,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Time accelerator fluid cost multiplier. 1.0 matches the JDT Time Wand cost spread over 30 seconds.",
+          "default": 1,
+          "desc": "初级/高级/扩展档位 1/2/5 倍成本之前的基础时间流体消耗倍率。1.0 表示按 JDT 时间手杖 30 秒消耗折算。",
+          "field": "timeAcceleratorFluidCostMultiplier",
+          "key": "timeAcceleratorFluidCostMultiplier",
+          "langKey": "timeAccelerator.timeAcceleratorFluidCostMultiplier",
+          "name": "流体消耗倍率",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Basic time accelerator default multiplier",
+          "default": 16,
+          "desc": "初级时间加速器默认倍率",
+          "field": "basicTimeAcceleratorDefaultMultiplier",
+          "key": "basicTimeAcceleratorDefaultMultiplier",
+          "langKey": "timeAccelerator.basicTimeAcceleratorDefaultMultiplier",
+          "name": "初级默认倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Basic time accelerator overclock multiplier",
+          "default": 32,
+          "desc": "初级时间加速器超频倍率",
+          "field": "basicTimeAcceleratorOverclockMultiplier",
+          "key": "basicTimeAcceleratorOverclockMultiplier",
+          "langKey": "timeAccelerator.basicTimeAcceleratorOverclockMultiplier",
+          "name": "初级超频倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Advanced time accelerator energy capacity",
+          "default": 200000,
+          "desc": "高级时间加速器能量容量",
+          "field": "advancedTimeAcceleratorEnergyCapacity",
+          "key": "advancedTimeAcceleratorEnergyCapacity",
+          "langKey": "timeAccelerator.advancedTimeAcceleratorEnergyCapacity",
+          "name": "高级能量容量",
+          "nameSource": "lang",
+          "range": [
+            10000,
+            10000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Advanced time accelerator max adjustable multiplier",
+          "default": 64,
+          "desc": "高级时间加速器最大可调节倍率",
+          "field": "advancedTimeAcceleratorMaxMultiplier",
+          "key": "advancedTimeAcceleratorMaxMultiplier",
+          "langKey": "timeAccelerator.advancedTimeAcceleratorMaxMultiplier",
+          "name": "高级最大倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Advanced time accelerator overclock multiplier",
+          "default": 128,
+          "desc": "高级时间加速器超频倍率",
+          "field": "advancedTimeAcceleratorOverclockMultiplier",
+          "key": "advancedTimeAcceleratorOverclockMultiplier",
+          "langKey": "timeAccelerator.advancedTimeAcceleratorOverclockMultiplier",
+          "name": "高级超频倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            10000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Advanced time accelerator default multiplier",
+          "default": 4,
+          "desc": "高级时间加速器默认倍率",
+          "field": "advancedTimeAcceleratorDefaultMultiplier",
+          "key": "advancedTimeAcceleratorDefaultMultiplier",
+          "langKey": "timeAccelerator.advancedTimeAcceleratorDefaultMultiplier",
+          "name": "高级默认倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Extended time accelerator maximum adjustable multiplier",
+          "default": 512,
+          "desc": "扩展高级时间加速器的最大可调节倍率",
+          "field": "extendedTimeAcceleratorMaxMultiplier",
+          "key": "extendedTimeAcceleratorMaxMultiplier",
+          "langKey": "timeAccelerator.extendedTimeAcceleratorMaxMultiplier",
+          "name": "扩展最大倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            10000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Extended time accelerator multiplier with Overclock or Creative Upgrade",
+          "default": 1024,
+          "desc": "扩展高级时间加速器安装超频或创造升级后的倍率",
+          "field": "extendedTimeAcceleratorOverclockMultiplier",
+          "key": "extendedTimeAcceleratorOverclockMultiplier",
+          "langKey": "timeAccelerator.extendedTimeAcceleratorOverclockMultiplier",
+          "name": "扩展超频倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum managed virtual ticks executed per server tick. Work above this limit remains queued.",
+          "default": 4096,
+          "desc": "每个服务器 tick 最多执行的受管虚拟 tick 数；超出部分继续排队，不受当前 MSPT 影响",
+          "field": "timeAcceleratorMaxExecutionsPerTick",
+          "key": "timeAcceleratorMaxExecutionsPerTick",
+          "langKey": "timeAccelerator.timeAcceleratorMaxExecutionsPerTick",
+          "name": "每 tick 执行上限",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum random-ticking block positions scanned per server tick",
+          "default": 16384,
+          "desc": "每个服务器 tick 最多扫描的随机刻方块位置数",
+          "field": "timeAcceleratorMaxScannedBlocksPerTick",
+          "key": "timeAcceleratorMaxScannedBlocksPerTick",
+          "langKey": "timeAccelerator.timeAcceleratorMaxScannedBlocksPerTick",
+          "name": "每 tick 扫描上限",
+          "nameSource": "lang",
+          "range": [
+            256,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum paid virtual ticks retained per Time Accelerator target",
+          "default": 1000000,
+          "desc": "每个活动目标最多保留的已付费虚拟 tick 数",
+          "field": "timeAcceleratorMaxPendingTicks",
+          "key": "timeAcceleratorMaxPendingTicks",
+          "langKey": "timeAccelerator.timeAcceleratorMaxPendingTicks",
+          "name": "待执行 tick 上限",
+          "nameSource": "lang",
+          "range": [
+            1024,
+            100000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum virtual ticks processed for one target before rotating to the next target",
+          "default": 64,
+          "desc": "轮换到其他目标前为当前目标执行的虚拟 tick 数",
+          "field": "timeAcceleratorExecutionBatchSize",
+          "key": "timeAcceleratorExecutionBatchSize",
+          "langKey": "timeAccelerator.timeAcceleratorExecutionBatchSize",
+          "name": "执行批量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            4096
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ticks between random-ticking block target cache refreshes",
+          "default": 20,
+          "desc": "刷新随机刻方块目标缓存的间隔 tick 数",
+          "field": "timeAcceleratorRandomRefreshInterval",
+          "key": "timeAcceleratorRandomRefreshInterval",
+          "langKey": "timeAccelerator.timeAcceleratorRandomRefreshInterval",
+          "name": "随机刻目标刷新间隔",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1200
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ticks between block entity machine target cache refreshes",
+          "default": 20,
+          "desc": "刷新方块实体机器目标缓存的间隔 tick 数",
+          "field": "timeAcceleratorMachineRefreshInterval",
+          "key": "timeAcceleratorMachineRefreshInterval",
+          "langKey": "timeAccelerator.timeAcceleratorMachineRefreshInterval",
+          "name": "机器目标刷新间隔",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1200
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Allow Time Accelerators with an AE Acceleration Upgrade to invoke AE2 IGridTickable services",
+          "default": true,
+          "desc": "允许装有 AE 加速升级的时间加速器加速 AE2；JDTE-AE 附属启用完整 Grid 生命周期",
+          "field": "timeAcceleratorAE2Enabled",
+          "key": "timeAcceleratorAE2Enabled",
+          "langKey": "timeAccelerator.timeAcceleratorAE2Enabled",
+          "name": "AE2 加速",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Enable visual overlay effect entities on accelerated blocks. Set to false to disable effect entities and reduce network packet traffic.",
+          "default": true,
+          "desc": "启用加速方块上方的视觉覆盖层实体。设为 false 可完全禁用特效实体并降低网络数据包开销。",
+          "field": "timeAcceleratorEffectsEnabled",
+          "key": "timeAcceleratorEffectsEnabled",
+          "langKey": "timeAccelerator.timeAcceleratorEffectsEnabled",
+          "name": "时间加速器视觉特效",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ultimate Time Wand Time Fluid capacity (mB)",
+          "default": 800000,
+          "desc": null,
+          "field": "ultimateTimeWandFluidCapacity",
+          "key": "ultimateTimeWandFluidCapacity",
+          "langKey": "timeAccelerator.ultimateTimeWandFluidCapacity",
+          "name": "顶级时间手杖时间流体容量",
+          "nameSource": "lang-by-key",
+          "range": [
+            1000,
+            100000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ultimate Time Wand FE capacity",
+          "default": 10000000,
+          "desc": null,
+          "field": "ultimateTimeWandEnergyCapacity",
+          "key": "ultimateTimeWandEnergyCapacity",
+          "langKey": "timeAccelerator.ultimateTimeWandEnergyCapacity",
+          "name": "顶级时间手杖能量容量",
+          "nameSource": "lang-by-key",
+          "range": [
+            10000,
+            1000000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ultimate Time Wand effect duration (ticks)",
+          "default": 600,
+          "desc": null,
+          "field": "ultimateTimeWandDuration",
+          "key": "ultimateTimeWandDuration",
+          "langKey": "timeAccelerator.ultimateTimeWandDuration",
+          "name": "顶级时间手杖持续时间",
+          "nameSource": "lang-by-key",
+          "range": [
+            1,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ultimate Time Wand base multiplier cost multiplier",
+          "default": 1,
+          "desc": null,
+          "field": "ultimateTimeWandBaseCostMultiplier",
+          "key": "ultimateTimeWandBaseCostMultiplier",
+          "langKey": "timeAccelerator.ultimateTimeWandBaseCostMultiplier",
+          "name": "顶级时间手杖时间流体消耗倍率",
+          "nameSource": "lang-by-key",
+          "range": [
+            0,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ultimate Time Wand FE base cost multiplier",
+          "default": 1,
+          "desc": null,
+          "field": "ultimateTimeWandEnergyCostMultiplier",
+          "key": "ultimateTimeWandEnergyCostMultiplier",
+          "langKey": "timeAccelerator.ultimateTimeWandEnergyCostMultiplier",
+          "name": "顶级时间手杖能量消耗倍率",
+          "nameSource": "lang-by-key",
+          "range": [
+            0,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Keep fractional Ultimate Time Wand fluid cost between settlements",
+          "default": true,
+          "desc": null,
+          "field": "ultimateTimeWandFractionalFluidSettlement",
+          "key": "ultimateTimeWandFractionalFluidSettlement",
+          "langKey": "timeAccelerator.ultimateTimeWandFractionalFluidSettlement",
+          "name": "保留顶级时间手杖小数流体消耗",
+          "nameSource": "lang-by-key",
+          "range": null,
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "时间加速器设置"
+    },
+    {
+      "filename": "EntityAcceleratorConfig.java",
+      "id": "common/entityAccelerator",
+      "key": "entityAccelerator",
+      "options": [
+        {
+          "commentEn": null,
+          "default": 200000,
+          "desc": null,
+          "field": "advancedEnergyCapacity",
+          "key": "advancedEnergyCapacity",
+          "langKey": "entityAccelerator.advancedEnergyCapacity",
+          "name": "高级储能上限（FE）",
+          "nameSource": "override",
+          "range": [
+            1000,
+            100000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 500000,
+          "desc": null,
+          "field": "extendedEnergyCapacity",
+          "key": "extendedEnergyCapacity",
+          "langKey": "entityAccelerator.extendedEnergyCapacity",
+          "name": "扩展储能上限（FE）",
+          "nameSource": "override",
+          "range": [
+            1000,
+            100000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 10000,
+          "desc": null,
+          "field": "baseFluidCapacity",
+          "key": "baseFluidCapacity",
+          "langKey": "entityAccelerator.baseFluidCapacity",
+          "name": "基础储罐容量（mB）",
+          "nameSource": "override",
+          "range": [
+            100,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 4,
+          "desc": null,
+          "field": "advancedDefaultMultiplier",
+          "key": "advancedDefaultMultiplier",
+          "langKey": "entityAccelerator.advancedDefaultMultiplier",
+          "name": "高级默认倍率",
+          "nameSource": "override",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64,
+          "desc": null,
+          "field": "advancedMaxMultiplier",
+          "key": "advancedMaxMultiplier",
+          "langKey": "entityAccelerator.advancedMaxMultiplier",
+          "name": "高级倍率上限",
+          "nameSource": "override",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 128,
+          "desc": null,
+          "field": "advancedOverclockMultiplier",
+          "key": "advancedOverclockMultiplier",
+          "langKey": "entityAccelerator.advancedOverclockMultiplier",
+          "name": "高级超频倍率",
+          "nameSource": "override",
+          "range": [
+            1,
+            256
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 512,
+          "desc": null,
+          "field": "extendedMaxMultiplier",
+          "key": "extendedMaxMultiplier",
+          "langKey": "entityAccelerator.extendedMaxMultiplier",
+          "name": "扩展倍率上限",
+          "nameSource": "override",
+          "range": [
+            1,
+            512
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 1024,
+          "desc": null,
+          "field": "extendedOverclockMultiplier",
+          "key": "extendedOverclockMultiplier",
+          "langKey": "entityAccelerator.extendedOverclockMultiplier",
+          "name": "扩展超频倍率",
+          "nameSource": "override",
+          "range": [
+            1,
+            1024
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 1,
+          "desc": null,
+          "field": "fluidCostMultiplier",
+          "key": "fluidCostMultiplier",
+          "langKey": "entityAccelerator.fluidCostMultiplier",
+          "name": "时间流体消耗倍率",
+          "nameSource": "override",
+          "range": [
+            0,
+            100
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 2,
+          "desc": null,
+          "field": "advancedTierFluidCostMultiplier",
+          "key": "advancedTierFluidCostMultiplier",
+          "langKey": "entityAccelerator.advancedTierFluidCostMultiplier",
+          "name": "高级流体消耗系数",
+          "nameSource": "override",
+          "range": [
+            0.1,
+            100
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 5,
+          "desc": null,
+          "field": "extendedTierFluidCostMultiplier",
+          "key": "extendedTierFluidCostMultiplier",
+          "langKey": "entityAccelerator.extendedTierFluidCostMultiplier",
+          "name": "扩展流体消耗系数",
+          "nameSource": "override",
+          "range": [
+            0.1,
+            100
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 32,
+          "desc": null,
+          "field": "advancedMaxEntitiesPerTick",
+          "key": "advancedMaxEntitiesPerTick",
+          "langKey": "entityAccelerator.advancedMaxEntitiesPerTick",
+          "name": "高级每 tick 最多处理的实体数",
+          "nameSource": "override",
+          "range": [
+            1,
+            512
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64,
+          "desc": null,
+          "field": "extendedMaxEntitiesPerTick",
+          "key": "extendedMaxEntitiesPerTick",
+          "langKey": "entityAccelerator.extendedMaxEntitiesPerTick",
+          "name": "扩展每 tick 最多处理的实体数",
+          "nameSource": "override",
+          "range": [
+            1,
+            512
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "实体加速器"
+    },
+    {
+      "filename": "TimeFreezerConfig.java",
+      "id": "common/timeFreezer",
+      "key": "timeFreezer",
+      "options": [
+        {
+          "commentEn": null,
+          "default": 8000,
+          "desc": "时间定格器与扩展时间定格器的时间流体槽容量（mB）",
+          "field": "timeFreezerFluidCapacity",
+          "key": "fluidCapacity",
+          "langKey": "timeFreezer.fluidCapacity",
+          "name": "时间流体容量",
+          "nameSource": "lang",
+          "range": [
+            100,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Time Fluid consumed per tick while the Time Freezer freezes time and weather",
+          "default": 100,
+          "desc": "定格时间与天气时每 Tick 消耗的时间流体",
+          "field": "timeFreezerFluidPerTick",
+          "key": "fluidPerTick",
+          "langKey": "timeFreezer.fluidPerTick",
+          "name": "每 Tick 时间流体消耗",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 200000,
+          "desc": "时间定格器与扩展时间定格器的 FE 容量",
+          "field": "timeFreezerEnergyCapacity",
+          "key": "energyCapacity",
+          "langKey": "timeFreezer.energyCapacity",
+          "name": "能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "FE consumed per tick while the Time Freezer freezes time and weather",
+          "default": 100,
+          "desc": "定格时间与天气时每 Tick 消耗的 FE",
+          "field": "timeFreezerEnergyPerTick",
+          "key": "energyPerTick",
+          "langKey": "timeFreezer.energyPerTick",
+          "name": "每 Tick 耗能",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100000
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "时间定格器设置"
+    },
+    {
+      "filename": "UltimatePortalGunConfig.java",
+      "id": "common/ultimatePortalGun",
+      "key": "ultimatePortalGun",
+      "options": [
+        {
+          "commentEn": "Portal Fluid capacity in mB (1000 B default)",
+          "default": 1000000,
+          "desc": "传送流体罐容量（mB，默认 1000 B）",
+          "field": "ultimatePortalGunFluidCapacity",
+          "key": "fluidCapacity",
+          "langKey": "ultimatePortalGun.fluidCapacity",
+          "name": "传送流体容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            100000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 1000000,
+          "desc": "顶级传送枪的 FE 容量",
+          "field": "ultimatePortalGunEnergyCapacity",
+          "key": "energyCapacity",
+          "langKey": "ultimatePortalGun.energyCapacity",
+          "name": "能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "FE consumed per teleport",
+          "default": 100,
+          "desc": "每次传送消耗的 FE",
+          "field": "energyCost",
+          "key": "energyCost",
+          "langKey": "ultimatePortalGun.energyCost",
+          "name": "每次传送耗能",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Dimensions excluded from the teleport dimension picker, using resource location ids (e.g. \"minecraft:the_end\")",
+          "default": [],
+          "desc": "从传送维度选择列表中隐藏的维度（资源位置 ID）",
+          "field": "teleportDimensionBlacklist",
+          "key": "teleportDimensionBlacklist",
+          "langKey": "ultimatePortalGun.teleportDimensionBlacklist",
+          "name": "传送维度黑名单",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "顶级传送枪设置"
+    },
+    {
+      "filename": "BioCrusherConfig.java",
+      "id": "common/bioCrusher",
+      "key": "bioCrusher",
+      "options": [
+        {
+          "commentEn": "Base fluid capacity for bio crusher (mB)",
+          "default": 16000,
+          "desc": "生物粉碎机基础流体容量（mB）",
+          "field": "bioCrusherFluidCapacity",
+          "key": "bioCrusherFluidCapacity",
+          "langKey": "bioCrusher.bioCrusherFluidCapacity",
+          "name": "流体容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Base energy cost per operation",
+          "default": 300,
+          "desc": "每次操作基础能量消耗",
+          "field": "bioCrusherEnergyCost",
+          "key": "bioCrusherEnergyCost",
+          "langKey": "bioCrusher.bioCrusherEnergyCost",
+          "name": "能量消耗",
+          "nameSource": "lang",
+          "range": [
+            10,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Base search radius for bio crusher",
+          "default": 2.5,
+          "desc": "生物粉碎机基础搜索半径",
+          "field": "bioCrusherBaseRadius",
+          "key": "bioCrusherBaseRadius",
+          "langKey": "bioCrusher.bioCrusherBaseRadius",
+          "name": "基础半径",
+          "nameSource": "lang",
+          "range": [
+            1,
+            20
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Experience fluid produced per actual experience point dropped by the entity (mB)",
+          "default": 1,
+          "desc": "实体实际掉落的每点经验转换为多少 mB 经验流体",
+          "field": "bioCrusherExperienceFluidMultiplier",
+          "key": "experienceFluidPerPoint",
+          "langKey": "bioCrusher.bioCrusherExperienceFluidMultiplier",
+          "name": "每点经验流体量",
+          "nameSource": "lang",
+          "range": [
+            0,
+            10000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Multiplier applied to the base output slots opened by each Capacity Upgrade (base is 9 slots per upgrade)",
+          "default": 2,
+          "desc": "每张容量升级开启的输出槽位数量倍率（基础 9 格，默认 2 倍即每张 +18 格）",
+          "field": "bioCrusherOutputSlotsPerCapacityUpgradeMultiplier",
+          "key": "bioCrusherOutputSlotsPerCapacityUpgradeMultiplier",
+          "langKey": "bioCrusher.bioCrusherOutputSlotsPerCapacityUpgradeMultiplier",
+          "name": "容量升级槽位倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            10
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Base damage dealt by bio crusher",
+          "default": 5,
+          "desc": "生物粉碎机基础伤害",
+          "field": "bioCrusherBaseDamage",
+          "key": "bioCrusherBaseDamage",
+          "langKey": "bioCrusher.bioCrusherBaseDamage",
+          "name": "基础伤害",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Base interval in ticks between bio crusher operations",
+          "default": 5,
+          "desc": "处理时间（tick）",
+          "field": "bioCrusherProcessTime",
+          "key": "bioCrusherProcessTime",
+          "langKey": "bioCrusher.bioCrusherProcessTime",
+          "name": "处理时间",
+          "nameSource": "lang",
+          "range": [
+            1,
+            200
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "When enabled, the bio crusher will not force-kill entities that survive its FakePlayer attack. Disabled by default so protected bosses can still be processed.",
+          "default": false,
+          "desc": "假玩家攻击后实体仍存活时不再强制击杀。默认关闭。",
+          "field": "bioCrusherRespectDamageRestrictions",
+          "key": "respectDamageRestrictions",
+          "langKey": "bioCrusher.bioCrusherRespectDamageRestrictions",
+          "name": "尊重伤害限制",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Allow Bio Crushers to automatically destroy Draconic Evolution Chaos Guardian Crystals. Disabled by default.",
+          "default": false,
+          "desc": "允许生物粉碎机自动破坏龙之研究的外层混沌守卫水晶。默认关闭。",
+          "field": "bioCrusherAllowDestroyChaosGuardianCrystals",
+          "key": "allowDestroyChaosGuardianCrystals",
+          "langKey": "bioCrusher.bioCrusherAllowDestroyChaosGuardianCrystals",
+          "name": "允许破坏混沌守卫水晶",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Allow Bio Crushers to instantly kill the Draconic Evolution Chaos Guardian with FakePlayer attribution. Disabled by default.",
+          "default": false,
+          "desc": "允许生物粉碎机使用带假玩家归因的伤害秒杀龙之研究混沌守卫。默认关闭。",
+          "field": "bioCrusherAllowInstantKillChaosGuardian",
+          "key": "allowInstantKillChaosGuardian",
+          "langKey": "bioCrusher.bioCrusherAllowInstantKillChaosGuardian",
+          "name": "允许秒杀混沌守卫",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Looting extra drop chance per level (0.5 = 50%)",
+          "default": 0.5,
+          "desc": "每级抢夺额外掉落概率（0.5 = 50%）",
+          "field": "lootingExtraDropChance",
+          "key": "lootingExtraDropChance",
+          "langKey": "bioCrusher.lootingExtraDropChance",
+          "name": "抢夺额外掉落概率",
+          "nameSource": "lang",
+          "range": [
+            0.01,
+            1
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Advanced bio crusher energy capacity",
+          "default": 100000,
+          "desc": "高级生物粉碎机能量容量",
+          "field": "advancedBioCrusherEnergyCapacity",
+          "key": "advancedBioCrusherEnergyCapacity",
+          "langKey": "bioCrusher.advancedBioCrusherEnergyCapacity",
+          "name": "高级能量容量",
+          "nameSource": "lang",
+          "range": [
+            10000,
+            10000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Extended bio crusher energy capacity",
+          "default": 200000,
+          "desc": "扩展生物粉碎机能量容量",
+          "field": "extendedBioCrusherEnergyCapacity",
+          "key": "extendedBioCrusherEnergyCapacity",
+          "langKey": "bioCrusher.extendedBioCrusherEnergyCapacity",
+          "name": "扩展能量容量",
+          "nameSource": "lang",
+          "range": [
+            10000,
+            10000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Max entities processed per tick (advanced)",
+          "default": 2,
+          "desc": "每 tick 处理的最大实体数（高级）",
+          "field": "advancedBioCrusherMaxEntities",
+          "key": "advancedBioCrusherMaxEntities",
+          "langKey": "bioCrusher.advancedBioCrusherMaxEntities",
+          "name": "高级最大实体数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Max entities processed per tick (extended)",
+          "default": 4,
+          "desc": "每 tick 处理的最大实体数（扩展）",
+          "field": "extendedBioCrusherMaxEntities",
+          "key": "extendedBioCrusherMaxEntities",
+          "langKey": "bioCrusher.extendedBioCrusherMaxEntities",
+          "name": "扩展最大实体数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "生物粉碎机设置"
+    },
+    {
+      "filename": "LifeExtractorConfig.java",
+      "id": "common/lifeExtractor",
+      "key": "lifeExtractor",
+      "options": [
+        {
+          "commentEn": "Life Fluid produced per point of the entity's current health (mB)",
+          "default": 0.1,
+          "desc": "实体每点当前生命值的基础生命流体量（mB，默认 0.1；机器最终应用 5 倍产量倍率）",
+          "field": "lifeExtractorFluidPerHealth",
+          "key": "fluidPerHealth",
+          "langKey": "lifeExtractor.fluidPerHealth",
+          "name": "每点当前生命值产量",
+          "nameSource": "lang",
+          "range": [
+            0.001,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Marginal yield loss for each complete 100-health band above the first 100 health",
+          "default": 10,
+          "desc": "超过前 100 点生命值后，每个 100 生命值区间的单位产率衰减（%，默认 10）",
+          "field": "lifeExtractorHighHealthLossPercent",
+          "key": "highHealthLossPercent",
+          "langKey": "lifeExtractor.highHealthLossPercent",
+          "name": "高生命值边际损耗",
+          "nameSource": "lang",
+          "range": [
+            0,
+            100
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "生命提取器设置"
+    },
+    {
+      "filename": "LootFabricatorConfig.java",
+      "id": "common/lootFabricator",
+      "key": "lootFabricator",
+      "options": [
+        {
+          "commentEn": "When disabled, dynamic Loot Fabricator JEI recipes are not generated; the machine remains usable.",
+          "default": true,
+          "desc": "关闭后，不再生成战利品制造机的动态 JEI 配方；机器仍可正常使用。",
+          "field": "lootFabricatorRecipeGenerationEnabled",
+          "key": "recipeGenerationEnabled",
+          "langKey": "lootFabricator.recipeGenerationEnabled",
+          "name": "启用配方生成",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Life Fluid consumed per successful loot fabrication operation (mB)",
+          "default": 20,
+          "desc": "每次成功制造战利品消耗的生命流体量（mB）",
+          "field": "lootFabricatorLifeFluidCost",
+          "key": "lifeFluidCostV2",
+          "langKey": "lootFabricator.lifeFluidCost",
+          "name": "生命流体消耗",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Base Time Fluid cost per successful operation in fifths of one mB. Faster machine speeds multiply this cost; fractional costs carry across operations without loss.",
+          "default": 1,
+          "desc": "每次成功制造战利品的基础时间流体消耗单位，每单位为 0.2 mB。机器速度越快会按整数倍提高，不足 1 mB 的成本会跨批次累计。",
+          "field": "lootFabricatorBaseTimeFluidCost",
+          "key": "baseTimeFluidCost",
+          "langKey": "lootFabricator.baseTimeFluidCost",
+          "name": "基础时间流体消耗",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Additional Life Fluid and Time Fluid cost per Looting Upgrade installed in a Loot Fabricator, in percent.",
+          "default": 50,
+          "desc": "战利品制造机每张抢夺升级额外增加的生命流体和时间流体消耗百分比",
+          "field": "lootFabricatorLootingFluidCostIncreasePercent",
+          "key": "lootingFluidCostIncreasePercent",
+          "langKey": "lootFabricator.lootingFluidCostIncreasePercent",
+          "name": "抢夺流体消耗增加",
+          "nameSource": "lang",
+          "range": [
+            0,
+            10000
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "战利品制造机设置"
+    },
+    {
+      "filename": "MineralExtractorConfig.java",
+      "id": "common/mineralExtractor",
+      "key": "mineralExtractor",
+      "options": [
+        {
+          "commentEn": null,
+          "default": 2000000,
+          "desc": null,
+          "field": "energyCapacity",
+          "key": "energyCapacity",
+          "langKey": "mineralExtractor.energyCapacity",
+          "name": "能量容量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64000,
+          "desc": null,
+          "field": "fluidCapacity",
+          "key": "fluidCapacity",
+          "langKey": "mineralExtractor.fluidCapacity",
+          "name": "经验/时间流体容量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 5000,
+          "desc": null,
+          "field": "energyPerCycle",
+          "key": "energyPerCycle",
+          "langKey": "mineralExtractor.energyPerCycle",
+          "name": "每批能量消耗",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Optional fortune fluid consumed per bonus-yield batch. Base production does not require it; 0 makes the bonus free.",
+          "default": 25,
+          "desc": "每个获得时运增产的批次消耗的可选流体量；不供应时仍可正常生产。设为 0 时免费获得时运加成。",
+          "field": "experienceFluidPerCycle",
+          "key": "experienceFluidPerCycle",
+          "langKey": "mineralExtractor.experienceFluidPerCycle",
+          "name": "每批时运流体消耗",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Optional acceleration fluid consumed per extra batch above base 1x. Base batches do not consume it; 0 makes acceleration free.",
+          "default": 5,
+          "desc": "仅超出基础 1x 的额外批次消耗此流体，基础批次不消耗。设为 0 时加速不消耗流体。",
+          "field": "timeFluidPerAcceleratedCycle",
+          "key": "timeFluidPerAcceleratedCycle",
+          "langKey": "mineralExtractor.timeFluidPerAcceleratedCycle",
+          "name": "每个额外加速批次时间流体消耗",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 100,
+          "desc": null,
+          "field": "fortuneBonusPercent",
+          "key": "fortuneBonusPercent",
+          "langKey": "mineralExtractor.fortuneBonusPercent",
+          "name": "时运产率加成",
+          "nameSource": "lang",
+          "range": [
+            0,
+            10000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 20,
+          "desc": null,
+          "field": "processTicks",
+          "key": "processTicks",
+          "langKey": "mineralExtractor.processTicks",
+          "name": "基础处理时间",
+          "nameSource": "lang",
+          "range": [
+            1,
+            72000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 20,
+          "desc": null,
+          "field": "settlementInterval",
+          "key": "settlementInterval",
+          "langKey": "mineralExtractor.settlementInterval",
+          "name": "结算间隔",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1200
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 1,
+          "desc": null,
+          "field": "defaultMultiplier",
+          "key": "defaultMultiplier",
+          "langKey": "mineralExtractor.defaultMultiplier",
+          "name": "默认速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1024
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 32,
+          "desc": null,
+          "field": "maxMultiplier",
+          "key": "maxMultiplier",
+          "langKey": "mineralExtractor.maxMultiplier",
+          "name": "普通最大速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            32
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64,
+          "desc": null,
+          "field": "overclockMaxMultiplier",
+          "key": "overclockMaxMultiplier",
+          "langKey": "mineralExtractor.overclockMaxMultiplier",
+          "name": "超频最大速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 65536,
+          "desc": null,
+          "field": "maxCyclesPerSettlement",
+          "key": "maxCyclesPerSettlement",
+          "langKey": "mineralExtractor.maxCyclesPerSettlement",
+          "name": "单次最大结算批次",
+          "nameSource": "lang",
+          "range": [
+            1,
+            10000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 20000000,
+          "desc": null,
+          "field": "maxPendingWork",
+          "key": "maxPendingWork",
+          "langKey": "mineralExtractor.maxPendingWork",
+          "name": "最大待处理工作量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            "9223372036854775807"
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "矿物提取机设置"
+    },
+    {
+      "filename": "SenderReceiverConfig.java",
+      "id": "common/senderReceiver",
+      "key": "senderReceiver",
+      "options": [
+        {
+          "commentEn": "Internal storage slots for item sender/receiver",
+          "default": 9,
+          "desc": "物品发送器/接收器内部存储槽位数",
+          "field": "senderStorageSlots",
+          "key": "senderStorageSlots",
+          "langKey": "senderReceiver.senderStorageSlots",
+          "name": "存储槽位",
+          "nameSource": "lang",
+          "range": [
+            1,
+            54
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Advanced item sender energy capacity",
+          "default": 50000,
+          "desc": "高级物品发送器能量容量",
+          "field": "advancedItemSenderEnergyCapacity",
+          "key": "advancedItemSenderEnergyCapacity",
+          "langKey": "senderReceiver.advancedItemSenderEnergyCapacity",
+          "name": "高级物品能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            10000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Advanced item sender energy cost per cycle",
+          "default": 500,
+          "desc": "高级物品发送器每次操作能量消耗",
+          "field": "advancedItemSenderEnergyCost",
+          "key": "advancedItemSenderEnergyCost",
+          "langKey": "senderReceiver.advancedItemSenderEnergyCost",
+          "name": "高级物品能量消耗",
+          "nameSource": "lang",
+          "range": [
+            10,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Extended item sender energy capacity",
+          "default": 100000,
+          "desc": "扩展物品发送器能量容量",
+          "field": "extendedItemSenderEnergyCapacity",
+          "key": "extendedItemSenderEnergyCapacity",
+          "langKey": "senderReceiver.extendedItemSenderEnergyCapacity",
+          "name": "扩展物品能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            10000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Advanced fluid sender energy capacity",
+          "default": 50000,
+          "desc": "高级流体发送器能量容量",
+          "field": "advancedFluidSenderEnergyCapacity",
+          "key": "advancedFluidSenderEnergyCapacity",
+          "langKey": "senderReceiver.advancedFluidSenderEnergyCapacity",
+          "name": "高级流体能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            10000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Advanced fluid sender energy cost per cycle",
+          "default": 500,
+          "desc": "高级流体发送器每次操作能量消耗",
+          "field": "advancedFluidSenderEnergyCost",
+          "key": "advancedFluidSenderEnergyCost",
+          "langKey": "senderReceiver.advancedFluidSenderEnergyCost",
+          "name": "高级流体能量消耗",
+          "nameSource": "lang",
+          "range": [
+            10,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Extended fluid sender energy capacity",
+          "default": 100000,
+          "desc": "扩展流体发送器能量容量",
+          "field": "extendedFluidSenderEnergyCapacity",
+          "key": "extendedFluidSenderEnergyCapacity",
+          "langKey": "senderReceiver.extendedFluidSenderEnergyCapacity",
+          "name": "扩展流体能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            10000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Fluid sender/receiver base fluid capacity (mB)",
+          "default": 8000,
+          "desc": "流体发送器/接收器基础流体容量（mB）",
+          "field": "fluidSenderFluidCapacity",
+          "key": "fluidSenderFluidCapacity",
+          "langKey": "senderReceiver.fluidSenderFluidCapacity",
+          "name": "流体容量",
+          "nameSource": "lang",
+          "range": [
+            100,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "When enabled, Fluid Senders move all available internal fluid per operation instead of using the configured fluid batch limits",
+          "default": true,
+          "desc": "流体发送器每次操作发送内部全部可用流体，不受普通和超频批量上限限制",
+          "field": "fluidSenderUnlimitedTransfer",
+          "key": "fluidSenderUnlimitedTransfer",
+          "langKey": "senderReceiver.fluidSenderUnlimitedTransfer",
+          "name": "流体发送器无限批量",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum items transferred per side and auto I/O operation. Default matches Logistics Network's Netherite tier.",
+          "default": 10000,
+          "desc": "每个方向单次自动 I/O 操作最多传输的物品数量",
+          "field": "autoIoItemTransferRate",
+          "key": "autoIoItemTransferRate",
+          "langKey": "senderReceiver.autoIoItemTransferRate",
+          "name": "自动 I/O 物品批量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum fluid transferred per side and auto I/O operation in mB. Default matches Logistics Network's Netherite tier.",
+          "default": 1000000,
+          "desc": "每个方向单次自动 I/O 操作最多传输的流体量（mB）",
+          "field": "autoIoFluidTransferRate",
+          "key": "autoIoFluidTransferRate",
+          "langKey": "senderReceiver.autoIoFluidTransferRate",
+          "name": "自动 I/O 流体批量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum items moved per sender/receiver operation without Overclock. Default matches Logistics Network's Diamond tier.",
+          "default": 64,
+          "desc": "未安装超频升级时，发送器/接收器单次操作最多传输的物品数量",
+          "field": "senderReceiverItemTransferRate",
+          "key": "senderReceiverItemTransferRate",
+          "langKey": "senderReceiver.senderReceiverItemTransferRate",
+          "name": "物品传输批量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum items moved per sender/receiver operation with Overclock or Creative. Default matches Logistics Network's Netherite tier.",
+          "default": 10000,
+          "desc": "安装超频或创造升级时，发送器/接收器单次操作最多传输的物品数量",
+          "field": "senderReceiverOverclockItemTransferRate",
+          "key": "senderReceiverOverclockItemTransferRate",
+          "langKey": "senderReceiver.senderReceiverOverclockItemTransferRate",
+          "name": "超频物品批量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum fluid moved per sender/receiver operation without Overclock in mB. Default matches Logistics Network's Diamond tier.",
+          "default": 20000,
+          "desc": "未安装超频升级时，发送器/接收器单次操作最多传输的流体量（mB）",
+          "field": "senderReceiverFluidTransferRate",
+          "key": "senderReceiverFluidTransferRate",
+          "langKey": "senderReceiver.senderReceiverFluidTransferRate",
+          "name": "流体传输批量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum fluid moved per sender/receiver operation with Overclock or Creative in mB. Default matches Logistics Network's Netherite tier.",
+          "default": 1000000,
+          "desc": "安装超频或创造升级时，发送器/接收器单次操作最多传输的流体量（mB）",
+          "field": "senderReceiverOverclockFluidTransferRate",
+          "key": "senderReceiverOverclockFluidTransferRate",
+          "langKey": "senderReceiver.senderReceiverOverclockFluidTransferRate",
+          "name": "超频流体批量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Initial idle retry delay for auto I/O and sender/receiver transfers in ticks",
+          "default": 10,
+          "desc": "传输未移动任何内容后的初始重试间隔（tick）",
+          "field": "transferFailureBackoffStart",
+          "key": "transferFailureBackoffStart",
+          "langKey": "senderReceiver.transferFailureBackoffStart",
+          "name": "空闲重试初始间隔",
+          "nameSource": "lang",
+          "range": [
+            1,
+            200
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum idle retry delay for auto I/O and sender/receiver transfers in ticks",
+          "default": 40,
+          "desc": "持续空闲时的最大重试间隔（tick）",
+          "field": "transferFailureBackoffMax",
+          "key": "transferFailureBackoffMax",
+          "langKey": "senderReceiver.transferFailureBackoffMax",
+          "name": "空闲重试最大间隔",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1200
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "发送器/接收器设置"
+    },
+    {
+      "filename": "AdvancedItemCollectorConfig.java",
+      "id": "common/advancedItemCollector",
+      "key": "advancedItemCollector",
+      "options": [
+        {
+          "commentEn": "Directly transfer oversized container slots before player block breaking creates item entities",
+          "default": true,
+          "desc": "在破坏方块生成掉落实体前，直接转移容器中的超大堆叠",
+          "field": "advancedItemCollectorPreDrainEnabled",
+          "key": "preDrainEnabled",
+          "langKey": "advancedItemCollector.preDrainEnabled",
+          "name": "破坏前超大堆叠直传",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Minimum item count in one source slot that enables pre-break direct transfer",
+          "default": 10000000,
+          "desc": "源容器单个槽位达到此物品数量时启用破坏前直传",
+          "field": "advancedItemCollectorPreDrainThreshold",
+          "key": "preDrainThreshold",
+          "langKey": "advancedItemCollector.preDrainThreshold",
+          "name": "破坏前直传阈值",
+          "nameSource": "lang",
+          "range": [
+            65,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Use direct AE2 ME storage insertion when the attached interface item handler cannot accept a complete collected stack",
+          "default": true,
+          "desc": "ME 接口普通物品能力无法完整接收掉落物时，直接写入 AE2 ME 存储",
+          "field": "advancedItemCollectorMeDirectTransferEnabled",
+          "key": "meDirectTransferEnabled",
+          "langKey": "advancedItemCollector.meDirectTransferEnabled",
+          "name": "ME 网络直接传输",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Periodically collect item entities that already exist in configured collector areas",
+          "default": true,
+          "desc": "定期收集配置范围内已经存在的掉落实体",
+          "field": "advancedItemCollectorExistingItemScanEnabled",
+          "key": "existingItemScanEnabled",
+          "langKey": "advancedItemCollector.existingItemScanEnabled",
+          "name": "收集已有掉落物",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Minimum ticks between existing-item scans for each collector",
+          "default": 10,
+          "desc": "每台拾取器两次已有掉落物扫描之间的最小 tick 数",
+          "field": "advancedItemCollectorExistingItemScanInterval",
+          "key": "existingItemScanInterval",
+          "langKey": "advancedItemCollector.existingItemScanInterval",
+          "name": "已有掉落物扫描间隔",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1200
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum existing item entities processed by one collector scan",
+          "default": 256,
+          "desc": "每台拾取器单次扫描最多处理的已有掉落实体数量",
+          "field": "advancedItemCollectorExistingItemScanLimit",
+          "key": "existingItemScanLimit",
+          "langKey": "advancedItemCollector.existingItemScanLimit",
+          "name": "已有掉落物扫描上限",
+          "nameSource": "lang",
+          "range": [
+            1,
+            4096
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "高级物品拾取器设置"
+    },
+    {
+      "filename": "EntitySuppressorConfig.java",
+      "id": "common/entitySuppressor",
+      "key": "entitySuppressor",
+      "options": [
+        {
+          "commentEn": null,
+          "default": 200000,
+          "desc": null,
+          "field": "entitySuppressorEnergyCapacity",
+          "key": "energyCapacity",
+          "langKey": "entitySuppressor.energyCapacity",
+          "name": "能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            100000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 250,
+          "desc": null,
+          "field": "entitySuppressorEnergyPerTick",
+          "key": "energyPerTick",
+          "langKey": "entitySuppressor.energyPerTick",
+          "name": "每工作 Tick 耗能",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": true,
+          "desc": null,
+          "field": "entitySuppressorProtectNamed",
+          "key": "protectNamed",
+          "langKey": "entitySuppressor.protectNamed",
+          "name": "保护命名实体",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": true,
+          "desc": null,
+          "field": "entitySuppressorProtectTamed",
+          "key": "protectTamed",
+          "langKey": "entitySuppressor.protectTamed",
+          "name": "保护已驯服实体",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": true,
+          "desc": null,
+          "field": "entitySuppressorProtectBosses",
+          "key": "protectBosses",
+          "langKey": "entitySuppressor.protectBosses",
+          "name": "保护 Boss 实体",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Periodically remove matching existing entities while Block Entities mode is active",
+          "default": false,
+          "desc": null,
+          "field": "entitySuppressorRemoveExisting",
+          "key": "removeExistingEntities",
+          "langKey": "entitySuppressor.removeExisting",
+          "name": "清除已有匹配实体",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "实体抑制器"
+    },
+    {
+      "filename": "RangeBlockerConfig.java",
+      "id": "common/rangeBlocker",
+      "key": "rangeBlocker",
+      "options": [
+        {
+          "commentEn": null,
+          "default": 200000,
+          "desc": null,
+          "field": "rangeBlockerEnergyCapacity",
+          "key": "energyCapacity",
+          "langKey": "rangeBlocker.energyCapacity",
+          "name": "能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            100000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 250,
+          "desc": null,
+          "field": "rangeBlockerContainmentEnergyPerTick",
+          "key": "containmentEnergyPerTick",
+          "langKey": "rangeBlocker.containmentEnergyPerTick",
+          "name": "围困模式每工作 Tick 耗能",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "FE consumed per active Demagnetization tick",
+          "default": 1,
+          "desc": null,
+          "field": "rangeBlockerDemagnetizationEnergyPerTick",
+          "key": "demagnetizationEnergyPerTick",
+          "langKey": "rangeBlocker.demagnetizationEnergyPerTick",
+          "name": "退磁模式每工作 Tick 耗能",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "FE consumed every tick while Silence mode is active",
+          "default": 1,
+          "desc": null,
+          "field": "rangeBlockerSilenceEnergyPerTick",
+          "key": "silenceEnergyPerTick",
+          "langKey": "rangeBlocker.silenceEnergyPerTick",
+          "name": "消音模式每 Tick 耗能",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": true,
+          "desc": null,
+          "field": "rangeBlockerProtectNamed",
+          "key": "protectNamed",
+          "langKey": "rangeBlocker.protectNamed",
+          "name": "保护命名实体",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": true,
+          "desc": null,
+          "field": "rangeBlockerProtectTamed",
+          "key": "protectTamed",
+          "langKey": "rangeBlocker.protectTamed",
+          "name": "保护已驯服实体",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": true,
+          "desc": null,
+          "field": "rangeBlockerProtectBosses",
+          "key": "protectBosses",
+          "langKey": "rangeBlocker.protectBosses",
+          "name": "保护 Boss 实体",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Make Mekanism's MekaSuit magnetic attraction respect demagnetization fields",
+          "default": true,
+          "desc": null,
+          "field": "rangeBlockerMekanismIntegration",
+          "key": "mekanismIntegration",
+          "langKey": "rangeBlocker.mekanismIntegration",
+          "name": "Mekanism 退磁兼容",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Destroy non-player projectiles before they cross a Containment field boundary",
+          "default": true,
+          "desc": null,
+          "field": "rangeBlockerContainProjectiles",
+          "key": "containProjectiles",
+          "langKey": "rangeBlocker.containProjectiles",
+          "name": "围困非玩家投射物",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Contain projectiles with no owner, including modded projectiles that do not expose one",
+          "default": true,
+          "desc": null,
+          "field": "rangeBlockerContainOwnerlessProjectiles",
+          "key": "containOwnerlessProjectiles",
+          "langKey": "rangeBlocker.containOwnerlessProjectiles",
+          "name": "围困无所有者投射物",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Prevent explosions from contained projectiles from affecting blocks and entities outside the field",
+          "default": true,
+          "desc": null,
+          "field": "rangeBlockerContainProjectileExplosions",
+          "key": "containProjectileExplosions",
+          "langKey": "rangeBlocker.containProjectileExplosions",
+          "name": "限制投射物爆炸影响范围",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "范围屏蔽器"
+    },
+    {
+      "filename": "RepairTalismanConfig.java",
+      "id": "common/repairTalisman",
+      "key": "repairTalisman",
+      "options": [
+        {
+          "commentEn": "Durability points repaired per cycle for every damaged item while a Repair Talisman is in the inventory",
+          "default": 5,
+          "desc": "背包中携带修复护符时，每个修复周期为每件受损物品修复的耐久点数",
+          "field": "repairTalismanAmountPerCycle",
+          "key": "amountPerCycle",
+          "langKey": "repairTalisman.amountPerCycle",
+          "name": "每周期修复耐久",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ticks between repair cycles; 0 disables the talisman",
+          "default": 4,
+          "desc": "两次修复之间的间隔刻数；设为 0 时护符失效",
+          "field": "repairTalismanCycleInterval",
+          "key": "cycleInterval",
+          "langKey": "repairTalisman.cycleInterval",
+          "name": "修复周期（刻）",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1200
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "FE consumed per durability point repaired, drawn from charged energy items in the player's inventory; 0 makes repairs free",
+          "default": 10000,
+          "desc": "每修复 1 点耐久从玩家背包中已充能的能量物品抽取的 FE；设为 0 时免费修复",
+          "field": "repairTalismanEnergyPerDurability",
+          "key": "energyPerDurability",
+          "langKey": "repairTalisman.energyPerDurability",
+          "name": "每点耐久 FE 费用",
+          "nameSource": "lang",
+          "range": [
+            0,
+            100000000
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "修复护符设置"
+    },
+    {
+      "filename": "AEOutputConfig.java",
+      "id": "common/aeOutput",
+      "key": "aeOutput",
+      "options": [
+        {
+          "commentEn": "Ticks between AE return flushes on machines with the AE Output Upgrade installed",
+          "default": 5,
+          "desc": "安装 AE 返回升级的机器两次向 AE 回流产物之间的间隔刻数",
+          "field": "aeOutputReturnInterval",
+          "key": "returnInterval",
+          "langKey": "aeOutput.returnInterval",
+          "name": "返回间隔（刻）",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1200
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "AE 返回升级设置"
+    },
+    {
+      "filename": "FactoryPackerConfig.java",
+      "id": "common/factoryPacker",
+      "key": "factoryPacker",
+      "options": [
+        {
+          "commentEn": null,
+          "default": 10000000,
+          "desc": null,
+          "field": "factoryPackerEnergyCapacity",
+          "key": "energyCapacity",
+          "langKey": "factoryPacker.energyCapacity",
+          "name": "能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Base X/Y/Z radius of the Factory Packer; Range Upgrades multiply it by powers of two",
+          "default": 10,
+          "desc": null,
+          "field": "factoryPackerBaseRadius",
+          "key": "baseRadius",
+          "langKey": "factoryPacker.baseRadius",
+          "name": "基础范围半径",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "FE consumed for every non-air block captured",
+          "default": 100,
+          "desc": null,
+          "field": "factoryPackerEnergyPerBlock",
+          "key": "energyPerBlock",
+          "langKey": "factoryPacker.energyPerBlock",
+          "name": "每个打包方块耗能",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum capture, cut, placement, or update operations per server tick; Overclock and Creative use four times this budget",
+          "default": 512,
+          "desc": null,
+          "field": "factoryPackerBlocksPerTick",
+          "key": "blocksPerTick",
+          "langKey": "factoryPacker.blocksPerTick",
+          "name": "每 Tick 操作数量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            8192
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Number of bounded recapture attempts when the source topology changes during packing",
+          "default": 3,
+          "desc": null,
+          "field": "factoryPackerSourceChangeRetries",
+          "key": "sourceChangeRetries",
+          "langKey": "factoryPacker.sourceChangeRetries",
+          "name": "源区域变化重新捕获次数",
+          "nameSource": "lang",
+          "range": [
+            0,
+            16
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Hard per-axis safety limit; legacy values below 65 are corrected to the new default",
+          "default": 128,
+          "desc": null,
+          "field": "factoryPackerMaxAxis",
+          "key": "maxAxis",
+          "langKey": "factoryPacker.maxAxis",
+          "name": "单轴最大长度",
+          "nameSource": "lang",
+          "range": [
+            65,
+            256
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Hard selected-volume safety limit; legacy values below 65536 are corrected to the new default",
+          "default": 1000000,
+          "desc": null,
+          "field": "factoryPackerMaxVolume",
+          "key": "maxVolume",
+          "langKey": "factoryPacker.maxVolume",
+          "name": "最大范围体积",
+          "nameSource": "lang",
+          "range": [
+            65536,
+            16777216
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 33554432,
+          "desc": null,
+          "field": "factoryPackerMaxCompressedBytes",
+          "key": "maxCompressedBytes",
+          "langKey": "factoryPacker.maxCompressedBytes",
+          "name": "包裹最大压缩字节数",
+          "nameSource": "lang",
+          "range": [
+            1048576,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 268435456,
+          "desc": null,
+          "field": "factoryPackerMaxUncompressedBytes",
+          "key": "maxUncompressedBytes",
+          "langKey": "factoryPacker.maxUncompressedBytes",
+          "name": "包裹最大加载字节数",
+          "nameSource": "lang",
+          "range": [
+            1048576,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum block positions sent to one client for a held package structure preview",
+          "default": 2048,
+          "desc": null,
+          "field": "factoryPackerPreviewMaxBlocks",
+          "key": "previewMaxBlocks",
+          "langKey": "factoryPacker.previewMaxBlocks",
+          "name": "最大预览方块数",
+          "nameSource": "lang",
+          "range": [
+            0,
+            16384
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum root entities, including their passenger trees, stored in one package",
+          "default": 4096,
+          "desc": null,
+          "field": "factoryPackerMaxEntities",
+          "key": "maxEntities",
+          "langKey": "factoryPacker.maxEntities",
+          "name": "最大打包根实体数",
+          "nameSource": "lang",
+          "range": [
+            0,
+            65536
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 100,
+          "desc": null,
+          "field": "factoryPackerEnergyPerEntity",
+          "key": "energyPerEntity",
+          "langKey": "factoryPacker.energyPerEntity",
+          "name": "每个打包实体耗能",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": true,
+          "desc": null,
+          "field": "factoryPackerMoveEntities",
+          "key": "moveEntities",
+          "langKey": "factoryPacker.moveEntities",
+          "name": "搬运实体",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": true,
+          "desc": null,
+          "field": "factoryPackerMoveScheduledTicks",
+          "key": "moveScheduledTicks",
+          "langKey": "factoryPacker.moveScheduledTicks",
+          "name": "搬运计划 Tick",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Relocate recognized absolute block positions that point inside the packed area",
+          "default": true,
+          "desc": null,
+          "field": "factoryPackerRemapInternalLinks",
+          "key": "remapInternalLinks",
+          "langKey": "factoryPacker.remapInternalLinks",
+          "name": "重写内部坐标链接",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Use public mod move strategies, including AE2 block entity move hooks, when available",
+          "default": true,
+          "desc": null,
+          "field": "factoryPackerUseModMoveStrategies",
+          "key": "useModMoveStrategies",
+          "langKey": "factoryPacker.useModMoveStrategies",
+          "name": "使用模组移动策略",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Send operation phases, retries, detailed source changes, and results to the initiating player's chat",
+          "default": true,
+          "desc": null,
+          "field": "factoryPackerChatNotifications",
+          "key": "chatNotifications",
+          "langKey": "factoryPacker.chatNotifications",
+          "name": "向聊天栏发送操作消息",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "工厂打包机"
+    },
+    {
+      "filename": "AdvancedPotionBrewerConfig.java",
+      "id": "common/advancedPotionBrewer",
+      "key": "advancedPotionBrewer",
+      "options": [
+        {
+          "commentEn": "Reject Blaze Powder insertion into the fuel slot from adjacent AE2 crafting providers",
+          "default": true,
+          "desc": null,
+          "field": "potionBrewerRejectPatternProviderFuelInput",
+          "key": "rejectPatternProviderFuelInput",
+          "langKey": "advancedPotionBrewer.rejectPatternProviderFuelInput",
+          "name": "拒绝样板供应器向燃料槽输入",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "FE charged per blaze-powder-equivalent fuel charge (20 brews) when the Energy Brewing Upgrade is installed; 0 makes the energy fuel free",
+          "default": 5000,
+          "desc": "安装能量酿造升级后，每购买一次相当于一个烈焰粉的燃料充能（20 次酿造）所消耗的 FE；设为 0 则能量燃料免费",
+          "field": "potionBrewerEnergyPerBlazePowder",
+          "key": "energyPerBlazePowder",
+          "langKey": "advancedPotionBrewer.energyPerBlazePowder",
+          "name": "能量燃料费用（FE/每份烈焰粉）",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000000
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "高级炼药机"
+    },
+    {
+      "filename": "CrystalIncubatorConfig.java",
+      "id": "common/crystalIncubator",
+      "key": "crystalIncubator",
+      "options": [
+        {
+          "commentEn": null,
+          "default": 8000,
+          "desc": null,
+          "field": "crystalIncubatorFluidCapacity",
+          "key": "fluidCapacity",
+          "langKey": "crystalIncubator.fluidCapacity",
+          "name": "时间流体容量",
+          "nameSource": "lang",
+          "range": [
+            100,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 10000000,
+          "desc": null,
+          "field": "crystalIncubatorEnergyCapacity",
+          "key": "energyCapacity",
+          "langKey": "crystalIncubator.energyCapacity",
+          "name": "能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Multiplier applied to JDT Time Wand-equivalent FE usage",
+          "default": 1,
+          "desc": null,
+          "field": "crystalIncubatorEnergyCostMultiplier",
+          "key": "energyCostMultiplier",
+          "langKey": "crystalIncubator.energyCostMultiplier",
+          "name": "能量消耗倍率",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 512,
+          "desc": null,
+          "field": "crystalIncubatorMaxMultiplier",
+          "key": "maxMultiplier",
+          "langKey": "crystalIncubator.maxMultiplier",
+          "name": "最大可调催生倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            65536
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 1024,
+          "desc": null,
+          "field": "crystalIncubatorOverclockMultiplier",
+          "key": "overclockMultiplier",
+          "langKey": "crystalIncubator.overclockMultiplier",
+          "name": "超频催生倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            65536
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Multiplier applied to JDT Time Wand-equivalent fluid usage",
+          "default": 1,
+          "desc": null,
+          "field": "crystalIncubatorFluidCostMultiplier",
+          "key": "fluidCostMultiplier",
+          "langKey": "crystalIncubator.fluidCostMultiplier",
+          "name": "时间流体消耗倍率",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Equivalent AE2 Growth Accelerators used for ordinary budding blocks at 8x; each calls randomTick once every 10 ticks",
+          "default": 6,
+          "desc": null,
+          "field": "crystalIncubatorRegularGrowthAcceleratorsAt8x",
+          "key": "regularGrowthAcceleratorsAt8x",
+          "langKey": "crystalIncubator.regularGrowthAcceleratorsAt8x",
+          "name": "8x 时等效 AE2 晶体催生器数量",
+          "nameSource": "lang",
+          "range": [
+            0.01,
+            1024
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 4096,
+          "desc": null,
+          "field": "crystalIncubatorScanBatchSize",
+          "key": "scanBatchSize",
+          "langKey": "crystalIncubator.scanBatchSize",
+          "name": "范围扫描批量",
+          "nameSource": "lang",
+          "range": [
+            16,
+            1048576
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 200,
+          "desc": null,
+          "field": "crystalIncubatorCacheRefreshInterval",
+          "key": "cacheRefreshInterval",
+          "langKey": "crystalIncubator.cacheRefreshInterval",
+          "name": "母岩缓存刷新间隔",
+          "nameSource": "lang",
+          "range": [
+            20,
+            72000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64,
+          "desc": null,
+          "field": "crystalIncubatorMotherBatchSize",
+          "key": "motherBatchSize",
+          "langKey": "crystalIncubator.motherBatchSize",
+          "name": "每 Tick 处理母岩数量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            4096
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 256,
+          "desc": null,
+          "field": "crystalIncubatorGrowthOperationsPerTick",
+          "key": "growthOperationsPerTick",
+          "langKey": "crystalIncubator.growthOperationsPerTick",
+          "name": "每 Tick 最大催生操作数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            65536
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64,
+          "desc": null,
+          "field": "crystalIncubatorHarvestOperationsPerTick",
+          "key": "harvestOperationsPerTick",
+          "langKey": "crystalIncubator.harvestOperationsPerTick",
+          "name": "每 Tick 最大回收操作数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            4096
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 128,
+          "desc": null,
+          "field": "crystalIncubatorDynaGrowthAttempts",
+          "key": "dynaGrowthAttempts",
+          "langKey": "crystalIncubator.dynaGrowthAttempts",
+          "name": "每块 Just Dyna Things 母岩催生尝试数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            4096
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "水晶培育机"
+    },
+    {
+      "filename": "GreenhouseConfig.java",
+      "id": "common/greenhouse",
+      "key": "greenhouse",
+      "options": [
+        {
+          "commentEn": "When disabled, dynamic Greenhouse and Large Greenhouse JEI recipes are not generated; data-pack recipes remain available.",
+          "default": true,
+          "desc": "关闭后，不再生成温室与大型温室的动态 JEI 配方；数据包配方仍可使用。",
+          "field": "greenhouseRecipeGenerationEnabled",
+          "key": "recipeGenerationEnabled",
+          "langKey": "greenhouse.recipeGenerationEnabled",
+          "name": "启用配方生成",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64000,
+          "desc": null,
+          "field": "greenhouseFluidCapacity",
+          "key": "fluidCapacity",
+          "langKey": "greenhouse.fluidCapacity",
+          "name": "流体容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 10000000,
+          "desc": null,
+          "field": "greenhouseEnergyCapacity",
+          "key": "energyCapacity",
+          "langKey": "greenhouse.energyCapacity",
+          "name": "能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 512,
+          "desc": null,
+          "field": "greenhouseBaseMultiplier",
+          "key": "baseMultiplier",
+          "langKey": "greenhouse.baseMultiplier",
+          "name": "1 倍速生长工作量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            65536
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 1,
+          "desc": null,
+          "field": "greenhouseDefaultSpeedMultiplier",
+          "key": "defaultSpeedMultiplier",
+          "langKey": "greenhouse.defaultSpeedMultiplier",
+          "name": "默认速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 32,
+          "desc": null,
+          "field": "greenhouseMaxSpeedMultiplier",
+          "key": "maxSpeedMultiplier",
+          "langKey": "greenhouse.maxSpeedMultiplier",
+          "name": "最大速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64,
+          "desc": null,
+          "field": "greenhouseOverclockMaxSpeedMultiplier",
+          "key": "overclockMaxSpeedMultiplier",
+          "langKey": "greenhouse.overclockMaxSpeedMultiplier",
+          "name": "超频最大速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            256
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 100,
+          "desc": null,
+          "field": "greenhouseFluidCostDivisor",
+          "key": "fluidCostDivisor",
+          "langKey": "greenhouse.fluidCostDivisor",
+          "name": "配方流体消耗除数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ticks between batched production settlements",
+          "default": 20,
+          "desc": null,
+          "field": "greenhouseSettlementInterval",
+          "key": "settlementInterval",
+          "langKey": "greenhouse.settlementInterval",
+          "name": "批量结算间隔",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1200
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 4096,
+          "desc": null,
+          "field": "greenhouseDefaultGrowthWork",
+          "key": "defaultGrowthWork",
+          "langKey": "greenhouse.defaultGrowthWork",
+          "name": "每次收获默认生长工作量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 10,
+          "desc": null,
+          "field": "greenhouseEnergyPerHarvestV2",
+          "key": "energyPerHarvestV2",
+          "langKey": "greenhouse.energyPerHarvest",
+          "name": "每次收获能耗",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Mystical Agriculture Time Fluid cost is this value multiplied by crop tier squared",
+          "default": 25,
+          "desc": null,
+          "field": "greenhouseMysticalBaseFluidCost",
+          "key": "mysticalBaseFluidCost",
+          "langKey": "greenhouse.mysticalBaseFluidCost",
+          "name": "神秘农业基础流体成本",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Mystical Agriculture crop growth work percentage increase per tier above Tier 1",
+          "default": 50,
+          "desc": null,
+          "field": "greenhouseMysticalTierGrowthPercent",
+          "key": "mysticalTierGrowthPercent",
+          "langKey": "greenhouse.mysticalTierGrowthPercent",
+          "name": "神秘农业各阶生长工作量增幅百分比",
+          "nameSource": "lang",
+          "range": [
+            0,
+            10000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 10,
+          "desc": null,
+          "field": "greenhouseGenericFluidCost",
+          "key": "genericFluidCost",
+          "langKey": "greenhouse.genericFluidCost",
+          "name": "通用作物流体成本",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 4096,
+          "desc": null,
+          "field": "greenhouseMaxHarvestsPerSettlementV2",
+          "key": "maxHarvestsPerSettlementV2",
+          "langKey": "greenhouse.maxHarvestsPerSettlement",
+          "name": "每次结算最大收获次数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            65536
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum stored work debt per greenhouse planting slot",
+          "default": 67108864,
+          "desc": null,
+          "field": "greenhouseMaxPendingWork",
+          "key": "maxPendingWork",
+          "langKey": "greenhouse.maxPendingWork",
+          "name": "每个种子位最大待结算工作量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            "9223372036854775807"
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum items one Greenhouse may push into one adjacent item handler per real server tick",
+          "default": 65536,
+          "desc": null,
+          "field": "greenhouseEventOutputItemBudget",
+          "key": "eventOutputItemBudget",
+          "langKey": "greenhouse.eventOutputItemBudget",
+          "name": "每个相邻容器每刻自动输出物品上限",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1048576
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum distinct item types one Greenhouse may offer to one adjacent item handler per real server tick",
+          "default": 16,
+          "desc": null,
+          "field": "greenhouseEventOutputTypeBudget",
+          "key": "eventOutputTypeBudget",
+          "langKey": "greenhouse.eventOutputTypeBudget",
+          "name": "每个相邻容器每刻自动输出物品种类上限",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum exact dynamic harvest-provider calls shared by one Greenhouse per real server tick",
+          "default": 128,
+          "desc": null,
+          "field": "greenhouseDynamicHarvestCallsPerTick",
+          "key": "dynamicHarvestCallsPerTick",
+          "langKey": "greenhouse.dynamicHarvestCallsPerTick",
+          "name": "每刻动态收获提供器调用上限",
+          "nameSource": "lang",
+          "range": [
+            1,
+            4096
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "温室大棚"
+    },
+    {
+      "filename": "LifeSynthesisVatConfig.java",
+      "id": "common/lifeSynthesisVat",
+      "key": "lifeSynthesisVat",
+      "options": [
+        {
+          "commentEn": null,
+          "default": 20000000,
+          "desc": null,
+          "field": "energyCapacity",
+          "key": "energyCapacity",
+          "langKey": "lifeSynthesisVat.energyCapacity",
+          "name": "能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64000,
+          "desc": null,
+          "field": "fluidCapacity",
+          "key": "fluidCapacity",
+          "langKey": "lifeSynthesisVat.fluidCapacity",
+          "name": "流体罐容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Culture work accumulated per elapsed tick per speed multiplier",
+          "default": 1,
+          "desc": null,
+          "field": "baseWorkRate",
+          "key": "baseWorkRate",
+          "langKey": "lifeSynthesisVat.baseWorkRate",
+          "name": "基础培养速率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            4096
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 1,
+          "desc": null,
+          "field": "defaultSpeedMultiplier",
+          "key": "defaultSpeedMultiplier",
+          "langKey": "lifeSynthesisVat.defaultSpeedMultiplier",
+          "name": "默认速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 32,
+          "desc": null,
+          "field": "maxSpeedMultiplier",
+          "key": "maxSpeedMultiplier",
+          "langKey": "lifeSynthesisVat.maxSpeedMultiplier",
+          "name": "最大速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64,
+          "desc": null,
+          "field": "overclockMaxSpeedMultiplier",
+          "key": "overclockMaxSpeedMultiplier",
+          "langKey": "lifeSynthesisVat.overclockMaxSpeedMultiplier",
+          "name": "超频最大速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            256
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ticks between batched production settlements",
+          "default": 20,
+          "desc": null,
+          "field": "settlementInterval",
+          "key": "settlementInterval",
+          "langKey": "lifeSynthesisVat.settlementInterval",
+          "name": "批量结算间隔",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1200
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Time Fluid drained per completed batch while boosted (0 disables the boost)",
+          "default": 100,
+          "desc": null,
+          "field": "timeFluidPerBatch",
+          "key": "timeFluidPerBatch",
+          "langKey": "lifeSynthesisVat.timeFluidPerBatch",
+          "name": "加速批时间流体消耗",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum pending (undistilled) Life Fluid backlog in millibuckets",
+          "default": 262144,
+          "desc": null,
+          "field": "pendingLifeFluidCap",
+          "key": "pendingLifeFluidCap",
+          "langKey": "lifeSynthesisVat.pendingLifeFluidCap",
+          "name": "待蒸馏生命流体上限",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum completed batches processed per settlement",
+          "default": 1024,
+          "desc": null,
+          "field": "maxBatchesPerSettlement",
+          "key": "maxBatchesPerSettlement",
+          "langKey": "lifeSynthesisVat.maxBatchesPerSettlement",
+          "name": "每次结算最大批数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            65536
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "生命合成舱"
+    },
+    {
+      "filename": "BioFactoryConfig.java",
+      "id": "common/bioFactory",
+      "key": "bioFactory",
+      "options": [
+        {
+          "commentEn": "When disabled, dynamic Bio Factory JEI recipes are not generated; data-pack recipes remain available.",
+          "default": true,
+          "desc": "关闭后，不再生成生物工厂的动态 JEI 配方；数据包配方仍可使用。",
+          "field": "bioFactoryRecipeGenerationEnabled",
+          "key": "recipeGenerationEnabled",
+          "langKey": "bioFactory.recipeGenerationEnabled",
+          "name": "启用配方生成",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64000,
+          "desc": null,
+          "field": "bioFactoryFluidCapacity",
+          "key": "fluidCapacity",
+          "langKey": "bioFactory.fluidCapacity",
+          "name": "流体槽容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 10000000,
+          "desc": null,
+          "field": "bioFactoryEnergyCapacity",
+          "key": "energyCapacity",
+          "langKey": "bioFactory.energyCapacity",
+          "name": "能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 1000,
+          "desc": null,
+          "field": "bioFactoryEnergyPerCycle",
+          "key": "energyPerCycle",
+          "langKey": "bioFactory.energyPerCycle",
+          "name": "默认单次能耗",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 600,
+          "desc": null,
+          "field": "bioFactoryBaseProcessTicks",
+          "key": "baseProcessTicks",
+          "langKey": "bioFactory.baseProcessTicks",
+          "name": "默认生产周期",
+          "nameSource": "lang",
+          "range": [
+            1,
+            72000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ticks between lightweight production settlements",
+          "default": 20,
+          "desc": null,
+          "field": "bioFactorySettlementInterval",
+          "key": "settlementInterval",
+          "langKey": "bioFactory.settlementInterval",
+          "name": "批量结算间隔",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1200
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 10,
+          "desc": null,
+          "field": "bioFactoryTimeFluidPerCycle",
+          "key": "timeFluidPerCycle",
+          "langKey": "bioFactory.timeFluidPerCycle",
+          "name": "加速周期时间流体消耗",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 32,
+          "desc": null,
+          "field": "bioFactoryMaxSpeedMultiplier",
+          "key": "maxSpeedMultiplier",
+          "langKey": "bioFactory.maxSpeedMultiplier",
+          "name": "最大速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 1,
+          "desc": null,
+          "field": "bioFactoryDefaultSpeedMultiplier",
+          "key": "defaultSpeedMultiplier",
+          "langKey": "bioFactory.defaultSpeedMultiplier",
+          "name": "默认速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64,
+          "desc": null,
+          "field": "bioFactoryOverclockMaxSpeedMultiplier",
+          "key": "overclockMaxSpeedMultiplier",
+          "langKey": "bioFactory.overclockMaxSpeedMultiplier",
+          "name": "超频最大速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            128
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 100,
+          "desc": null,
+          "field": "bioFactoryLifeFluidPerCycle",
+          "key": "lifeFluidPerCycle",
+          "langKey": "bioFactory.lifeFluidPerCycle",
+          "name": "增产周期生命流体消耗",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 2,
+          "desc": null,
+          "field": "bioFactoryLifeYieldMultiplier",
+          "key": "lifeYieldMultiplier",
+          "langKey": "bioFactory.lifeYieldMultiplier",
+          "name": "生命流体产量倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Minimum flowering fluid required for Productive Bees; the fluid is a reusable catalyst and is not consumed",
+          "default": 100,
+          "desc": null,
+          "field": "bioFactoryProcessFluidPerCycle",
+          "key": "processFluidPerCycle",
+          "langKey": "bioFactory.processFluidPerCycle",
+          "name": "资源蜜蜂最低开花流体（不消耗）",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 10,
+          "desc": null,
+          "field": "bioFactoryExternalTimeFluidCostMultiplier",
+          "key": "externalTimeFluidCostMultiplier",
+          "langKey": "bioFactory.externalTimeFluidCostMultiplier",
+          "name": "外部配方时间流体消耗倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 5,
+          "desc": null,
+          "field": "bioFactoryExternalLifeFluidCostMultiplier",
+          "key": "externalLifeFluidCostMultiplier",
+          "langKey": "bioFactory.externalLifeFluidCostMultiplier",
+          "name": "外部配方生命流体消耗倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "生物工厂"
+    },
+    {
+      "filename": "LifeBreederConfig.java",
+      "id": "common/lifeBreeder",
+      "key": "lifeBreeder",
+      "options": [
+        {
+          "commentEn": null,
+          "default": 10000000,
+          "desc": null,
+          "field": "lifeBreederEnergyCapacity",
+          "key": "energyCapacity",
+          "langKey": "lifeBreeder.energyCapacity",
+          "name": "能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64000,
+          "desc": null,
+          "field": "lifeBreederFluidCapacity",
+          "key": "fluidCapacity",
+          "langKey": "lifeBreeder.fluidCapacity",
+          "name": "生命流体容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 1000,
+          "desc": null,
+          "field": "lifeBreederBreedEnergyCost",
+          "key": "breedEnergyCost",
+          "langKey": "lifeBreeder.breedEnergyCost",
+          "name": "每次繁殖耗能",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 100,
+          "desc": null,
+          "field": "lifeBreederBreedFluidCost",
+          "key": "breedFluidCost",
+          "langKey": "lifeBreeder.breedFluidCost",
+          "name": "每次繁殖生命流体消耗",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "FE consumed per biological age or breeding-cooldown tick skipped",
+          "default": 1,
+          "desc": null,
+          "field": "lifeBreederEnergyPerGrowthTick",
+          "key": "energyPerGrowthTick",
+          "langKey": "lifeBreeder.energyPerGrowthTick",
+          "name": "每生物 Tick 耗能",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Biological age or cooldown ticks skipped per mB of Life Fluid",
+          "default": 20,
+          "desc": null,
+          "field": "lifeBreederGrowthTicksPerMb",
+          "key": "growthTicksPerMb",
+          "langKey": "lifeBreeder.growthTicksPerMb",
+          "name": "每 mB 加速生物 Tick",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Multiplier applied after converting biological time into Life Fluid",
+          "default": 10,
+          "desc": null,
+          "field": "lifeBreederFluidCostMultiplierV3",
+          "key": "fluidCostMultiplierV3",
+          "langKey": "lifeBreeder.fluidCostMultiplier",
+          "name": "生命流体消耗倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Biological time used to price one completed breeding operation; vanilla animals and villagers use 6000 ticks",
+          "default": 6000,
+          "desc": null,
+          "field": "lifeBreederBreedingCooldownTicks",
+          "key": "breedingCooldownTicks",
+          "langKey": "lifeBreeder.breedingCooldownTicks",
+          "name": "繁殖成本换算时间",
+          "nameSource": "lang",
+          "range": [
+            1,
+            72000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ticks between bounded area processing cycles",
+          "default": 20,
+          "desc": null,
+          "field": "lifeBreederProcessingInterval",
+          "key": "processingInterval",
+          "langKey": "lifeBreeder.processingInterval",
+          "name": "处理间隔",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1200
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 256,
+          "desc": null,
+          "field": "lifeBreederMaxEntitiesInspected",
+          "key": "maxEntitiesInspected",
+          "langKey": "lifeBreeder.maxEntitiesInspected",
+          "name": "每轮最大检查实体数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            4096
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 16,
+          "desc": null,
+          "field": "lifeBreederMaxPairsPerCycle",
+          "key": "maxPairsPerCycle",
+          "langKey": "lifeBreeder.maxPairsPerCycle",
+          "name": "每轮最大繁殖对数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1024
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 128,
+          "desc": null,
+          "field": "lifeBreederMaxAnimalsGrownPerCycle",
+          "key": "maxAnimalsGrownPerCycle",
+          "langKey": "lifeBreeder.maxAnimalsGrownPerCycle",
+          "name": "每轮最大成长加速数量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            4096
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Pause breeding a type at this population; set to 0 to disable the density guard",
+          "default": 64,
+          "desc": null,
+          "field": "lifeBreederMaxAnimalsPerType",
+          "key": "maxAnimalsPerType",
+          "langKey": "lifeBreeder.maxAnimalsPerType",
+          "name": "每类生物数量上限",
+          "nameSource": "lang",
+          "range": [
+            0,
+            4096
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 128,
+          "desc": null,
+          "field": "lifeBreederMaxDropsCollectedPerCycle",
+          "key": "maxDropsCollectedPerCycle",
+          "langKey": "lifeBreeder.maxDropsCollectedPerCycle",
+          "name": "每轮最大回收掉落物数",
+          "nameSource": "lang",
+          "range": [
+            0,
+            4096
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 1,
+          "desc": null,
+          "field": "lifeBreederDefaultSpeedMultiplier",
+          "key": "defaultSpeedMultiplier",
+          "langKey": "lifeBreeder.defaultSpeedMultiplier",
+          "name": "默认速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            32
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 32,
+          "desc": null,
+          "field": "lifeBreederMaxSpeedMultiplier",
+          "key": "maxSpeedMultiplier",
+          "langKey": "lifeBreeder.maxSpeedMultiplier",
+          "name": "最大速度倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            256
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "生命繁育器"
+    },
+    {
+      "filename": "GelGeneratorConfig.java",
+      "id": "common/gelGenerator",
+      "key": "gelGenerator",
+      "options": [
+        {
+          "commentEn": "Number of input slots",
+          "default": 4,
+          "desc": "输入槽位数量",
+          "field": "gelGeneratorInputSlots",
+          "key": "gelGeneratorInputSlots",
+          "langKey": "gelGenerator.gelGeneratorInputSlots",
+          "name": "输入槽位",
+          "nameSource": "lang",
+          "range": [
+            1,
+            27
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Number of output slots",
+          "default": 4,
+          "desc": "输出槽位数量",
+          "field": "gelGeneratorOutputSlots",
+          "key": "gelGeneratorOutputSlots",
+          "langKey": "gelGenerator.gelGeneratorOutputSlots",
+          "name": "输出槽位",
+          "nameSource": "lang",
+          "range": [
+            1,
+            27
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Base fluid capacity (mB)",
+          "default": 4000,
+          "desc": "基础流体容量（mB）",
+          "field": "gelGeneratorFluidCapacity",
+          "key": "gelGeneratorFluidCapacity",
+          "langKey": "gelGenerator.gelGeneratorFluidCapacity",
+          "name": "流体容量",
+          "nameSource": "lang",
+          "range": [
+            100,
+            1000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Base energy capacity",
+          "default": 100000,
+          "desc": "基础能量容量",
+          "field": "gelGeneratorEnergyCapacity",
+          "key": "gelGeneratorEnergyCapacity",
+          "langKey": "gelGenerator.gelGeneratorEnergyCapacity",
+          "name": "能量容量",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            10000000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Fluid conversion amount per operation (mB)",
+          "default": 1000,
+          "desc": "每次操作流体转换量（mB）",
+          "field": "gelGeneratorFluidConversionAmount",
+          "key": "gelGeneratorFluidConversionAmount",
+          "langKey": "gelGenerator.gelGeneratorFluidConversionAmount",
+          "name": "流体转换量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Number of uses per food item",
+          "default": 2,
+          "desc": "每个食物物品的使用次数",
+          "field": "gelGeneratorFuelUsesPerItem",
+          "key": "gelGeneratorFuelUsesPerItem",
+          "langKey": "gelGenerator.gelGeneratorFuelUsesPerItem",
+          "name": "每物品燃料次数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Base energy cost per conversion",
+          "default": 1000,
+          "desc": "每次转换基础能量消耗",
+          "field": "gelGeneratorEnergyCost",
+          "key": "gelGeneratorEnergyCost",
+          "langKey": "gelGenerator.gelGeneratorEnergyCost",
+          "name": "能量消耗",
+          "nameSource": "lang",
+          "range": [
+            10,
+            100000
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "凝胶发生器设置"
+    },
+    {
+      "filename": "GeneratorUpgradeConfig.java",
+      "id": "common/generatorUpgrade",
+      "key": "generatorUpgrade",
+      "options": [
+        {
+          "commentEn": "Generator upgrade energy output multiplier",
+          "default": 3,
+          "desc": "发电机升级能量输出倍率",
+          "field": "generatorUpgradeEnergyMultiplier",
+          "key": "generatorUpgradeEnergyMultiplier",
+          "langKey": "generatorUpgrade.generatorUpgradeEnergyMultiplier",
+          "name": "能量倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            10
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Generator upgrade fluid cost per tick (mB)",
+          "default": 2,
+          "desc": "发电机升级每 tick 流体消耗（mB）",
+          "field": "generatorUpgradeFluidCost",
+          "key": "generatorUpgradeFluidCost",
+          "langKey": "generatorUpgrade.generatorUpgradeFluidCost",
+          "name": "流体消耗",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "发电机升级设置"
+    },
+    {
+      "filename": "UpgradeItemsConfig.java",
+      "id": "common/upgradeItems",
+      "key": "upgradeItems",
+      "options": [
+        {
+          "commentEn": "Max sharpness upgrades stackable",
+          "default": 6,
+          "desc": "可堆叠的最大锋利升级数量",
+          "field": "maxSharpnessUpgrades",
+          "key": "maxSharpnessUpgrades",
+          "langKey": "upgradeItems.maxSharpnessUpgrades",
+          "name": "最大锋利升级数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Damage added per sharpness upgrade",
+          "default": 5,
+          "desc": "每个锋利升级增加的伤害",
+          "field": "sharpnessDamagePerUpgrade",
+          "key": "sharpnessDamagePerUpgrade",
+          "langKey": "upgradeItems.sharpnessDamagePerUpgrade",
+          "name": "每升级伤害",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Max looting upgrades stackable",
+          "default": 6,
+          "desc": "可堆叠的最大抢夺升级数量",
+          "field": "maxLootingUpgrades",
+          "key": "maxLootingUpgrades",
+          "langKey": "upgradeItems.maxLootingUpgrades",
+          "name": "最大抢夺升级数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "升级物品设置"
+    },
+    {
+      "filename": "AdvancedEnergyTransmitterConfig.java",
+      "id": "common/advancedEnergyTransmitter",
+      "key": "advancedEnergyTransmitter",
+      "options": [
+        {
+          "commentEn": "Internal energy buffer size in FE",
+          "default": 2000000000,
+          "desc": "内部能量缓冲大小（FE）",
+          "field": "energyCapacity",
+          "key": "energyCapacity",
+          "langKey": "advancedEnergyTransmitter.energyCapacity",
+          "name": "能量容量 (FE)",
+          "nameSource": "lang",
+          "range": [
+            1000,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Base tick interval between transmit operations",
+          "default": 1,
+          "desc": "两次传输操作之间的基础 tick 间隔",
+          "field": "baseTickDelay",
+          "key": "baseTickDelay",
+          "langKey": "advancedEnergyTransmitter.baseTickDelay",
+          "name": "基础工作间隔",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Ticks between refreshing the target block cache",
+          "default": 20,
+          "desc": "完成一次目标扫描后，到启动下一次分批扫描之间的 tick 间隔",
+          "field": "targetRefreshInterval",
+          "key": "targetRefreshInterval",
+          "langKey": "advancedEnergyTransmitter.targetRefreshInterval",
+          "name": "目标缓存刷新间隔",
+          "nameSource": "lang",
+          "range": [
+            1,
+            1200
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum block positions inspected per server tick while rebuilding the target cache",
+          "default": 512,
+          "desc": "重建目标缓存时，每个服务端 tick 最多检查的方块位置数量",
+          "field": "scanBlocksPerTick",
+          "key": "scanBlocksPerTick",
+          "langKey": "advancedEnergyTransmitter.scanBlocksPerTick",
+          "name": "每 tick 扫描方块数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum cached targets attempted per transmit operation, including full or invalid targets",
+          "default": 512,
+          "desc": "每次传输最多检查的缓存目标数，已满或失效目标同样计入预算",
+          "field": "maxTargetsPerTick",
+          "key": "maxTargetsPerTick",
+          "langKey": "advancedEnergyTransmitter.maxTargetsPerTick",
+          "name": "每次最大尝试目标数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum FE sent to one target per operation; 0 removes the per-target cap",
+          "default": 0,
+          "desc": "每次操作发送给单个目标的最大 FE；0 表示不限制",
+          "field": "maxTransferPerTarget",
+          "key": "maxTransferPerTarget",
+          "langKey": "advancedEnergyTransmitter.maxTransferPerTarget",
+          "name": "单目标传输上限 (FE)",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum total FE delivered per operation before overclock scaling",
+          "default": 268435456,
+          "desc": "超频倍率生效前，每次操作最多向全部目标发送的 FE 总量",
+          "field": "transferBudgetPerTick",
+          "key": "transferBudgetPerTick",
+          "langKey": "advancedEnergyTransmitter.transferBudgetPerTick",
+          "name": "每次总传输预算 (FE)",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Transfer and ME extraction budget multiplier while overclocked",
+          "default": 8,
+          "desc": "安装超频升级后，总传输预算与 ME 取电预算的倍率",
+          "field": "overclockTransferMultiplier",
+          "key": "overclockTransferMultiplier",
+          "langKey": "advancedEnergyTransmitter.overclockTransferMultiplier",
+          "name": "超频传输倍率",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum FE pulled from Applied Flux ME storage per operation before overclock scaling; 0 disables ME extraction",
+          "default": 268435456,
+          "desc": "超频倍率生效前，每次操作最多从应用通量 ME 能源存储提取的 FE；0 表示禁用",
+          "field": "meExtractionLimitPerTick",
+          "key": "meExtractionLimitPerTick",
+          "langKey": "advancedEnergyTransmitter.meExtractionLimitPerTick",
+          "name": "每次 ME 取电上限 (FE)",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Exclude other Advanced Energy Transmitters from targets to prevent energy loops",
+          "default": true,
+          "desc": "避免高级能量传输器之间形成互充循环",
+          "field": "excludeTransmitters",
+          "key": "excludeTransmitters",
+          "langKey": "advancedEnergyTransmitter.excludeTransmitters",
+          "name": "排除其他高级能量传输器",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Whether newly placed transmitters show particles by default",
+          "default": false,
+          "desc": "新放置的传输器是否默认显示粒子效果",
+          "field": "showParticlesByDefault",
+          "key": "showParticlesByDefault",
+          "langKey": "advancedEnergyTransmitter.showParticlesByDefault",
+          "name": "默认显示粒子",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum successful targets that emit one transfer particle per operation",
+          "default": 8,
+          "desc": "每次传输最多为多少个成功目标生成一个粒子",
+          "field": "maxParticleTargetsPerTick",
+          "key": "maxParticleTargetsPerTick",
+          "langKey": "advancedEnergyTransmitter.maxParticleTargetsPerTick",
+          "name": "每次最大粒子目标数",
+          "nameSource": "lang",
+          "range": [
+            0,
+            128
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum equipped player items inspected per operation; hard-capped at 64 and separate from block target budgets",
+          "default": 64,
+          "desc": "每次操作最多检查多少件绑定玩家的快捷栏、护甲、副手和饰品装备",
+          "field": "playerChargeMaxItemsPerTick",
+          "key": "playerChargeMaxItemsPerTick",
+          "langKey": "advancedEnergyTransmitter.playerChargeMaxItemsPerTick",
+          "name": "每次最大玩家装备数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            64
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": "Maximum receiveEnergy calls per equipped item per operation for items with per-call limits; hard-capped at 16",
+          "default": 16,
+          "desc": "兼容单次接收限流装备时，每件装备每次操作允许的最大充能调用数",
+          "field": "playerChargeMaxCallsPerItem",
+          "key": "playerChargeMaxCallsPerItem",
+          "langKey": "advancedEnergyTransmitter.playerChargeMaxCallsPerItem",
+          "name": "每件装备最大充能调用数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            16
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "高级能量传输器设置"
+    },
+    {
+      "filename": "InfusionConfig.java",
+      "id": "common/infusion",
+      "key": "infusion",
+      "options": [
+        {
+          "commentEn": "Mod ids (resource namespaces) whose spawn eggs are excluded from the Infusion Machine's dynamic spawn egg recipes, e.g. \"occultism\". As a result no infusion recipe is generated for those spawn eggs and they can no longer be produced from mob loot. Full item or entity resource location ids (e.g. \"occultism:debug_familiar_spawn_egg\") are also accepted.",
+          "default": [
+            "occultism"
+          ],
+          "desc": "模组 ID（如 \"occultism\"），其生物蛋不参与灌注机的动态生物蛋配方生成；也接受完整的物品/实体 ID",
+          "field": "spawnEggModBlacklist",
+          "key": "spawnEggModBlacklist",
+          "langKey": "infusion.spawnEggModBlacklist",
+          "name": "生物蛋模组黑名单",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "灌注机设置"
+    },
+    {
+      "filename": "SolarPanelConfig.java",
+      "id": "common/solarPanel",
+      "key": "solarPanel",
+      "options": [
+        {
+          "commentEn": null,
+          "default": 46080,
+          "desc": null,
+          "field": "concentratedGeneration",
+          "key": "concentratedGeneration",
+          "langKey": "solarPanel.concentratedGeneration",
+          "name": "聚能太阳能板发电量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 4608000,
+          "desc": null,
+          "field": "concentratedCapacity",
+          "key": "concentratedCapacity",
+          "langKey": "solarPanel.concentratedCapacity",
+          "name": "聚能太阳能板容量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 184320,
+          "desc": null,
+          "field": "singularityGeneration",
+          "key": "singularityGeneration",
+          "langKey": "solarPanel.singularityGeneration",
+          "name": "奇点太阳能板发电量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 18432000,
+          "desc": null,
+          "field": "singularityCapacity",
+          "key": "singularityCapacity",
+          "langKey": "solarPanel.singularityCapacity",
+          "name": "奇点太阳能板容量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 737280,
+          "desc": null,
+          "field": "stellarFusionGeneration",
+          "key": "stellarFusionGeneration",
+          "langKey": "solarPanel.stellarFusionGeneration",
+          "name": "恒星聚变太阳能板发电量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 73728000,
+          "desc": null,
+          "field": "stellarFusionCapacity",
+          "key": "stellarFusionCapacity",
+          "langKey": "solarPanel.stellarFusionCapacity",
+          "name": "恒星聚变太阳能板容量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 2949120,
+          "desc": null,
+          "field": "dimensionalCollapseGeneration",
+          "key": "dimensionalCollapseGeneration",
+          "langKey": "solarPanel.dimensionalCollapseGeneration",
+          "name": "维度坍缩太阳能板发电量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 294912000,
+          "desc": null,
+          "field": "dimensionalCollapseCapacity",
+          "key": "dimensionalCollapseCapacity",
+          "langKey": "solarPanel.dimensionalCollapseCapacity",
+          "name": "维度坍缩太阳能板容量",
+          "nameSource": "lang",
+          "range": [
+            1,
+            2147483647
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "分级太阳能板设置"
+    },
+    {
+      "filename": "ContentConfig.java",
+      "id": "common/content",
+      "key": "content",
+      "options": [
+        {
+          "commentEn": "Block ids or directory prefixes to disable. Missing namespaces default to jdte, so greenhouse means jdte:greenhouse.",
+          "default": [],
+          "desc": "填写要禁用的方块 ID 或目录前缀；省略命名空间时默认为 jdte。",
+          "field": "disabledBlocks",
+          "key": "disabledBlocks",
+          "langKey": "content.disabledBlocks",
+          "name": "禁用方块",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Recipe ids or directory prefixes to disable. Missing namespaces default to jdte, so greenhouse means jdte:greenhouse.",
+          "default": [],
+          "desc": "填写要禁用的配方 ID 或目录前缀；省略命名空间时默认为 jdte，填写 greenhouse 也会匹配 greenhouse/wheat 等后代配方。",
+          "field": "disabledRecipes",
+          "key": "disabledRecipes",
+          "langKey": "content.disabledRecipes",
+          "name": "禁用配方",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "When disabled, all Time Accelerator blocks and their bundled crafting recipes remain registered but cannot be used.",
+          "default": true,
+          "desc": "关闭后，初级/高级/扩展时间加速器仍保留注册 ID 以兼容存档，但不能放置、打开或运行。",
+          "field": "timeAcceleratorEnabled",
+          "key": "timeAcceleratorEnabled",
+          "langKey": "content.timeAcceleratorEnabled",
+          "name": "启用时间加速器",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "When disabled, all Time Freezer blocks and their bundled crafting recipes remain registered but cannot be used.",
+          "default": true,
+          "desc": "关闭后，时间定格器与扩展时间定格器仍保留注册 ID 以兼容存档，但不能放置、打开或运行。",
+          "field": "timeFreezerEnabled",
+          "key": "timeFreezerEnabled",
+          "langKey": "content.timeFreezerEnabled",
+          "name": "启用时间定格器",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        },
+        {
+          "commentEn": "Show decorative fumo dolls in creative tabs, creative search and JEI. Reopen the world after changing this option.",
+          "default": false,
+          "desc": "在创造物品栏、创造搜索和 JEI 中显示星野、云游玩和麦淇淋玩偶，默认关闭。修改后需要重新进入世界。",
+          "field": "showFumoDolls",
+          "key": "showFumoDolls",
+          "langKey": "content.showFumoDolls",
+          "name": "显示玩偶",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": null
+        }
+      ],
+      "scope": "common",
+      "title": "内容可用性"
+    },
+    {
+      "filename": "TimeAcceleratorServerConfig.java",
+      "id": "server/timeAccelerator",
+      "key": "timeAccelerator",
+      "options": [
+        {
+          "commentEn": "Process all discovered machines in one scheduler pass. This can cause server lag when many machines are discovered. This authoritative server value is read-only while a world is active.",
+          "default": false,
+          "desc": "服务器权威选项。一次调度处理所有已发现机器可能造成服务器卡顿；世界运行期间只读。",
+          "field": "timeAcceleratorAccelerateAllMachines",
+          "key": "timeAcceleratorAccelerateAllMachines",
+          "langKey": "serverTimeAccelerator.timeAcceleratorAccelerateAllMachines",
+          "name": "一次调度处理所有机器",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": "服务器权威选项。开启后会在一次调度中处理所有已发现机器，机器较多时可能造成服务器卡顿；世界运行期间只读。独立或远程服务器管理员必须先停服，再编辑 world/serverconfig/jdte/time-accelerator-server.toml，并重启服务器以加载修改。"
+        },
+        {
+          "commentEn": "Authoritative acceleration duration per submission in seconds. Valid range: 1-60. Edit the serverconfig file while the server is stopped, then restart the world/server to load the change.",
+          "default": 1,
+          "desc": "服务器权威的单次加速持续时长，范围为 1-60 秒；世界运行期间只读，并在服务器启动时从服务器配置加载。",
+          "field": "timeAcceleratorAccelerationDurationSeconds",
+          "key": "timeAcceleratorAccelerationDurationSeconds",
+          "langKey": "serverTimeAccelerator.timeAcceleratorAccelerationDurationSeconds",
+          "name": "加速持续时长（秒）",
+          "nameSource": "lang",
+          "range": [
+            1,
+            60
+          ],
+          "tooltip": "服务器权威的单次加速持续时长，范围为 1-60 秒；世界运行期间只读。独立或远程服务器管理员必须先停服，再编辑 world/serverconfig/jdte/time-accelerator-server.toml，并重启服务器以加载修改。"
+        }
+      ],
+      "scope": "server",
+      "title": "服务器时间加速器设置"
+    },
+    {
+      "filename": "TimeAcceleratorLocalConfig.java",
+      "id": "local/timeAccelerator",
+      "key": "timeAccelerator",
+      "options": [
+        {
+          "commentEn": "Local singleplayer default for processing every discovered machine in one scheduler pass. Large machine counts may cause server lag.",
+          "default": false,
+          "desc": "本地单人游戏中一次调度处理所有已发现机器的默认值。",
+          "field": "timeAcceleratorAccelerateAllMachines",
+          "key": "timeAcceleratorAccelerateAllMachines",
+          "langKey": "localTimeAccelerator.timeAcceleratorAccelerateAllMachines",
+          "name": "一次调度处理所有机器（单人默认值）",
+          "nameSource": "lang",
+          "range": null,
+          "tooltip": "可在主菜单编辑，仅在集成单人服务器启动时应用。处理所有已发现机器可能造成服务器卡顿；进入世界后只读，且绝不会修改独立服务器或远程多人服务器。"
+        },
+        {
+          "commentEn": "Local singleplayer default acceleration duration per submission. Valid range: 1-60 seconds. Applied at the next integrated server start.",
+          "default": 1,
+          "desc": "本地单人游戏的加速持续时长默认值，范围为 1-60 秒。",
+          "field": "timeAcceleratorAccelerationDurationSeconds",
+          "key": "timeAcceleratorAccelerationDurationSeconds",
+          "langKey": "localTimeAccelerator.timeAcceleratorAccelerationDurationSeconds",
+          "name": "加速持续时长（单人默认值）",
+          "nameSource": "lang",
+          "range": [
+            1,
+            60
+          ],
+          "tooltip": "可在主菜单按 1-60 秒范围编辑，并在下次集成单人服务器启动时应用；进入世界后只读，且绝不会修改独立服务器或远程多人服务器。"
+        }
+      ],
+      "scope": "local",
+      "title": "本地单人游戏时间加速器默认值"
+    },
+    {
+      "filename": "TimeMultitoolClientConfig.java",
+      "id": "local/timeMultitool",
+      "key": "timeMultitool",
+      "options": [
+        {
+          "commentEn": "Hold attack this long before switching to additional blocks. 0 restores continuous mining immediately.",
+          "default": 250,
+          "desc": "按住攻击键达到此时长后，允许继续挖掘其它方块；默认 250 毫秒。",
+          "field": "continuousMiningHoldDelayMillis",
+          "key": "continuousMiningHoldDelayMillis",
+          "langKey": "localTimeMultitool.continuousMiningHoldDelayMillis",
+          "name": "连续挖掘长按延迟（毫秒）",
+          "nameSource": "lang",
+          "range": [
+            0,
+            2000
+          ],
+          "tooltip": "短按保持在首次瞄准的方块。可设为 200 或 300 毫秒，设为 0 关闭延迟；松开攻击键后重置。"
+        }
+      ],
+      "scope": "local",
+      "title": "多功能时间工具输入设置"
+    }
+  ],
+  "staleLangKeys": [
+    "senderReceiver.advancedFluidSenderRate",
+    "senderReceiver.advancedItemSenderRate",
+    "senderReceiver.basicFluidSenderDelay",
+    "senderReceiver.basicFluidSenderRate",
+    "senderReceiver.basicItemSenderDelay",
+    "senderReceiver.basicItemSenderRate"
+  ]
+}

@@ -38,6 +38,8 @@ test('parseLiteral 处理下划线、后缀、布尔、列表、常量与 MAX_VA
   assert.deepEqual(parseLiteral('2.5D', c), { value: 2.5, kind: 'decimal', raw: '2.5D' });
   assert.deepEqual(parseLiteral('true', c), { value: true, kind: 'boolean', raw: 'true' });
   assert.deepEqual(parseLiteral('List.of()', c), { value: [], kind: 'list', raw: 'List.of()' });
+  assert.deepEqual(parseLiteral('List.of("occultism", "mod:egg")', c).value, ['occultism', 'mod:egg']);
+  assert.equal(parseLiteral('List.of(dynamicName)', c).kind, 'unparsed');
   assert.deepEqual(parseLiteral('MAX_MULT', c), { value: 64, kind: 'const', raw: 'MAX_MULT' });
   assert.deepEqual(parseLiteral('Integer.MAX_VALUE', c), { value: 2147483647, kind: 'max-value', raw: 'Integer.MAX_VALUE' });
   assert.deepEqual(parseLiteral('Long.MAX_VALUE', c), { value: '9223372036854775807', kind: 'max-value', raw: 'Long.MAX_VALUE' });

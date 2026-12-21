@@ -1,21 +1,3 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>高级炼药机 | JDT Extras 文档</title>
-    <link rel="stylesheet" href="../css/vitepress.css">
-</head>
-<body><div class="layout"><div class="backdrop" id="backdrop"></div>
-<aside class="VPSidebar" id="sidebar"><div class="sidebar-header"><a class="title" href="../docs.html"><span>JDT Extras</span></a><span class="version">v0.5.3</span></div>
-<nav class="sidebar-nav"><div class="group"><div class="group-title">入门</div><ul class="items"><li><a href="../docs.html" class="link">简介</a></li></ul></div>
-<div class="group"><div class="group-title">自动化机器</div><ul class="items"><li><a href="bio-crusher.html" class="link">💀 生物粉碎机</a></li><li><a href="life-extractor.html" class="link">❤️ 生命提取器</a></li><li><a href="infusion-machine.html" class="link">🔮 灌注机</a></li><li><a href="advanced-potion-brewer.html" class="link active">🧪 高级炼药机</a></li><li><a href="loot-fabricator.html" class="link">🎁 战利品制造机</a></li></ul></div>
-<div class="group"><div class="group-title">其他</div><ul class="items"><li><a href="eclipsealloy-wrench.html" class="link">🔧 蚀空合金扳手</a></li><li><a href="boss-essences.html" class="link">✨ BOSS 精华</a></li></ul></div></nav></aside>
-<div class="VPContent has-sidebar"><header class="VPNav"><div class="VPNavBar"><div class="container"><button class="menu" id="menuBtn" aria-label="Menu"><span></span><span></span><span></span></button><div class="title"><a href="../index.html"><span>JDT Extras</span></a></div><div class="content"><nav class="menu-links"><a href="../index.html" class="link">首页</a><a href="../docs.html" class="link active">文档</a><a href="https://github.com/rulanup/JDTE" class="link">GitHub</a></nav><div class="actions"><button class="theme-switch" id="themeSwitch" aria-label="Toggle theme">☀</button></div></div></div></div></header>
-<div class="VPDoc has-sidebar"><div class="container"><div class="aside"><div class="aside-container"><nav class="outline"><div class="outline-title">目录</div><ul class="outline-nav"><li><a href="#概述" class="active">概述</a></li><li><a href="#界面与流程">界面与流程</a></li><li><a href="#速度与自动化">速度与自动化</a></li></ul></nav></div></div>
-<div class="content"><div class="vp-doc"><h1>🧪 高级炼药机</h1><p class="description">支持模组酿造配方的六步有序自动炼药系统</p>
-<h2 id="概述">概述</h2><p>高级炼药机直接读取游戏的 PotionBrewing 注册表，可识别原版及其他模组的酿造配方。它能从玻璃瓶和水开始，连续完成最多 6 个材料步骤，并在整条链完成后输出最终药水。</p>
-<h2 id="界面与流程">界面与流程</h2><table><thead><tr><th>区域</th><th>用途</th></tr></thead><tbody><tr><td>3 个瓶子槽</td><td>每槽放 1 个玻璃瓶或药水</td></tr><tr><td>6 个材料槽</td><td>按顺序执行酿造步骤，空槽或无效材料会跳过</td></tr><tr><td>烈焰粉槽</td><td>提供原版酿造燃料</td></tr><tr><td>3 个产物槽</td><td>仅存放最终药水</td></tr><tr><td>水槽</td><td>每个玻璃瓶消耗 250 mB 水并转为水瓶</td></tr><tr><td>时间流体槽</td><td>为低于原版 400 tick 的步骤提供加速</td></tr></tbody></table>
-<p>“锁定输入”会记录当前非空材料槽，之后这些槽位只能补充对应物品，适合长期运行固定药水链。</p>
-<h2 id="速度与自动化">速度与自动化</h2><p>速度可设为每步 1-400 tick。只有相对原版 400 tick 节省的时间会消耗时间流体；流体不足时自动回落到原版速度。创造升级免除 FE 与时间流体消耗，容量和流体升级可扩大储量。</p>
-<p>绝对方向自动 I/O 可分别配置六个世界方向。输入会识别瓶子、材料和烈焰粉，流体侧可输入水或时间流体；物品输出只会抽取右侧 3 个产物槽。</p>
-</div></div></div></div></div></div></div><script src="../js/vitepress.js"></script></body></html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>高级炼药机 · JDT Extras</title>
+<meta http-equiv="refresh" content="0;url=/jdte-docs/machines/potion-brewer.html#advanced_potion_brewer"><link rel="canonical" href="/jdte-docs/machines/potion-brewer.html#advanced_potion_brewer"></head>
+<body><a href="/jdte-docs/machines/potion-brewer.html#advanced_potion_brewer">前往新版文档 · 高级炼药机</a></body></html>

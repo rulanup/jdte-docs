@@ -219,7 +219,11 @@ export function parseLiteral(raw, consts) {
     const value = Number(text.replace(/[lLfFdD]$/, '').replace(/_/g, ''));
     return { value, kind: isDecimal ? 'decimal' : 'integer', raw: text };
   }
-  if (isListOf(text)) return { value: [], kind: 'list', raw: text };
+  if (isListOf(text)) {
+    const { args } = readCallArgs(text, text.indexOf('('));
+    const value = args.map(literalText);
+    if (!value.includes(null)) return { value, kind: 'list', raw: text };
+  }
   if (IDENT_RE.test(text) && Object.hasOwn(consts, text)) return { value: consts[text], kind: 'const', raw: text };
   return { value: null, kind: 'unparsed', raw: text };
 }

@@ -1,0 +1,16 @@
+{
+  "aeAddonModId": "jdte_ae",
+  "dependencies": {
+    "ae2": "[19.2.17,)",
+    "appflux": "[1.0,)",
+    "curios": "[9.0.0,)",
+    "justdirethings": "[1.5.7,)",
+    "neoforge": "[21.1.216,)",
+    "productivebees": "[1.21.1-13.13.5,)"
+  },
+  "jdtModVersion": "1.5.7",
+  "minecraftVersion": "1.21.1",
+  "modId": "jdte",
+  "modVersion": "0.6.6.0",
+  "neoVersionRange": "[21.1.216,)"
+}

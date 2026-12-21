@@ -7,6 +7,8 @@ import { markdown } from './markdown.mjs';
 const content = file => fs.readFileSync(path.join(repoRoot(),'content',file),'utf8').replaceAll('\r\n','\n');
 const snapshot = key => readJson(path.join(generatedDir(),key+'.json'));
 export const categories = {
+  goo: ['rockmarrow_goo','培育矿物、铺设物流网络，改造地形与建筑。'],
+  fluids: ['life_fluid_source','查找生命流体、凝胶流体和燃液的制法与用途。'],
   upgrades: ['capacity_upgrade','扩充储量、提高速度，或把产物送入 ME 网络。'],
   time: ['advanced_time_accelerator','加速方块和生物，调控昼夜与天气。'],
   machines: ['large_greenhouse','生产作物、矿石、流体和战利品。'],
@@ -47,6 +49,14 @@ export function readSite() {
         || (entry.name && entry.name !== names.entries[id])) throw Error('条目信息不符 '+id);
     Object.assign(entry, {id,name:names.entries[id],kind:names.kinds[id],icon:'assets/icons/'+id+'.png'});
     entry.url = entry.page+'.html#'+id;
+    if (entry.kind==='fluid') {
+      const baseId = id.replace(/_source$/, '');
+      const bucket = baseId+'_bucket';
+      if (entry.category!=='fluids' || !items[bucket]) throw Error('流体缺少分类或对应的桶 '+id);
+      entry.bucket = bucket;
+      items[bucket].fluid = id;
+      entry.keywords = baseId+'_flowing '+baseId+'_block';
+    }
     if (!entry.page.includes('/')) {
       if (entry.page !== entry.category) throw Error('未知分类页 '+id);
       continue;
@@ -76,12 +86,12 @@ export function readSite() {
   const releases = parse(content('releases.yaml'));
   if (releases[0][0] !== site.version) throw Error('缺少最新版本说明');
   const intro = {};
-  for (const key of ['docs','config',...Object.keys(groups)]) intro[key] = markdown(content('pages/'+key+'.md'),base);
+  for (const key of ['docs','config','ruins','kubejs',...Object.keys(groups)]) intro[key] = markdown(content('pages/'+key+'.md'),base);
   const list = Object.values(items);
   const byCategory = Object.groupBy(list,e=>e.category);
-  const titles = {index:'首页',docs:'入门指南',...groups,config:'配置参考',changelog:'更新日志','404':'未找到页面'};
+  const titles = {index:'首页',docs:'入门指南',ruins:'凝胶工程遗城',kubejs:'KubeJS 配方',...groups,config:'配置参考',changelog:'更新日志','404':'未找到页面'};
   const search = [
-    ...list.map(e=>({id:e.id,name:e.name,category:groups[e.category],summary:e.summary,page:e.url,icon:e.icon})),
+    ...list.map(e=>({id:e.id,name:e.name,category:groups[e.category],summary:e.summary,page:e.url,icon:e.icon,keywords:e.keywords})),
     ...Object.entries(titles).filter(([key])=>key!=='404').map(([key,name])=>({name,page:key+'.html',category:'文档'})),
     ...details.filter(p=>!p.entries.some(id=>items[id].name===p.title)).map(p=>({name:p.title,page:p.slug+'.html',category:groups[p.category],icon:items[p.entries[0]].icon})),
     ...config.sections.flatMap(s=>{
@@ -92,5 +102,6 @@ export function readSite() {
       }))];
     }),
   ];
-  return {site,base,groups,meta,items,recipes,config,materials,details,byCategory,releases,intro,titles,search};
+  const versionLabel = 'v'+site.version+(site.preview?' · 未发布':'');
+  return {site,versionLabel,base,groups,meta,items,recipes,config,materials,details,byCategory,releases,intro,titles,search};
 }

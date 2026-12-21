@@ -265,15 +265,15 @@ extended_gel_generator:
 basic_glue_activator:
   category: machines
   page: machines/glue-activator
-  summary: 自动激活选区内的 JDT 粘胶方块。
+  summary: 给范围内休眠的 JDT 和 JDTE 凝胶自动喂食。
 advanced_glue_activator:
   category: machines
   page: machines/glue-activator
-  summary: 自动激活选区内的 JDT 粘胶方块。
+  summary: 给范围内休眠的 JDT 和 JDTE 凝胶自动喂食。
 extended_glue_activator:
   category: extended
   page: machines/glue-activator
-  summary: 自动激活选区内的 JDT 粘胶方块。
+  summary: 给范围内休眠的 JDT 和 JDTE 凝胶自动喂食。
 basic_fluid_stabilizer:
   category: machines
   page: machines/fluid-stabilizer
@@ -326,10 +326,6 @@ life_synthesis_vat:
   category: machines
   page: machines/life-synthesis-vat
   summary: 批量处理培养材料，持续生产生命流体。
-life_synthesis_part:
-  category: machines
-  page: machines/life-synthesis-vat
-  summary: 放置主机时自动形成，不能单独合成。
 greenhouse:
   category: machines
   page: machines/greenhouse
@@ -337,11 +333,7 @@ greenhouse:
 large_greenhouse:
   category: machines
   page: machines/large-greenhouse
-  summary: 在一座玻璃温室里并行种植九组植物。
-large_greenhouse_part:
-  category: machines
-  page: machines/large-greenhouse
-  summary: 放置主机时自动形成，不能单独合成。
+  summary: 用 12 个模板槽并行种植，所有作物共用一个输出仓。
 mineral_extractor:
   category: machines
   page: machines/mineral-extractor
@@ -350,10 +342,6 @@ large_mineral_extractor:
   category: machines
   page: machines/large-mineral-extractor
   summary: 合并四份矿物清单，在一套结构内集中提取矿物。
-large_mineral_extractor_part:
-  category: machines
-  page: machines/large-mineral-extractor
-  summary: 放置主机时自动形成，不能单独合成。
 bio_factory:
   category: machines
   page: machines/bio-factory
@@ -469,11 +457,7 @@ advanced_item_collector:
 advanced_energy_transmitter:
   category: logistics
   page: logistics/energy-transmitter
-  summary: 为选区设备分配 FE，高级版还能跨维度给玩家装备充电。
-extended_energy_transmitter:
-  category: extended
-  page: logistics/energy-transmitter
-  summary: 为选区供电，沿用 JDT 无线传电器的红石和过滤规则。
+  summary: 为选区设备分配 FE，还能跨维度给玩家装备充电。
 factory_packer:
   category: logistics
   page: logistics/factory-packer
@@ -489,11 +473,7 @@ range_blocker:
 creative_energy_cell:
   category: logistics
   page: logistics/creative-energy-cell
-  summary: 持续向六个方向输出无限 FE，用于创造模式测试。
-player_clone_module:
-  category: items
-  page: items/player-clone-module
-  summary: 部署分身，切换视角、互传物品，录制并回放操作。
+  summary: 向六面相邻设备供应无限 FE，可通过晦潮凝胶或遗城隐藏箱获得。
 eclipsealloy_wrench:
   category: items
   page: items/eclipsealloy-wrench
@@ -549,7 +529,7 @@ life_apple:
 life_fluid_bucket:
   category: items
   page: items/life-fluid-bucket
-  summary: 运送生命流体，为灌注机和战利品制造机供液。
+  summary: 运送生命流体，为灌注机、生命凝胶和克隆培育舱供液。
 wither_essence:
   category: items
   page: items/boss-essences
@@ -578,14 +558,6 @@ factory_package:
   category: items
   page: items/factory-package
   summary: 保存一座已打包的工厂，预览、旋转后放置到新位置。
-guide:
-  category: items
-  page: items/guide
-  summary: 在游戏中查阅机器说明、升级规则和配方。
-life_fluid_block:
-  category: machines
-  page: machines
-  summary: 生命提取器和生命合成舱的产物，可用于灌注和制造战利品。
 xingye_fumo:
   category: items
   page: items
@@ -598,3 +570,447 @@ maiqilin_fumo:
   category: items
   page: items
   summary: 装饰玩偶默认隐藏。将 jdte.content.showFumoDolls 设为 true 并重新进入世界后即可显示。
+engineering_journal:
+  category: items
+  page: items/guide
+  summary: 右键打开手记。随身携带时，悬停物品并按住提示键直达专页。实机课可随时接手。
+rockmarrow_goo:
+  category: goo
+  page: goo/rockmarrow-goo
+  summary: 用糖或腐肉喂醒。贴着核源铁块生成粗岩纹铁矿簇，也能把煤矿石、铜矿石和铁矿石转为母岩。
+embercalyx_goo:
+  category: goo
+  page: goo/rockmarrow-goo
+  summary: 用下界疣或烈焰粉喂醒。贴着烈焰金块生成粗烬花金矿簇，也能把金矿石、红石矿石和青金石矿石转为母岩。
+starpendant_goo:
+  category: goo
+  page: goo/rockmarrow-goo
+  summary: 用紫颂果或末影珍珠喂醒。贴着苍穹晶块生成粗星棱矿簇，也能把钻石矿石和绿宝石矿石转为母岩。
+dusktide_goo:
+  category: goo
+  page: goo/rockmarrow-goo
+  summary: 用幽匿块或幽匿催发体喂醒。贴着蚀空合金块生成粗回刻合金矿簇，也能把远古残骸及兼容的模组矿石转为母岩。
+mineral_mother_rock:
+  category: goo
+  page: goo/rockmarrow-goo
+  summary: 用对应档位凝胶感染矿石。母岩保留矿种，给相邻面留空气，只收成熟晶簇即可重复采矿。
+raw_rockvein_iron_cluster:
+  category: goo
+  page: goo/alloys
+  summary: 把核源铁块紧贴已喂食的岩髓凝胶催化得到。用镐开采获得 3 至 4 个粗岩纹铁，精准采集保留整簇。
+raw_rockvein_iron:
+  category: goo
+  page: goo/alloys
+  summary: 开采粗岩纹铁矿簇取得。每份烧炼成一个岩纹铁锭，可继续制作初级物品放置器。
+rockvein_iron_ingot:
+  category: goo
+  page: goo/alloys
+  summary: 烧炼粗岩纹铁获得。用于合成初级物品放置器，多余的锭可以按九个一组压块。
+rockvein_iron_block:
+  category: goo
+  page: goo/alloys
+  summary: 九个岩纹铁锭合成一块。用它节省仓位，制作初级物品放置器前再拆回锭。
+raw_ashbloom_gold_cluster:
+  category: goo
+  page: goo/alloys
+  summary: 把烈焰金块紧贴已喂食的烬萼凝胶催化得到。用镐开采获得 3 至 4 个粗烬花金，精准采集保留整簇。
+raw_ashbloom_gold:
+  category: goo
+  page: goo/alloys
+  summary: 开采粗烬花金矿簇取得。每份烧炼成一个烬花金锭，可继续制作高级物品放置器。
+ashbloom_gold_ingot:
+  category: goo
+  page: goo/alloys
+  summary: 烧炼粗烬花金获得。用于合成高级物品放置器，多余的锭可以按九个一组压块。
+ashbloom_gold_block:
+  category: goo
+  page: goo/alloys
+  summary: 九个烬花金锭合成一块。用它节省仓位，制作高级物品放置器前再拆回锭。
+raw_starprism_cluster:
+  category: goo
+  page: goo/alloys
+  summary: 把苍穹晶块紧贴已喂食的垂星凝胶催化得到。用镐开采获得 3 至 4 个粗星棱，精准采集保留整簇。
+raw_starprism:
+  category: goo
+  page: goo/alloys
+  summary: 开采粗星棱矿簇取得。每份烧炼成一个星棱锭，可继续制作扩展物品放置器。
+starprism_ingot:
+  category: goo
+  page: goo/alloys
+  summary: 烧炼粗星棱获得。用于合成扩展物品放置器，多余的锭可以按九个一组压块。
+starprism_block:
+  category: goo
+  page: goo/alloys
+  summary: 九个星棱锭合成一块。用它节省仓位，制作扩展物品放置器前再拆回锭。
+raw_tide_etched_alloy_cluster:
+  category: goo
+  page: goo/alloys
+  summary: 把蚀空合金块紧贴已喂食的晦潮凝胶催化得到。用镐开采获得 3 至 4 个粗回刻合金，精准采集保留整簇。
+raw_tide_etched_alloy:
+  category: goo
+  page: goo/alloys
+  summary: 开采粗回刻合金矿簇取得。每份烧炼成一个回刻合金锭，可继续制作顶级容量升级。
+tide_etched_alloy_ingot:
+  category: goo
+  page: goo/alloys
+  summary: 烧炼粗回刻合金获得。用于合成顶级容量升级，多余的锭可以按九个一组压块。
+tide_etched_alloy_block:
+  category: goo
+  page: goo/alloys
+  summary: 九个回刻合金锭合成一块。用它节省仓位，制作顶级容量升级前再拆回锭。
+rockmarrow_soil:
+  category: goo
+  page: goo/soil
+  summary: 用岩髓凝胶催化同档 JDT 耕地。每次随机刻推进普通作物 2 个生长阶段。
+embercalyx_soil:
+  category: goo
+  page: goo/soil
+  summary: 用烬萼凝胶催化同档 JDT 耕地。每次随机刻推进普通作物 4 个生长阶段。
+starpendant_soil:
+  category: goo
+  page: goo/soil
+  summary: 用垂星凝胶催化同档 JDT 耕地。每次随机刻推进普通作物 8 个生长阶段。
+dusktide_soil:
+  category: goo
+  page: goo/soil
+  summary: 用晦潮凝胶催化同档 JDT 耕地。每次随机刻推进普通作物 16 个生长阶段。
+flintvein_coal:
+  category: goo
+  page: goo/catalyzed-coal
+  summary: 从对应煤簇采收。每份可烧炼 72 件物品，也能投入多态流体源制备未精炼燃液。
+raw_flintvein_coal_cluster:
+  category: goo
+  page: goo/catalyzed-coal
+  summary: 用岩髓凝胶催化原初煤炭块。用镐采收可直接得到 3 至 4 个燧脉煤炭，不需要烧炼。
+flintvein_coal_block:
+  category: goo
+  page: goo/catalyzed-coal
+  summary: 九份燧脉煤炭合成一块。整块燃烧可烧炼 720 件物品，相当于十份散装燃料。
+scarlet_ember:
+  category: goo
+  page: goo/catalyzed-coal
+  summary: 从对应煤簇采收。每份可烧炼 216 件物品，也能投入燧脉燃液源制备未精炼燃液。
+raw_scarlet_ember_cluster:
+  category: goo
+  page: goo/catalyzed-coal
+  summary: 用烬萼凝胶催化烈焰烬质块或燧脉煤炭块。用镐采收可直接得到 3 至 4 个绯焰烬质，不需要烧炼。
+scarlet_ember_block:
+  category: goo
+  page: goo/catalyzed-coal
+  summary: 九份绯焰烬质合成一块。整块燃烧可烧炼 2160 件物品，相当于十份散装燃料。
+starcrown_coal:
+  category: goo
+  page: goo/catalyzed-coal
+  summary: 从对应煤簇采收。每份可烧炼 648 件物品，也能投入绯焰燃液源制备未精炼燃液。
+raw_starcrown_coal_cluster:
+  category: goo
+  page: goo/catalyzed-coal
+  summary: 用垂星凝胶催化虚炎煤炭块或绯焰烬质块。用镐采收可直接得到 3 至 4 个星冕煤炭，不需要烧炼。
+starcrown_coal_block:
+  category: goo
+  page: goo/catalyzed-coal
+  summary: 九份星冕煤炭合成一块。整块燃烧可烧炼 6480 件物品，相当于十份散装燃料。
+dusk_eclipse_ember:
+  category: goo
+  page: goo/catalyzed-coal
+  summary: 从对应煤簇采收。每份可烧炼 1944 件物品，也能投入星冕燃液源制备未精炼燃液。
+raw_dusk_eclipse_ember_cluster:
+  category: goo
+  page: goo/catalyzed-coal
+  summary: 用晦潮凝胶催化蚀空烬质块或星冕煤炭块。用镐采收可直接得到 3 至 4 个晦蚀烬质，不需要烧炼。
+dusk_eclipse_ember_block:
+  category: goo
+  page: goo/catalyzed-coal
+  summary: 九份晦蚀烬质合成一块。整块燃烧可烧炼 19440 件物品，相当于十份散装燃料。
+dusk_eclipse_fuel_bucket:
+  category: goo
+  page: goo/fuel
+  summary: 用晦潮凝胶精炼得到。送入燃液发电器，每毫桶提供 12150 FE。
+flintvein_fuel_bucket:
+  category: goo
+  page: goo/fuel
+  summary: 用岩髓凝胶精炼得到。送入燃液发电器，每毫桶提供 450 FE。
+scarlet_fuel_bucket:
+  category: goo
+  page: goo/fuel
+  summary: 用烬萼凝胶精炼得到。送入燃液发电器，每毫桶提供 1350 FE。
+starcrown_fuel_bucket:
+  category: goo
+  page: goo/fuel
+  summary: 用垂星凝胶精炼得到。送入燃液发电器，每毫桶提供 4050 FE。
+unrefined_dusk_eclipse_fuel_bucket:
+  category: goo
+  page: goo/fuel
+  summary: 将晦蚀烬质投入星冕燃液源获得。放出源方块并接触晦潮凝胶，精炼后再送去发电。
+unrefined_flintvein_fuel_bucket:
+  category: goo
+  page: goo/fuel
+  summary: 将燧脉煤炭投入多态流体源获得。放出源方块并接触岩髓凝胶，精炼后再送去发电。
+unrefined_scarlet_fuel_bucket:
+  category: goo
+  page: goo/fuel
+  summary: 将绯焰烬质投入燧脉燃液源获得。放出源方块并接触烬萼凝胶，精炼后再送去发电。
+unrefined_starcrown_fuel_bucket:
+  category: goo
+  page: goo/fuel
+  summary: 将星冕煤炭投入绯焰燃液源获得。放出源方块并接触垂星凝胶，精炼后再送去发电。
+bio_mother_rock:
+  category: goo
+  page: goo/bio-mother-rock
+  summary: 由生命凝胶感染生物得到。留空相邻面，采收成熟荚囊获取对应掉落物，留下母岩继续生长。
+life_goo:
+  category: goo
+  page: goo/bio-mother-rock
+  summary: 注入生命流体，将目标生物留在感染范围内。转换会消耗该生物，血量和攻击力影响流体用量。
+block_sampler:
+  category: goo
+  page: goo/pattern-goo
+  summary: 潜行右键方块记录材质，再右键纹铸凝胶。先试一块楼梯，确认外形保留。
+pattern_goo:
+  category: goo
+  page: goo/pattern-goo
+  summary: 用方块取样器写入材质，喂下界疣或烈焰粉。把要换皮的方块放在旁边，楼梯仍保留台阶。
+pattern_restore_goo:
+  category: goo
+  page: goo/pattern-goo
+  summary: 放在伪装方块旁，用下界疣唤醒。清除六面相邻方块的纹铸外观，保留朝向、库存和其他涂层。先移走仍在工作的纹铸凝胶。
+sampled_stairs:
+  category: goo
+  page: goo/pattern-goo
+  summary: 保留楼梯的朝向和台阶外形。给现有楼梯换材质时可直接使用纹铸凝胶。
+morph_goo:
+  category: goo
+  page: goo/morph-goo
+  summary: 喂幽匿块或幽匿催发体。贴着遮光玻璃生产折相方块，贴着传送流体源生产潮幕水闸。
+phase_block:
+  category: goo
+  page: goo/morph-goo
+  summary: 用形态凝胶转化遮光玻璃。将方块拼成一面墙，右键或接红石切换相连方块的模式。
+tide_gate:
+  category: goo
+  page: goo/morph-goo
+  summary: 用形态凝胶转化传送流体源。把水闸接成一排，右键或接红石控制整排流体通断。
+terrain_goo:
+  category: goo
+  page: goo/terrain-goo
+  summary: 在目标群系潜行右键取样，回到待改造区块再放置。群系整块更新，地表只替换部分位置。
+glow_goo:
+  category: goo
+  page: goo/glow-goo
+  summary: 附着在需要照明的方块上，右键调光。同类方块连在一起会蔓延，最多覆盖 32 块。
+glow_goo_brush:
+  category: goo
+  page: goo/glow-goo
+  summary: 对空左键设定亮度。潜行右键空气切换区域模式，依次点两个角涂刷。亮度设为零可擦除。
+warm_light_torch:
+  category: goo
+  page: goo/warm-light-torch
+  summary: 右键设定半径和亮度。厂房适合均匀照明，庭院可选距离递减。接红石可临时熄灭。
+blazebloom_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 混合 1 B 多态流体与对应 JDT 凝胶。让液流经过金块，按原凝胶的催化配方处理。
+dusktide_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 用晦潮凝胶与 1 B 多态流体混合。引流经过远古残骸及兼容的模组矿石，批量催生矿物母岩。
+embercalyx_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 用烬萼凝胶与 1 B 多态流体混合。引流经过金矿石、红石矿石和青金石矿石，批量催生矿物母岩。
+glow_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 让液体沿墙面流下，接触处留下发光涂层。大面积照明时先规划流向。
+life_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 先检查桶内生命流体余量。让液流接触要转化的生物，给生成的生物母岩留空间。
+morph_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 引流到遮光玻璃或传送流体源旁，分别催化折相方块和潮幕水闸。
+parasitic_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 沿紧贴机器和容器的沟槽引流，形成寄生涂层。铺设网络时先检查机器相邻关系。
+pattern_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 先确认桶上的材质样本。让流体沿建筑外墙经过，给接触的方块换上样本外观。
+pattern_restore_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 在混合器中用 1 B 多态流体和一份纹铸复原凝胶混合。让流体沿墙面流下，清除接触到的伪装。源头运行十分钟后蒸发。
+primogel_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 混合 1 B 多态流体与对应 JDT 凝胶。让液流经过铁块，按原凝胶的催化配方处理。
+rockmarrow_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 用岩髓凝胶与 1 B 多态流体混合。引流经过煤矿石、铜矿石和铁矿石，批量催生矿物母岩。
+shadowpulse_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 混合 1 B 多态流体与对应 JDT 凝胶。让液流经过远古残骸，按原凝胶的催化配方处理。
+starpendant_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 用垂星凝胶与 1 B 多态流体混合。引流经过钻石矿石和绿宝石矿石，批量催生矿物母岩。
+terrain_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 核对桶上保存的群系再倾倒。注意区块边界，改造前先在隔离区域测试流向。
+voidshimmer_goo_fluid_bucket:
+  category: goo
+  page: goo/fluids
+  summary: 混合 1 B 多态流体与对应 JDT 凝胶。让液流经过钻石块，按原凝胶的催化配方处理。
+parasitic_goo:
+  category: goo
+  page: goo/parasitic-goo
+  summary: 贴在可运行的设备上，为相连的同类机器额外执行工作。相互重叠的菌落不会重复加速同一台机器。
+goo_brush:
+  category: goo
+  page: goo/parasitic-goo
+  summary: 给参与物流的容器和机器涂层。区域模式选两角，先看预览再落刷，潜行涂刷可移除。
+goo_controller:
+  category: goo
+  page: goo/network
+  summary: 让控制器接入涂层网络。在节点编辑器选择通道，从货源拖线到目的地，再点连线设置过滤。
+goo_terminal:
+  category: goo
+  page: goo/network
+  summary: 先绑定凝胶控制器。检查终端上记录的维度和坐标，再从终端打开目标网络。
+player_clone_module:
+  category: items
+  page: items/player-clone-module
+  summary: 切换身体、培育克隆体，用记忆芯片重放动作，安排分身收割与拾取。
+clone_chamber:
+  category: items
+  page: items/player-clone-module
+  summary: 向舱内注入生命流体，用已取样的意识核心右键。普通培育还需随身携带 4 个烬花金锭。
+consciousness_core:
+  category: items
+  page: items/player-clone-module
+  summary: 本体手持核心右键空气取样。准备 4 个烬花金锭和舱内 1 B 生命流体，右键培育普通身体。
+advanced_consciousness_core:
+  category: items
+  page: items/player-clone-module
+  summary: 取样后准备 4 个回刻合金锭和 2 B 生命流体。培育的高级身体能同时启用三种劳工模块。
+clone_life_support:
+  category: items
+  page: items/player-clone-module
+  summary: 终端选中身体，用分身模块右键维生站绑定。接通 FE 和生命流体后再部署，红石可暂停。
+memory_chip:
+  category: items
+  page: items/player-clone-module
+  summary: 选中源身体，右键写入录制动作。潜行右键选循环间隔，再把芯片交给目标身体并启动循环。
+life_support_module:
+  category: items
+  page: items/player-clone-module
+  summary: 放入克隆体背包，配上能部分排液的容器。默认每秒花费 25 mB 生命流体恢复 1 点生命。
+harvest_module:
+  category: items
+  page: items/player-clone-module
+  summary: 左键选农田两角，放入空闲克隆体背包。准备种子让它收割后补种，也可播种空耕地。
+recovery_module:
+  category: items
+  page: items/player-clone-module
+  summary: 圈出掉落物区域后交给克隆体。给它留背包空间和可通行的小路，方便拾取散落物品。
+life_fluid_source:
+  category: fluids
+  page: fluids/life
+  summary: 由生命提取器或生命合成舱生产，用于灌注、培育克隆体，也能给生命凝胶补充储量。
+rockmarrow_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 让液流经过煤、铜或铁矿石，培育能反复长出晶簇的矿物母岩。接触核源铁块可制作粗岩纹铁矿簇。
+embercalyx_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 用烬萼凝胶混合制得。可催化金、红石和青金石矿石，也能将烈焰金块转成粗烬花金矿簇。
+starpendant_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 用垂星凝胶混合制得。用钻石或绿宝石矿石培育母岩，用苍穹晶块制作粗星棱矿簇。
+dusktide_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 让液流接触远古残骸以培育母岩，或用蚀空合金块制成粗回刻合金矿簇。
+primogel_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 将原初浆凝胶混入多态流体，沿铁块铺设水道，按 JDT 一阶凝胶配方催化。
+blazebloom_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 用烈焰蕾凝胶制成。让液流流经金块，按 JDT 二阶凝胶配方催化。
+voidshimmer_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 用虚空辉凝胶制成。让液流接触钻石块，按 JDT 三阶凝胶配方催化。
+shadowpulse_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 用暗影脉凝胶制成。让液流接触远古残骸，按 JDT 四阶凝胶配方催化。
+life_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 给源头注入生命流体。生物接触支流时，消耗源头的生命流体并转化为生物母岩。
+parasitic_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 让液流紧贴能被加速的机器，寄生效果沿面相连的同类机器蔓延。重叠覆盖只额外运行一次。
+terrain_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 先用地貌凝胶潜行右键取样，再混合成流体。流经的区块会逐步变成样本群系。
+pattern_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 用方块取样器给源头设定材质。沿墙顶浇下，让接触到的方块换上样本外观。
+pattern_restore_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 用纹铸复原凝胶制成。沿墙面引流，清除流体接触到的伪装，恢复原材质。
+glow_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 用荧光凝胶制成。让液流沿墙面流下，接触到的方块会发光，适合临时照明。
+morph_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 接触遮光玻璃时制成折相方块，接触传送流体源时制成潮幕水闸。
+unrefined_flintvein_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 将燧脉煤炭投入多态流体的源头。用岩髓凝胶精炼后才可供发电器使用。
+flintvein_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 用岩髓凝胶精炼得到。每毫桶提供 450 FE，一桶可发出 450,000 FE。
+unrefined_scarlet_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 将绯焰烬质投入燧脉燃液或烈焰燃液的源头。用烬萼凝胶精炼后才可供发电器使用。
+scarlet_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 用烬萼凝胶精炼得到。每毫桶提供 1,350 FE，一桶可发出 1,350,000 FE。
+unrefined_starcrown_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 将星冕煤炭投入绯焰燃液或虚炎燃液的源头。用垂星凝胶精炼后才可供发电器使用。
+starcrown_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 用垂星凝胶精炼得到。每毫桶提供 4,050 FE，一桶可发出 4,050,000 FE。
+unrefined_dusk_eclipse_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 将晦蚀烬质投入星冕燃液或蚀空燃液的源头。用晦潮凝胶精炼后才可供发电器使用。
+dusk_eclipse_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 用晦潮凝胶精炼得到。每毫桶提供 12,150 FE，一桶可发出 12,150,000 FE。

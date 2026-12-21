@@ -4,31 +4,39 @@
       {
         "category": "misc",
         "file": "advanced_ae_output_upgrade.json",
-        "ingredients": [
-          {
-            "item": "jdte:ae_output_upgrade"
+        "key": {
+          "D": {
+            "item": "jdte:tide_etched_alloy_ingot"
           },
-          {
+          "E": {
             "item": "justdirethings:eclipsealloy_ingot"
           },
-          {
-            "item": "minecraft:nether_star"
+          "O": {
+            "item": "jdte:ae_output_upgrade"
           },
-          {
+          "T": {
             "item": "justdirethings:time_crystal"
+          },
+          "W": {
+            "item": "jdte:ender_dragon_essence"
           }
-        ],
+        },
         "neoforge:conditions": [
           {
             "modid": "ae2",
             "type": "neoforge:mod_loaded"
           }
         ],
+        "pattern": [
+          "ETE",
+          "WOW",
+          "EDE"
+        ],
         "result": {
           "count": 1,
           "id": "jdte:advanced_ae_output_upgrade"
         },
-        "type": "minecraft:crafting_shapeless"
+        "type": "minecraft:crafting_shaped"
       }
     ],
     "advanced_bio_crusher": [
@@ -37,21 +45,21 @@
         "file": "advanced_bio_crusher.json",
         "key": {
           "A": {
-            "item": "minecraft:diamond"
+            "item": "jdte:ashbloom_gold_ingot"
           },
           "B": {
-            "item": "minecraft:gold_ingot"
+            "item": "justdirethings:blazegold_ingot"
           },
-          "C": {
-            "item": "minecraft:iron_ingot"
+          "G": {
+            "item": "minecraft:grindstone"
           },
-          "D": {
-            "item": "minecraft:nether_star"
+          "R": {
+            "item": "minecraft:redstone"
           }
         },
         "pattern": [
           "ABA",
-          "CDC",
+          "RGR",
           "ABA"
         ],
         "result": {
@@ -66,30 +74,66 @@
         "category": "misc",
         "file": "advanced_bio_extractor.json",
         "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
           "B": {
             "item": "minecraft:bucket"
           },
-          "D": {
-            "item": "minecraft:diamond"
+          "H": {
+            "item": "minecraft:hopper"
           },
-          "E": {
-            "item": "jdte:advanced_life_extractor"
+          "K": {
+            "item": "justdirethings:blazegold_ingot"
           },
           "R": {
-            "item": "minecraft:redstone_block"
+            "item": "minecraft:redstone"
           },
           "S": {
             "item": "minecraft:shears"
           }
         },
         "pattern": [
-          "SDB",
-          "RER",
-          "BDS"
+          "SBS",
+          "AHA",
+          "RKR"
         ],
         "result": {
           "count": 1,
           "id": "jdte:advanced_bio_extractor"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_consciousness_core": [
+      {
+        "category": "misc",
+        "file": "advanced_consciousness_core.json",
+        "key": {
+          "C": {
+            "item": "jdte:consciousness_core"
+          },
+          "E": {
+            "item": "jdte:tide_etched_alloy_ingot"
+          },
+          "M": {
+            "item": "jdte:morph_goo"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "STS",
+          "ECE",
+          "SMS"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_consciousness_core"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -104,7 +148,7 @@
             "item": "justdirethings:energytransmitter"
           },
           "E": {
-            "item": "justdirethings:eclipsealloy_ingot"
+            "item": "jdte:starprism_ingot"
           },
           "T": {
             "item": "justdirethings:time_crystal_block"
@@ -155,7 +199,7 @@
     "advanced_essence_conversion_upgrade": [
       {
         "addition": {
-          "item": "minecraft:diamond"
+          "item": "justdirethings:celestigem"
         },
         "base": {
           "item": "jdte:essence_conversion_upgrade"
@@ -166,7 +210,7 @@
           "id": "jdte:advanced_essence_conversion_upgrade"
         },
         "template": {
-          "item": "minecraft:netherite_upgrade_smithing_template"
+          "item": "justdirethings:template_celestigem"
         },
         "type": "minecraft:smithing_transform"
       }
@@ -176,6 +220,9 @@
         "category": "misc",
         "file": "advanced_fluid_mixer.json",
         "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
           "B": {
             "item": "minecraft:bucket"
           },
@@ -186,16 +233,13 @@
             "item": "jdte:fluid_upgrade"
           },
           "G": {
-            "item": "minecraft:gold_ingot"
-          },
-          "R": {
-            "item": "minecraft:redstone"
+            "item": "justdirethings:blazegold_ingot"
           }
         },
         "pattern": [
-          "GRG",
-          "BCB",
-          "GFG"
+          "ABA",
+          "GCG",
+          "AFA"
         ],
         "result": {
           "count": 1,
@@ -209,23 +253,26 @@
         "category": "misc",
         "file": "advanced_fluid_receiver.json",
         "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
           "B": {
             "item": "jdte:basic_fluid_receiver"
           },
-          "D": {
-            "item": "minecraft:diamond"
+          "C": {
+            "item": "justdirethings:blazegold_ingot"
           },
           "G": {
-            "item": "minecraft:gold_ingot"
+            "item": "minecraft:glass"
           },
           "R": {
             "item": "minecraft:redstone"
           }
         },
         "pattern": [
-          "GRG",
-          "DBD",
-          "GRG"
+          "AGA",
+          "CBC",
+          "ARA"
         ],
         "result": {
           "count": 1,
@@ -239,23 +286,26 @@
         "category": "misc",
         "file": "advanced_fluid_sender.json",
         "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
           "B": {
             "item": "jdte:basic_fluid_sender"
           },
-          "D": {
-            "item": "minecraft:diamond"
+          "C": {
+            "item": "justdirethings:blazegold_ingot"
           },
           "G": {
-            "item": "minecraft:gold_ingot"
+            "item": "minecraft:glass"
           },
           "R": {
             "item": "minecraft:redstone"
           }
         },
         "pattern": [
-          "GRG",
-          "DBD",
-          "GRG"
+          "ARA",
+          "CBC",
+          "AGA"
         ],
         "result": {
           "count": 1,
@@ -270,25 +320,25 @@
         "file": "advanced_fluid_stabilizer.json",
         "key": {
           "A": {
-            "item": "jdte:advanced_time_accelerator"
+            "item": "jdte:ashbloom_gold_ingot"
           },
           "C": {
+            "item": "justdirethings:blazegold_ingot"
+          },
+          "P": {
             "item": "justdirethings:polymorphic_catalyst"
           },
-          "F": {
-            "item": "jdte:fluid_upgrade"
-          },
-          "R": {
-            "item": "jdte:range_upgrade"
+          "S": {
+            "item": "jdte:basic_fluid_stabilizer"
           },
           "T": {
             "item": "jdte:time_fluid_catalyst"
           }
         },
         "pattern": [
-          "RFR",
-          "CAT",
-          "RFR"
+          "APA",
+          "CSC",
+          "ATA"
         ],
         "result": {
           "count": 1,
@@ -302,23 +352,26 @@
         "category": "misc",
         "file": "advanced_gel_generator.json",
         "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
           "F": {
-            "item": "jdte:fluid_upgrade"
+            "item": "justdirethings:coal_t2"
           },
           "G": {
-            "item": "minecraft:gold_ingot"
+            "item": "jdte:embercalyx_goo"
           },
-          "R": {
-            "item": "minecraft:redstone"
+          "K": {
+            "item": "justdirethings:blazegold_ingot"
           },
           "S": {
             "item": "minecraft:slime_ball"
           }
         },
         "pattern": [
-          "GRG",
+          "AGA",
           "SFS",
-          "GRG"
+          "AKA"
         ],
         "result": {
           "count": 1,
@@ -332,23 +385,26 @@
         "category": "misc",
         "file": "advanced_glue_activator.json",
         "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
           "B": {
             "item": "jdte:basic_glue_activator"
           },
-          "D": {
-            "item": "minecraft:diamond"
-          },
-          "G": {
-            "item": "minecraft:gold_ingot"
+          "C": {
+            "item": "justdirethings:blazegold_ingot"
           },
           "R": {
             "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "minecraft:slime_ball"
           }
         },
         "pattern": [
-          "GRG",
-          "DBD",
-          "GRG"
+          "SAS",
+          "CBC",
+          "ARA"
         ],
         "result": {
           "count": 1,
@@ -362,23 +418,26 @@
         "category": "misc",
         "file": "advanced_infusion_machine.json",
         "key": {
-          "B": {
-            "item": "jdte:basic_fluid_stabilizer"
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
           },
-          "D": {
-            "item": "minecraft:diamond"
+          "B": {
+            "item": "minecraft:amethyst_shard"
+          },
+          "C": {
+            "item": "justdirethings:blazegold_ingot"
           },
           "G": {
-            "item": "minecraft:gold_ingot"
+            "item": "minecraft:brewing_stand"
           },
           "R": {
             "item": "minecraft:redstone"
           }
         },
         "pattern": [
-          "GRG",
-          "DBD",
-          "GRG"
+          "ABA",
+          "RGR",
+          "ACA"
         ],
         "result": {
           "count": 1,
@@ -391,19 +450,33 @@
       {
         "category": "redstone",
         "file": "advanced_item_collector.json",
-        "ingredients": [
-          {
+        "key": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "E": {
+            "item": "minecraft:ender_pearl"
+          },
+          "H": {
+            "item": "minecraft:hopper"
+          },
+          "M": {
             "item": "justdirethings:itemcollector"
           },
-          {
-            "item": "jdte:extended_upgrade"
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
+        },
+        "pattern": [
+          "SHS",
+          "CMC",
+          " E "
         ],
         "result": {
           "count": 1,
           "id": "jdte:advanced_item_collector"
         },
-        "type": "minecraft:crafting_shapeless"
+        "type": "minecraft:crafting_shaped"
       }
     ],
     "advanced_item_receiver": [
@@ -411,23 +484,23 @@
         "category": "misc",
         "file": "advanced_item_receiver.json",
         "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
           "B": {
             "item": "jdte:basic_item_receiver"
           },
-          "D": {
-            "item": "minecraft:diamond"
-          },
-          "G": {
-            "item": "minecraft:gold_ingot"
+          "C": {
+            "item": "justdirethings:blazegold_ingot"
           },
           "R": {
             "item": "minecraft:redstone"
           }
         },
         "pattern": [
-          "GRG",
-          "DBD",
-          "GRG"
+          "A A",
+          "CBC",
+          "ARA"
         ],
         "result": {
           "count": 1,
@@ -441,23 +514,23 @@
         "category": "misc",
         "file": "advanced_item_sender.json",
         "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
           "B": {
             "item": "jdte:basic_item_sender"
           },
-          "D": {
-            "item": "minecraft:diamond"
-          },
-          "G": {
-            "item": "minecraft:gold_ingot"
+          "C": {
+            "item": "justdirethings:blazegold_ingot"
           },
           "R": {
             "item": "minecraft:redstone"
           }
         },
         "pattern": [
-          "GRG",
-          "DBD",
-          "GRG"
+          "ARA",
+          "CBC",
+          "A A"
         ],
         "result": {
           "count": 1,
@@ -471,23 +544,23 @@
         "category": "misc",
         "file": "advanced_life_extractor.json",
         "key": {
-          "D": {
-            "item": "minecraft:diamond"
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
           },
-          "E": {
-            "item": "jdte:extended_bio_crusher"
+          "B": {
+            "item": "minecraft:glass_bottle"
           },
           "G": {
-            "item": "minecraft:gold_ingot"
+            "item": "minecraft:hopper"
           },
-          "R": {
-            "item": "minecraft:redstone"
+          "L": {
+            "item": "justdirethings:blazegold_ingot"
           }
         },
         "pattern": [
-          "GRG",
-          "DED",
-          "GRG"
+          "ABA",
+          "LGL",
+          "ABA"
         ],
         "result": {
           "count": 1,
@@ -502,17 +575,20 @@
         "file": "advanced_machine_settings_copier.json",
         "group": "justdirethings",
         "key": {
-          "c": {
+          "C": {
             "item": "justdirethings:machinesettingscopier"
           },
-          "e": {
+          "E": {
             "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "M": {
+            "item": "jdte:memory_chip"
           }
         },
         "pattern": [
-          " e ",
-          "ece",
-          " e "
+          " E ",
+          "MCM",
+          " E "
         ],
         "result": {
           "count": 1,
@@ -523,16 +599,20 @@
     ],
     "advanced_potion_brewer": [
       {
+        "category": "misc",
         "file": "advanced_potion_brewer.json",
         "key": {
           "B": {
-            "item": "minecraft:bucket"
+            "item": "minecraft:brewing_stand"
           },
           "C": {
             "item": "justdirethings:fluid_canister"
           },
           "E": {
             "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "H": {
+            "item": "minecraft:blaze_rod"
           },
           "T": {
             "item": "justdirethings:time_crystal"
@@ -541,7 +621,7 @@
         "pattern": [
           "ETE",
           "CBC",
-          "ETE"
+          "EHE"
         ],
         "result": {
           "count": 1,
@@ -559,7 +639,7 @@
             "item": "jdte:basic_time_accelerator"
           },
           "C": {
-            "item": "justdirethings:celestigem"
+            "item": "jdte:starprism_ingot"
           },
           "E": {
             "item": "jdte:overclock_upgrade"
@@ -591,13 +671,16 @@
           "E": {
             "item": "justdirethings:eclipsealloy_ingot"
           },
-          "S": {
+          "M": {
             "item": "jdte:upgrade_storage"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
           "ECE",
-          "CSC",
+          "SMS",
           "ECE"
         ],
         "result": {
@@ -611,81 +694,187 @@
       {
         "category": "misc",
         "file": "ae_acceleration_upgrade.json",
-        "ingredients": [
-          {
+        "key": {
+          "C": {
+            "item": "jdte:memory_chip"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
             "item": "ae2:speed_card"
           },
-          {
-            "item": "jdte:overclock_upgrade"
-          },
-          {
+          "T": {
             "item": "justdirethings:time_crystal"
+          },
+          "U": {
+            "item": "jdte:overclock_upgrade"
           }
-        ],
+        },
         "neoforge:conditions": [
           {
             "modid": "ae2",
             "type": "neoforge:mod_loaded"
           }
+        ],
+        "pattern": [
+          " T ",
+          "SUC",
+          " R "
         ],
         "result": {
           "count": 1,
           "id": "jdte:ae_acceleration_upgrade"
         },
-        "type": "minecraft:crafting_shapeless"
+        "type": "minecraft:crafting_shaped"
       }
     ],
-    "ae_extraction_upgrade": [
+    "ae_crafting_read_upgrade": [
       {
-        "file": "ae_extraction_upgrade.json",
-        "ingredients": [
-          {
-            "item": "ae2:wireless_receiver"
+        "category": "misc",
+        "file": "ae_crafting_read_upgrade.json",
+        "key": {
+          "M": {
+            "item": "jdte:memory_chip"
           },
-          {
-            "item": "ae2:export_bus"
+          "P": {
+            "item": "ae2:pattern_provider"
           },
-          {
-            "item": "jdte:capacity_upgrade"
+          "S": {
+            "item": "ae2:calculation_processor"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
-        ],
+        },
         "neoforge:conditions": [
           {
             "modid": "ae2",
             "type": "neoforge:mod_loaded"
           }
         ],
+        "pattern": [
+          " S ",
+          "MUM",
+          " P "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:ae_crafting_read_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "ae_extraction_upgrade": [
+      {
+        "category": "misc",
+        "file": "ae_extraction_upgrade.json",
+        "key": {
+          "B": {
+            "item": "jdte:capacity_upgrade"
+          },
+          "E": {
+            "item": "ae2:export_bus"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
+          },
+          "W": {
+            "item": "ae2:wireless_receiver"
+          }
+        },
+        "neoforge:conditions": [
+          {
+            "modid": "ae2",
+            "type": "neoforge:mod_loaded"
+          }
+        ],
+        "pattern": [
+          " W ",
+          "EUB",
+          " R "
+        ],
         "result": {
           "count": 1,
           "id": "jdte:ae_extraction_upgrade"
         },
-        "type": "minecraft:crafting_shapeless"
+        "type": "minecraft:crafting_shaped"
       }
     ],
     "ae_output_upgrade": [
       {
         "category": "misc",
         "file": "ae_output_upgrade.json",
-        "ingredients": [
-          {
-            "item": "ae2:wireless_receiver"
+        "key": {
+          "B": {
+            "item": "jdte:capacity_upgrade"
           },
-          {
+          "I": {
             "item": "ae2:import_bus"
           },
-          {
-            "item": "jdte:capacity_upgrade"
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
+          },
+          "W": {
+            "item": "ae2:wireless_receiver"
           }
-        ],
+        },
         "neoforge:conditions": [
           {
             "modid": "ae2",
             "type": "neoforge:mod_loaded"
           }
         ],
+        "pattern": [
+          " W ",
+          "IUB",
+          " R "
+        ],
         "result": {
           "count": 1,
           "id": "jdte:ae_output_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "ashbloom_gold_block": [
+      {
+        "category": "building",
+        "file": "ashbloom_gold_block.json",
+        "key": {
+          "#": {
+            "item": "jdte:ashbloom_gold_ingot"
+          }
+        },
+        "pattern": [
+          "###",
+          "###",
+          "###"
+        ],
+        "result": {
+          "id": "jdte:ashbloom_gold_block"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "ashbloom_gold_ingot": [
+      {
+        "category": "misc",
+        "file": "ashbloom_gold_ingot_from_block.json",
+        "ingredients": [
+          {
+            "item": "jdte:ashbloom_gold_block"
+          }
+        ],
+        "result": {
+          "count": 9,
+          "id": "jdte:ashbloom_gold_ingot"
         },
         "type": "minecraft:crafting_shapeless"
       }
@@ -698,17 +887,23 @@
           "B": {
             "item": "minecraft:bucket"
           },
+          "F": {
+            "item": "justdirethings:ferricore_ingot"
+          },
+          "H": {
+            "item": "minecraft:hopper"
+          },
           "I": {
-            "item": "minecraft:iron_ingot"
+            "item": "jdte:rockvein_iron_ingot"
           },
           "R": {
             "item": "minecraft:redstone"
           }
         },
         "pattern": [
-          " R ",
+          " H ",
           "BIB",
-          " R "
+          "FRF"
         ],
         "result": {
           "count": 1,
@@ -725,15 +920,18 @@
           "B": {
             "item": "minecraft:bucket"
           },
+          "F": {
+            "item": "justdirethings:ferricore_ingot"
+          },
           "I": {
-            "item": "minecraft:iron_ingot"
+            "item": "jdte:rockvein_iron_ingot"
           },
           "R": {
             "item": "minecraft:redstone"
           }
         },
         "pattern": [
-          " R ",
+          " F ",
           "BIB",
           " R "
         ],
@@ -750,22 +948,25 @@
         "file": "basic_fluid_stabilizer.json",
         "key": {
           "C": {
-            "item": "justdirethings:polymorphic_catalyst"
+            "item": "jdte:time_fluid_catalyst"
           },
           "F": {
-            "item": "jdte:fluid_upgrade"
+            "item": "justdirethings:fluid_canister"
+          },
+          "I": {
+            "item": "jdte:rockvein_iron_ingot"
+          },
+          "P": {
+            "item": "justdirethings:polymorphic_catalyst"
           },
           "R": {
             "item": "minecraft:redstone"
-          },
-          "T": {
-            "item": "jdte:time_fluid_catalyst"
           }
         },
         "pattern": [
-          "RFR",
-          "CTC",
-          "RFR"
+          "RPR",
+          "IFI",
+          "RCR"
         ],
         "result": {
           "count": 1,
@@ -779,8 +980,11 @@
         "category": "misc",
         "file": "basic_glue_activator.json",
         "key": {
+          "F": {
+            "item": "justdirethings:ferricore_ingot"
+          },
           "I": {
-            "item": "minecraft:iron_ingot"
+            "item": "jdte:rockvein_iron_ingot"
           },
           "R": {
             "item": "minecraft:redstone"
@@ -791,7 +995,7 @@
         },
         "pattern": [
           "SRS",
-          "I I",
+          "FIF",
           "SRS"
         ],
         "result": {
@@ -806,11 +1010,14 @@
         "category": "misc",
         "file": "basic_item_receiver.json",
         "key": {
+          "F": {
+            "item": "justdirethings:ferricore_ingot"
+          },
           "H": {
             "item": "minecraft:hopper"
           },
           "I": {
-            "item": "minecraft:iron_ingot"
+            "item": "jdte:rockvein_iron_ingot"
           },
           "R": {
             "item": "minecraft:redstone"
@@ -819,7 +1026,7 @@
         "pattern": [
           " R ",
           "HIH",
-          " R "
+          " F "
         ],
         "result": {
           "count": 1,
@@ -836,15 +1043,18 @@
           "C": {
             "item": "minecraft:chest"
           },
+          "F": {
+            "item": "justdirethings:ferricore_ingot"
+          },
           "I": {
-            "item": "minecraft:iron_ingot"
+            "item": "jdte:rockvein_iron_ingot"
           },
           "R": {
             "item": "minecraft:redstone"
           }
         },
         "pattern": [
-          " R ",
+          " F ",
           "CIC",
           " R "
         ],
@@ -860,8 +1070,11 @@
         "category": "misc",
         "file": "basic_time_accelerator.json",
         "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
           "C": {
-            "item": "minecraft:copper_block"
+            "item": "justdirethings:blazegold_ingot"
           },
           "F": {
             "item": "jdte:fluid_upgrade"
@@ -872,7 +1085,7 @@
         },
         "pattern": [
           "TCT",
-          "CFC",
+          "AFA",
           "TCT"
         ],
         "result": {
@@ -884,24 +1097,29 @@
     ],
     "big_fluid_tank": [
       {
+        "category": "misc",
         "file": "big_fluid_tank.json",
         "key": {
-          "F": {
-            "item": "jdte:time_fluid_catalyst"
+          "C": {
+            "item": "justdirethings:fluid_canister"
           },
           "G": {
             "item": "minecraft:glass"
           },
           "I": {
-            "item": "minecraft:iron_ingot"
+            "item": "justdirethings:celestigem"
+          },
+          "T": {
+            "item": "jdte:time_fluid_catalyst"
           }
         },
         "pattern": [
           "IGI",
-          "GFG",
-          "IGI"
+          "GCG",
+          "ITI"
         ],
         "result": {
+          "count": 1,
           "id": "jdte:big_fluid_tank"
         },
         "type": "minecraft:crafting_shaped"
@@ -913,20 +1131,23 @@
         "file": "bio_factory.json",
         "key": {
           "B": {
-            "item": "justdirethings:blazegold_ingot"
+            "item": "jdte:starprism_ingot"
+          },
+          "C": {
+            "item": "jdte:advanced_consciousness_core"
           },
           "G": {
             "item": "minecraft:glass"
           },
           "L": {
-            "item": "jdte:loot_fabricator"
+            "item": "jdte:life_breeder"
           },
           "T": {
-            "item": "justdirethings:time_crystal"
+            "item": "jdte:advanced_bio_extractor"
           }
         },
         "pattern": [
-          "GBG",
+          "GCG",
           "BLB",
           "GTG"
         ],
@@ -937,25 +1158,57 @@
         "type": "minecraft:crafting_shaped"
       }
     ],
+    "block_sampler": [
+      {
+        "category": "misc",
+        "file": "block_sampler.json",
+        "key": {
+          "C": {
+            "item": "minecraft:copper_ingot"
+          },
+          "G": {
+            "item": "minecraft:glass"
+          },
+          "R": {
+            "item": "jdte:rockvein_iron_ingot"
+          },
+          "S": {
+            "item": "minecraft:stick"
+          }
+        },
+        "pattern": [
+          " C ",
+          "RG ",
+          " S "
+        ],
+        "result": {
+          "id": "jdte:block_sampler"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
     "capacity_upgrade": [
       {
         "category": "misc",
         "file": "capacity_upgrade.json",
         "key": {
           "C": {
-            "item": "justdirethings:celestigem"
+            "item": "minecraft:chest"
           },
-          "D": {
-            "item": "minecraft:diamond"
+          "I": {
+            "item": "jdte:rockvein_iron_ingot"
           },
           "R": {
             "item": "minecraft:redstone"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
         },
         "pattern": [
-          "RCR",
-          "CDC",
-          "RCR"
+          "IRI",
+          "CUC",
+          "IRI"
         ],
         "result": {
           "count": 1,
@@ -994,16 +1247,86 @@
         "type": "minecraft:crafting_shaped"
       }
     ],
+    "clone_chamber": [
+      {
+        "category": "misc",
+        "file": "clone_chamber.json",
+        "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "G": {
+            "item": "minecraft:glass"
+          },
+          "L": {
+            "item": "jdte:life_fluid_bucket"
+          },
+          "M": {
+            "item": "jdte:life_goo"
+          },
+          "O": {
+            "item": "minecraft:ender_eye"
+          }
+        },
+        "pattern": [
+          "GAG",
+          "MLM",
+          "GOG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:clone_chamber"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "clone_life_support": [
+      {
+        "category": "misc",
+        "file": "clone_life_support.json",
+        "key": {
+          "C": {
+            "item": "minecraft:copper_ingot"
+          },
+          "G": {
+            "item": "minecraft:glass"
+          },
+          "I": {
+            "item": "jdte:rockvein_iron_ingot"
+          },
+          "L": {
+            "item": "jdte:life_fluid_bucket"
+          },
+          "R": {
+            "item": "minecraft:redstone_block"
+          }
+        },
+        "pattern": [
+          "ICI",
+          "GLG",
+          "IRI"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:clone_life_support"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
     "concentrated_solar_panel": [
       {
         "category": "redstone",
         "file": "concentrated_solar_panel.json",
+        "group": "solar_panel",
         "key": {
-          "A": {
+          "C": {
             "item": "justdynathings:eclipse_alloy_solar_panel"
           },
-          "B": {
-            "item": "jdte:overclock_upgrade"
+          "F": {
+            "item": "jdte:rockvein_iron_ingot"
+          },
+          "L": {
+            "item": "jdte:flintvein_coal"
           }
         },
         "neoforge:conditions": [
@@ -1013,13 +1336,45 @@
           }
         ],
         "pattern": [
-          "AAA",
-          "ABA",
-          "AAA"
+          "LLL",
+          "FCF"
         ],
         "result": {
           "count": 1,
           "id": "jdte:concentrated_solar_panel"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "consciousness_core": [
+      {
+        "category": "misc",
+        "file": "consciousness_core.json",
+        "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "B": {
+            "item": "minecraft:amethyst_shard"
+          },
+          "G": {
+            "item": "justdirethings:blazegold_ingot"
+          },
+          "M": {
+            "item": "jdte:memory_chip"
+          },
+          "N": {
+            "item": "minecraft:ender_pearl"
+          }
+        },
+        "pattern": [
+          "ABA",
+          "GNG",
+          "AMA"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:consciousness_core"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -1048,58 +1403,31 @@
         "type": "minecraft:crafting_shaped"
       }
     ],
-    "creative_upgrade": [
-      {
-        "category": "misc",
-        "file": "creative_upgrade.json",
-        "key": {
-          "C": {
-            "item": "minecraft:command_block"
-          },
-          "D": {
-            "item": "minecraft:diamond_block"
-          },
-          "N": {
-            "item": "minecraft:nether_star"
-          },
-          "O": {
-            "item": "jdte:overclock_upgrade"
-          }
-        },
-        "pattern": [
-          "DOD",
-          "ONO",
-          "DCD"
-        ],
-        "result": {
-          "count": 1,
-          "id": "jdte:creative_upgrade"
-        },
-        "type": "minecraft:crafting_shaped"
-      }
-    ],
     "crystal_incubator": [
       {
         "category": "misc",
         "file": "crystal_incubator.json",
         "key": {
+          "A": {
+            "item": "minecraft:amethyst_cluster"
+          },
           "C": {
-            "item": "justdirethings:time_crystal"
+            "item": "justdirethings:celestigem"
           },
-          "I": {
-            "item": "jdte:extended_item_receiver"
+          "O": {
+            "item": "minecraft:observer"
           },
-          "R": {
-            "item": "jdte:range_upgrade"
+          "S": {
+            "item": "jdte:starprism_ingot"
           },
           "T": {
-            "item": "jdte:time_fluid_catalyst"
+            "item": "justdirethings:time_crystal"
           }
         },
         "pattern": [
-          " C ",
-          "RIR",
-          " T "
+          " A ",
+          "SCS",
+          "TOT"
         ],
         "result": {
           "count": 1,
@@ -1112,12 +1440,16 @@
       {
         "category": "redstone",
         "file": "dimensional_collapse_solar_panel.json",
+        "group": "solar_panel",
         "key": {
-          "A": {
+          "C": {
             "item": "jdte:stellar_fusion_solar_panel"
           },
-          "B": {
-            "item": "minecraft:nether_star"
+          "F": {
+            "item": "jdte:tide_etched_alloy_ingot"
+          },
+          "L": {
+            "item": "jdte:dusk_eclipse_ember"
           }
         },
         "neoforge:conditions": [
@@ -1127,13 +1459,77 @@
           }
         ],
         "pattern": [
-          "AAA",
-          "ABA",
-          "AAA"
+          "LLL",
+          "FCF"
         ],
         "result": {
           "count": 1,
           "id": "jdte:dimensional_collapse_solar_panel"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "dusk_eclipse_ember": [
+      {
+        "category": "misc",
+        "file": "dusk_eclipse_ember_from_block.json",
+        "ingredients": [
+          {
+            "item": "jdte:dusk_eclipse_ember_block"
+          }
+        ],
+        "result": {
+          "count": 9,
+          "id": "jdte:dusk_eclipse_ember"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "dusk_eclipse_ember_block": [
+      {
+        "category": "building",
+        "file": "dusk_eclipse_ember_block.json",
+        "key": {
+          "#": {
+            "item": "jdte:dusk_eclipse_ember"
+          }
+        },
+        "pattern": [
+          "###",
+          "###",
+          "###"
+        ],
+        "result": {
+          "id": "jdte:dusk_eclipse_ember_block"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "dusktide_goo": [
+      {
+        "category": "misc",
+        "file": "dusktide_goo.json",
+        "key": {
+          "G": {
+            "item": "justdirethings:gooblock_tier4"
+          },
+          "I": {
+            "item": "jdte:starprism_ingot"
+          },
+          "J": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "S": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          " S ",
+          "IJI",
+          " G "
+        ],
+        "result": {
+          "id": "jdte:dusktide_goo"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -1160,6 +1556,35 @@
         "type": "minecraft:crafting_shaped"
       }
     ],
+    "embercalyx_goo": [
+      {
+        "category": "misc",
+        "file": "embercalyx_goo.json",
+        "key": {
+          "G": {
+            "item": "justdirethings:gooblock_tier2"
+          },
+          "I": {
+            "item": "jdte:rockvein_iron_ingot"
+          },
+          "J": {
+            "item": "justdirethings:blazegold_ingot"
+          },
+          "S": {
+            "item": "minecraft:slime_ball"
+          }
+        },
+        "pattern": [
+          " S ",
+          "IJI",
+          " G "
+        ],
+        "result": {
+          "id": "jdte:embercalyx_goo"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
     "energy_brewing_upgrade": [
       {
         "category": "misc",
@@ -1173,11 +1598,14 @@
           },
           "R": {
             "item": "minecraft:redstone_block"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
         },
         "pattern": [
           " E ",
-          "EBE",
+          "BUB",
           " R "
         ],
         "result": {
@@ -1192,6 +1620,9 @@
         "category": "misc",
         "file": "energy_overload_upgrade.json",
         "key": {
+          "D": {
+            "item": "jdte:ender_dragon_essence"
+          },
           "E": {
             "item": "justdirethings:eclipsealloy_ingot"
           },
@@ -1202,19 +1633,36 @@
             "item": "minecraft:redstone_block"
           },
           "T": {
-            "item": "justdirethings:time_crystal"
+            "item": "jdte:tide_etched_alloy_ingot"
           }
         },
         "pattern": [
-          "RTR",
-          "EOE",
-          "RTR"
+          "ERE",
+          "DOD",
+          "ETE"
         ],
         "result": {
           "count": 1,
           "id": "jdte:energy_overload_upgrade"
         },
         "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "engineering_journal": [
+      {
+        "file": "engineering_journal.json",
+        "ingredients": [
+          {
+            "item": "minecraft:book"
+          },
+          {
+            "item": "minecraft:slime_ball"
+          }
+        ],
+        "result": {
+          "id": "jdte:engineering_journal"
+        },
+        "type": "minecraft:crafting_shapeless"
       }
     ],
     "entity_acceleration_upgrade": [
@@ -1233,12 +1681,15 @@
           },
           "T": {
             "item": "justdirethings:time_crystal"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
         },
         "pattern": [
           "TET",
-          "LCL",
-          "TET"
+          "LUL",
+          "TCT"
         ],
         "result": {
           "count": 1,
@@ -1315,7 +1766,7 @@
             "item": "minecraft:diamond"
           },
           "B": {
-            "item": "minecraft:netherite_ingot"
+            "item": "jdte:starprism_ingot"
           },
           "C": {
             "item": "minecraft:ender_pearl"
@@ -1341,17 +1792,26 @@
         "category": "misc",
         "file": "extended_bio_extractor.json",
         "key": {
-          "A": {
+          "B": {
+            "item": "minecraft:shears"
+          },
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "H": {
+            "item": "minecraft:bucket"
+          },
+          "M": {
             "item": "jdte:advanced_bio_extractor"
           },
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " A ",
-          "   "
+          "SBS",
+          "CMC",
+          " H "
         ],
         "result": {
           "count": 1,
@@ -1362,22 +1822,29 @@
     ],
     "extended_block_breaker": [
       {
+        "category": "misc",
         "file": "extended_block_breaker.json",
         "key": {
           "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "M": {
             "item": "justdirethings:blockbreakert2"
           },
-          "D": {
-            "item": "minecraft:diamond_block"
+          "P": {
+            "item": "minecraft:iron_pickaxe"
           },
-          "U": {
-            "item": "jdte:capacity_upgrade"
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          "CUC",
-          "UDU",
-          "CUC"
+          "SPS",
+          "CMC",
+          " R "
         ],
         "result": {
           "count": 1,
@@ -1388,22 +1855,29 @@
     ],
     "extended_block_placer": [
       {
+        "category": "misc",
         "file": "extended_block_placer.json",
         "key": {
           "C": {
-            "item": "justdirethings:blockplacert2"
+            "item": "justdirethings:celestigem"
           },
           "D": {
-            "item": "minecraft:diamond_block"
+            "item": "minecraft:dispenser"
           },
-          "U": {
-            "item": "jdte:capacity_upgrade"
+          "M": {
+            "item": "justdirethings:blockplacert2"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          "CUC",
-          "UDU",
-          "CUC"
+          "SDS",
+          "CMC",
+          " R "
         ],
         "result": {
           "count": 1,
@@ -1414,22 +1888,29 @@
     ],
     "extended_block_swapper": [
       {
+        "category": "misc",
         "file": "extended_block_swapper.json",
         "key": {
           "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "M": {
             "item": "justdirethings:blockswappert2"
           },
-          "D": {
-            "item": "minecraft:diamond_block"
+          "P": {
+            "item": "minecraft:sticky_piston"
           },
-          "U": {
-            "item": "jdte:capacity_upgrade"
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          "CUC",
-          "UDU",
-          "CUC"
+          "SPS",
+          "CMC",
+          " R "
         ],
         "result": {
           "count": 1,
@@ -1440,22 +1921,29 @@
     ],
     "extended_clicker": [
       {
+        "category": "misc",
         "file": "extended_clicker.json",
         "key": {
           "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "L": {
+            "item": "minecraft:lever"
+          },
+          "M": {
             "item": "justdirethings:clickert2"
           },
-          "D": {
-            "item": "minecraft:diamond_block"
+          "R": {
+            "item": "minecraft:redstone"
           },
-          "U": {
-            "item": "jdte:capacity_upgrade"
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          "CUC",
-          "UDU",
-          "CUC"
+          "SLS",
+          "CMC",
+          " R "
         ],
         "result": {
           "count": 1,
@@ -1466,50 +1954,33 @@
     ],
     "extended_dropper": [
       {
+        "category": "misc",
         "file": "extended_dropper.json",
         "key": {
           "C": {
-            "item": "justdirethings:droppert2"
+            "item": "justdirethings:celestigem"
           },
           "D": {
-            "item": "minecraft:diamond_block"
+            "item": "minecraft:dropper"
           },
-          "U": {
-            "item": "jdte:capacity_upgrade"
+          "M": {
+            "item": "justdirethings:droppert2"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          "CUC",
-          "UDU",
-          "CUC"
+          "SDS",
+          "CMC",
+          " R "
         ],
         "result": {
           "count": 1,
           "id": "jdte:extended_dropper"
-        },
-        "type": "minecraft:crafting_shaped"
-      }
-    ],
-    "extended_energy_transmitter": [
-      {
-        "category": "misc",
-        "file": "extended_energy_transmitter.json",
-        "key": {
-          "E": {
-            "item": "jdte:extended_upgrade"
-          },
-          "M": {
-            "item": "justdirethings:energytransmitter"
-          }
-        },
-        "pattern": [
-          " E ",
-          " M ",
-          "   "
-        ],
-        "result": {
-          "count": 1,
-          "id": "jdte:extended_energy_transmitter"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -1526,15 +1997,15 @@
             "item": "justdirethings:celestigem"
           },
           "D": {
-            "item": "minecraft:diamond_block"
+            "item": "jdte:starprism_ingot"
           },
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "L": {
+            "item": "minecraft:lead"
           }
         },
         "pattern": [
           "CDC",
-          "EAE",
+          "LAL",
           "CDC"
         ],
         "result": {
@@ -1549,17 +2020,26 @@
         "category": "misc",
         "file": "extended_experience_holder.json",
         "key": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
           "E": {
-            "item": "jdte:extended_upgrade"
+            "item": "minecraft:experience_bottle"
+          },
+          "G": {
+            "item": "minecraft:ender_pearl"
           },
           "M": {
             "item": "justdirethings:experienceholder"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " M ",
-          "   "
+          "SES",
+          "CMC",
+          " G "
         ],
         "result": {
           "count": 1,
@@ -1570,22 +2050,29 @@
     ],
     "extended_fluid_collector": [
       {
+        "category": "misc",
         "file": "extended_fluid_collector.json",
         "key": {
+          "B": {
+            "item": "minecraft:bucket"
+          },
           "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "M": {
             "item": "justdirethings:fluidcollectort2"
           },
-          "D": {
-            "item": "minecraft:diamond_block"
+          "R": {
+            "item": "minecraft:redstone"
           },
-          "U": {
-            "item": "jdte:capacity_upgrade"
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          "CUC",
-          "UDU",
-          "CUC"
+          "SBS",
+          "CMC",
+          " R "
         ],
         "result": {
           "count": 1,
@@ -1599,17 +2086,26 @@
         "category": "misc",
         "file": "extended_fluid_generator.json",
         "key": {
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "B": {
+            "item": "justdirethings:fluid_canister"
+          },
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "K": {
+            "item": "jdte:starcrown_coal"
           },
           "M": {
             "item": "justdirethings:generatorfluidt1"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " M ",
-          "   "
+          "SBS",
+          "CMC",
+          " K "
         ],
         "result": {
           "count": 1,
@@ -1623,17 +2119,26 @@
         "category": "misc",
         "file": "extended_fluid_mixer.json",
         "key": {
-          "A": {
+          "B": {
+            "item": "minecraft:cauldron"
+          },
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "K": {
+            "item": "minecraft:bucket"
+          },
+          "M": {
             "item": "jdte:advanced_fluid_mixer"
           },
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " A ",
-          "   "
+          "SBS",
+          "CMC",
+          " K "
         ],
         "result": {
           "count": 1,
@@ -1644,22 +2149,29 @@
     ],
     "extended_fluid_placer": [
       {
+        "category": "misc",
         "file": "extended_fluid_placer.json",
         "key": {
+          "B": {
+            "item": "minecraft:bucket"
+          },
           "C": {
-            "item": "justdirethings:fluidplacert2"
+            "item": "justdirethings:celestigem"
           },
           "D": {
-            "item": "minecraft:diamond_block"
+            "item": "minecraft:dispenser"
           },
-          "U": {
-            "item": "jdte:capacity_upgrade"
+          "M": {
+            "item": "justdirethings:fluidplacert2"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          "CUC",
-          "UDU",
-          "CUC"
+          "SDS",
+          "CMC",
+          " B "
         ],
         "result": {
           "count": 1,
@@ -1673,17 +2185,26 @@
         "category": "misc",
         "file": "extended_fluid_receiver.json",
         "key": {
-          "A": {
+          "B": {
+            "item": "minecraft:bucket"
+          },
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "H": {
+            "item": "minecraft:hopper"
+          },
+          "M": {
             "item": "jdte:advanced_fluid_receiver"
           },
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " A ",
-          "   "
+          "SBS",
+          "CMC",
+          " H "
         ],
         "result": {
           "count": 1,
@@ -1697,17 +2218,26 @@
         "category": "misc",
         "file": "extended_fluid_sender.json",
         "key": {
-          "A": {
+          "B": {
+            "item": "minecraft:bucket"
+          },
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "M": {
             "item": "jdte:advanced_fluid_sender"
           },
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " A ",
-          "   "
+          "SBS",
+          "CMC",
+          " R "
         ],
         "result": {
           "count": 1,
@@ -1721,17 +2251,26 @@
         "category": "misc",
         "file": "extended_fluid_stabilizer.json",
         "key": {
-          "A": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "M": {
             "item": "jdte:advanced_fluid_stabilizer"
           },
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "P": {
+            "item": "justdirethings:polymorphic_catalyst"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
+          },
+          "T": {
+            "item": "jdte:time_fluid_catalyst"
           }
         },
         "pattern": [
-          " E ",
-          " A ",
-          "   "
+          "SPS",
+          "CMC",
+          " T "
         ],
         "result": {
           "count": 1,
@@ -1745,17 +2284,26 @@
         "category": "misc",
         "file": "extended_gel_generator.json",
         "key": {
-          "A": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "G": {
+            "item": "jdte:starpendant_goo"
+          },
+          "K": {
+            "item": "minecraft:slime_ball"
+          },
+          "M": {
             "item": "jdte:advanced_gel_generator"
           },
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " A ",
-          "   "
+          "SGS",
+          "CMC",
+          " K "
         ],
         "result": {
           "count": 1,
@@ -1769,17 +2317,26 @@
         "category": "misc",
         "file": "extended_generator.json",
         "key": {
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "F": {
+            "item": "minecraft:blast_furnace"
+          },
+          "K": {
+            "item": "jdte:starcrown_coal"
           },
           "M": {
             "item": "justdirethings:generatort1"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " M ",
-          "   "
+          "SFS",
+          "CMC",
+          " K "
         ],
         "result": {
           "count": 1,
@@ -1793,17 +2350,26 @@
         "category": "misc",
         "file": "extended_glue_activator.json",
         "key": {
-          "A": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "G": {
+            "item": "minecraft:slime_ball"
+          },
+          "M": {
             "item": "jdte:advanced_glue_activator"
           },
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "R": {
+            "item": "minecraft:redstone_block"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " A ",
-          "   "
+          "SRS",
+          "CMC",
+          " G "
         ],
         "result": {
           "count": 1,
@@ -1817,17 +2383,26 @@
         "category": "misc",
         "file": "extended_infusion_machine.json",
         "key": {
-          "A": {
+          "B": {
+            "item": "minecraft:amethyst_shard"
+          },
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "G": {
+            "item": "minecraft:brewing_stand"
+          },
+          "M": {
             "item": "jdte:advanced_infusion_machine"
           },
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " A ",
-          "   "
+          "SGS",
+          "CMC",
+          " B "
         ],
         "result": {
           "count": 1,
@@ -1841,17 +2416,26 @@
         "category": "misc",
         "file": "extended_item_receiver.json",
         "key": {
-          "A": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "H": {
+            "item": "minecraft:hopper"
+          },
+          "M": {
             "item": "jdte:advanced_item_receiver"
           },
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " A ",
-          "   "
+          "SHS",
+          "CMC",
+          " R "
         ],
         "result": {
           "count": 1,
@@ -1865,17 +2449,26 @@
         "category": "misc",
         "file": "extended_item_sender.json",
         "key": {
-          "A": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "H": {
+            "item": "minecraft:chest"
+          },
+          "M": {
             "item": "jdte:advanced_item_sender"
           },
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " A ",
-          "   "
+          "SHS",
+          "CMC",
+          " R "
         ],
         "result": {
           "count": 1,
@@ -1889,17 +2482,26 @@
         "category": "misc",
         "file": "extended_life_extractor.json",
         "key": {
-          "A": {
+          "B": {
+            "item": "minecraft:hopper"
+          },
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "G": {
+            "item": "minecraft:glass_bottle"
+          },
+          "M": {
             "item": "jdte:advanced_life_extractor"
           },
-          "E": {
-            "item": "jdte:extended_upgrade"
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          " E ",
-          " A ",
-          "   "
+          "SGS",
+          "CMC",
+          " B "
         ],
         "result": {
           "count": 1,
@@ -1910,22 +2512,29 @@
     ],
     "extended_sensor": [
       {
+        "category": "misc",
         "file": "extended_sensor.json",
         "key": {
           "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "M": {
             "item": "justdirethings:sensort2"
           },
-          "D": {
-            "item": "minecraft:diamond_block"
+          "O": {
+            "item": "minecraft:observer"
           },
-          "U": {
-            "item": "jdte:capacity_upgrade"
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
-          "CUC",
-          "UDU",
-          "CUC"
+          "SOS",
+          "CMC",
+          " R "
         ],
         "result": {
           "count": 1,
@@ -1946,7 +2555,7 @@
             "item": "justdirethings:celestigem"
           },
           "D": {
-            "item": "minecraft:diamond_block"
+            "item": "jdte:starprism_ingot"
           }
         },
         "pattern": [
@@ -1961,28 +2570,35 @@
         "type": "minecraft:crafting_shaped"
       }
     ],
-    "extended_upgrade": [
+    "extended_time_freezer": [
       {
-        "file": "extended_upgrade.json",
+        "category": "misc",
+        "file": "extended_time_freezer.json",
         "key": {
           "C": {
-            "item": "justdirethings:celestigem"
+            "item": "minecraft:blue_ice"
           },
-          "D": {
-            "item": "minecraft:diamond_block"
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
           },
-          "U": {
-            "item": "jdte:capacity_upgrade"
+          "F": {
+            "item": "jdte:time_freezer"
+          },
+          "R": {
+            "item": "jdte:tide_etched_alloy_ingot"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
           }
         },
         "pattern": [
-          "CUC",
-          "UDU",
-          "CUC"
+          "ETE",
+          "CFC",
+          "ERE"
         ],
         "result": {
           "count": 1,
-          "id": "jdte:extended_upgrade"
+          "id": "jdte:extended_time_freezer"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -2044,6 +2660,7 @@
     ],
     "filter_upgrade": [
       {
+        "category": "misc",
         "file": "filter_upgrade.json",
         "key": {
           "F": {
@@ -2057,16 +2674,55 @@
           },
           "R": {
             "item": "minecraft:redstone"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
         },
         "pattern": [
           "FPF",
-          "RHR",
-          "FPF"
+          "HUH",
+          "FRF"
         ],
         "result": {
           "count": 1,
           "id": "jdte:filter_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "flintvein_coal": [
+      {
+        "category": "misc",
+        "file": "flintvein_coal_from_block.json",
+        "ingredients": [
+          {
+            "item": "jdte:flintvein_coal_block"
+          }
+        ],
+        "result": {
+          "count": 9,
+          "id": "jdte:flintvein_coal"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "flintvein_coal_block": [
+      {
+        "category": "building",
+        "file": "flintvein_coal_block.json",
+        "key": {
+          "#": {
+            "item": "jdte:flintvein_coal"
+          }
+        },
+        "pattern": [
+          "###",
+          "###",
+          "###"
+        ],
+        "result": {
+          "id": "jdte:flintvein_coal_block"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -2080,10 +2736,13 @@
             "item": "minecraft:bucket"
           },
           "C": {
-            "item": "justdirethings:clickert1"
+            "item": "justdirethings:fluid_canister"
           },
           "F": {
             "item": "jdte:fluid_upgrade"
+          },
+          "S": {
+            "item": "jdte:starprism_ingot"
           },
           "T": {
             "item": "justdirethings:time_crystal"
@@ -2091,7 +2750,7 @@
         },
         "pattern": [
           "BTB",
-          "TFT",
+          "SFS",
           "BCB"
         ],
         "result": {
@@ -2106,23 +2765,23 @@
         "category": "misc",
         "file": "fluid_upgrade.json",
         "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
           "B": {
-            "item": "minecraft:bucket"
+            "item": "minecraft:prismarine_crystals"
           },
           "C": {
             "item": "justdirethings:fluid_canister"
           },
-          "G": {
-            "item": "minecraft:gold_ingot"
-          },
-          "P": {
-            "item": "minecraft:prismarine_crystals"
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
         },
         "pattern": [
-          "PBP",
-          "GCG",
-          "PBP"
+          "ABA",
+          "CUC",
+          "ABA"
         ],
         "result": {
           "count": 1,
@@ -2163,24 +2822,167 @@
         "category": "misc",
         "file": "generator_upgrade.json",
         "key": {
+          "B": {
+            "item": "minecraft:blast_furnace"
+          },
           "C": {
             "item": "justdirethings:coal_t2"
           },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
+          }
+        },
+        "pattern": [
+          "RCR",
+          "CUC",
+          "RBR"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:generator_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "glow_goo": [
+      {
+        "file": "glow_goo.json",
+        "ingredients": [
+          {
+            "item": "jdte:rockmarrow_goo"
+          },
+          {
+            "item": "minecraft:glowstone_dust"
+          },
+          {
+            "item": "minecraft:glow_ink_sac"
+          }
+        ],
+        "result": {
+          "count": 4,
+          "id": "jdte:glow_goo"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "glow_goo_brush": [
+      {
+        "file": "glow_goo_brush.json",
+        "key": {
           "G": {
-            "item": "justdirethings:generatort1"
+            "item": "jdte:glow_goo"
+          },
+          "I": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "S": {
+            "item": "minecraft:stick"
+          }
+        },
+        "pattern": [
+          "GGG",
+          " I ",
+          " S "
+        ],
+        "result": {
+          "id": "jdte:glow_goo_brush"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "goo_brush": [
+      {
+        "file": "goo_brush.json",
+        "key": {
+          "G": {
+            "item": "jdte:parasitic_goo"
+          },
+          "I": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "S": {
+            "item": "minecraft:stick"
+          }
+        },
+        "pattern": [
+          "GGG",
+          " I ",
+          " S "
+        ],
+        "result": {
+          "id": "jdte:goo_brush"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "goo_controller": [
+      {
+        "category": "misc",
+        "file": "goo_controller.json",
+        "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "C": {
+            "item": "minecraft:comparator"
+          },
+          "G": {
+            "item": "jdte:parasitic_goo"
+          },
+          "H": {
+            "item": "minecraft:hopper"
+          },
+          "M": {
+            "item": "jdte:memory_chip"
+          }
+        },
+        "pattern": [
+          "AGA",
+          "CMC",
+          "AHA"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:goo_controller"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "goo_terminal": [
+      {
+        "category": "misc",
+        "file": "goo_terminal.json",
+        "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "E": {
+            "item": "minecraft:ender_pearl"
+          },
+          "G": {
+            "item": "jdte:parasitic_goo"
+          },
+          "M": {
+            "item": "jdte:memory_chip"
+          },
+          "P": {
+            "item": "minecraft:glass_pane"
           },
           "R": {
             "item": "minecraft:redstone"
           }
         },
         "pattern": [
-          "RCR",
-          "CGC",
-          "RCR"
+          "AGA",
+          "RMR",
+          "EPE"
         ],
         "result": {
           "count": 1,
-          "id": "jdte:generator_upgrade"
+          "id": "jdte:goo_terminal"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -2190,30 +2992,60 @@
         "category": "misc",
         "file": "greenhouse.json",
         "key": {
-          "C": {
-            "item": "justdirethings:celestigem"
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
           },
-          "E": {
-            "item": "justdirethings:eclipsealloy_ingot"
+          "C": {
+            "item": "minecraft:moss_block"
           },
           "G": {
             "item": "minecraft:glass"
           },
-          "I": {
-            "item": "jdte:crystal_incubator"
+          "H": {
+            "item": "minecraft:iron_hoe"
           },
-          "T": {
-            "item": "justdirethings:time_crystal"
+          "W": {
+            "item": "minecraft:water_bucket"
           }
         },
         "pattern": [
           "GCG",
-          "EIE",
-          "GTG"
+          "AWA",
+          "GHG"
         ],
         "result": {
           "count": 1,
           "id": "jdte:greenhouse"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "harvest_module": [
+      {
+        "category": "misc",
+        "file": "harvest_module.json",
+        "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "H": {
+            "item": "minecraft:iron_hoe"
+          },
+          "I": {
+            "item": "jdte:rockvein_iron_ingot"
+          },
+          "R": {
+            "item": "minecraft:wheat"
+          }
+        },
+        "pattern": [
+          " A ",
+          "IHI",
+          " R "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:harvest_module"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -2258,7 +3090,7 @@
             "item": "justdirethings:celestigem"
           },
           "E": {
-            "item": "justdirethings:eclipsealloy_ingot"
+            "item": "jdte:starprism_ingot"
           },
           "G": {
             "item": "minecraft:tinted_glass"
@@ -2287,20 +3119,20 @@
         "category": "misc",
         "file": "large_mineral_extractor.json",
         "key": {
-          "C": {
-            "item": "justdirethings:celestigem"
+          "E": {
+            "item": "jdte:tide_etched_alloy_ingot"
           },
           "M": {
             "item": "jdte:mineral_extractor"
           },
-          "V": {
-            "item": "jdte:life_synthesis_vat"
+          "T": {
+            "item": "justdirethings:time_crystal_block"
           }
         },
         "pattern": [
-          "CMC",
-          "MVM",
-          "CMC"
+          "EME",
+          "MTM",
+          "EME"
         ],
         "result": {
           "count": 1,
@@ -2376,20 +3208,20 @@
         "category": "misc",
         "file": "life_breeder.json",
         "key": {
-          "A": {
-            "item": "jdte:advanced_item_collector"
-          },
           "B": {
-            "item": "justdirethings:blazegold_ingot"
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "G": {
+            "item": "minecraft:golden_carrot"
+          },
+          "H": {
+            "item": "minecraft:hay_block"
           },
           "L": {
-            "item": "jdte:life_apple"
-          },
-          "R": {
-            "item": "jdte:extended_fluid_receiver"
+            "item": "jdte:life_fluid_bucket"
           },
           "T": {
-            "item": "justdirethings:time_crystal"
+            "item": "minecraft:hopper"
           },
           "W": {
             "item": "minecraft:wheat"
@@ -2397,12 +3229,68 @@
         },
         "pattern": [
           "BWB",
-          "RLA",
+          "HLG",
           "BTB"
         ],
         "result": {
           "count": 1,
           "id": "jdte:life_breeder"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "life_goo": [
+      {
+        "category": "misc",
+        "file": "life_goo.json",
+        "key": {
+          "G": {
+            "item": "jdte:embercalyx_goo"
+          },
+          "I": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "R": {
+            "item": "minecraft:rooted_dirt"
+          }
+        },
+        "pattern": [
+          " I ",
+          "RGR",
+          " I "
+        ],
+        "result": {
+          "id": "jdte:life_goo"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "life_support_module": [
+      {
+        "category": "misc",
+        "file": "life_support_module.json",
+        "key": {
+          "A": {
+            "item": "minecraft:golden_apple"
+          },
+          "G": {
+            "item": "minecraft:glass"
+          },
+          "I": {
+            "item": "jdte:rockvein_iron_ingot"
+          },
+          "L": {
+            "item": "jdte:life_fluid_bucket"
+          }
+        },
+        "pattern": [
+          "GGG",
+          "ILI",
+          " A "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:life_support_module"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -2413,22 +3301,25 @@
         "file": "life_synthesis_vat.json",
         "key": {
           "C": {
-            "item": "justdirethings:celestigem"
+            "item": "jdte:advanced_consciousness_core"
           },
           "E": {
-            "item": "justdirethings:eclipsealloy_ingot"
+            "item": "jdte:tide_etched_alloy_ingot"
           },
           "G": {
             "item": "minecraft:red_stained_glass"
           },
-          "H": {
-            "item": "jdte:large_greenhouse"
+          "L": {
+            "item": "jdte:life_fluid_bucket"
+          },
+          "M": {
+            "item": "jdte:life_goo"
           }
         },
         "pattern": [
-          "GCG",
-          "EHE",
-          "GEG"
+          "GLG",
+          "ECE",
+          "GMG"
         ],
         "result": {
           "count": 1,
@@ -2443,28 +3334,28 @@
         "file": "loot_fabricator.json",
         "key": {
           "C": {
-            "item": "jdte:capacity_upgrade"
+            "item": "jdte:advanced_consciousness_core"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
           },
           "L": {
             "item": "jdte:looting_upgrade"
           },
-          "N": {
-            "item": "minecraft:nether_star"
-          },
-          "P": {
-            "item": "jdte:extended_block_placer"
-          },
           "S": {
-            "item": "jdte:extended_life_extractor"
+            "item": "jdte:life_fluid_bucket"
           },
           "T": {
-            "item": "jdte:advanced_time_accelerator"
+            "item": "justdirethings:time_crystal"
+          },
+          "W": {
+            "item": "jdte:wither_essence"
           }
         },
         "pattern": [
-          "CLC",
-          "PNS",
-          "CTC"
+          "ELE",
+          "SCS",
+          "WTW"
         ],
         "result": {
           "count": 1,
@@ -2479,23 +3370,59 @@
         "file": "looting_upgrade.json",
         "key": {
           "A": {
-            "item": "minecraft:diamond"
+            "item": "jdte:ashbloom_gold_ingot"
           },
-          "B": {
-            "item": "minecraft:gold_ingot"
+          "E": {
+            "item": "minecraft:emerald"
           },
-          "C": {
+          "L": {
             "item": "minecraft:lapis_lazuli"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
         },
         "pattern": [
-          "ABA",
-          "BCB",
-          "ABA"
+          "AEA",
+          "LUL",
+          "AEA"
         ],
         "result": {
           "count": 1,
           "id": "jdte:looting_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "memory_chip": [
+      {
+        "category": "misc",
+        "file": "memory_chip.json",
+        "key": {
+          "C": {
+            "item": "minecraft:comparator"
+          },
+          "G": {
+            "item": "justdirethings:ferricore_ingot"
+          },
+          "I": {
+            "item": "jdte:rockvein_iron_ingot"
+          },
+          "L": {
+            "item": "minecraft:lapis_lazuli"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "RGR",
+          "ILI",
+          "RCR"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:memory_chip"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -2506,25 +3433,25 @@
         "file": "mineral_extractor.json",
         "key": {
           "C": {
-            "item": "jdte:capacity_upgrade"
-          },
-          "D": {
-            "item": "minecraft:diamond_pickaxe"
+            "item": "justdirethings:celestigem"
           },
           "F": {
             "item": "jdte:filter_upgrade"
           },
-          "N": {
-            "item": "minecraft:nether_star"
+          "M": {
+            "item": "jdte:starprism_ingot"
           },
-          "T": {
-            "item": "jdte:advanced_time_accelerator"
+          "P": {
+            "item": "minecraft:diamond_pickaxe"
+          },
+          "S": {
+            "item": "jdte:mineral_survey"
           }
         },
         "pattern": [
-          "CFC",
-          "DND",
-          "CTC"
+          "CSC",
+          "PMP",
+          "CFC"
         ],
         "result": {
           "count": 1,
@@ -2542,17 +3469,23 @@
           "A": {
             "item": "minecraft:amethyst_shard"
           },
+          "B": {
+            "item": "jdte:block_sampler"
+          },
           "C": {
             "item": "minecraft:compass"
           },
           "P": {
             "item": "minecraft:paper"
+          },
+          "S": {
+            "item": "jdte:rockvein_iron_ingot"
           }
         },
         "pattern": [
-          "PPP",
-          "ACA",
-          "PPP"
+          "PAP",
+          "SBS",
+          "PCP"
         ],
         "result": {
           "count": 1,
@@ -2566,19 +3499,22 @@
         "category": "misc",
         "file": "mixing_upgrade.json",
         "key": {
+          "B": {
+            "item": "justdirethings:blazegold_ingot"
+          },
           "C": {
             "item": "minecraft:cauldron"
           },
-          "E": {
-            "item": "justdirethings:blazegold_ingot"
-          },
           "R": {
-            "item": "minecraft:redstone_block"
+            "item": "minecraft:redstone"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
         },
         "pattern": [
-          " E ",
-          "ECE",
+          " B ",
+          "CUC",
           " R "
         ],
         "result": {
@@ -2588,28 +3524,60 @@
         "type": "minecraft:crafting_shaped"
       }
     ],
+    "morph_goo": [
+      {
+        "category": "misc",
+        "file": "morph_goo.json",
+        "key": {
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "G": {
+            "item": "jdte:dusktide_goo"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "T": {
+            "item": "jdte:tide_etched_alloy_ingot"
+          }
+        },
+        "pattern": [
+          " T ",
+          "EGE",
+          " R "
+        ],
+        "result": {
+          "id": "jdte:morph_goo"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
     "overclock_upgrade": [
       {
         "category": "misc",
         "file": "overclock_upgrade.json",
         "key": {
-          "B": {
-            "item": "justdirethings:blazegold_ingot"
-          },
           "C": {
             "item": "minecraft:clock"
           },
           "R": {
             "item": "minecraft:redstone"
           },
+          "S": {
+            "item": "jdte:starprism_ingot"
+          },
           "T": {
             "item": "justdirethings:time_crystal"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
         },
         "pattern": [
           "RTR",
-          "TCT",
-          "RBR"
+          "SUS",
+          "RCR"
         ],
         "result": {
           "count": 1,
@@ -2618,25 +3586,106 @@
         "type": "minecraft:crafting_shaped"
       }
     ],
+    "parasitic_goo": [
+      {
+        "category": "misc",
+        "file": "parasitic_goo.json",
+        "key": {
+          "G": {
+            "item": "jdte:embercalyx_goo"
+          },
+          "I": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "S": {
+            "item": "minecraft:slime_ball"
+          },
+          "V": {
+            "item": "minecraft:vine"
+          }
+        },
+        "pattern": [
+          " V ",
+          "SGS",
+          " I "
+        ],
+        "result": {
+          "id": "jdte:parasitic_goo"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "pattern_goo": [
+      {
+        "category": "misc",
+        "file": "pattern_goo.json",
+        "key": {
+          "C": {
+            "item": "jdte:starprism_ingot"
+          },
+          "G": {
+            "item": "jdte:embercalyx_goo"
+          },
+          "P": {
+            "item": "minecraft:polished_andesite"
+          },
+          "S": {
+            "item": "minecraft:slime_ball"
+          }
+        },
+        "pattern": [
+          "PSP",
+          "SGS",
+          " C "
+        ],
+        "result": {
+          "id": "jdte:pattern_goo"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "pattern_restore_goo": [
+      {
+        "file": "pattern_restore_goo.json",
+        "ingredients": [
+          {
+            "item": "jdte:pattern_goo"
+          },
+          {
+            "item": "minecraft:clay_ball"
+          }
+        ],
+        "result": {
+          "id": "jdte:pattern_restore_goo"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
     "player_clone_module": [
       {
         "category": "misc",
         "file": "player_clone_module.json",
         "key": {
-          "c": {
-            "item": "minecraft:ender_eye"
+          "A": {
+            "item": "jdte:advanced_consciousness_core"
           },
-          "e": {
+          "C": {
+            "item": "jdte:tide_etched_alloy_ingot"
+          },
+          "E": {
             "item": "justdirethings:eclipsealloy_ingot"
           },
-          "s": {
-            "item": "justdirethings:blazegold_ingot"
+          "M": {
+            "item": "jdte:morph_goo"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
           }
         },
         "pattern": [
-          "ses",
-          "ece",
-          "ses"
+          "ETE",
+          "CAC",
+          "EME"
         ],
         "result": {
           "count": 1,
@@ -2706,24 +3755,57 @@
         "category": "misc",
         "file": "range_upgrade.json",
         "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
           "C": {
             "item": "minecraft:compass"
           },
           "E": {
             "item": "minecraft:ender_eye"
           },
-          "R": {
-            "item": "justdirethings:celestigem"
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
         },
         "pattern": [
-          "RER",
-          "ECE",
-          "RER"
+          "AEA",
+          "EUE",
+          "ACA"
         ],
         "result": {
           "count": 1,
           "id": "jdte:range_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "recovery_module": [
+      {
+        "category": "misc",
+        "file": "recovery_module.json",
+        "key": {
+          "H": {
+            "item": "minecraft:hopper"
+          },
+          "I": {
+            "item": "jdte:rockvein_iron_ingot"
+          },
+          "M": {
+            "item": "jdte:memory_chip"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "IHI",
+          "RMR",
+          " I "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:recovery_module"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -2733,21 +3815,128 @@
         "category": "misc",
         "file": "repair_talisman.json",
         "key": {
+          "A": {
+            "item": "minecraft:anvil"
+          },
           "E": {
-            "item": "justdirethings:eclipsealloy_block"
+            "item": "jdte:tide_etched_alloy_ingot"
+          },
+          "G": {
+            "item": "jdte:elder_guardian_essence"
+          },
+          "L": {
+            "item": "jdte:life_fluid_bucket"
           },
           "T": {
-            "item": "justdirethings:time_crystal_block"
+            "item": "justdirethings:time_crystal"
           }
         },
         "pattern": [
           "ETE",
-          "E E",
-          "ETE"
+          "LAL",
+          "EGE"
         ],
         "result": {
           "count": 1,
           "id": "jdte:repair_talisman"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "rockmarrow_goo": [
+      {
+        "category": "misc",
+        "file": "rockmarrow_goo.json",
+        "key": {
+          "F": {
+            "item": "justdirethings:ferricore_ingot"
+          },
+          "G": {
+            "item": "justdirethings:gooblock_tier1"
+          },
+          "S": {
+            "item": "minecraft:slime_ball"
+          }
+        },
+        "pattern": [
+          " S ",
+          "SFS",
+          " G "
+        ],
+        "result": {
+          "id": "jdte:rockmarrow_goo"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "rockvein_iron_block": [
+      {
+        "category": "building",
+        "file": "rockvein_iron_block.json",
+        "key": {
+          "#": {
+            "item": "jdte:rockvein_iron_ingot"
+          }
+        },
+        "pattern": [
+          "###",
+          "###",
+          "###"
+        ],
+        "result": {
+          "id": "jdte:rockvein_iron_block"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "rockvein_iron_ingot": [
+      {
+        "category": "misc",
+        "file": "rockvein_iron_ingot_from_block.json",
+        "ingredients": [
+          {
+            "item": "jdte:rockvein_iron_block"
+          }
+        ],
+        "result": {
+          "count": 9,
+          "id": "jdte:rockvein_iron_ingot"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "scarlet_ember": [
+      {
+        "category": "misc",
+        "file": "scarlet_ember_from_block.json",
+        "ingredients": [
+          {
+            "item": "jdte:scarlet_ember_block"
+          }
+        ],
+        "result": {
+          "count": 9,
+          "id": "jdte:scarlet_ember"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "scarlet_ember_block": [
+      {
+        "category": "building",
+        "file": "scarlet_ember_block.json",
+        "key": {
+          "#": {
+            "item": "jdte:scarlet_ember"
+          }
+        },
+        "pattern": [
+          "###",
+          "###",
+          "###"
+        ],
+        "result": {
+          "id": "jdte:scarlet_ember_block"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -2791,19 +3980,22 @@
         "file": "sharpness_upgrade.json",
         "key": {
           "A": {
-            "item": "minecraft:diamond"
+            "item": "jdte:rockvein_iron_ingot"
           },
-          "B": {
-            "item": "minecraft:iron_ingot"
-          },
-          "C": {
+          "F": {
             "item": "minecraft:flint"
+          },
+          "Q": {
+            "item": "minecraft:quartz"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
         },
         "pattern": [
-          "ABA",
-          "BCB",
-          "ABA"
+          "AQA",
+          "FUF",
+          "AQA"
         ],
         "result": {
           "count": 1,
@@ -2816,12 +4008,16 @@
       {
         "category": "redstone",
         "file": "singularity_solar_panel.json",
+        "group": "solar_panel",
         "key": {
-          "A": {
+          "C": {
             "item": "jdte:concentrated_solar_panel"
           },
-          "B": {
-            "item": "minecraft:nether_star"
+          "F": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "L": {
+            "item": "jdte:scarlet_ember"
           }
         },
         "neoforge:conditions": [
@@ -2831,9 +4027,8 @@
           }
         ],
         "pattern": [
-          "AAA",
-          "ABA",
-          "AAA"
+          "LLL",
+          "FCF"
         ],
         "result": {
           "count": 1,
@@ -2842,16 +4037,121 @@
         "type": "minecraft:crafting_shaped"
       }
     ],
+    "starcrown_coal": [
+      {
+        "category": "misc",
+        "file": "starcrown_coal_from_block.json",
+        "ingredients": [
+          {
+            "item": "jdte:starcrown_coal_block"
+          }
+        ],
+        "result": {
+          "count": 9,
+          "id": "jdte:starcrown_coal"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "starcrown_coal_block": [
+      {
+        "category": "building",
+        "file": "starcrown_coal_block.json",
+        "key": {
+          "#": {
+            "item": "jdte:starcrown_coal"
+          }
+        },
+        "pattern": [
+          "###",
+          "###",
+          "###"
+        ],
+        "result": {
+          "id": "jdte:starcrown_coal_block"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "starpendant_goo": [
+      {
+        "category": "misc",
+        "file": "starpendant_goo.json",
+        "key": {
+          "G": {
+            "item": "justdirethings:gooblock_tier3"
+          },
+          "I": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "J": {
+            "item": "justdirethings:celestigem"
+          },
+          "S": {
+            "item": "minecraft:slime_ball"
+          }
+        },
+        "pattern": [
+          " S ",
+          "IJI",
+          " G "
+        ],
+        "result": {
+          "id": "jdte:starpendant_goo"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "starprism_block": [
+      {
+        "category": "building",
+        "file": "starprism_block.json",
+        "key": {
+          "#": {
+            "item": "jdte:starprism_ingot"
+          }
+        },
+        "pattern": [
+          "###",
+          "###",
+          "###"
+        ],
+        "result": {
+          "id": "jdte:starprism_block"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "starprism_ingot": [
+      {
+        "category": "misc",
+        "file": "starprism_ingot_from_block.json",
+        "ingredients": [
+          {
+            "item": "jdte:starprism_block"
+          }
+        ],
+        "result": {
+          "count": 9,
+          "id": "jdte:starprism_ingot"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
     "stellar_fusion_solar_panel": [
       {
         "category": "redstone",
         "file": "stellar_fusion_solar_panel.json",
+        "group": "solar_panel",
         "key": {
-          "A": {
+          "C": {
             "item": "jdte:singularity_solar_panel"
           },
-          "B": {
-            "item": "minecraft:netherite_block"
+          "F": {
+            "item": "jdte:starprism_ingot"
+          },
+          "L": {
+            "item": "jdte:starcrown_coal"
           }
         },
         "neoforge:conditions": [
@@ -2861,13 +4161,41 @@
           }
         ],
         "pattern": [
-          "AAA",
-          "ABA",
-          "AAA"
+          "LLL",
+          "FCF"
         ],
         "result": {
           "count": 1,
           "id": "jdte:stellar_fusion_solar_panel"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "terrain_goo": [
+      {
+        "category": "misc",
+        "file": "terrain_goo.json",
+        "key": {
+          "G": {
+            "item": "jdte:starpendant_goo"
+          },
+          "I": {
+            "item": "jdte:starprism_ingot"
+          },
+          "M": {
+            "item": "minecraft:moss_block"
+          },
+          "S": {
+            "item": "minecraft:slime_ball"
+          }
+        },
+        "pattern": [
+          " M ",
+          "SGS",
+          " I "
+        ],
+        "result": {
+          "id": "jdte:terrain_goo"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -2877,9 +4205,6 @@
         "category": "misc",
         "file": "thunderstorm_upgrade.json",
         "key": {
-          "B": {
-            "item": "minecraft:book"
-          },
           "C": {
             "item": "minecraft:copper_ingot"
           },
@@ -2891,18 +4216,57 @@
           },
           "T": {
             "item": "justdirethings:time_crystal"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
         },
         "pattern": [
           "CLC",
-          "RTR",
-          "CBC"
+          "TUT",
+          "CRC"
         ],
         "result": {
           "count": 1,
           "id": "jdte:thunderstorm_upgrade"
         },
         "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "tide_etched_alloy_block": [
+      {
+        "category": "building",
+        "file": "tide_etched_alloy_block.json",
+        "key": {
+          "#": {
+            "item": "jdte:tide_etched_alloy_ingot"
+          }
+        },
+        "pattern": [
+          "###",
+          "###",
+          "###"
+        ],
+        "result": {
+          "id": "jdte:tide_etched_alloy_block"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "tide_etched_alloy_ingot": [
+      {
+        "category": "misc",
+        "file": "tide_etched_alloy_ingot_from_block.json",
+        "ingredients": [
+          {
+            "item": "jdte:tide_etched_alloy_block"
+          }
+        ],
+        "result": {
+          "count": 9,
+          "id": "jdte:tide_etched_alloy_ingot"
+        },
+        "type": "minecraft:crafting_shapeless"
       }
     ],
     "time_fluid_catalyst": [
@@ -2922,6 +4286,39 @@
           "id": "jdte:time_fluid_catalyst"
         },
         "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "time_freezer": [
+      {
+        "category": "misc",
+        "file": "time_freezer.json",
+        "key": {
+          "C": {
+            "item": "minecraft:clock"
+          },
+          "G": {
+            "item": "minecraft:blue_ice"
+          },
+          "I": {
+            "item": "jdte:starprism_ingot"
+          },
+          "R": {
+            "item": "justdirethings:coal_t3"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "ITI",
+          "GCG",
+          "IRI"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:time_freezer"
+        },
+        "type": "minecraft:crafting_shaped"
       }
     ],
     "time_multitool": [
@@ -2955,18 +4352,18 @@
             "item": "jdte:capacity_upgrade"
           },
           "E": {
-            "item": "justdirethings:eclipsealloy_ingot"
+            "item": "jdte:tide_etched_alloy_ingot"
           },
           "G": {
             "item": "justdirethings:celestigem_block"
           },
-          "N": {
-            "item": "minecraft:nether_star"
+          "W": {
+            "item": "jdte:elder_guardian_essence"
           }
         },
         "pattern": [
           "GEG",
-          "NCN",
+          "WCW",
           "GEG"
         ],
         "result": {
@@ -2990,7 +4387,7 @@
           "id": "jdte:ultimate_essence_conversion_upgrade"
         },
         "template": {
-          "item": "minecraft:netherite_upgrade_smithing_template"
+          "item": "justdirethings:template_eclipsealloy"
         },
         "type": "minecraft:smithing_transform"
       }
@@ -3000,14 +4397,14 @@
         "category": "misc",
         "file": "ultimate_mixing_parallel_upgrade.json",
         "key": {
+          "D": {
+            "item": "jdte:ender_dragon_essence"
+          },
           "E": {
-            "item": "justdirethings:eclipsealloy_ingot"
+            "item": "jdte:tide_etched_alloy_ingot"
           },
           "M": {
             "item": "jdte:mixing_upgrade"
-          },
-          "N": {
-            "item": "minecraft:nether_star"
           },
           "T": {
             "item": "justdirethings:time_crystal"
@@ -3018,8 +4415,8 @@
         },
         "pattern": [
           "TET",
-          "NMN",
-          "TUT"
+          "DMU",
+          "TET"
         ],
         "result": {
           "count": 1,
@@ -3034,21 +4431,21 @@
         "file": "ultimate_overclock_upgrade.json",
         "key": {
           "E": {
-            "item": "justdirethings:eclipsealloy_ingot"
-          },
-          "N": {
-            "item": "minecraft:nether_star"
+            "item": "jdte:tide_etched_alloy_ingot"
           },
           "O": {
             "item": "jdte:overclock_upgrade"
           },
           "T": {
             "item": "justdirethings:time_crystal"
+          },
+          "W": {
+            "item": "jdte:wither_essence"
           }
         },
         "pattern": [
           "TET",
-          "NON",
+          "WOW",
           "TET"
         ],
         "result": {
@@ -3060,24 +4457,35 @@
     ],
     "ultimate_portal_gun": [
       {
+        "category": "equipment",
         "file": "ultimate_portal_gun.json",
         "key": {
-          "E": {
+          "B": {
+            "item": "jdte:big_fluid_tank"
+          },
+          "C": {
             "item": "jdte:time_fluid_catalyst"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
           },
           "G": {
             "item": "justdirethings:portalgun_v2"
           },
-          "P": {
-            "item": "minecraft:ender_pearl"
+          "O": {
+            "item": "minecraft:ender_eye"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
           }
         },
         "pattern": [
-          " P ",
-          "PGP",
-          " E "
+          "ETE",
+          "CGB",
+          "EOE"
         ],
         "result": {
+          "count": 1,
           "id": "jdte:ultimate_portal_gun"
         },
         "type": "minecraft:crafting_shaped"
@@ -3087,25 +4495,33 @@
       {
         "category": "equipment",
         "file": "ultimate_time_wand.json",
-        "ingredients": [
-          {
-            "item": "justdirethings:eclipsealloy_paxel"
-          },
-          {
+        "key": {
+          "B": {
             "item": "jdte:big_fluid_tank"
           },
-          {
+          "C": {
             "item": "jdte:time_fluid_catalyst"
           },
-          {
-            "item": "jdte:ae_acceleration_upgrade"
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          },
+          "W": {
+            "item": "justdirethings:time_wand"
           }
+        },
+        "pattern": [
+          " ET",
+          "CWB",
+          "TE "
         ],
         "result": {
           "count": 1,
           "id": "jdte:ultimate_time_wand"
         },
-        "type": "minecraft:crafting_shapeless"
+        "type": "minecraft:crafting_shaped"
       }
     ],
     "underclock_upgrade": [
@@ -3113,9 +4529,6 @@
         "category": "misc",
         "file": "underclock_upgrade.json",
         "key": {
-          "F": {
-            "item": "justdirethings:ferricore_ingot"
-          },
           "Q": {
             "item": "minecraft:quartz"
           },
@@ -3124,12 +4537,15 @@
           },
           "T": {
             "item": "minecraft:redstone_torch"
+          },
+          "U": {
+            "item": "justdirethings:upgrade_blank"
           }
         },
         "pattern": [
           "RQR",
-          "QFQ",
-          "RTR"
+          "QUT",
+          "RQR"
         ],
         "result": {
           "count": 1,
@@ -3144,23 +4560,53 @@
         "file": "upgrade_storage.json",
         "key": {
           "C": {
-            "item": "justdirethings:celestigem"
-          },
-          "E": {
-            "item": "justdirethings:eclipsealloy_ingot"
-          },
-          "S": {
             "item": "minecraft:chest"
+          },
+          "F": {
+            "item": "justdirethings:ferricore_ingot"
+          },
+          "I": {
+            "item": "jdte:rockvein_iron_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
           }
         },
         "pattern": [
-          "ECE",
-          "CSC",
-          "ECE"
+          "FIF",
+          "RCR",
+          "FIF"
         ],
         "result": {
           "count": 1,
           "id": "jdte:upgrade_storage"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "warm_light_torch": [
+      {
+        "category": "misc",
+        "file": "warm_light_torch.json",
+        "key": {
+          "A": {
+            "item": "jdte:ashbloom_gold_ingot"
+          },
+          "G": {
+            "item": "minecraft:glowstone_dust"
+          },
+          "T": {
+            "item": "minecraft:torch"
+          }
+        },
+        "pattern": [
+          " G ",
+          "ATA",
+          " A "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:warm_light_torch"
         },
         "type": "minecraft:crafting_shaped"
       }
@@ -3171,22 +4617,33 @@
     "jdte:bio_extractor": 9,
     "jdte:bio_factory": 20,
     "jdte:entity_acceleration_smithing": 1,
-    "jdte:fluid_mixer": 1,
+    "jdte:fluid_mixer": 23,
+    "jdte:gel_catalysis": 48,
     "jdte:greenhouse": 17,
     "jdte:infusion": 5,
     "jdte:large_portable_container": 3,
     "jdte:life_synthesis": 30,
     "jdte:mineral_extractor_resources": 1,
     "jdte:ultimate_time_wand_entity_upgrade": 1,
-    "justdirethings:fluiddrop": 1,
-    "minecraft:crafting_shaped": 101,
-    "minecraft:crafting_shapeless": 8,
+    "justdirethings:fluiddrop": 8,
+    "minecraft:blasting": 4,
+    "minecraft:crafting_shaped": 138,
+    "minecraft:crafting_shapeless": 13,
+    "minecraft:smelting": 4,
     "minecraft:smithing_transform": 2
   },
   "special": [
     {
       "file": "ae_extraction_upgrade_apply.json",
       "type": "jdte:ae_extraction_smithing"
+    },
+    {
+      "file": "ashbloom_gold_ingot_from_blasting.json",
+      "type": "minecraft:blasting"
+    },
+    {
+      "file": "ashbloom_gold_ingot_from_smelting.json",
+      "type": "minecraft:smelting"
     },
     {
       "file": "bio_extractor/bee.json",
@@ -3317,8 +4774,316 @@
       "type": "jdte:entity_acceleration_smithing"
     },
     {
+      "file": "fluid_drop/unrefined_dusk_eclipse_fuel.json",
+      "type": "justdirethings:fluiddrop"
+    },
+    {
+      "file": "fluid_drop/unrefined_dusk_eclipse_fuel_from_jdt.json",
+      "type": "justdirethings:fluiddrop"
+    },
+    {
+      "file": "fluid_drop/unrefined_flintvein_fuel.json",
+      "type": "justdirethings:fluiddrop"
+    },
+    {
+      "file": "fluid_drop/unrefined_scarlet_fuel.json",
+      "type": "justdirethings:fluiddrop"
+    },
+    {
+      "file": "fluid_drop/unrefined_scarlet_fuel_from_jdt.json",
+      "type": "justdirethings:fluiddrop"
+    },
+    {
+      "file": "fluid_drop/unrefined_starcrown_fuel.json",
+      "type": "justdirethings:fluiddrop"
+    },
+    {
+      "file": "fluid_drop/unrefined_starcrown_fuel_from_jdt.json",
+      "type": "justdirethings:fluiddrop"
+    },
+    {
+      "file": "fluid_mixer/blazebloom_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/dusktide_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/embercalyx_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/glow_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/life_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/morph_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/parasitic_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/pattern_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/pattern_restore_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/primogel_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/rockmarrow_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/shadowpulse_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/starpendant_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/terrain_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
       "file": "fluid_mixer/time_fluid_mixing.json",
       "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/unrefined_dusk_eclipse_fuel.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/unrefined_dusk_eclipse_fuel_from_jdt.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/unrefined_flintvein_fuel.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/unrefined_scarlet_fuel.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/unrefined_scarlet_fuel_from_jdt.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/unrefined_starcrown_fuel.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/unrefined_starcrown_fuel_from_jdt.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "fluid_mixer/voidshimmer_goo_fluid.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "gel_catalysis/ancient_debris.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/blazegold_block.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/celestigem_block.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/coal_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/copper_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/creative_energy_cell.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/creative_upgrade.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/deepslate_coal_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/deepslate_copper_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/deepslate_diamond_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/deepslate_emerald_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/deepslate_gold_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/deepslate_iron_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/deepslate_lapis_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/deepslate_redstone_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/diamond_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/dusk_eclipse_ember.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/dusk_eclipse_ember_from_previous.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/dusk_eclipse_fuel.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/dusktide_soil.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/eclipsealloy_block.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/embercalyx_goo_to_dusktide_goo.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/embercalyx_goo_to_starpendant_goo.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/embercalyx_soil.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/emerald_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/flintvein_coal.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/flintvein_fuel.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/gold_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/iron_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/lapis_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/nether_gold_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/nether_quartz_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/phase_block.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/redstone_ore.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/rockmarrow_goo_to_dusktide_goo.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/rockmarrow_goo_to_embercalyx_goo.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/rockmarrow_goo_to_starpendant_goo.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/rockmarrow_soil.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/rockvein_iron.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/scarlet_ember.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/scarlet_ember_from_previous.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/scarlet_fuel.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/starcrown_coal.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/starcrown_coal_from_previous.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/starcrown_fuel.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/starpendant_goo_to_dusktide_goo.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/starpendant_soil.json",
+      "type": "jdte:gel_catalysis"
+    },
+    {
+      "file": "gel_catalysis/tide_gate.json",
+      "type": "jdte:gel_catalysis"
     },
     {
       "file": "greenhouse/acacia_sapling.json",
@@ -3519,6 +5284,30 @@
     {
       "file": "mineral_extractor_resources.json",
       "type": "jdte:mineral_extractor_resources"
+    },
+    {
+      "file": "rockvein_iron_ingot_from_blasting.json",
+      "type": "minecraft:blasting"
+    },
+    {
+      "file": "rockvein_iron_ingot_from_smelting.json",
+      "type": "minecraft:smelting"
+    },
+    {
+      "file": "starprism_ingot_from_blasting.json",
+      "type": "minecraft:blasting"
+    },
+    {
+      "file": "starprism_ingot_from_smelting.json",
+      "type": "minecraft:smelting"
+    },
+    {
+      "file": "tide_etched_alloy_ingot_from_blasting.json",
+      "type": "minecraft:blasting"
+    },
+    {
+      "file": "tide_etched_alloy_ingot_from_smelting.json",
+      "type": "minecraft:smelting"
     },
     {
       "file": "time_fluid_direct_fluiddrop.json",

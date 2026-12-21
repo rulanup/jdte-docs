@@ -50,24 +50,92 @@ test('保留合成条件、锻造与自定义容器配方，不把机器配方�
 const site=readSite();
 const output=renderSite(site);
 
-test('快照覆盖两个新版条目、三种配置作用域和太阳能助手生成的八项',()=>{
+test('快照覆盖凝胶工程、分身配方与三种配置作用域',()=>{
   assert.equal(site.items.player_clone_module.name,'分身模块');
   assert.equal(site.items.creative_energy_cell.name,'创造能量单元');
+  assert.match(output.get('machines/large-greenhouse.html'),/12 个模板槽/);
+  assert.match(output.get('kubejs.html'),/jdte:gel_catalysis/);
   const extractor = output.get('machines/bio-extractor.html');
   assert.match(extractor,/9 \/ 18/);
   assert.match(extractor,/32,000 mB/);
   assert.doesNotMatch(extractor,/\{\{.*?\}\}/);
   assert.equal(site.recipes.byResult.creative_energy_cell,undefined);
-  assert.equal(site.recipes.byResult.player_clone_module[0].key.c.item,'minecraft:ender_eye');
+  assert.equal(site.items.engineering_journal.name,'凝胶工程手记');
+  assert.equal(site.items.goo_controller.page,'goo/network');
+  assert.equal(site.recipes.byResult.player_clone_module[0].key.A.item,'jdte:advanced_consciousness_core');
+  assert.equal(site.recipes.byResult.advanced_essence_conversion_upgrade[0].template.item,'justdirethings:template_celestigem');
   assert.equal(site.recipes.byResult.ae_output_upgrade[0]['neoforge:conditions'][0].modid,'ae2');
   assert.equal(site.recipes.byResult.advanced_essence_conversion_upgrade[0].base.item,'jdte:essence_conversion_upgrade');
   const cfg=new Map(site.config.sections.map(s=>[s.id,s.options]));
   assert.deepEqual(['common','local','server'].map(k=>cfg.get(k+'/timeAccelerator').length),[24,2,2]);
+  assert.equal(cfg.get('server/clones').length,6);
+  assert.equal(cfg.get('server/clones').find(o=>o.key==='maxDeployed').default,4);
   assert.equal(cfg.get('common/solarPanel').length,8);
   assert.deepEqual(cfg.get('common/infusion').find(o=>o.key==='spawnEggModBlacklist').default,['occultism']);
   assert.equal(cfg.get('common/bioCrusher').find(o=>o.field==='bioCrusherExperienceFluidMultiplier').key,'experienceFluidPerPoint');
   assert.equal(cfg.get('common/entityAccelerator').find(o=>o.key==='extendedMaxMultiplier').default,512);
   assert(!cfg.get('common/senderReceiver').some(o=>o.key==='basicItemSenderRate'));
+});
+
+test('流体源使用独立图标与条目，流动状态、方块和桶能找到对应说明',()=>{
+  const fluids=site.byCategory.fluids;
+  assert.equal(fluids.length,24);
+  assert.equal(fluids.filter(e=>e.id.endsWith('_goo_fluid_source')).length,15);
+  assert.equal(fluids.filter(e=>e.id.endsWith('_fuel_source')).length,8);
+  assert.equal(site.items.life_fluid_source.name,'生命流体');
+  const search=JSON.parse(output.get('assets/search-index.json'));
+  for (const fluid of fluids) {
+    const base=fluid.id.replace(/_source$/,'');
+    const bucket=site.items[base+'_bucket'];
+    assert.equal(fluid.kind,'fluid');
+    assert.notEqual(bucket.icon,fluid.icon);
+    assert.equal(bucket.fluid,fluid.id);
+    assert.equal(fluid.bucket,bucket.id);
+    assert(output.get(fluid.page+'.html').includes(site.base+bucket.url));
+    assert(output.get(bucket.page+'.html').includes(site.base+fluid.url));
+    const hit=search.find(e=>e.id===fluid.id);
+    assert.equal(hit.category,'流体');
+    assert.equal(hit.page,fluid.url);
+    for (const suffix of ['_block','_flowing']) {
+      assert(hit.keywords.includes(base+suffix));
+      assert(!site.items[base+suffix]);
+    }
+  }
+});
+
+test('目录排除机器占位方块，版本标记和链接符合发布状态',()=>{
+  const search=JSON.parse(output.get('assets/search-index.json'));
+  assert(search.some(e=>e.id==='rockmarrow_goo_fluid_bucket'));
+  for (const id of Object.keys(site.items)) assert.doesNotMatch(id,/_part$|_fluid_block$|^guide$|^extended_energy_transmitter$/);
+  for (const html of output.values()) {
+    assert(!html.includes('结构部件'));
+    if (site.site.preview) {
+      assert(!html.includes(site.site.revision));
+      assert(!html.includes('/tag/v'+site.site.version));
+      assert(!html.includes('/releases/'+site.site.version+'.md'));
+    }
+  }
+  if (site.site.preview) assert.match(output.get('index.html'),/未发布/);
+  else {
+    const {repository,version,revision} = site.site;
+    assert(output.get('index.html').includes(repository+'/releases/tag/v'+version));
+    assert(output.get('config.html').includes(repository+'/blob/'+revision+'/src/main/java/'));
+    const log = output.get('changelog.html');
+    assert(log.includes(repository+'/blob/'+revision+'/docs/releases/'+version+'.md'));
+    assert.match(site.releases[0][1],/^\d{4}-\d{2}-\d{2}$/);
+    assert(log.includes('datetime="'+site.releases[0][1]+'"'));
+    assert(log.includes('docs.html#升级旧存档'));
+    for (const html of output.values()) assert.doesNotMatch(html,/未发布|开发版|datetime="null"/);
+  }
+});
+
+test('KubeJS 示例的 JavaScript 语法有效',()=>{
+  const blocks = [...output.get('kubejs.html').matchAll(/<code class="language-js">([\s\S]*?)<\/code>/g)];
+  assert.equal(blocks.length,4);
+  for (const [,source] of blocks) {
+    const js=source.replaceAll('&#39;',"'").replaceAll('&gt;','>').replaceAll('&lt;','<').replaceAll('&amp;','&');
+    assert.doesNotThrow(()=>new Function('ServerEvents',js));
+  }
 });
 
 test('全站可离线构建，合并页导航不自跳，旧链接指向有效条目',()=>{

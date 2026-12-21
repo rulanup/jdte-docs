@@ -56,3 +56,9 @@ test('classifyConfigKeys 不依赖键顺序，忽略根标题、未知后缀与�
   assert.deepEqual(c.titles, {});
   assert.deepEqual(c.options, { 's.gamma': { name: '伽马', desc: '伽马说明', tooltip: null } });
 });
+
+test('仅收录有物品注册的翻译，缺少名称时报错',()=>{
+  const lang={'block.jdte.tank':'储罐','block.jdte.tank_part':'占位','item.jdte.tank.tooltip':'说明'};
+  assert.deepEqual(entryNames(lang,[],new Set(['tank'])).entries,{tank:'储罐'});
+  assert.throws(()=>entryNames(lang,[],new Set(['bucket'])),/bucket/);
+});

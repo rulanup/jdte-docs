@@ -6,5 +6,7 @@
   "ExtendedBioExtractor.BASE_ENERGY_CAPACITY": 200000,
   "ExtendedBioExtractor.BASE_FLUID_CAPACITY": 32000,
   "ExtendedBioExtractor.BASE_RADIUS": 9,
-  "ExtendedBioExtractor.OUTPUT_SLOTS": 18
+  "ExtendedBioExtractor.OUTPUT_SLOTS": 18,
+  "LargeGreenhouse.INPUT_SLOTS": 12,
+  "LargeGreenhouse.STRUCTURE_WORK_MULTIPLIER": 9
 }

@@ -403,7 +403,7 @@
     "id": "basic_glue_activator",
     "name": "初级粘胶激活器",
     "category": "自动化机器",
-    "summary": "自动激活选区内的 JDT 粘胶方块。",
+    "summary": "给范围内休眠的 JDT 和 JDTE 凝胶自动喂食。",
     "page": "machines/glue-activator.html#basic_glue_activator",
     "icon": "assets/icons/basic_glue_activator.png"
   },
@@ -411,7 +411,7 @@
     "id": "advanced_glue_activator",
     "name": "高级粘胶激活器",
     "category": "自动化机器",
-    "summary": "自动激活选区内的 JDT 粘胶方块。",
+    "summary": "给范围内休眠的 JDT 和 JDTE 凝胶自动喂食。",
     "page": "machines/glue-activator.html#advanced_glue_activator",
     "icon": "assets/icons/advanced_glue_activator.png"
   },
@@ -419,7 +419,7 @@
     "id": "extended_glue_activator",
     "name": "扩展粘胶激活器",
     "category": "扩展机器",
-    "summary": "自动激活选区内的 JDT 粘胶方块。",
+    "summary": "给范围内休眠的 JDT 和 JDTE 凝胶自动喂食。",
     "page": "machines/glue-activator.html#extended_glue_activator",
     "icon": "assets/icons/extended_glue_activator.png"
   },
@@ -528,14 +528,6 @@
     "icon": "assets/icons/life_synthesis_vat.png"
   },
   {
-    "id": "life_synthesis_part",
-    "name": "生命合成舱结构部件",
-    "category": "自动化机器",
-    "summary": "放置主机时自动形成，不能单独合成。",
-    "page": "machines/life-synthesis-vat.html#life_synthesis_part",
-    "icon": "assets/icons/life_synthesis_part.png"
-  },
-  {
     "id": "greenhouse",
     "name": "温室大棚",
     "category": "自动化机器",
@@ -547,17 +539,9 @@
     "id": "large_greenhouse",
     "name": "大型温室大棚",
     "category": "自动化机器",
-    "summary": "在一座玻璃温室里并行种植九组植物。",
+    "summary": "用 12 个模板槽并行种植，所有作物共用一个输出仓。",
     "page": "machines/large-greenhouse.html#large_greenhouse",
     "icon": "assets/icons/large_greenhouse.png"
-  },
-  {
-    "id": "large_greenhouse_part",
-    "name": "大型温室结构部件",
-    "category": "自动化机器",
-    "summary": "放置主机时自动形成，不能单独合成。",
-    "page": "machines/large-greenhouse.html#large_greenhouse_part",
-    "icon": "assets/icons/large_greenhouse_part.png"
   },
   {
     "id": "mineral_extractor",
@@ -574,14 +558,6 @@
     "summary": "合并四份矿物清单，在一套结构内集中提取矿物。",
     "page": "machines/large-mineral-extractor.html#large_mineral_extractor",
     "icon": "assets/icons/large_mineral_extractor.png"
-  },
-  {
-    "id": "large_mineral_extractor_part",
-    "name": "大型矿物提取机结构部件",
-    "category": "自动化机器",
-    "summary": "放置主机时自动形成，不能单独合成。",
-    "page": "machines/large-mineral-extractor.html#large_mineral_extractor_part",
-    "icon": "assets/icons/large_mineral_extractor_part.png"
   },
   {
     "id": "bio_factory",
@@ -811,17 +787,9 @@
     "id": "advanced_energy_transmitter",
     "name": "高级能量传输器",
     "category": "物流与能量",
-    "summary": "为选区设备分配 FE，高级版还能跨维度给玩家装备充电。",
+    "summary": "为选区设备分配 FE，还能跨维度给玩家装备充电。",
     "page": "logistics/energy-transmitter.html#advanced_energy_transmitter",
     "icon": "assets/icons/advanced_energy_transmitter.png"
-  },
-  {
-    "id": "extended_energy_transmitter",
-    "name": "扩展能量传输器",
-    "category": "扩展机器",
-    "summary": "为选区供电，沿用 JDT 无线传电器的红石和过滤规则。",
-    "page": "logistics/energy-transmitter.html#extended_energy_transmitter",
-    "icon": "assets/icons/extended_energy_transmitter.png"
   },
   {
     "id": "factory_packer",
@@ -851,17 +819,9 @@
     "id": "creative_energy_cell",
     "name": "创造能量单元",
     "category": "物流与能量",
-    "summary": "持续向六个方向输出无限 FE，用于创造模式测试。",
+    "summary": "向六面相邻设备供应无限 FE，可通过晦潮凝胶或遗城隐藏箱获得。",
     "page": "logistics/creative-energy-cell.html#creative_energy_cell",
     "icon": "assets/icons/creative_energy_cell.png"
-  },
-  {
-    "id": "player_clone_module",
-    "name": "分身模块",
-    "category": "工具与材料",
-    "summary": "部署分身，切换视角、互传物品，录制并回放操作。",
-    "page": "items/player-clone-module.html#player_clone_module",
-    "icon": "assets/icons/player_clone_module.png"
   },
   {
     "id": "eclipsealloy_wrench",
@@ -971,7 +931,7 @@
     "id": "life_fluid_bucket",
     "name": "生命流体桶",
     "category": "工具与材料",
-    "summary": "运送生命流体，为灌注机和战利品制造机供液。",
+    "summary": "运送生命流体，为灌注机、生命凝胶和克隆培育舱供液。",
     "page": "items/life-fluid-bucket.html#life_fluid_bucket",
     "icon": "assets/icons/life_fluid_bucket.png"
   },
@@ -1032,22 +992,6 @@
     "icon": "assets/icons/factory_package.png"
   },
   {
-    "id": "guide",
-    "name": "JDT Extras 指南",
-    "category": "工具与材料",
-    "summary": "在游戏中查阅机器说明、升级规则和配方。",
-    "page": "items/guide.html#guide",
-    "icon": "assets/icons/guide.png"
-  },
-  {
-    "id": "life_fluid_block",
-    "name": "生命流体",
-    "category": "自动化机器",
-    "summary": "生命提取器和生命合成舱的产物，可用于灌注和制造战利品。",
-    "page": "machines.html#life_fluid_block",
-    "icon": "assets/icons/life_fluid_block.png"
-  },
-  {
     "id": "xingye_fumo",
     "name": "星野玩偶",
     "category": "工具与材料",
@@ -1072,6 +1016,918 @@
     "icon": "assets/icons/maiqilin_fumo.png"
   },
   {
+    "id": "engineering_journal",
+    "name": "凝胶工程手记",
+    "category": "工具与材料",
+    "summary": "右键打开手记。随身携带时，悬停物品并按住提示键直达专页。实机课可随时接手。",
+    "page": "items/guide.html#engineering_journal",
+    "icon": "assets/icons/engineering_journal.png"
+  },
+  {
+    "id": "rockmarrow_goo",
+    "name": "岩髓凝胶",
+    "category": "凝胶工程",
+    "summary": "用糖或腐肉喂醒。贴着核源铁块生成粗岩纹铁矿簇，也能把煤矿石、铜矿石和铁矿石转为母岩。",
+    "page": "goo/rockmarrow-goo.html#rockmarrow_goo",
+    "icon": "assets/icons/rockmarrow_goo.png"
+  },
+  {
+    "id": "embercalyx_goo",
+    "name": "烬萼凝胶",
+    "category": "凝胶工程",
+    "summary": "用下界疣或烈焰粉喂醒。贴着烈焰金块生成粗烬花金矿簇，也能把金矿石、红石矿石和青金石矿石转为母岩。",
+    "page": "goo/rockmarrow-goo.html#embercalyx_goo",
+    "icon": "assets/icons/embercalyx_goo.png"
+  },
+  {
+    "id": "starpendant_goo",
+    "name": "垂星凝胶",
+    "category": "凝胶工程",
+    "summary": "用紫颂果或末影珍珠喂醒。贴着苍穹晶块生成粗星棱矿簇，也能把钻石矿石和绿宝石矿石转为母岩。",
+    "page": "goo/rockmarrow-goo.html#starpendant_goo",
+    "icon": "assets/icons/starpendant_goo.png"
+  },
+  {
+    "id": "dusktide_goo",
+    "name": "晦潮凝胶",
+    "category": "凝胶工程",
+    "summary": "用幽匿块或幽匿催发体喂醒。贴着蚀空合金块生成粗回刻合金矿簇，也能把远古残骸及兼容的模组矿石转为母岩。",
+    "page": "goo/rockmarrow-goo.html#dusktide_goo",
+    "icon": "assets/icons/dusktide_goo.png"
+  },
+  {
+    "id": "mineral_mother_rock",
+    "name": "矿物母岩",
+    "category": "凝胶工程",
+    "summary": "用对应档位凝胶感染矿石。母岩保留矿种，给相邻面留空气，只收成熟晶簇即可重复采矿。",
+    "page": "goo/rockmarrow-goo.html#mineral_mother_rock",
+    "icon": "assets/icons/mineral_mother_rock.png"
+  },
+  {
+    "id": "raw_rockvein_iron_cluster",
+    "name": "粗岩纹铁矿簇",
+    "category": "凝胶工程",
+    "summary": "把核源铁块紧贴已喂食的岩髓凝胶催化得到。用镐开采获得 3 至 4 个粗岩纹铁，精准采集保留整簇。",
+    "page": "goo/alloys.html#raw_rockvein_iron_cluster",
+    "icon": "assets/icons/raw_rockvein_iron_cluster.png"
+  },
+  {
+    "id": "raw_rockvein_iron",
+    "name": "粗岩纹铁",
+    "category": "凝胶工程",
+    "summary": "开采粗岩纹铁矿簇取得。每份烧炼成一个岩纹铁锭，可继续制作初级物品放置器。",
+    "page": "goo/alloys.html#raw_rockvein_iron",
+    "icon": "assets/icons/raw_rockvein_iron.png"
+  },
+  {
+    "id": "rockvein_iron_ingot",
+    "name": "岩纹铁锭",
+    "category": "凝胶工程",
+    "summary": "烧炼粗岩纹铁获得。用于合成初级物品放置器，多余的锭可以按九个一组压块。",
+    "page": "goo/alloys.html#rockvein_iron_ingot",
+    "icon": "assets/icons/rockvein_iron_ingot.png"
+  },
+  {
+    "id": "rockvein_iron_block",
+    "name": "岩纹铁块",
+    "category": "凝胶工程",
+    "summary": "九个岩纹铁锭合成一块。用它节省仓位，制作初级物品放置器前再拆回锭。",
+    "page": "goo/alloys.html#rockvein_iron_block",
+    "icon": "assets/icons/rockvein_iron_block.png"
+  },
+  {
+    "id": "raw_ashbloom_gold_cluster",
+    "name": "粗烬花金矿簇",
+    "category": "凝胶工程",
+    "summary": "把烈焰金块紧贴已喂食的烬萼凝胶催化得到。用镐开采获得 3 至 4 个粗烬花金，精准采集保留整簇。",
+    "page": "goo/alloys.html#raw_ashbloom_gold_cluster",
+    "icon": "assets/icons/raw_ashbloom_gold_cluster.png"
+  },
+  {
+    "id": "raw_ashbloom_gold",
+    "name": "粗烬花金",
+    "category": "凝胶工程",
+    "summary": "开采粗烬花金矿簇取得。每份烧炼成一个烬花金锭，可继续制作高级物品放置器。",
+    "page": "goo/alloys.html#raw_ashbloom_gold",
+    "icon": "assets/icons/raw_ashbloom_gold.png"
+  },
+  {
+    "id": "ashbloom_gold_ingot",
+    "name": "烬花金锭",
+    "category": "凝胶工程",
+    "summary": "烧炼粗烬花金获得。用于合成高级物品放置器，多余的锭可以按九个一组压块。",
+    "page": "goo/alloys.html#ashbloom_gold_ingot",
+    "icon": "assets/icons/ashbloom_gold_ingot.png"
+  },
+  {
+    "id": "ashbloom_gold_block",
+    "name": "烬花金块",
+    "category": "凝胶工程",
+    "summary": "九个烬花金锭合成一块。用它节省仓位，制作高级物品放置器前再拆回锭。",
+    "page": "goo/alloys.html#ashbloom_gold_block",
+    "icon": "assets/icons/ashbloom_gold_block.png"
+  },
+  {
+    "id": "raw_starprism_cluster",
+    "name": "粗星棱矿簇",
+    "category": "凝胶工程",
+    "summary": "把苍穹晶块紧贴已喂食的垂星凝胶催化得到。用镐开采获得 3 至 4 个粗星棱，精准采集保留整簇。",
+    "page": "goo/alloys.html#raw_starprism_cluster",
+    "icon": "assets/icons/raw_starprism_cluster.png"
+  },
+  {
+    "id": "raw_starprism",
+    "name": "粗星棱",
+    "category": "凝胶工程",
+    "summary": "开采粗星棱矿簇取得。每份烧炼成一个星棱锭，可继续制作扩展物品放置器。",
+    "page": "goo/alloys.html#raw_starprism",
+    "icon": "assets/icons/raw_starprism.png"
+  },
+  {
+    "id": "starprism_ingot",
+    "name": "星棱锭",
+    "category": "凝胶工程",
+    "summary": "烧炼粗星棱获得。用于合成扩展物品放置器，多余的锭可以按九个一组压块。",
+    "page": "goo/alloys.html#starprism_ingot",
+    "icon": "assets/icons/starprism_ingot.png"
+  },
+  {
+    "id": "starprism_block",
+    "name": "星棱块",
+    "category": "凝胶工程",
+    "summary": "九个星棱锭合成一块。用它节省仓位，制作扩展物品放置器前再拆回锭。",
+    "page": "goo/alloys.html#starprism_block",
+    "icon": "assets/icons/starprism_block.png"
+  },
+  {
+    "id": "raw_tide_etched_alloy_cluster",
+    "name": "粗回刻合金矿簇",
+    "category": "凝胶工程",
+    "summary": "把蚀空合金块紧贴已喂食的晦潮凝胶催化得到。用镐开采获得 3 至 4 个粗回刻合金，精准采集保留整簇。",
+    "page": "goo/alloys.html#raw_tide_etched_alloy_cluster",
+    "icon": "assets/icons/raw_tide_etched_alloy_cluster.png"
+  },
+  {
+    "id": "raw_tide_etched_alloy",
+    "name": "粗回刻合金",
+    "category": "凝胶工程",
+    "summary": "开采粗回刻合金矿簇取得。每份烧炼成一个回刻合金锭，可继续制作顶级容量升级。",
+    "page": "goo/alloys.html#raw_tide_etched_alloy",
+    "icon": "assets/icons/raw_tide_etched_alloy.png"
+  },
+  {
+    "id": "tide_etched_alloy_ingot",
+    "name": "回刻合金锭",
+    "category": "凝胶工程",
+    "summary": "烧炼粗回刻合金获得。用于合成顶级容量升级，多余的锭可以按九个一组压块。",
+    "page": "goo/alloys.html#tide_etched_alloy_ingot",
+    "icon": "assets/icons/tide_etched_alloy_ingot.png"
+  },
+  {
+    "id": "tide_etched_alloy_block",
+    "name": "回刻合金块",
+    "category": "凝胶工程",
+    "summary": "九个回刻合金锭合成一块。用它节省仓位，制作顶级容量升级前再拆回锭。",
+    "page": "goo/alloys.html#tide_etched_alloy_block",
+    "icon": "assets/icons/tide_etched_alloy_block.png"
+  },
+  {
+    "id": "rockmarrow_soil",
+    "name": "岩髓凝胶土壤",
+    "category": "凝胶工程",
+    "summary": "用岩髓凝胶催化同档 JDT 耕地。每次随机刻推进普通作物 2 个生长阶段。",
+    "page": "goo/soil.html#rockmarrow_soil",
+    "icon": "assets/icons/rockmarrow_soil.png"
+  },
+  {
+    "id": "embercalyx_soil",
+    "name": "烬萼凝胶土壤",
+    "category": "凝胶工程",
+    "summary": "用烬萼凝胶催化同档 JDT 耕地。每次随机刻推进普通作物 4 个生长阶段。",
+    "page": "goo/soil.html#embercalyx_soil",
+    "icon": "assets/icons/embercalyx_soil.png"
+  },
+  {
+    "id": "starpendant_soil",
+    "name": "垂星凝胶土壤",
+    "category": "凝胶工程",
+    "summary": "用垂星凝胶催化同档 JDT 耕地。每次随机刻推进普通作物 8 个生长阶段。",
+    "page": "goo/soil.html#starpendant_soil",
+    "icon": "assets/icons/starpendant_soil.png"
+  },
+  {
+    "id": "dusktide_soil",
+    "name": "晦潮凝胶土壤",
+    "category": "凝胶工程",
+    "summary": "用晦潮凝胶催化同档 JDT 耕地。每次随机刻推进普通作物 16 个生长阶段。",
+    "page": "goo/soil.html#dusktide_soil",
+    "icon": "assets/icons/dusktide_soil.png"
+  },
+  {
+    "id": "flintvein_coal",
+    "name": "燧脉煤炭",
+    "category": "凝胶工程",
+    "summary": "从对应煤簇采收。每份可烧炼 72 件物品，也能投入多态流体源制备未精炼燃液。",
+    "page": "goo/catalyzed-coal.html#flintvein_coal",
+    "icon": "assets/icons/flintvein_coal.png"
+  },
+  {
+    "id": "raw_flintvein_coal_cluster",
+    "name": "粗燧脉煤炭",
+    "category": "凝胶工程",
+    "summary": "用岩髓凝胶催化原初煤炭块。用镐采收可直接得到 3 至 4 个燧脉煤炭，不需要烧炼。",
+    "page": "goo/catalyzed-coal.html#raw_flintvein_coal_cluster",
+    "icon": "assets/icons/raw_flintvein_coal_cluster.png"
+  },
+  {
+    "id": "flintvein_coal_block",
+    "name": "燧脉煤炭块",
+    "category": "凝胶工程",
+    "summary": "九份燧脉煤炭合成一块。整块燃烧可烧炼 720 件物品，相当于十份散装燃料。",
+    "page": "goo/catalyzed-coal.html#flintvein_coal_block",
+    "icon": "assets/icons/flintvein_coal_block.png"
+  },
+  {
+    "id": "scarlet_ember",
+    "name": "绯焰烬质",
+    "category": "凝胶工程",
+    "summary": "从对应煤簇采收。每份可烧炼 216 件物品，也能投入燧脉燃液源制备未精炼燃液。",
+    "page": "goo/catalyzed-coal.html#scarlet_ember",
+    "icon": "assets/icons/scarlet_ember.png"
+  },
+  {
+    "id": "raw_scarlet_ember_cluster",
+    "name": "粗绯焰烬质",
+    "category": "凝胶工程",
+    "summary": "用烬萼凝胶催化烈焰烬质块或燧脉煤炭块。用镐采收可直接得到 3 至 4 个绯焰烬质，不需要烧炼。",
+    "page": "goo/catalyzed-coal.html#raw_scarlet_ember_cluster",
+    "icon": "assets/icons/raw_scarlet_ember_cluster.png"
+  },
+  {
+    "id": "scarlet_ember_block",
+    "name": "绯焰烬质块",
+    "category": "凝胶工程",
+    "summary": "九份绯焰烬质合成一块。整块燃烧可烧炼 2160 件物品，相当于十份散装燃料。",
+    "page": "goo/catalyzed-coal.html#scarlet_ember_block",
+    "icon": "assets/icons/scarlet_ember_block.png"
+  },
+  {
+    "id": "starcrown_coal",
+    "name": "星冕煤炭",
+    "category": "凝胶工程",
+    "summary": "从对应煤簇采收。每份可烧炼 648 件物品，也能投入绯焰燃液源制备未精炼燃液。",
+    "page": "goo/catalyzed-coal.html#starcrown_coal",
+    "icon": "assets/icons/starcrown_coal.png"
+  },
+  {
+    "id": "raw_starcrown_coal_cluster",
+    "name": "粗星冕煤炭",
+    "category": "凝胶工程",
+    "summary": "用垂星凝胶催化虚炎煤炭块或绯焰烬质块。用镐采收可直接得到 3 至 4 个星冕煤炭，不需要烧炼。",
+    "page": "goo/catalyzed-coal.html#raw_starcrown_coal_cluster",
+    "icon": "assets/icons/raw_starcrown_coal_cluster.png"
+  },
+  {
+    "id": "starcrown_coal_block",
+    "name": "星冕煤炭块",
+    "category": "凝胶工程",
+    "summary": "九份星冕煤炭合成一块。整块燃烧可烧炼 6480 件物品，相当于十份散装燃料。",
+    "page": "goo/catalyzed-coal.html#starcrown_coal_block",
+    "icon": "assets/icons/starcrown_coal_block.png"
+  },
+  {
+    "id": "dusk_eclipse_ember",
+    "name": "晦蚀烬质",
+    "category": "凝胶工程",
+    "summary": "从对应煤簇采收。每份可烧炼 1944 件物品，也能投入星冕燃液源制备未精炼燃液。",
+    "page": "goo/catalyzed-coal.html#dusk_eclipse_ember",
+    "icon": "assets/icons/dusk_eclipse_ember.png"
+  },
+  {
+    "id": "raw_dusk_eclipse_ember_cluster",
+    "name": "粗晦蚀烬质",
+    "category": "凝胶工程",
+    "summary": "用晦潮凝胶催化蚀空烬质块或星冕煤炭块。用镐采收可直接得到 3 至 4 个晦蚀烬质，不需要烧炼。",
+    "page": "goo/catalyzed-coal.html#raw_dusk_eclipse_ember_cluster",
+    "icon": "assets/icons/raw_dusk_eclipse_ember_cluster.png"
+  },
+  {
+    "id": "dusk_eclipse_ember_block",
+    "name": "晦蚀烬质块",
+    "category": "凝胶工程",
+    "summary": "九份晦蚀烬质合成一块。整块燃烧可烧炼 19440 件物品，相当于十份散装燃料。",
+    "page": "goo/catalyzed-coal.html#dusk_eclipse_ember_block",
+    "icon": "assets/icons/dusk_eclipse_ember_block.png"
+  },
+  {
+    "id": "dusk_eclipse_fuel_bucket",
+    "name": "晦蚀燃液桶",
+    "category": "凝胶工程",
+    "summary": "用晦潮凝胶精炼得到。送入燃液发电器，每毫桶提供 12150 FE。",
+    "page": "goo/fuel.html#dusk_eclipse_fuel_bucket",
+    "icon": "assets/icons/dusk_eclipse_fuel_bucket.png"
+  },
+  {
+    "id": "flintvein_fuel_bucket",
+    "name": "燧脉燃液桶",
+    "category": "凝胶工程",
+    "summary": "用岩髓凝胶精炼得到。送入燃液发电器，每毫桶提供 450 FE。",
+    "page": "goo/fuel.html#flintvein_fuel_bucket",
+    "icon": "assets/icons/flintvein_fuel_bucket.png"
+  },
+  {
+    "id": "scarlet_fuel_bucket",
+    "name": "绯焰燃液桶",
+    "category": "凝胶工程",
+    "summary": "用烬萼凝胶精炼得到。送入燃液发电器，每毫桶提供 1350 FE。",
+    "page": "goo/fuel.html#scarlet_fuel_bucket",
+    "icon": "assets/icons/scarlet_fuel_bucket.png"
+  },
+  {
+    "id": "starcrown_fuel_bucket",
+    "name": "星冕燃液桶",
+    "category": "凝胶工程",
+    "summary": "用垂星凝胶精炼得到。送入燃液发电器，每毫桶提供 4050 FE。",
+    "page": "goo/fuel.html#starcrown_fuel_bucket",
+    "icon": "assets/icons/starcrown_fuel_bucket.png"
+  },
+  {
+    "id": "unrefined_dusk_eclipse_fuel_bucket",
+    "name": "未精炼的晦蚀燃液桶",
+    "category": "凝胶工程",
+    "summary": "将晦蚀烬质投入星冕燃液源获得。放出源方块并接触晦潮凝胶，精炼后再送去发电。",
+    "page": "goo/fuel.html#unrefined_dusk_eclipse_fuel_bucket",
+    "icon": "assets/icons/unrefined_dusk_eclipse_fuel_bucket.png"
+  },
+  {
+    "id": "unrefined_flintvein_fuel_bucket",
+    "name": "未精炼的燧脉燃液桶",
+    "category": "凝胶工程",
+    "summary": "将燧脉煤炭投入多态流体源获得。放出源方块并接触岩髓凝胶，精炼后再送去发电。",
+    "page": "goo/fuel.html#unrefined_flintvein_fuel_bucket",
+    "icon": "assets/icons/unrefined_flintvein_fuel_bucket.png"
+  },
+  {
+    "id": "unrefined_scarlet_fuel_bucket",
+    "name": "未精炼的绯焰燃液桶",
+    "category": "凝胶工程",
+    "summary": "将绯焰烬质投入燧脉燃液源获得。放出源方块并接触烬萼凝胶，精炼后再送去发电。",
+    "page": "goo/fuel.html#unrefined_scarlet_fuel_bucket",
+    "icon": "assets/icons/unrefined_scarlet_fuel_bucket.png"
+  },
+  {
+    "id": "unrefined_starcrown_fuel_bucket",
+    "name": "未精炼的星冕燃液桶",
+    "category": "凝胶工程",
+    "summary": "将星冕煤炭投入绯焰燃液源获得。放出源方块并接触垂星凝胶，精炼后再送去发电。",
+    "page": "goo/fuel.html#unrefined_starcrown_fuel_bucket",
+    "icon": "assets/icons/unrefined_starcrown_fuel_bucket.png"
+  },
+  {
+    "id": "bio_mother_rock",
+    "name": "生物母岩",
+    "category": "凝胶工程",
+    "summary": "由生命凝胶感染生物得到。留空相邻面，采收成熟荚囊获取对应掉落物，留下母岩继续生长。",
+    "page": "goo/bio-mother-rock.html#bio_mother_rock",
+    "icon": "assets/icons/bio_mother_rock.png"
+  },
+  {
+    "id": "life_goo",
+    "name": "生命凝胶",
+    "category": "凝胶工程",
+    "summary": "注入生命流体，将目标生物留在感染范围内。转换会消耗该生物，血量和攻击力影响流体用量。",
+    "page": "goo/bio-mother-rock.html#life_goo",
+    "icon": "assets/icons/life_goo.png"
+  },
+  {
+    "id": "block_sampler",
+    "name": "方块取样器",
+    "category": "凝胶工程",
+    "summary": "潜行右键方块记录材质，再右键纹铸凝胶。先试一块楼梯，确认外形保留。",
+    "page": "goo/pattern-goo.html#block_sampler",
+    "icon": "assets/icons/block_sampler.png"
+  },
+  {
+    "id": "pattern_goo",
+    "name": "纹铸凝胶",
+    "category": "凝胶工程",
+    "summary": "用方块取样器写入材质，喂下界疣或烈焰粉。把要换皮的方块放在旁边，楼梯仍保留台阶。",
+    "page": "goo/pattern-goo.html#pattern_goo",
+    "icon": "assets/icons/pattern_goo.png"
+  },
+  {
+    "id": "pattern_restore_goo",
+    "name": "纹铸复原凝胶",
+    "category": "凝胶工程",
+    "summary": "放在伪装方块旁，用下界疣唤醒。清除六面相邻方块的纹铸外观，保留朝向、库存和其他涂层。先移走仍在工作的纹铸凝胶。",
+    "page": "goo/pattern-goo.html#pattern_restore_goo",
+    "icon": "assets/icons/pattern_restore_goo.png"
+  },
+  {
+    "id": "sampled_stairs",
+    "name": "纹铸楼梯",
+    "category": "凝胶工程",
+    "summary": "保留楼梯的朝向和台阶外形。给现有楼梯换材质时可直接使用纹铸凝胶。",
+    "page": "goo/pattern-goo.html#sampled_stairs",
+    "icon": "assets/icons/sampled_stairs.png"
+  },
+  {
+    "id": "morph_goo",
+    "name": "形态凝胶",
+    "category": "凝胶工程",
+    "summary": "喂幽匿块或幽匿催发体。贴着遮光玻璃生产折相方块，贴着传送流体源生产潮幕水闸。",
+    "page": "goo/morph-goo.html#morph_goo",
+    "icon": "assets/icons/morph_goo.png"
+  },
+  {
+    "id": "phase_block",
+    "name": "折相方块",
+    "category": "凝胶工程",
+    "summary": "用形态凝胶转化遮光玻璃。将方块拼成一面墙，右键或接红石切换相连方块的模式。",
+    "page": "goo/morph-goo.html#phase_block",
+    "icon": "assets/icons/phase_block.png"
+  },
+  {
+    "id": "tide_gate",
+    "name": "潮幕水闸",
+    "category": "凝胶工程",
+    "summary": "用形态凝胶转化传送流体源。把水闸接成一排，右键或接红石控制整排流体通断。",
+    "page": "goo/morph-goo.html#tide_gate",
+    "icon": "assets/icons/tide_gate.png"
+  },
+  {
+    "id": "terrain_goo",
+    "name": "地貌凝胶",
+    "category": "凝胶工程",
+    "summary": "在目标群系潜行右键取样，回到待改造区块再放置。群系整块更新，地表只替换部分位置。",
+    "page": "goo/terrain-goo.html#terrain_goo",
+    "icon": "assets/icons/terrain_goo.png"
+  },
+  {
+    "id": "glow_goo",
+    "name": "荧光凝胶",
+    "category": "凝胶工程",
+    "summary": "附着在需要照明的方块上，右键调光。同类方块连在一起会蔓延，最多覆盖 32 块。",
+    "page": "goo/glow-goo.html#glow_goo",
+    "icon": "assets/icons/glow_goo.png"
+  },
+  {
+    "id": "glow_goo_brush",
+    "name": "荧光凝胶刷",
+    "category": "凝胶工程",
+    "summary": "对空左键设定亮度。潜行右键空气切换区域模式，依次点两个角涂刷。亮度设为零可擦除。",
+    "page": "goo/glow-goo.html#glow_goo_brush",
+    "icon": "assets/icons/glow_goo_brush.png"
+  },
+  {
+    "id": "warm_light_torch",
+    "name": "暖光火把",
+    "category": "凝胶工程",
+    "summary": "右键设定半径和亮度。厂房适合均匀照明，庭院可选距离递减。接红石可临时熄灭。",
+    "page": "goo/warm-light-torch.html#warm_light_torch",
+    "icon": "assets/icons/warm_light_torch.png"
+  },
+  {
+    "id": "blazebloom_goo_fluid_bucket",
+    "name": "烈焰蕾凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "混合 1 B 多态流体与对应 JDT 凝胶。让液流经过金块，按原凝胶的催化配方处理。",
+    "page": "goo/fluids.html#blazebloom_goo_fluid_bucket",
+    "icon": "assets/icons/blazebloom_goo_fluid_bucket.png"
+  },
+  {
+    "id": "dusktide_goo_fluid_bucket",
+    "name": "晦潮凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "用晦潮凝胶与 1 B 多态流体混合。引流经过远古残骸及兼容的模组矿石，批量催生矿物母岩。",
+    "page": "goo/fluids.html#dusktide_goo_fluid_bucket",
+    "icon": "assets/icons/dusktide_goo_fluid_bucket.png"
+  },
+  {
+    "id": "embercalyx_goo_fluid_bucket",
+    "name": "烬萼凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "用烬萼凝胶与 1 B 多态流体混合。引流经过金矿石、红石矿石和青金石矿石，批量催生矿物母岩。",
+    "page": "goo/fluids.html#embercalyx_goo_fluid_bucket",
+    "icon": "assets/icons/embercalyx_goo_fluid_bucket.png"
+  },
+  {
+    "id": "glow_goo_fluid_bucket",
+    "name": "荧光凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "让液体沿墙面流下，接触处留下发光涂层。大面积照明时先规划流向。",
+    "page": "goo/fluids.html#glow_goo_fluid_bucket",
+    "icon": "assets/icons/glow_goo_fluid_bucket.png"
+  },
+  {
+    "id": "life_goo_fluid_bucket",
+    "name": "生命凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "先检查桶内生命流体余量。让液流接触要转化的生物，给生成的生物母岩留空间。",
+    "page": "goo/fluids.html#life_goo_fluid_bucket",
+    "icon": "assets/icons/life_goo_fluid_bucket.png"
+  },
+  {
+    "id": "morph_goo_fluid_bucket",
+    "name": "形态凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "引流到遮光玻璃或传送流体源旁，分别催化折相方块和潮幕水闸。",
+    "page": "goo/fluids.html#morph_goo_fluid_bucket",
+    "icon": "assets/icons/morph_goo_fluid_bucket.png"
+  },
+  {
+    "id": "parasitic_goo_fluid_bucket",
+    "name": "寄生凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "沿紧贴机器和容器的沟槽引流，形成寄生涂层。铺设网络时先检查机器相邻关系。",
+    "page": "goo/fluids.html#parasitic_goo_fluid_bucket",
+    "icon": "assets/icons/parasitic_goo_fluid_bucket.png"
+  },
+  {
+    "id": "pattern_goo_fluid_bucket",
+    "name": "纹铸凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "先确认桶上的材质样本。让流体沿建筑外墙经过，给接触的方块换上样本外观。",
+    "page": "goo/fluids.html#pattern_goo_fluid_bucket",
+    "icon": "assets/icons/pattern_goo_fluid_bucket.png"
+  },
+  {
+    "id": "pattern_restore_goo_fluid_bucket",
+    "name": "纹铸复原凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "在混合器中用 1 B 多态流体和一份纹铸复原凝胶混合。让流体沿墙面流下，清除接触到的伪装。源头运行十分钟后蒸发。",
+    "page": "goo/fluids.html#pattern_restore_goo_fluid_bucket",
+    "icon": "assets/icons/pattern_restore_goo_fluid_bucket.png"
+  },
+  {
+    "id": "primogel_goo_fluid_bucket",
+    "name": "原初浆凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "混合 1 B 多态流体与对应 JDT 凝胶。让液流经过铁块，按原凝胶的催化配方处理。",
+    "page": "goo/fluids.html#primogel_goo_fluid_bucket",
+    "icon": "assets/icons/primogel_goo_fluid_bucket.png"
+  },
+  {
+    "id": "rockmarrow_goo_fluid_bucket",
+    "name": "岩髓凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "用岩髓凝胶与 1 B 多态流体混合。引流经过煤矿石、铜矿石和铁矿石，批量催生矿物母岩。",
+    "page": "goo/fluids.html#rockmarrow_goo_fluid_bucket",
+    "icon": "assets/icons/rockmarrow_goo_fluid_bucket.png"
+  },
+  {
+    "id": "shadowpulse_goo_fluid_bucket",
+    "name": "暗影脉凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "混合 1 B 多态流体与对应 JDT 凝胶。让液流经过远古残骸，按原凝胶的催化配方处理。",
+    "page": "goo/fluids.html#shadowpulse_goo_fluid_bucket",
+    "icon": "assets/icons/shadowpulse_goo_fluid_bucket.png"
+  },
+  {
+    "id": "starpendant_goo_fluid_bucket",
+    "name": "垂星凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "用垂星凝胶与 1 B 多态流体混合。引流经过钻石矿石和绿宝石矿石，批量催生矿物母岩。",
+    "page": "goo/fluids.html#starpendant_goo_fluid_bucket",
+    "icon": "assets/icons/starpendant_goo_fluid_bucket.png"
+  },
+  {
+    "id": "terrain_goo_fluid_bucket",
+    "name": "地貌凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "核对桶上保存的群系再倾倒。注意区块边界，改造前先在隔离区域测试流向。",
+    "page": "goo/fluids.html#terrain_goo_fluid_bucket",
+    "icon": "assets/icons/terrain_goo_fluid_bucket.png"
+  },
+  {
+    "id": "voidshimmer_goo_fluid_bucket",
+    "name": "虚空辉凝胶流体桶",
+    "category": "凝胶工程",
+    "summary": "混合 1 B 多态流体与对应 JDT 凝胶。让液流经过钻石块，按原凝胶的催化配方处理。",
+    "page": "goo/fluids.html#voidshimmer_goo_fluid_bucket",
+    "icon": "assets/icons/voidshimmer_goo_fluid_bucket.png"
+  },
+  {
+    "id": "parasitic_goo",
+    "name": "寄生凝胶",
+    "category": "凝胶工程",
+    "summary": "贴在可运行的设备上，为相连的同类机器额外执行工作。相互重叠的菌落不会重复加速同一台机器。",
+    "page": "goo/parasitic-goo.html#parasitic_goo",
+    "icon": "assets/icons/parasitic_goo.png"
+  },
+  {
+    "id": "goo_brush",
+    "name": "寄生凝胶刷",
+    "category": "凝胶工程",
+    "summary": "给参与物流的容器和机器涂层。区域模式选两角，先看预览再落刷，潜行涂刷可移除。",
+    "page": "goo/parasitic-goo.html#goo_brush",
+    "icon": "assets/icons/goo_brush.png"
+  },
+  {
+    "id": "goo_controller",
+    "name": "凝胶网络控制器",
+    "category": "凝胶工程",
+    "summary": "让控制器接入涂层网络。在节点编辑器选择通道，从货源拖线到目的地，再点连线设置过滤。",
+    "page": "goo/network.html#goo_controller",
+    "icon": "assets/icons/goo_controller.png"
+  },
+  {
+    "id": "goo_terminal",
+    "name": "便携凝胶终端",
+    "category": "凝胶工程",
+    "summary": "先绑定凝胶控制器。检查终端上记录的维度和坐标，再从终端打开目标网络。",
+    "page": "goo/network.html#goo_terminal",
+    "icon": "assets/icons/goo_terminal.png"
+  },
+  {
+    "id": "player_clone_module",
+    "name": "分身模块",
+    "category": "工具与材料",
+    "summary": "切换身体、培育克隆体，用记忆芯片重放动作，安排分身收割与拾取。",
+    "page": "items/player-clone-module.html#player_clone_module",
+    "icon": "assets/icons/player_clone_module.png"
+  },
+  {
+    "id": "clone_chamber",
+    "name": "克隆培育舱",
+    "category": "工具与材料",
+    "summary": "向舱内注入生命流体，用已取样的意识核心右键。普通培育还需随身携带 4 个烬花金锭。",
+    "page": "items/player-clone-module.html#clone_chamber",
+    "icon": "assets/icons/clone_chamber.png"
+  },
+  {
+    "id": "consciousness_core",
+    "name": "意识核心",
+    "category": "工具与材料",
+    "summary": "本体手持核心右键空气取样。准备 4 个烬花金锭和舱内 1 B 生命流体，右键培育普通身体。",
+    "page": "items/player-clone-module.html#consciousness_core",
+    "icon": "assets/icons/consciousness_core.png"
+  },
+  {
+    "id": "advanced_consciousness_core",
+    "name": "高级意识核心",
+    "category": "工具与材料",
+    "summary": "取样后准备 4 个回刻合金锭和 2 B 生命流体。培育的高级身体能同时启用三种劳工模块。",
+    "page": "items/player-clone-module.html#advanced_consciousness_core",
+    "icon": "assets/icons/advanced_consciousness_core.png"
+  },
+  {
+    "id": "clone_life_support",
+    "name": "克隆维生站",
+    "category": "工具与材料",
+    "summary": "终端选中身体，用分身模块右键维生站绑定。接通 FE 和生命流体后再部署，红石可暂停。",
+    "page": "items/player-clone-module.html#clone_life_support",
+    "icon": "assets/icons/clone_life_support.png"
+  },
+  {
+    "id": "memory_chip",
+    "name": "记忆芯片",
+    "category": "工具与材料",
+    "summary": "选中源身体，右键写入录制动作。潜行右键选循环间隔，再把芯片交给目标身体并启动循环。",
+    "page": "items/player-clone-module.html#memory_chip",
+    "icon": "assets/icons/memory_chip.png"
+  },
+  {
+    "id": "life_support_module",
+    "name": "克隆维生模块",
+    "category": "工具与材料",
+    "summary": "放入克隆体背包，配上能部分排液的容器。默认每秒花费 25 mB 生命流体恢复 1 点生命。",
+    "page": "items/player-clone-module.html#life_support_module",
+    "icon": "assets/icons/life_support_module.png"
+  },
+  {
+    "id": "harvest_module",
+    "name": "克隆采集模块",
+    "category": "工具与材料",
+    "summary": "左键选农田两角，放入空闲克隆体背包。准备种子让它收割后补种，也可播种空耕地。",
+    "page": "items/player-clone-module.html#harvest_module",
+    "icon": "assets/icons/harvest_module.png"
+  },
+  {
+    "id": "recovery_module",
+    "name": "克隆回收模块",
+    "category": "工具与材料",
+    "summary": "圈出掉落物区域后交给克隆体。给它留背包空间和可通行的小路，方便拾取散落物品。",
+    "page": "items/player-clone-module.html#recovery_module",
+    "icon": "assets/icons/recovery_module.png"
+  },
+  {
+    "id": "life_fluid_source",
+    "name": "生命流体",
+    "category": "流体",
+    "summary": "由生命提取器或生命合成舱生产，用于灌注、培育克隆体，也能给生命凝胶补充储量。",
+    "page": "fluids/life.html#life_fluid_source",
+    "icon": "assets/icons/life_fluid_source.png",
+    "keywords": "life_fluid_flowing life_fluid_block"
+  },
+  {
+    "id": "rockmarrow_goo_fluid_source",
+    "name": "岩髓凝胶流体",
+    "category": "流体",
+    "summary": "让液流经过煤、铜或铁矿石，培育能反复长出晶簇的矿物母岩。接触核源铁块可制作粗岩纹铁矿簇。",
+    "page": "fluids/goo.html#rockmarrow_goo_fluid_source",
+    "icon": "assets/icons/rockmarrow_goo_fluid_source.png",
+    "keywords": "rockmarrow_goo_fluid_flowing rockmarrow_goo_fluid_block"
+  },
+  {
+    "id": "embercalyx_goo_fluid_source",
+    "name": "烬萼凝胶流体",
+    "category": "流体",
+    "summary": "用烬萼凝胶混合制得。可催化金、红石和青金石矿石，也能将烈焰金块转成粗烬花金矿簇。",
+    "page": "fluids/goo.html#embercalyx_goo_fluid_source",
+    "icon": "assets/icons/embercalyx_goo_fluid_source.png",
+    "keywords": "embercalyx_goo_fluid_flowing embercalyx_goo_fluid_block"
+  },
+  {
+    "id": "starpendant_goo_fluid_source",
+    "name": "垂星凝胶流体",
+    "category": "流体",
+    "summary": "用垂星凝胶混合制得。用钻石或绿宝石矿石培育母岩，用苍穹晶块制作粗星棱矿簇。",
+    "page": "fluids/goo.html#starpendant_goo_fluid_source",
+    "icon": "assets/icons/starpendant_goo_fluid_source.png",
+    "keywords": "starpendant_goo_fluid_flowing starpendant_goo_fluid_block"
+  },
+  {
+    "id": "dusktide_goo_fluid_source",
+    "name": "晦潮凝胶流体",
+    "category": "流体",
+    "summary": "让液流接触远古残骸以培育母岩，或用蚀空合金块制成粗回刻合金矿簇。",
+    "page": "fluids/goo.html#dusktide_goo_fluid_source",
+    "icon": "assets/icons/dusktide_goo_fluid_source.png",
+    "keywords": "dusktide_goo_fluid_flowing dusktide_goo_fluid_block"
+  },
+  {
+    "id": "primogel_goo_fluid_source",
+    "name": "原初浆凝胶流体",
+    "category": "流体",
+    "summary": "将原初浆凝胶混入多态流体，沿铁块铺设水道，按 JDT 一阶凝胶配方催化。",
+    "page": "fluids/goo.html#primogel_goo_fluid_source",
+    "icon": "assets/icons/primogel_goo_fluid_source.png",
+    "keywords": "primogel_goo_fluid_flowing primogel_goo_fluid_block"
+  },
+  {
+    "id": "blazebloom_goo_fluid_source",
+    "name": "烈焰蕾凝胶流体",
+    "category": "流体",
+    "summary": "用烈焰蕾凝胶制成。让液流流经金块，按 JDT 二阶凝胶配方催化。",
+    "page": "fluids/goo.html#blazebloom_goo_fluid_source",
+    "icon": "assets/icons/blazebloom_goo_fluid_source.png",
+    "keywords": "blazebloom_goo_fluid_flowing blazebloom_goo_fluid_block"
+  },
+  {
+    "id": "voidshimmer_goo_fluid_source",
+    "name": "虚空辉凝胶流体",
+    "category": "流体",
+    "summary": "用虚空辉凝胶制成。让液流接触钻石块，按 JDT 三阶凝胶配方催化。",
+    "page": "fluids/goo.html#voidshimmer_goo_fluid_source",
+    "icon": "assets/icons/voidshimmer_goo_fluid_source.png",
+    "keywords": "voidshimmer_goo_fluid_flowing voidshimmer_goo_fluid_block"
+  },
+  {
+    "id": "shadowpulse_goo_fluid_source",
+    "name": "暗影脉凝胶流体",
+    "category": "流体",
+    "summary": "用暗影脉凝胶制成。让液流接触远古残骸，按 JDT 四阶凝胶配方催化。",
+    "page": "fluids/goo.html#shadowpulse_goo_fluid_source",
+    "icon": "assets/icons/shadowpulse_goo_fluid_source.png",
+    "keywords": "shadowpulse_goo_fluid_flowing shadowpulse_goo_fluid_block"
+  },
+  {
+    "id": "life_goo_fluid_source",
+    "name": "生命凝胶流体",
+    "category": "流体",
+    "summary": "给源头注入生命流体。生物接触支流时，消耗源头的生命流体并转化为生物母岩。",
+    "page": "fluids/special.html#life_goo_fluid_source",
+    "icon": "assets/icons/life_goo_fluid_source.png",
+    "keywords": "life_goo_fluid_flowing life_goo_fluid_block"
+  },
+  {
+    "id": "parasitic_goo_fluid_source",
+    "name": "寄生凝胶流体",
+    "category": "流体",
+    "summary": "让液流紧贴能被加速的机器，寄生效果沿面相连的同类机器蔓延。重叠覆盖只额外运行一次。",
+    "page": "fluids/special.html#parasitic_goo_fluid_source",
+    "icon": "assets/icons/parasitic_goo_fluid_source.png",
+    "keywords": "parasitic_goo_fluid_flowing parasitic_goo_fluid_block"
+  },
+  {
+    "id": "terrain_goo_fluid_source",
+    "name": "地貌凝胶流体",
+    "category": "流体",
+    "summary": "先用地貌凝胶潜行右键取样，再混合成流体。流经的区块会逐步变成样本群系。",
+    "page": "fluids/special.html#terrain_goo_fluid_source",
+    "icon": "assets/icons/terrain_goo_fluid_source.png",
+    "keywords": "terrain_goo_fluid_flowing terrain_goo_fluid_block"
+  },
+  {
+    "id": "pattern_goo_fluid_source",
+    "name": "纹铸凝胶流体",
+    "category": "流体",
+    "summary": "用方块取样器给源头设定材质。沿墙顶浇下，让接触到的方块换上样本外观。",
+    "page": "fluids/special.html#pattern_goo_fluid_source",
+    "icon": "assets/icons/pattern_goo_fluid_source.png",
+    "keywords": "pattern_goo_fluid_flowing pattern_goo_fluid_block"
+  },
+  {
+    "id": "pattern_restore_goo_fluid_source",
+    "name": "纹铸复原凝胶流体",
+    "category": "流体",
+    "summary": "用纹铸复原凝胶制成。沿墙面引流，清除流体接触到的伪装，恢复原材质。",
+    "page": "fluids/special.html#pattern_restore_goo_fluid_source",
+    "icon": "assets/icons/pattern_restore_goo_fluid_source.png",
+    "keywords": "pattern_restore_goo_fluid_flowing pattern_restore_goo_fluid_block"
+  },
+  {
+    "id": "glow_goo_fluid_source",
+    "name": "荧光凝胶流体",
+    "category": "流体",
+    "summary": "用荧光凝胶制成。让液流沿墙面流下，接触到的方块会发光，适合临时照明。",
+    "page": "fluids/special.html#glow_goo_fluid_source",
+    "icon": "assets/icons/glow_goo_fluid_source.png",
+    "keywords": "glow_goo_fluid_flowing glow_goo_fluid_block"
+  },
+  {
+    "id": "morph_goo_fluid_source",
+    "name": "形态凝胶流体",
+    "category": "流体",
+    "summary": "接触遮光玻璃时制成折相方块，接触传送流体源时制成潮幕水闸。",
+    "page": "fluids/special.html#morph_goo_fluid_source",
+    "icon": "assets/icons/morph_goo_fluid_source.png",
+    "keywords": "morph_goo_fluid_flowing morph_goo_fluid_block"
+  },
+  {
+    "id": "unrefined_flintvein_fuel_source",
+    "name": "未精炼的燧脉燃液",
+    "category": "流体",
+    "summary": "将燧脉煤炭投入多态流体的源头。用岩髓凝胶精炼后才可供发电器使用。",
+    "page": "fluids/fuel.html#unrefined_flintvein_fuel_source",
+    "icon": "assets/icons/unrefined_flintvein_fuel_source.png",
+    "keywords": "unrefined_flintvein_fuel_flowing unrefined_flintvein_fuel_block"
+  },
+  {
+    "id": "flintvein_fuel_source",
+    "name": "燧脉燃液",
+    "category": "流体",
+    "summary": "用岩髓凝胶精炼得到。每毫桶提供 450 FE，一桶可发出 450,000 FE。",
+    "page": "fluids/fuel.html#flintvein_fuel_source",
+    "icon": "assets/icons/flintvein_fuel_source.png",
+    "keywords": "flintvein_fuel_flowing flintvein_fuel_block"
+  },
+  {
+    "id": "unrefined_scarlet_fuel_source",
+    "name": "未精炼的绯焰燃液",
+    "category": "流体",
+    "summary": "将绯焰烬质投入燧脉燃液或烈焰燃液的源头。用烬萼凝胶精炼后才可供发电器使用。",
+    "page": "fluids/fuel.html#unrefined_scarlet_fuel_source",
+    "icon": "assets/icons/unrefined_scarlet_fuel_source.png",
+    "keywords": "unrefined_scarlet_fuel_flowing unrefined_scarlet_fuel_block"
+  },
+  {
+    "id": "scarlet_fuel_source",
+    "name": "绯焰燃液",
+    "category": "流体",
+    "summary": "用烬萼凝胶精炼得到。每毫桶提供 1,350 FE，一桶可发出 1,350,000 FE。",
+    "page": "fluids/fuel.html#scarlet_fuel_source",
+    "icon": "assets/icons/scarlet_fuel_source.png",
+    "keywords": "scarlet_fuel_flowing scarlet_fuel_block"
+  },
+  {
+    "id": "unrefined_starcrown_fuel_source",
+    "name": "未精炼的星冕燃液",
+    "category": "流体",
+    "summary": "将星冕煤炭投入绯焰燃液或虚炎燃液的源头。用垂星凝胶精炼后才可供发电器使用。",
+    "page": "fluids/fuel.html#unrefined_starcrown_fuel_source",
+    "icon": "assets/icons/unrefined_starcrown_fuel_source.png",
+    "keywords": "unrefined_starcrown_fuel_flowing unrefined_starcrown_fuel_block"
+  },
+  {
+    "id": "starcrown_fuel_source",
+    "name": "星冕燃液",
+    "category": "流体",
+    "summary": "用垂星凝胶精炼得到。每毫桶提供 4,050 FE，一桶可发出 4,050,000 FE。",
+    "page": "fluids/fuel.html#starcrown_fuel_source",
+    "icon": "assets/icons/starcrown_fuel_source.png",
+    "keywords": "starcrown_fuel_flowing starcrown_fuel_block"
+  },
+  {
+    "id": "unrefined_dusk_eclipse_fuel_source",
+    "name": "未精炼的晦蚀燃液",
+    "category": "流体",
+    "summary": "将晦蚀烬质投入星冕燃液或蚀空燃液的源头。用晦潮凝胶精炼后才可供发电器使用。",
+    "page": "fluids/fuel.html#unrefined_dusk_eclipse_fuel_source",
+    "icon": "assets/icons/unrefined_dusk_eclipse_fuel_source.png",
+    "keywords": "unrefined_dusk_eclipse_fuel_flowing unrefined_dusk_eclipse_fuel_block"
+  },
+  {
+    "id": "dusk_eclipse_fuel_source",
+    "name": "晦蚀燃液",
+    "category": "流体",
+    "summary": "用晦潮凝胶精炼得到。每毫桶提供 12,150 FE，一桶可发出 12,150,000 FE。",
+    "page": "fluids/fuel.html#dusk_eclipse_fuel_source",
+    "icon": "assets/icons/dusk_eclipse_fuel_source.png",
+    "keywords": "dusk_eclipse_fuel_flowing dusk_eclipse_fuel_block"
+  },
+  {
     "name": "首页",
     "page": "index.html",
     "category": "文档"
@@ -1079,6 +1935,26 @@
   {
     "name": "入门指南",
     "page": "docs.html",
+    "category": "文档"
+  },
+  {
+    "name": "凝胶工程遗城",
+    "page": "ruins.html",
+    "category": "文档"
+  },
+  {
+    "name": "KubeJS 配方",
+    "page": "kubejs.html",
+    "category": "文档"
+  },
+  {
+    "name": "凝胶工程",
+    "page": "goo.html",
+    "category": "文档"
+  },
+  {
+    "name": "流体",
+    "page": "fluids.html",
     "category": "文档"
   },
   {
@@ -1228,6 +2104,102 @@
     "page": "items/spawn-eggs.html",
     "category": "工具与材料",
     "icon": "assets/icons/wither_spawn_egg.png"
+  },
+  {
+    "name": "矿化凝胶与矿物母岩",
+    "page": "goo/rockmarrow-goo.html",
+    "category": "凝胶工程",
+    "icon": "assets/icons/rockmarrow_goo.png"
+  },
+  {
+    "name": "合金矿簇与冶炼",
+    "page": "goo/alloys.html",
+    "category": "凝胶工程",
+    "icon": "assets/icons/raw_rockvein_iron_cluster.png"
+  },
+  {
+    "name": "凝胶土壤与自动收获",
+    "page": "goo/soil.html",
+    "category": "凝胶工程",
+    "icon": "assets/icons/rockmarrow_soil.png"
+  },
+  {
+    "name": "催化煤炭",
+    "page": "goo/catalyzed-coal.html",
+    "category": "凝胶工程",
+    "icon": "assets/icons/flintvein_coal.png"
+  },
+  {
+    "name": "燃液桶",
+    "page": "goo/fuel.html",
+    "category": "凝胶工程",
+    "icon": "assets/icons/dusk_eclipse_fuel_bucket.png"
+  },
+  {
+    "name": "生命凝胶与生物母岩",
+    "page": "goo/bio-mother-rock.html",
+    "category": "凝胶工程",
+    "icon": "assets/icons/bio_mother_rock.png"
+  },
+  {
+    "name": "纹铸凝胶与材质复原",
+    "page": "goo/pattern-goo.html",
+    "category": "凝胶工程",
+    "icon": "assets/icons/block_sampler.png"
+  },
+  {
+    "name": "形态凝胶、折相方块与水闸",
+    "page": "goo/morph-goo.html",
+    "category": "凝胶工程",
+    "icon": "assets/icons/morph_goo.png"
+  },
+  {
+    "name": "荧光凝胶与涂刷",
+    "page": "goo/glow-goo.html",
+    "category": "凝胶工程",
+    "icon": "assets/icons/glow_goo.png"
+  },
+  {
+    "name": "凝胶流体桶",
+    "page": "goo/fluids.html",
+    "category": "凝胶工程",
+    "icon": "assets/icons/blazebloom_goo_fluid_bucket.png"
+  },
+  {
+    "name": "寄生凝胶与涂层",
+    "page": "goo/parasitic-goo.html",
+    "category": "凝胶工程",
+    "icon": "assets/icons/parasitic_goo.png"
+  },
+  {
+    "name": "凝胶网络控制器与便携终端",
+    "page": "goo/network.html",
+    "category": "凝胶工程",
+    "icon": "assets/icons/goo_controller.png"
+  },
+  {
+    "name": "分身模块与克隆体",
+    "page": "items/player-clone-module.html",
+    "category": "工具与材料",
+    "icon": "assets/icons/player_clone_module.png"
+  },
+  {
+    "name": "矿化与 JDT 凝胶流体",
+    "page": "fluids/goo.html",
+    "category": "流体",
+    "icon": "assets/icons/rockmarrow_goo_fluid_source.png"
+  },
+  {
+    "name": "功能凝胶流体",
+    "page": "fluids/special.html",
+    "category": "流体",
+    "icon": "assets/icons/life_goo_fluid_source.png"
+  },
+  {
+    "name": "未精炼燃液与发电燃液",
+    "page": "fluids/fuel.html",
+    "category": "流体",
+    "icon": "assets/icons/unrefined_flintvein_fuel_source.png"
   },
   {
     "name": "升级系统设置",
@@ -3289,5 +4261,53 @@
     "key": "continuousMiningHoldDelayMillis",
     "page": "config.html#local-timeMultitool-continuousMiningHoldDelayMillis",
     "keywords": "jdte.timeMultitool.continuousMiningHoldDelayMillis"
+  },
+  {
+    "name": "克隆体设置",
+    "category": "配置 · SERVER",
+    "page": "config.html#server-clones",
+    "keywords": "jdte.clones"
+  },
+  {
+    "name": "每人克隆体总上限",
+    "category": "配置 · SERVER",
+    "key": "maxClones",
+    "page": "config.html#server-clones-maxClones",
+    "keywords": "jdte.clones.maxClones"
+  },
+  {
+    "name": "每人部署上限",
+    "category": "配置 · SERVER",
+    "key": "maxDeployed",
+    "page": "config.html#server-clones-maxDeployed",
+    "keywords": "jdte.clones.maxDeployed"
+  },
+  {
+    "name": "每刻克隆体动作预算",
+    "category": "配置 · SERVER",
+    "key": "actionsPerTick",
+    "page": "config.html#server-clones-actionsPerTick",
+    "keywords": "jdte.clones.actionsPerTick"
+  },
+  {
+    "name": "维生流体消耗（mB/秒）",
+    "category": "配置 · SERVER",
+    "key": "lifePerSecond",
+    "page": "config.html#server-clones-lifePerSecond",
+    "keywords": "jdte.clones.lifePerSecond"
+  },
+  {
+    "name": "维生能耗（FE/秒）",
+    "category": "配置 · SERVER",
+    "key": "energyPerSecond",
+    "page": "config.html#server-clones-energyPerSecond",
+    "keywords": "jdte.clones.energyPerSecond"
+  },
+  {
+    "name": "断供召回等待秒数",
+    "category": "配置 · SERVER",
+    "key": "recallSeconds",
+    "page": "config.html#server-clones-recallSeconds",
+    "keywords": "jdte.clones.recallSeconds"
   }
 ]

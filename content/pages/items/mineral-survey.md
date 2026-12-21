@@ -6,7 +6,7 @@ summary: 记录当前群系的矿物组成，作为提取机的生产依据。
 guide:
   file: mineral-extractor.md
   include:
-    - 2:矿物清单
+    - 2:换一片群系
 ---
 
 1. 手持空白矿物清单，在目标群系中右键记录矿物分布。

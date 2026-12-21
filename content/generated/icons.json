@@ -64,15 +64,29 @@
     "shape": "orientable",
     "unresolved": null
   },
+  "advanced_consciousness_core": {
+    "borrowed": false,
+    "id": "advanced_consciousness_core",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/advanced_consciousness_core.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
   "advanced_energy_transmitter": {
-    "borrowed": true,
+    "borrowed": false,
     "id": "advanced_energy_transmitter",
     "kind": "block",
     "layers": [
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/justdirethings/textures/block/energytransmitter.png"
+        "texture": "assets/jdte/textures/block/advanced_energy_transmitter.png"
       }
     ],
     "shape": "noncube",
@@ -119,17 +133,17 @@
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/jdte/textures/block/advanced_fluid_receiver_top.png"
+        "texture": "assets/jdte/textures/block/advanced_fluid_mixer_top.png"
       },
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/jdte/textures/block/advanced_fluid_receiver_side.png"
+        "texture": "assets/jdte/textures/block/advanced_fluid_mixer_side.png"
       },
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/jdte/textures/block/advanced_fluid_receiver_side.png"
+        "texture": "assets/jdte/textures/block/advanced_fluid_mixer_side.png"
       }
     ],
     "shape": "orientable",
@@ -434,7 +448,7 @@
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/jdte/textures/item/overclock_upgrade.png"
+        "texture": "assets/jdte/textures/item/ae_acceleration_upgrade.png"
       }
     ],
     "shape": "item",
@@ -477,6 +491,34 @@
         "frame": null,
         "strip": false,
         "texture": "assets/jdte/textures/item/ae_output_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "ashbloom_gold_block": {
+    "borrowed": false,
+    "id": "ashbloom_gold_block",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/ashbloom_gold_block.png"
+      }
+    ],
+    "shape": "cube_all",
+    "unresolved": null
+  },
+  "ashbloom_gold_ingot": {
+    "borrowed": false,
+    "id": "ashbloom_gold_ingot",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/ashbloom_gold_ingot.png"
       }
     ],
     "shape": "item",
@@ -660,17 +702,83 @@
     "unresolved": null
   },
   "bio_factory": {
-    "borrowed": true,
+    "borrowed": false,
     "id": "bio_factory",
     "kind": "block",
     "layers": [
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/justdirethings/textures/block/blazegold_block.png"
+        "texture": "assets/jdte/textures/block/bio_factory_frame.png"
       }
     ],
     "shape": "noncube",
+    "unresolved": null
+  },
+  "bio_mother_rock": {
+    "borrowed": false,
+    "id": "bio_mother_rock",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/bio_mother_rock.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "blazebloom_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "blazebloom_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#f59741",
+    "unresolved": null
+  },
+  "blazebloom_goo_fluid_source": {
+    "borrowed": true,
+    "id": "blazebloom_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#f59741",
+    "unresolved": null
+  },
+  "block_sampler": {
+    "borrowed": false,
+    "id": "block_sampler",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/block_sampler.png"
+      }
+    ],
+    "shape": "item",
     "unresolved": null
   },
   "cainiaoyo_fumo": {
@@ -718,6 +826,50 @@
     "shape": "noncube",
     "unresolved": null
   },
+  "clone_chamber": {
+    "borrowed": false,
+    "id": "clone_chamber",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/clone_chamber_top.png"
+      },
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/clone_chamber_side.png"
+      }
+    ],
+    "shape": "cube",
+    "unresolved": null
+  },
+  "clone_life_support": {
+    "borrowed": false,
+    "id": "clone_life_support",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/clone_life_support_top.png"
+      },
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/clone_life_support_side.png"
+      }
+    ],
+    "shape": "cube",
+    "unresolved": null
+  },
   "concentrated_solar_panel": {
     "borrowed": false,
     "id": "concentrated_solar_panel",
@@ -726,10 +878,24 @@
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/jdte/textures/block/time1_top.png"
+        "texture": "assets/jdte/textures/block/solar_concentrated_top.png"
       }
     ],
     "shape": "noncube",
+    "unresolved": null
+  },
+  "consciousness_core": {
+    "borrowed": false,
+    "id": "consciousness_core",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/consciousness_core.png"
+      }
+    ],
+    "shape": "item",
     "unresolved": null
   },
   "crafting_pattern": {
@@ -764,14 +930,17 @@
     "unresolved": null
   },
   "creative_solar_panel": {
-    "borrowed": true,
+    "borrowed": false,
     "id": "creative_solar_panel",
     "kind": "block",
     "layers": [
       {
-        "frame": null,
-        "strip": false,
-        "texture": "assets/minecraft/textures/block/diamond_block.png"
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/solar_creative_top.png"
       }
     ],
     "shape": "noncube",
@@ -811,9 +980,155 @@
     "kind": "block",
     "layers": [
       {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/solar_dimensional_collapse_top.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "dusk_eclipse_ember": {
+    "borrowed": false,
+    "id": "dusk_eclipse_ember",
+    "kind": "item",
+    "layers": [
+      {
         "frame": null,
         "strip": false,
-        "texture": "assets/jdte/textures/block/extended_gel_generator_top.png"
+        "texture": "assets/jdte/textures/item/dusk_eclipse_ember.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "dusk_eclipse_ember_block": {
+    "borrowed": false,
+    "id": "dusk_eclipse_ember_block",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/dusk_eclipse_ember_block.png"
+      }
+    ],
+    "shape": "cube_all",
+    "unresolved": null
+  },
+  "dusk_eclipse_fuel_bucket": {
+    "borrowed": true,
+    "id": "dusk_eclipse_fuel_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#ed78ff",
+    "unresolved": null
+  },
+  "dusk_eclipse_fuel_source": {
+    "borrowed": false,
+    "id": "dusk_eclipse_fuel_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/fuel_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#ed78ff",
+    "unresolved": null
+  },
+  "dusktide_goo": {
+    "borrowed": false,
+    "id": "dusktide_goo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/dusktide_goo_top.png"
+      },
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/dusktide_goo_side.png"
+      }
+    ],
+    "shape": "cube",
+    "unresolved": null
+  },
+  "dusktide_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "dusktide_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#6745a9",
+    "unresolved": null
+  },
+  "dusktide_goo_fluid_source": {
+    "borrowed": true,
+    "id": "dusktide_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#6745a9",
+    "unresolved": null
+  },
+  "dusktide_soil": {
+    "borrowed": true,
+    "id": "dusktide_soil",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/block/goofarmland_tier4_moist.png"
       }
     ],
     "shape": "noncube",
@@ -848,6 +1163,83 @@
       }
     ],
     "shape": "item",
+    "unresolved": null
+  },
+  "embercalyx_goo": {
+    "borrowed": false,
+    "id": "embercalyx_goo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/embercalyx_goo_top.png"
+      },
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/embercalyx_goo_side.png"
+      }
+    ],
+    "shape": "cube",
+    "unresolved": null
+  },
+  "embercalyx_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "embercalyx_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#e26e41",
+    "unresolved": null
+  },
+  "embercalyx_goo_fluid_source": {
+    "borrowed": true,
+    "id": "embercalyx_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#e26e41",
+    "unresolved": null
+  },
+  "embercalyx_soil": {
+    "borrowed": true,
+    "id": "embercalyx_soil",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/block/goofarmland_tier2_moist.png"
+      }
+    ],
+    "shape": "noncube",
     "unresolved": null
   },
   "ender_dragon_essence": {
@@ -909,6 +1301,20 @@
         "frame": null,
         "strip": false,
         "texture": "assets/jdte/textures/item/energy_overload_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "engineering_journal": {
+    "borrowed": false,
+    "id": "engineering_journal",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/engineering_journal.png"
       }
     ],
     "shape": "item",
@@ -1102,20 +1508,6 @@
     "shape": "cube_column",
     "unresolved": null
   },
-  "extended_energy_transmitter": {
-    "borrowed": true,
-    "id": "extended_energy_transmitter",
-    "kind": "block",
-    "layers": [
-      {
-        "frame": null,
-        "strip": false,
-        "texture": "assets/justdirethings/textures/block/energytransmitter.png"
-      }
-    ],
-    "shape": "noncube",
-    "unresolved": null
-  },
   "extended_entity_accelerator": {
     "borrowed": false,
     "id": "extended_entity_accelerator",
@@ -1190,17 +1582,17 @@
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/jdte/textures/block/extended_fluid_receiver_top.png"
+        "texture": "assets/jdte/textures/block/extended_fluid_mixer_top.png"
       },
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/jdte/textures/block/extended_fluid_receiver_side.png"
+        "texture": "assets/jdte/textures/block/extended_fluid_mixer_side.png"
       },
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/jdte/textures/block/extended_fluid_receiver_side.png"
+        "texture": "assets/jdte/textures/block/extended_fluid_mixer_side.png"
       }
     ],
     "shape": "orientable",
@@ -1569,6 +1961,72 @@
     "shape": "item",
     "unresolved": null
   },
+  "flintvein_coal": {
+    "borrowed": false,
+    "id": "flintvein_coal",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/flintvein_coal.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "flintvein_coal_block": {
+    "borrowed": false,
+    "id": "flintvein_coal_block",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/flintvein_coal_block.png"
+      }
+    ],
+    "shape": "cube_all",
+    "unresolved": null
+  },
+  "flintvein_fuel_bucket": {
+    "borrowed": true,
+    "id": "flintvein_fuel_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#ffca65",
+    "unresolved": null
+  },
+  "flintvein_fuel_source": {
+    "borrowed": false,
+    "id": "flintvein_fuel_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/fuel_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#ffca65",
+    "unresolved": null
+  },
   "fluid_storage_upgrade": {
     "borrowed": false,
     "id": "fluid_storage_upgrade",
@@ -1625,32 +2083,145 @@
     "shape": "item",
     "unresolved": null
   },
-  "greenhouse": {
+  "glow_goo": {
+    "borrowed": false,
+    "id": "glow_goo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/glow_goo.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "glow_goo_brush": {
+    "borrowed": false,
+    "id": "glow_goo_brush",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/glow_goo_brush.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "glow_goo_fluid_bucket": {
     "borrowed": true,
+    "id": "glow_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#ffce52",
+    "unresolved": null
+  },
+  "glow_goo_fluid_source": {
+    "borrowed": true,
+    "id": "glow_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#ffce52",
+    "unresolved": null
+  },
+  "goo_brush": {
+    "borrowed": false,
+    "id": "goo_brush",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/goo_brush.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "goo_controller": {
+    "borrowed": false,
+    "id": "goo_controller",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/goo_controller_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/goo_controller_side.png"
+      }
+    ],
+    "shape": "cube",
+    "unresolved": null
+  },
+  "goo_terminal": {
+    "borrowed": false,
+    "id": "goo_terminal",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/goo_terminal.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "greenhouse": {
+    "borrowed": false,
     "id": "greenhouse",
     "kind": "block",
     "layers": [
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/justdirethings/textures/block/eclipsealloy_block.png"
+        "texture": "assets/jdte/textures/block/greenhouse_frame.png"
       }
     ],
     "shape": "noncube",
     "unresolved": null
   },
-  "guide": {
+  "harvest_module": {
     "borrowed": false,
-    "id": "guide",
+    "id": "harvest_module",
     "kind": "item",
     "layers": [
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/jdte/textures/item/capacity_upgrade.png"
+        "texture": "assets/jdte/textures/item/harvest_module.png"
       }
     ],
-    "shape": "override",
+    "shape": "item",
     "unresolved": null
   },
   "large_fuel_canister": {
@@ -1681,20 +2252,6 @@
     "shape": "noncube",
     "unresolved": null
   },
-  "large_greenhouse_part": {
-    "borrowed": false,
-    "id": "large_greenhouse_part",
-    "kind": "block",
-    "layers": [
-      {
-        "frame": null,
-        "strip": false,
-        "texture": "assets/jdte/textures/block/large_greenhouse_glass_front.png"
-      }
-    ],
-    "shape": "override",
-    "unresolved": null
-  },
   "large_mineral_extractor": {
     "borrowed": false,
     "id": "large_mineral_extractor",
@@ -1707,20 +2264,6 @@
       }
     ],
     "shape": "noncube",
-    "unresolved": null
-  },
-  "large_mineral_extractor_part": {
-    "borrowed": false,
-    "id": "large_mineral_extractor_part",
-    "kind": "block",
-    "layers": [
-      {
-        "frame": null,
-        "strip": false,
-        "texture": "assets/jdte/textures/block/large_mineral_extractor_front.png"
-      }
-    ],
-    "shape": "override",
     "unresolved": null
   },
   "large_pocket_generator": {
@@ -1782,20 +2325,6 @@
     "shape": "noncube",
     "unresolved": null
   },
-  "life_fluid_block": {
-    "borrowed": false,
-    "id": "life_fluid_block",
-    "kind": "block",
-    "layers": [
-      {
-        "frame": null,
-        "strip": false,
-        "texture": "assets/jdte/textures/block/life_fluid_still.png"
-      }
-    ],
-    "shape": "noncube",
-    "unresolved": null
-  },
   "life_fluid_bucket": {
     "borrowed": false,
     "id": "life_fluid_bucket",
@@ -1813,18 +2342,88 @@
     "shape": "item",
     "unresolved": null
   },
-  "life_synthesis_part": {
+  "life_fluid_source": {
     "borrowed": false,
-    "id": "life_synthesis_part",
-    "kind": "block",
+    "id": "life_fluid_source",
+    "kind": "fluid",
     "layers": [
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/jdte/textures/block/life_synthesis_panel.png"
+        "texture": "assets/jdte/textures/block/life_fluid_still.png"
       }
     ],
     "shape": "override",
+    "tint": "#dc143c",
+    "unresolved": null
+  },
+  "life_goo": {
+    "borrowed": false,
+    "id": "life_goo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/life_goo.png"
+      }
+    ],
+    "shape": "cube_all",
+    "unresolved": null
+  },
+  "life_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "life_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#f34a7b",
+    "unresolved": null
+  },
+  "life_goo_fluid_source": {
+    "borrowed": true,
+    "id": "life_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#f34a7b",
+    "unresolved": null
+  },
+  "life_support_module": {
+    "borrowed": false,
+    "id": "life_support_module",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/life_support_module.png"
+      }
+    ],
+    "shape": "item",
     "unresolved": null
   },
   "life_synthesis_vat": {
@@ -1883,6 +2482,20 @@
     "shape": "noncube",
     "unresolved": null
   },
+  "memory_chip": {
+    "borrowed": false,
+    "id": "memory_chip",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/memory_chip.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
   "mineral_extractor": {
     "borrowed": true,
     "id": "mineral_extractor",
@@ -1892,6 +2505,20 @@
         "frame": null,
         "strip": false,
         "texture": "assets/justdirethings/textures/block/eclipsealloy_block.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "mineral_mother_rock": {
+    "borrowed": false,
+    "id": "mineral_mother_rock",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/mineral_mother_rock.png"
       }
     ],
     "shape": "noncube",
@@ -1925,6 +2552,69 @@
     "shape": "item",
     "unresolved": null
   },
+  "morph_goo": {
+    "borrowed": false,
+    "id": "morph_goo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/morph_goo_top.png"
+      },
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/morph_goo_side.png"
+      }
+    ],
+    "shape": "cube",
+    "unresolved": null
+  },
+  "morph_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "morph_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#61ebda",
+    "unresolved": null
+  },
+  "morph_goo_fluid_source": {
+    "borrowed": true,
+    "id": "morph_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#61ebda",
+    "unresolved": null
+  },
   "overclock_upgrade": {
     "borrowed": false,
     "id": "overclock_upgrade",
@@ -1937,6 +2627,192 @@
       }
     ],
     "shape": "item",
+    "unresolved": null
+  },
+  "parasitic_goo": {
+    "borrowed": false,
+    "id": "parasitic_goo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/parasitic_goo.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "parasitic_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "parasitic_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#bc77c7",
+    "unresolved": null
+  },
+  "parasitic_goo_fluid_source": {
+    "borrowed": true,
+    "id": "parasitic_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#bc77c7",
+    "unresolved": null
+  },
+  "pattern_goo": {
+    "borrowed": false,
+    "id": "pattern_goo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/pattern_goo_top.png"
+      },
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/pattern_goo_side.png"
+      }
+    ],
+    "shape": "cube",
+    "unresolved": null
+  },
+  "pattern_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "pattern_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#e7bc69",
+    "unresolved": null
+  },
+  "pattern_goo_fluid_source": {
+    "borrowed": true,
+    "id": "pattern_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#e7bc69",
+    "unresolved": null
+  },
+  "pattern_restore_goo": {
+    "borrowed": false,
+    "id": "pattern_restore_goo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/pattern_restore_goo_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/pattern_restore_goo_side.png"
+      }
+    ],
+    "shape": "cube",
+    "unresolved": null
+  },
+  "pattern_restore_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "pattern_restore_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#d7eee8",
+    "unresolved": null
+  },
+  "pattern_restore_goo_fluid_source": {
+    "borrowed": true,
+    "id": "pattern_restore_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#d7eee8",
+    "unresolved": null
+  },
+  "phase_block": {
+    "borrowed": false,
+    "id": "phase_block",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/phase_block.png"
+      }
+    ],
+    "shape": "cube_all",
     "unresolved": null
   },
   "player_clone_module": {
@@ -1967,6 +2843,44 @@
     "shape": "item",
     "unresolved": null
   },
+  "primogel_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "primogel_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#77d483",
+    "unresolved": null
+  },
+  "primogel_goo_fluid_source": {
+    "borrowed": true,
+    "id": "primogel_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#77d483",
+    "unresolved": null
+  },
   "range_blocker": {
     "borrowed": false,
     "id": "range_blocker",
@@ -1995,6 +2909,188 @@
     "shape": "item",
     "unresolved": null
   },
+  "raw_ashbloom_gold": {
+    "borrowed": false,
+    "id": "raw_ashbloom_gold",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/raw_ashbloom_gold.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "raw_ashbloom_gold_cluster": {
+    "borrowed": false,
+    "id": "raw_ashbloom_gold_cluster",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/raw_ashbloom_gold_cluster.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "raw_dusk_eclipse_ember_cluster": {
+    "borrowed": false,
+    "id": "raw_dusk_eclipse_ember_cluster",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/raw_dusk_eclipse_ember_cluster.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "raw_flintvein_coal_cluster": {
+    "borrowed": false,
+    "id": "raw_flintvein_coal_cluster",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/raw_flintvein_coal_cluster.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "raw_rockvein_iron": {
+    "borrowed": false,
+    "id": "raw_rockvein_iron",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/raw_rockvein_iron.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "raw_rockvein_iron_cluster": {
+    "borrowed": false,
+    "id": "raw_rockvein_iron_cluster",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/raw_rockvein_iron_cluster.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "raw_scarlet_ember_cluster": {
+    "borrowed": false,
+    "id": "raw_scarlet_ember_cluster",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/raw_scarlet_ember_cluster.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "raw_starcrown_coal_cluster": {
+    "borrowed": false,
+    "id": "raw_starcrown_coal_cluster",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/raw_starcrown_coal_cluster.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "raw_starprism": {
+    "borrowed": false,
+    "id": "raw_starprism",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/raw_starprism.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "raw_starprism_cluster": {
+    "borrowed": false,
+    "id": "raw_starprism_cluster",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/raw_starprism_cluster.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "raw_tide_etched_alloy": {
+    "borrowed": false,
+    "id": "raw_tide_etched_alloy",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/raw_tide_etched_alloy.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "raw_tide_etched_alloy_cluster": {
+    "borrowed": false,
+    "id": "raw_tide_etched_alloy_cluster",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/raw_tide_etched_alloy_cluster.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "recovery_module": {
+    "borrowed": false,
+    "id": "recovery_module",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/recovery_module.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
   "repair_talisman": {
     "borrowed": false,
     "id": "repair_talisman",
@@ -2009,6 +3105,196 @@
     "shape": "item",
     "unresolved": null
   },
+  "rockmarrow_goo": {
+    "borrowed": false,
+    "id": "rockmarrow_goo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/rockmarrow_goo_top.png"
+      },
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/rockmarrow_goo_side.png"
+      }
+    ],
+    "shape": "cube",
+    "unresolved": null
+  },
+  "rockmarrow_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "rockmarrow_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#a6c499",
+    "unresolved": null
+  },
+  "rockmarrow_goo_fluid_source": {
+    "borrowed": true,
+    "id": "rockmarrow_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#a6c499",
+    "unresolved": null
+  },
+  "rockmarrow_soil": {
+    "borrowed": true,
+    "id": "rockmarrow_soil",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/block/goofarmland_tier1_moist.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "rockvein_iron_block": {
+    "borrowed": false,
+    "id": "rockvein_iron_block",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/rockvein_iron_block.png"
+      }
+    ],
+    "shape": "cube_all",
+    "unresolved": null
+  },
+  "rockvein_iron_ingot": {
+    "borrowed": false,
+    "id": "rockvein_iron_ingot",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/rockvein_iron_ingot.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "sampled_stairs": {
+    "borrowed": true,
+    "id": "sampled_stairs",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/block/stone.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/block/stone.png"
+      }
+    ],
+    "shape": "cube",
+    "unresolved": null
+  },
+  "scarlet_ember": {
+    "borrowed": false,
+    "id": "scarlet_ember",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/scarlet_ember.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "scarlet_ember_block": {
+    "borrowed": false,
+    "id": "scarlet_ember_block",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/scarlet_ember_block.png"
+      }
+    ],
+    "shape": "cube_all",
+    "unresolved": null
+  },
+  "scarlet_fuel_bucket": {
+    "borrowed": true,
+    "id": "scarlet_fuel_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#ff613a",
+    "unresolved": null
+  },
+  "scarlet_fuel_source": {
+    "borrowed": false,
+    "id": "scarlet_fuel_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/fuel_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#ff613a",
+    "unresolved": null
+  },
   "seed_conversion_upgrade": {
     "borrowed": false,
     "id": "seed_conversion_upgrade",
@@ -2021,6 +3307,44 @@
       }
     ],
     "shape": "item",
+    "unresolved": null
+  },
+  "shadowpulse_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "shadowpulse_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#9053c1",
+    "unresolved": null
+  },
+  "shadowpulse_goo_fluid_source": {
+    "borrowed": true,
+    "id": "shadowpulse_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#9053c1",
     "unresolved": null
   },
   "sharpness_upgrade": {
@@ -2043,12 +3367,186 @@
     "kind": "block",
     "layers": [
       {
-        "frame": null,
-        "strip": false,
-        "texture": "assets/jdte/textures/block/time2/time2_top.png"
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/solar_singularity_top.png"
       }
     ],
     "shape": "noncube",
+    "unresolved": null
+  },
+  "starcrown_coal": {
+    "borrowed": false,
+    "id": "starcrown_coal",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/starcrown_coal.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "starcrown_coal_block": {
+    "borrowed": false,
+    "id": "starcrown_coal_block",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/starcrown_coal_block.png"
+      }
+    ],
+    "shape": "cube_all",
+    "unresolved": null
+  },
+  "starcrown_fuel_bucket": {
+    "borrowed": true,
+    "id": "starcrown_fuel_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#55ceff",
+    "unresolved": null
+  },
+  "starcrown_fuel_source": {
+    "borrowed": false,
+    "id": "starcrown_fuel_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/fuel_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#55ceff",
+    "unresolved": null
+  },
+  "starpendant_goo": {
+    "borrowed": false,
+    "id": "starpendant_goo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/starpendant_goo_top.png"
+      },
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/starpendant_goo_side.png"
+      }
+    ],
+    "shape": "cube",
+    "unresolved": null
+  },
+  "starpendant_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "starpendant_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#749dfd",
+    "unresolved": null
+  },
+  "starpendant_goo_fluid_source": {
+    "borrowed": true,
+    "id": "starpendant_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#749dfd",
+    "unresolved": null
+  },
+  "starpendant_soil": {
+    "borrowed": true,
+    "id": "starpendant_soil",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/block/goofarmland_tier3_moist.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "starprism_block": {
+    "borrowed": false,
+    "id": "starprism_block",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/starprism_block.png"
+      }
+    ],
+    "shape": "cube_all",
+    "unresolved": null
+  },
+  "starprism_ingot": {
+    "borrowed": false,
+    "id": "starprism_ingot",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/starprism_ingot.png"
+      }
+    ],
+    "shape": "item",
     "unresolved": null
   },
   "stellar_fusion_solar_panel": {
@@ -2057,12 +3555,70 @@
     "kind": "block",
     "layers": [
       {
-        "frame": null,
-        "strip": false,
-        "texture": "assets/jdte/textures/block/advanced_gel_generator_top.png"
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/solar_stellar_fusion_top.png"
       }
     ],
     "shape": "noncube",
+    "unresolved": null
+  },
+  "terrain_goo": {
+    "borrowed": false,
+    "id": "terrain_goo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/terrain_goo_blank.png"
+      }
+    ],
+    "shape": "cube_all",
+    "unresolved": null
+  },
+  "terrain_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "terrain_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#91c755",
+    "unresolved": null
+  },
+  "terrain_goo_fluid_source": {
+    "borrowed": true,
+    "id": "terrain_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#91c755",
     "unresolved": null
   },
   "thunderstorm_upgrade": {
@@ -2082,6 +3638,48 @@
       }
     ],
     "shape": "override",
+    "unresolved": null
+  },
+  "tide_etched_alloy_block": {
+    "borrowed": false,
+    "id": "tide_etched_alloy_block",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/tide_etched_alloy_block.png"
+      }
+    ],
+    "shape": "cube_all",
+    "unresolved": null
+  },
+  "tide_etched_alloy_ingot": {
+    "borrowed": false,
+    "id": "tide_etched_alloy_ingot",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/tide_etched_alloy_ingot.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "tide_gate": {
+    "borrowed": false,
+    "id": "tide_gate",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/tide_gate.png"
+      }
+    ],
+    "shape": "cube_all",
     "unresolved": null
   },
   "time_fluid_catalyst": {
@@ -2162,7 +3760,7 @@
       {
         "frame": null,
         "strip": false,
-        "texture": "assets/jdte/textures/item/mixing_upgrade.png"
+        "texture": "assets/jdte/textures/item/ultimate_mixing_parallel_upgrade.png"
       }
     ],
     "shape": "item",
@@ -2224,6 +3822,158 @@
     "shape": "item",
     "unresolved": null
   },
+  "unrefined_dusk_eclipse_fuel_bucket": {
+    "borrowed": true,
+    "id": "unrefined_dusk_eclipse_fuel_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#602968",
+    "unresolved": null
+  },
+  "unrefined_dusk_eclipse_fuel_source": {
+    "borrowed": false,
+    "id": "unrefined_dusk_eclipse_fuel_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/fuel_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#602968",
+    "unresolved": null
+  },
+  "unrefined_flintvein_fuel_bucket": {
+    "borrowed": true,
+    "id": "unrefined_flintvein_fuel_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#836547",
+    "unresolved": null
+  },
+  "unrefined_flintvein_fuel_source": {
+    "borrowed": false,
+    "id": "unrefined_flintvein_fuel_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/fuel_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#836547",
+    "unresolved": null
+  },
+  "unrefined_scarlet_fuel_bucket": {
+    "borrowed": true,
+    "id": "unrefined_scarlet_fuel_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#972c32",
+    "unresolved": null
+  },
+  "unrefined_scarlet_fuel_source": {
+    "borrowed": false,
+    "id": "unrefined_scarlet_fuel_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/fuel_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#972c32",
+    "unresolved": null
+  },
+  "unrefined_starcrown_fuel_bucket": {
+    "borrowed": true,
+    "id": "unrefined_starcrown_fuel_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#45467f",
+    "unresolved": null
+  },
+  "unrefined_starcrown_fuel_source": {
+    "borrowed": false,
+    "id": "unrefined_starcrown_fuel_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/fuel_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#45467f",
+    "unresolved": null
+  },
   "upgrade_storage": {
     "borrowed": false,
     "id": "upgrade_storage",
@@ -2236,6 +3986,58 @@
       }
     ],
     "shape": "item",
+    "unresolved": null
+  },
+  "voidshimmer_goo_fluid_bucket": {
+    "borrowed": true,
+    "id": "voidshimmer_goo_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/bucket.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/water_bucket.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#54d5e8",
+    "unresolved": null
+  },
+  "voidshimmer_goo_fluid_source": {
+    "borrowed": true,
+    "id": "voidshimmer_goo_fluid_source",
+    "kind": "fluid",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/minecraft/textures/block/water_still.png"
+      }
+    ],
+    "shape": "override",
+    "tint": "#54d5e8",
+    "unresolved": null
+  },
+  "warm_light_torch": {
+    "borrowed": false,
+    "id": "warm_light_torch",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/warm_light_torch.png"
+      }
+    ],
+    "shape": "override",
     "unresolved": null
   },
   "wither_essence": {

@@ -86,7 +86,7 @@ guide:
 - `jdte.bioCrusher.respectDamageRestrictions` 默认为 `false`：假玩家攻击后目标仍存活时继续强制处死
 - `jdte.bioCrusher.allowDestroyChaosGuardianCrystals` 默认为 `false`：是否允许自动破坏外层混沌守卫水晶
 - `jdte.bioCrusher.allowInstantKillChaosGuardian` 默认为 `false`：是否允许带假玩家归因地秒杀混沌守卫
-- 将其设为 `true` 后，机器会尊重实体或服务器对假玩家及伤害的限制，无法正常杀死时不会消耗本次能量
+- 将 `respectDamageRestrictions` 设为 `true` 后，机器会尊重实体或服务器对假玩家及伤害的限制，无法正常杀死时不会消耗本次能量
 - `#jdte:bio_crusher_blacklist`：完全禁止机器选择该实体，默认包含盔甲架
 - `#jdte:bio_crusher_force_kill_blacklist`：允许正常攻击，但禁止绕过防护强制处死
 - 两个实体类型标签均可由整合包数据包扩展，无需修改代码

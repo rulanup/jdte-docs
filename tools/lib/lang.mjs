@@ -14,16 +14,19 @@ export function readLang(sourceRoot, locale = 'zh_cn') {
  * 收敛 block.jdte.* 与 item.jdte.* 为「条目 id → 名称」（id 为去掉前缀后的全部剩余，可含点）。
  * kinds 按前缀取 'block' / 'item'，只覆盖 entries；excluded 只收 lang 中实际存在的排除键，顺序同传入顺序。
  */
-export function entryNames(lang, excludeKeys) {
+export function entryNames(lang, excludeKeys, registered) {
   const excluded = excludeKeys.filter((key) => Object.hasOwn(lang, key));
   const skip = new Set(excluded);
   const entries = {};
   const kinds = {};
   for (const [key, name] of Object.entries(lang)) {
     const hit = ENTRY_KEY.exec(key);
-    if (!hit || skip.has(key)) continue;
+    if (!hit || skip.has(key) || (registered && !registered.has(hit[2]))) continue;
     entries[hit[2]] = name;
     kinds[hit[2]] = hit[1];
+  }
+  for (const id of registered || []) {
+    if (!entries[id]) throw Error('注册物品缺少中文名 '+id);
   }
   return { entries, excluded, kinds };
 }

@@ -1,8 +1,11 @@
 basePath: /jdte-docs/
-version: 0.6.6.0
+version: 1.0.0.0
+preview: false
 repository: https://github.com/rulanup/JDTE
-revision: 4931cb7f3de0c9612549be8b290ad8ab1c180163
+revision: 518c20abeb1d42b2f167869f1664ce9e1a156a00
 categories:
+  goo: 凝胶工程
+  fluids: 流体
   upgrades: 升级卡
   time: 时间机器
   machines: 自动化机器
@@ -10,18 +13,12 @@ categories:
   logistics: 物流与能量
   items: 工具与材料
 source:
-  root: D:\mc-mod\JDTE
-lang:
-  excludeEntryKeys:
-    - item.jdte.guide.tooltip
-    - item.jdte.patchouli_guide.name
-    - item.jdte.patchouli_guide.landing
+  root: D:\Code\java\JDTE
 icons:
   overrides:
-    guide: jdte:item/capacity_upgrade
-    large_greenhouse_part: jdte:block/large_greenhouse_glass_front
-    life_synthesis_part: jdte:block/life_synthesis_panel
-    large_mineral_extractor_part: jdte:block/large_mineral_extractor_front
+    glow_goo: jdte:item/glow_goo
+    parasitic_goo: jdte:item/parasitic_goo
+    warm_light_torch: jdte:block/warm_light_torch
     wither_spawn_egg: [minecraft:item/spawn_egg, minecraft:item/spawn_egg_overlay]
     ender_dragon_spawn_egg: [minecraft:item/spawn_egg, minecraft:item/spawn_egg_overlay]
     looting_upgrade: justdirethings:item/abilityupgrades/potionarrow
@@ -32,5 +29,5 @@ icons:
       - jdte:item/overclock_upgrade
       - minecraft:block/lightning_rod
   sources:
-    justdirethings: D:\mc-mod\JustDireThings-1.21.1\JustDireThings-1.21.1\src\main\resources\assets\justdirethings
-    minecraftJarGlob: D:\mc-mod\JDTE\build\moddev\artifacts\*client-extra*.jar
+    justdirethings: D:\Code\java\JustDireThings\src\main\resources\assets\justdirethings
+    minecraftJarGlob: D:\Code\java\JDTE\build\moddev\artifacts\*client-extra*.jar

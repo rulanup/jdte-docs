@@ -6,7 +6,7 @@ import { general, detail } from './pages.mjs';
 function sidebar(s,slug,category) {
   const navItem = (key,glyph)=>`<a href="${s.base}${key}.html" ${key===slug?'aria-current="page"':''}>${svg(glyph)}${s.titles[key]}</a>`;
   return `<aside class="sidebar" id="sidebar"><div class="mobile-close">文档导航<button data-close aria-label="关闭导航">${svg('close')}</button></div>
-    <nav aria-label="文档导航">${navItem('docs','book')}${navItem('config','tune')}${navItem('changelog','history')}
+    <nav aria-label="文档导航">${navItem('docs','book')}${navItem('ruins','book')}${navItem('config','tune')}${navItem('kubejs','tune')}${navItem('changelog','history')}
     <div class="side-label">条目分类</div>
     ${Object.entries(s.groups).map(([key,name])=>`<details data-group="${key}" ${key===category?'open':''}>
       <summary>${icon(s,categories[key][0],23)}${name} <small>${s.byCategory[key].length}</small>${svg('next')}</summary>
@@ -40,14 +40,14 @@ ${key==='404'?'<base href="'+base+'">':''}
 <header><div class="bar">
 ${landing?'':`<button class="hamburger" aria-label="打开导航" aria-expanded="false" aria-controls="sidebar">${svg('menu')}</button>`}
 <a class="brand" href="${base}index.html">${icon(s,'advanced_time_accelerator',36)}JDT Extras</a>
-<a class="version" href="${base}changelog.html">v${s.site.version}</a>
+<a class="version" href="${base}changelog.html">${s.versionLabel}</a>
 <button class="search-button" data-search aria-label="搜索文档">${svg('search')}<span>搜索文档</span><kbd>Ctrl K</kbd></button>
 <nav class="topnav">${shortcut('index','首页')}${shortcut('docs','文档')}${shortcut('changelog','更新日志')}<a href="${s.site.repository}">GitHub ${svg('external')}</a></nav>
 <button class="theme" aria-label="切换主题">${svg('sun')}${svg('moon')}</button>
 </div></header>
 <div class="layout">${landing?'':sidebar(s,key,category)}
 <main id="main">${nav}${html}
-<footer><span>JDT Extras · v${s.site.version}</span><a href="${s.site.repository}/tree/${s.site.revision}">源码 ${s.site.revision.slice(0,8)} ${svg('external')}</a></footer>
+<footer><span>JDT Extras · ${s.versionLabel}</span><a href="${s.site.repository}${s.site.preview?'':'/tree/'+s.site.revision}">${s.site.preview?'项目主页':'源码 '+s.site.revision.slice(0,8)} ${svg('external')}</a></footer>
 </main>${contents}</div>
 <dialog aria-label="搜索文档"><div class="search-line">${svg('search')}<input type="search" role="combobox" aria-label="搜索关键词" aria-controls="results" aria-expanded="true" autocomplete="off" placeholder="输入中文名称、注册 ID 或配置键"><button data-dismiss aria-label="关闭搜索">${svg('close')}</button></div>
 <div role="listbox" id="results"></div><div class="tips">↑ ↓ 选择　 Enter 打开　 Esc 关闭</div></dialog>

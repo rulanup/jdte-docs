@@ -4,12 +4,12 @@ entries:
   - basic_glue_activator
   - advanced_glue_activator
   - extended_glue_activator
-summary: 自动激活选区内的 JDT 粘胶方块。
+summary: 给范围内休眠的 JDT 和 JDTE 凝胶自动喂食。
 guide:
   file: glue-activator.md
 ---
 
-粘胶激活器用于自动化 JDT 粘胶相关操作，可以自动激活和处理粘胶方块。
+将休眠的[岩髓凝胶](/goo/rockmarrow-goo.html)放进工作范围，在激活器里放糖。观察凝胶是否苏醒，再把原料贴到凝胶旁。多档凝胶共用一片区域时，记得分别供应对应食物。
 
 ## 变体
 

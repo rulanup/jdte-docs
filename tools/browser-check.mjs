@@ -14,14 +14,20 @@ const errors=[];
 let browser;
 
 async function interactions(page) {
+  await page.goto(base+'goo.html');
+  await page.fill('[data-filter]','凝胶网络控制器');
+  await page.locator('.card:visible[href$="#goo_controller"]').click();
+  await page.waitForURL('**/goo/network.html#goo_controller');
   await page.goto(base);
   await page.locator('[data-search]').click();
   await page.fill('dialog input','jdte:player_clone_module');
   await page.waitForSelector('#results a');
   await page.keyboard.press('Enter');
   await page.waitForURL('**/items/player-clone-module.html#player_clone_module');
-  await page.waitForSelector('.toc .current');
-  assert.equal(await page.locator('.toc .current').innerText(),'部署与接管');
+  // 多条目页默认定位到物品配方。先返回说明，再检查目录高亮。
+  await page.locator('#player_clone_module .overview-link').click();
+  await page.waitForURL('**/items/player-clone-module.html#main');
+  await page.waitForFunction(()=>document.querySelector('.toc .current')?.textContent==='部署与接管');
   await page.locator('.toc a').nth(1).click();
   await page.waitForFunction(()=>document.querySelector('.toc .current')?.textContent==='录制与播放');
   await page.locator('.theme').click();
@@ -91,7 +97,7 @@ async function audit(page,files) {
 }
 
 try {
-  browser=await chromium.launch();
+  browser=await chromium.launch({channel:process.env.PLAYWRIGHT_CHANNEL});
   const ctx=await browser.newContext({colorScheme:'light',viewport:{width:1390,height:900}});
   // 测试复制的内容，不覆盖开发者的系统剪贴板。
   await ctx.addInitScript(()=>{

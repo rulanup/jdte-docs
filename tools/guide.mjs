@@ -10,5 +10,5 @@ if (!/^[a-z]+\/[a-z0-9-]+$/.test(page)) throw Error('请指定页面，例如 no
 const md = fs.readFileSync(path.join(repoRoot(),'content/pages',page+'.md'),'utf8');
 const {guide} = parse(md.split(/^---\s*$/m)[1]);
 if (!guide) throw Error('该页为手写内容');
-const file = path.join(requireSource(),'src/main/resources/assets/jdte/guides/jdte/guide',guide.file);
+const file = path.join(requireSource(),'src/main/resources/assets/jdte/journal',guide.file);
 console.log(convertGuide(fs.readFileSync(file,'utf8'),guide));

@@ -120,7 +120,7 @@ function inferShape(textures) {
   if (has('layer0')) return 'item';
   if (has('end') && has('side')) return 'cube_column';
   if (has('top') && has('front') && has('side')) return 'orientable';
-  if (has('front')) return 'noncube';
+  if (has('front') || has('crystal')) return 'noncube';
   if (has('top') && has('side')) return 'cube';
   if (has('all')) return 'cube_all';
   if (Object.keys(textures).length === 1 && has('particle')) return 'noncube';

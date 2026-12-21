@@ -5,7 +5,7 @@ import { parse } from 'yaml';
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const SITE_CONFIG = path.join(REPO_ROOT, 'content', 'site.yaml');
-const DEFAULT_SOURCE = 'D:\\mc-mod\\JDTE';
+const DEFAULT_SOURCE = 'D:\\Code\\java\\JDTE';
 
 /** 仓库根绝对路径（由本模块位置向上两级解析）。 */
 export function repoRoot() {
@@ -17,7 +17,7 @@ export function readSiteConfig() {
   return parse(fs.readFileSync(SITE_CONFIG, 'utf8'));
 }
 
-/** 源码根：JDTE_SRC > site.source.root > 默认 D:\mc-mod\JDTE。 */
+/** 源码根：JDTE_SRC > site.source.root > 默认 D:\Code\java\JDTE。 */
 export function resolveSource() {
   return process.env.JDTE_SRC || readSiteConfig()?.source?.root || DEFAULT_SOURCE;
 }

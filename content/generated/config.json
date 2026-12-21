@@ -4185,6 +4185,105 @@
       ],
       "scope": "local",
       "title": "多功能时间工具输入设置"
+    },
+    {
+      "filename": "JDTEConfig.java",
+      "id": "server/clones",
+      "key": "clones",
+      "options": [
+        {
+          "commentEn": null,
+          "default": 8,
+          "desc": null,
+          "field": "maxClones",
+          "key": "maxClones",
+          "langKey": "clones.maxClones",
+          "name": "每人克隆体总上限",
+          "nameSource": "lang",
+          "range": [
+            1,
+            16
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 4,
+          "desc": null,
+          "field": "maxDeployed",
+          "key": "maxDeployed",
+          "langKey": "clones.maxDeployed",
+          "name": "每人部署上限",
+          "nameSource": "lang",
+          "range": [
+            1,
+            16
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 64,
+          "desc": null,
+          "field": "actionsPerTick",
+          "key": "actionsPerTick",
+          "langKey": "clones.actionsPerTick",
+          "name": "每刻克隆体动作预算",
+          "nameSource": "lang",
+          "range": [
+            1,
+            4096
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 5,
+          "desc": null,
+          "field": "lifePerSecond",
+          "key": "lifePerSecond",
+          "langKey": "clones.lifePerSecond",
+          "name": "维生流体消耗（mB/秒）",
+          "nameSource": "lang",
+          "range": [
+            0,
+            1000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 200,
+          "desc": null,
+          "field": "energyPerSecond",
+          "key": "energyPerSecond",
+          "langKey": "clones.energyPerSecond",
+          "name": "维生能耗（FE/秒）",
+          "nameSource": "lang",
+          "range": [
+            0,
+            100000
+          ],
+          "tooltip": null
+        },
+        {
+          "commentEn": null,
+          "default": 60,
+          "desc": null,
+          "field": "recallSeconds",
+          "key": "recallSeconds",
+          "langKey": "clones.recallSeconds",
+          "name": "断供召回等待秒数",
+          "nameSource": "lang",
+          "range": [
+            1,
+            3600
+          ],
+          "tooltip": null
+        }
+      ],
+      "scope": "server",
+      "title": "克隆体设置"
     }
   ],
   "staleLangKeys": [

@@ -24,7 +24,7 @@ stats:
 
 初始半径还受[范围上限](/config.html#common-upgrades-baseAreaRadius)约束。默认上限为 5 格，扩展版要使用更大的范围时请安装[范围升级](/upgrades/range-upgrade.html)并核对选区。
 
-手持[扩展升级](/extended/extended-upgrade.html)右键高级机型即可原地转换。需要直接获得生命流体时，使用[生命提取器](/machines/life-extractor.html)。
+扩展机型可用高级机型按下方配方合成。需要直接获得生命流体时，使用[生命提取器](/machines/life-extractor.html)。
 
 ## 常见采集目标
 
@@ -33,5 +33,7 @@ stats:
 | 牛 | 1,000 mB 牛奶 | 5,000 FE | 600 tick |
 | 羊 | 2 个对应颜色的羊毛 | 3,000 FE | 1,200 tick |
 | 鸡 | 75% 概率获得 2 根羽毛，50% 概率获得 1 个鸡蛋 | 2,000 FE | 1,200 tick |
+
+鸡的两种产物独立判定，有 12.5% 的概率两项都落空。此时目标仍会进入冷却，机器不会扣电或造成伤害。成功获得的物品会进入内部输出槽。
 
 超频或创造升级将扫描间隔缩短到 5 tick，降频升级会延长到 40 tick。需要持续产出时，可以在选区中增加符合条件的生物。

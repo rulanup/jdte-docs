@@ -75,6 +75,9 @@ kbd{margin-left:auto;font:12px/20px var(--mono);padding:0 5px;border:1px solid v
 .categories a>div span{font:13px var(--mono);color:var(--muted)}
 .categories h3{font-size:19px;margin:12px 0 3px}
 .categories h3 svg{color:var(--brand)}
+.categories>a:first-child{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;column-gap:18px;align-items:center}
+.categories>a:first-child>div{grid-row:1/3;flex-direction:column;gap:4px}
+.categories>a:first-child h3{margin-top:0}
 .categories p{font-size:14px;margin:0;line-height:1.7}
 .quick{margin-top:36px}
 .quick>div{margin-top:18px}
@@ -124,6 +127,7 @@ code,pre,.copy{font-family:var(--mono);font-size:.87em}
 code{background:var(--soft);border-radius:5px;padding:.16em .35em;color:var(--link)}
 pre{padding:16px 20px;border-radius:10px;overflow:auto;color:var(--text);background:var(--panel);border:1px solid var(--line)}
 pre code{color:inherit;background:none;padding:0;font-size:inherit}
+.showcase{display:block;width:100%;height:auto;margin:20px 0;border-radius:12px}
 .lead{font-size:17px;color:var(--muted);margin:14px 0 24px}
 .detail-head{gap:18px}
 .detail-head>div{flex:1;min-width:0}

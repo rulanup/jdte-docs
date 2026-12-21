@@ -18,8 +18,8 @@ function expandSolar(src, site) {
     }));
 }
 
-export function parseSection(src, filename, lang, overrides = {}) {
-  const scope = /ServerConfig/.test(filename) ? 'server' : /(?:Client|Local)Config/.test(filename) ? 'local' : 'common';
+export function parseSection(src, filename, lang, overrides = {}, scopeOverride) {
+  const scope = scopeOverride ?? (/ServerConfig/.test(filename) ? 'server' : /(?:Client|Local)Config/.test(filename) ? 'local' : 'common');
   const pushes = [...src.matchAll(/\.push\("(\w+)"\)/g)];
   if (pushes.length !== 1) throw Error('无法定位单个配置节 ' + filename);
   const key = pushes[0][1];
@@ -54,10 +54,15 @@ export function collectConfig(root, translations, overrides) {
   const folder = path.join(root, 'src/main/java/com/jdte/setup');
   const read = name => fs.readFileSync(path.join(folder, name), 'utf8');
   const lang = classifyConfigKeys(translations);
-  const sections = [...read('JDTEConfig.java').matchAll(/new\s+(\w+Config)\(builder\b/g)].map(([, type]) => {
+  const registry = read('JDTEConfig.java');
+  const sections = [...registry.matchAll(/new\s+(\w+Config)\(builder\b/g)].map(([, type]) => {
     const filename = type + '.java';
     return parseSection(read('config/' + filename), filename, lang, overrides);
   });
+  // 克隆配置直接定义在 JDTEConfig.Server 中，没有独立的配置类。
+  const clones = registry.match(/builder\.translation\("config\.jdte\.jdte\.clones"\)[\s\S]*?builder\.pop\(\);/);
+  if (!clones) throw Error('未找到克隆体服务端配置');
+  sections.push(parseSection(clones[0], 'JDTEConfig.java', lang, overrides, 'server'));
   if (!sections.length || sections.length !== new Set(sections.map(s => s.id)).size) throw Error('配置注册列表为空或节重复');
   const used = new Set(sections.flatMap(s => s.options.map(o => o.langKey)));
   const staleLangKeys = Object.keys(lang.options).filter(key => !used.has(key)).sort();

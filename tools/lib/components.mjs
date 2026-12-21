@@ -66,12 +66,17 @@ export function configTable(s,section) {
     <td>${fmt(o.default)}</td><td>${o.range?.map(fmt).join(' – ') || '—'}</td></tr>`).join('');
   return `<details class="settings" id="${norm(id)}"><summary>${svg('next')}<span>${esc(title)}<code>jdte.${key}</code></span><small>${s.config.files[scope].scope} · ${options.length} 项</small></summary>
     <div class="scroll"><table><thead><tr><th>配置项与键名</th><th>默认值</th><th>范围</th></tr></thead><tbody>${rows}</tbody></table></div>
-    <a class="source-link" href="${s.site.repository}/blob/${s.site.revision}/src/main/java/com/jdte/setup/config/${section.filename}">查看定义 ${svg('external')}</a></details>`;
+    ${s.site.preview ? '' : `<a class="source-link" href="${s.site.repository}/blob/${s.site.revision}/src/main/java/com/jdte/setup/${section.filename==='JDTEConfig.java'?'':'config/'}${section.filename}">查看定义 ${svg('external')}</a>`}</details>`;
 }
 
 export function updateList(s,limit) {
   return s.releases.slice(0,limit).map(([version,date,summary,...ids])=>{
     const datedByCommit = /^0\.6\.5\.[2-9]$/.test(version);
-    return `<section class="update" id="v${version}"><div><h3><a href="${s.site.repository}/blob/${s.site.revision}/docs/releases/${version}.md">v${version} ${svg('external')}</a></h3><time datetime="${date}">${date}${datedByCommit?' · 说明提交':''}</time></div><div><p>${esc(summary)}</p>${ids.map(id=>link(s,id)).join(' ')}</div></section>`;
+    const preview = s.site.preview && version===s.site.version;
+    const rev = s.site.preview ? s.site.publishedRevision : s.site.revision;
+    const title = preview ? 'v'+version : `<a href="${s.site.repository}/blob/${rev}/docs/releases/${version}.md">v${version} ${svg('external')}</a>`;
+    const migration = preview ? `<a href="${s.base}docs.html#升级旧存档">升级旧存档前请先阅读迁移说明 →</a>` : '';
+    const stamp = preview ? '<span>未发布</span>' : `<time datetime="${date}">${date}${datedByCommit?' · 说明提交':''}</time>`;
+    return `<section class="update" id="v${version}"><div><h3>${title}</h3>${stamp}</div><div><p>${esc(summary)} ${migration}</p>${ids.map(id=>link(s,id)).join(' ')}</div></section>`;
   }).join('');
 }

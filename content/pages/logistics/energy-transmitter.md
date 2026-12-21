@@ -2,8 +2,7 @@
 title: 高级能量传输器
 entries:
   - advanced_energy_transmitter
-  - extended_energy_transmitter
-summary: 为选区设备分配 FE，高级版还能跨维度给玩家装备充电。
+summary: 为选区设备分配 FE，还能跨维度给玩家装备充电。
 config:
   - common/advancedEnergyTransmitter
 guide:
@@ -47,7 +46,3 @@ guide:
 粒子按钮控制从传输器飞向成功方块目标的能量流显示，不影响供能。单次粒子目标数有独立服务端预算。
 
 能量容量、操作间隔、刷新间隔、扫描数量、尝试目标数量、总传输预算、超频倍率、ME 取电预算、单目标传输上限、玩家装备检查/调用上限、传输器循环排除和粒子预算均可在 `jdte.advancedEnergyTransmitter` 配置分类中调整。
-
-## 扩展能量传输器
-
-这款机器沿用 JDT 无线传电器的范围供电、红石与过滤规则，使用自身储能供电，提供 8 个升级槽。上文的玩家绑定功能属于高级能量传输器。

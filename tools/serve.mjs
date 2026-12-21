@@ -4,9 +4,9 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readSiteConfig, repoRoot } from './lib/paths.mjs';
 
-export const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.json':'application/json; charset=utf-8'};
+export const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.webp':'image/webp','.json':'application/json; charset=utf-8'};
 export function server() {
-  const base = readSiteConfig().basePath;
+  const {basePath:base,categories} = readSiteConfig();
   return http.createServer((req,res)=>{
     const url=new URL(req.url,'http://localhost').pathname;
     if (url==='/' || url===base.slice(0,-1)) {
@@ -14,7 +14,9 @@ export function server() {
     }
     const rel=url.startsWith(base)?url.slice(base.length)||'index.html':'';
     const file=path.join(repoRoot(),rel);
-    const ok=/^(?:(?:items|logistics|extended|machines|time|upgrades)\/)?[\w-]+\.html$|^(?:css\/site\.css|js\/site\.js|assets\/(?:search-index\.json|factory\.png|(?:icons|materials)\/[\w-]+\.png))$/.test(rel)&&fs.existsSync(file);
+    const html=/^(?:(\w+)\/)?[\w-]+\.html$/.exec(rel);
+    const page=html && (!html[1] || Object.hasOwn(categories,html[1]));
+    const ok=(page || /^(?:css\/site\.css|js\/site\.js|assets\/(?:search-index\.json|factory\.png|showcase\.webp|(?:icons|materials)\/[\w-]+\.png))$/.test(rel)) && fs.existsSync(file);
     res.writeHead(ok?200:404,{'Content-Type':mime[ok?path.extname(file):'.html'],'Cache-Control':'no-cache'});
     if (req.method==='HEAD') return res.end();
     fs.createReadStream(ok?file:path.join(repoRoot(),'404.html')).on('error',()=>res.end()).pipe(res);

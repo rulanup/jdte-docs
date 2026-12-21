@@ -69,6 +69,13 @@ def layers(spec):
     for i, layer in enumerate(spec["layers"]):
         _, ns, _, value = layer["texture"].split("/", 3)
         img = texture(ns + ":" + value[:-4])
+        if i == 1 and "tint" in spec:
+            # Keep the vanilla bucket rim and recolor only the liquid.
+            pixels = np.array(img)
+            liquid = np.any(pixels != np.asarray(result[0]), axis=2) & (pixels[:, :, 3] > 0)
+            shade = pixels[liquid, :3].max(axis=1) / 255
+            pixels[liquid, :3] = shade[:, None] * ImageColor.getrgb(spec["tint"])
+            img = Image.fromarray(pixels)
         if spec["id"] in EGGS:
             rgb = ImageColor.getrgb(EGGS[spec["id"]][i])
             img = Image.fromarray((np.asarray(img) * np.array([*rgb, 255]) / 255).astype("uint8"))
@@ -189,7 +196,7 @@ def project(elements, textures):
 
 def render(spec):
     item = spec["id"]
-    if spec["shape"] in ("item", "override") or item == "life_fluid_block":
+    if spec["shape"] in ("item", "override"):
         return flat(layers(spec))
     if spec["shape"] == "noncube":
         return project(*model_for(item))
@@ -216,6 +223,18 @@ def material(ref):
                      "hopper":"item/hopper", "piston":"block/piston_side", "redstone_torch":"block/redstone_torch",
                      "lightning_rod":"block/lightning_rod", "iron_bars":"block/iron_bars", "lodestone":"block/lodestone_side",
                      "cauldron":"item/cauldron", "command_block":"block/command_block_front"}
+        if key in {"dispenser", "dropper"}:
+            return cube("block/furnace_top", "block/"+key+"_front", "block/furnace_side")
+        if key in {"observer", "blast_furnace"}:
+            return cube("block/"+key+"_top", "block/"+key+"_front", "block/"+key+"_side")
+        if key == "hay_block":
+            return cube("block/hay_block_top", "block/hay_block_side")
+        if key == "sticky_piston":
+            return cube("block/piston_top_sticky", "block/piston_side")
+        if key == "grindstone":
+            return project(*model_for(key, ns))
+        if key == "glass_pane":
+            return texture("block/glass")
         if key == "crafting_table":
             return cube("block/crafting_table_top","block/crafting_table_front","block/crafting_table_side")
         if key == "chest":
@@ -233,7 +252,9 @@ def material(ref):
         if key == "fluid_canister":
             return texture(ns+":item/fluidcanister/fluid_canister")
         if key == "portalgun_v2":
-            return project(*model_for(key, ns))
+            return project(*model_for("portalgun_v2_0", ns))
+        if key.startswith("gooblock_tier"):
+            return cube(ns+":block/"+key)
         if key.startswith("upgrade_"):
             return texture(ns+":item/abilityupgrades/"+key[8:])
         if key in {"time_crystal","machinesettingscopier"}:

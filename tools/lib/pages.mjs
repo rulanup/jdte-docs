@@ -8,11 +8,11 @@ const categoryGrid = s => `<div class="categories">${Object.entries(s.groups).ma
 
 export function home(s) {
   return `<section class="hero"><div class="hero-copy">
-    <a class="release" href="${s.base}changelog.html"><span></span>v${s.site.version}　分身模块与创造能量单元 ${svg('next')}</a>
+    <a class="release" href="${s.base}changelog.html"><span></span>${s.versionLabel}　凝胶工程 ${svg('next')}</a>
     <h1>JDT <em>Extras</em></h1>
     <p>Just Dire Things 扩展模组文档</p>
     <div class="hero-deps">Minecraft ${s.meta.minecraftVersion}<i></i>NeoForge ${s.meta.neoVersionRange.slice(1,-2)}+<i></i>JDT ${s.meta.jdtModVersion}+</div>
-    <div class="buttons"><a class="primary" href="${s.base}docs.html">阅读文档 ${svg('arrow')}</a><a href="${s.site.repository}/releases/tag/v${s.site.version}">${svg('download')}下载模组</a></div>
+    <div class="buttons"><a class="primary" href="${s.base}docs.html">阅读文档 ${svg('arrow')}</a><a href="${s.site.repository}/releases">${svg('download')}已发布版本</a></div>
     </div><div class="cover"><img src="${s.base}assets/factory.png" alt="由大型矿物提取机、大型温室和自动化设备组成的像素工厂"></div>
   </section>
   <section class="browse"><div class="section-bar"><h2>浏览分类</h2><span>${Object.keys(s.items).length} 个条目</span></div>${categoryGrid(s)}</section>
@@ -42,7 +42,9 @@ function docs(s,toc) {
   const rows = Object.entries(labels).map(([key,name])=>`<tr><td>${name}</td><td>${s.meta.dependencies[key].slice(1,-2)}+</td><td>${['neoforge','justdirethings'].includes(key)?'必需':'可选联动'}</td></tr>`).join('');
   const requirements = heading(toc,'requirements','版本与依赖');
   toc.push(...s.intro.docs.toc);
-  return `<h1>入门指南</h1><p class="lead">JDT Extras 是 Just Dire Things 的 NeoForge 扩展模组。你可以用升级卡改造已有机器，也可以搭建自己的种植、矿物提取和战利品生产线。</p>
+  return `<h1>入门指南</h1><p class="lead">JDT Extras 给 Just Dire Things 加入了凝胶工程、机器升级和克隆体。你可以从一块铁矿石开始，培育母岩，再用凝胶网络把收获送进工厂。</p>
+    ${s.site.preview ? `<aside class="advice warning"><strong>v${s.site.version} 尚未发布</strong><p>本页按 Minecraft 1.21.1 的开发版编写。发布页当前提供旧版下载，部分物品、配方和操作会有差异。</p></aside>` : ''}
+    <img class="showcase" src="${s.base}assets/showcase.webp" alt="凝胶工程展台，前排是四档凝胶、土壤和太阳能板，后排是自动化机器和大型温室" width="1380" height="805">
     ${requirements}<div class="scroll"><table><thead><tr><th>组件</th><th>版本</th><th>要求</th></tr></thead><tbody>
     <tr><td>Minecraft</td><td>${s.meta.minecraftVersion}</td><td>必需</td></tr><tr><td>Java</td><td>21</td><td>必需</td></tr>${rows}</tbody></table></div>
     ${s.intro.docs.html}${heading(toc,'browse','按分类浏览')}${categoryGrid(s)}
@@ -64,22 +66,24 @@ export function general(s,key,toc) {
   switch(key) {
     case 'index': return home(s);
     case 'docs': return docs(s,toc);
+    case 'kubejs':
+    case 'ruins':
+      toc.push(...s.intro[key].toc);
+      return '<h1>'+s.titles[key]+'</h1><div class="prose">'+s.intro[key].html+'</div>';
     case 'config': return settings(s,toc);
     case 'changelog':
       for (const [version] of s.releases) if (/\.0$/.test(version)) toc.push({id:'v'+version,title:'v'+version,depth:2});
-      return `<h1>更新日志</h1><p class="lead">选择版本号可查看对应的完整发行说明。未注明发布日期的版本按说明文件的提交日期标记。</p>${updateList(s)}`;
+      return `<h1>更新日志</h1><p class="lead">已发布的版本可点击版本号查看发行说明。未注明发布日期的版本按说明文件的提交日期标记。</p>${updateList(s)}`;
     case '404': return `<div class="notfound"><span>404</span><h1>没有找到这个页面</h1><p>试试搜索机器名称或注册 ID，或从下方分类继续浏览。</p><button class="primary" data-search>${svg('search')}搜索文档</button></div>${categoryGrid(s)}`;
     default: return category(s,key,toc);
   }
 }
 
 const sources = {
-  time_freezer:'此版本没有随附标准工作台配方。请查看整合包配方或创造物品栏。',
-  extended_time_freezer:'用扩展升级右键时间定格器进行原地转换。',
-  ae_crafting_read_upgrade:'此版本没有随附标准工作台配方。需要 AE2 才能启用这张卡。',
-  creative_energy_cell:'从创造模式物品栏获取，无生存合成配方。',
+  creative_upgrade:'用晦潮凝胶催化扩展高级时间加速器，或探索遗城的隐藏箱。',
+  creative_energy_cell:'用晦潮凝胶催化高级能量传输器，或探索遗城的隐藏箱。',
+  extended_upgrade:'当前版本未提供这张卡的工作台配方。生存模式可直接合成对应扩展机型。',
   creative_solar_panel:'从创造模式物品栏获取，无生存合成配方。',
-  guide:'由游戏内指南模组提供，使用容量升级图标。',
 };
 
 export function detail(s,p,toc) {
@@ -95,7 +99,7 @@ export function detail(s,p,toc) {
   const recipes = heading(toc,'recipes',multi?'各条目与配方':'获取方式')+entries.map(e=>{
     const recipes = s.recipes.byResult[e.id]||[];
     const recipe = recipes.map(r=>recipeGrid(s,r)).join('');
-    const extra = sources[e.id] || (e.id.endsWith('_part')?'与主机一起生成，不单独合成。':e.summary);
+    const extra = sources[e.id] || e.summary;
     const intro = multi?`<div class="variant-head">${icon(s,e.id,40)}<h3>${esc(e.name)}</h3>${chip(e.id)}</div>`:'';
     return `<section class="variant" ${multi?'id="'+e.id+'"':''}>${intro}${multi && e.summary!==p.summary && recipe?'<p>'+esc(e.summary)+'</p>':''}${recipe || '<p>'+esc(extra)+'</p>'}${multi?'<a class="overview-link" href="#main">↑ 查看'+esc(p.title)+'使用说明</a>':''}</section>`;
   }).join('');

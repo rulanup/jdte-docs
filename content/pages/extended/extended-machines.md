@@ -17,12 +17,11 @@ guide:
   file: extended-machines.md
   exclude:
     - 2:扩展时间加速器
-    - 2:扩展无线传电器
 ---
 
 扩展高级机器拥有 8 个升级槽，其他功能与原版 T2 机器相同。
 
-可以通过合成获得，也可以使用  [扩展升级](/extended/extended-upgrade.html) 直接将 T2 机器转换。
+用前一级机器、星棱锭和对应材料直接合成，具体摆法见下方配方。旧存档里的[扩展升级](/extended/extended-upgrade.html)仍可转换兼容机器。
 
 ## 扩展煤炭发电器
 

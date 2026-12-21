@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "jdte:block/sample_column_end",
+    "side": "jdte:block/sample_column_side"
+  }
+}

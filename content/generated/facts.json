@@ -1,0 +1,10 @@
+{
+  "AdvancedBioExtractor.BASE_ENERGY_CAPACITY": 100000,
+  "AdvancedBioExtractor.BASE_FLUID_CAPACITY": 16000,
+  "AdvancedBioExtractor.BASE_RADIUS": 5,
+  "AdvancedBioExtractor.OUTPUT_SLOTS": 9,
+  "ExtendedBioExtractor.BASE_ENERGY_CAPACITY": 200000,
+  "ExtendedBioExtractor.BASE_FLUID_CAPACITY": 32000,
+  "ExtendedBioExtractor.BASE_RADIUS": 9,
+  "ExtendedBioExtractor.OUTPUT_SLOTS": 18
+}

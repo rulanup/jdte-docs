@@ -1,0 +1,2291 @@
+{
+  "advanced_ae_output_upgrade": {
+    "borrowed": false,
+    "id": "advanced_ae_output_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/advanced_ae_output_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "advanced_bio_crusher": {
+    "borrowed": false,
+    "id": "advanced_bio_crusher",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/advanced_bio_crusher_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_bio_crusher_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_bio_crusher_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "advanced_bio_extractor": {
+    "borrowed": false,
+    "id": "advanced_bio_extractor",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/bio_extractor_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/bio_extractor_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/bio_extractor_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "advanced_energy_transmitter": {
+    "borrowed": true,
+    "id": "advanced_energy_transmitter",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/block/energytransmitter.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "advanced_entity_accelerator": {
+    "borrowed": false,
+    "id": "advanced_entity_accelerator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_entity_accelerator_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_entity_accelerator_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "advanced_essence_conversion_upgrade": {
+    "borrowed": false,
+    "id": "advanced_essence_conversion_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/essence_conversion_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "advanced_fluid_mixer": {
+    "borrowed": false,
+    "id": "advanced_fluid_mixer",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_fluid_receiver_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_fluid_receiver_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_fluid_receiver_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "advanced_fluid_receiver": {
+    "borrowed": false,
+    "id": "advanced_fluid_receiver",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_fluid_receiver_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_fluid_receiver_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_fluid_receiver_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "advanced_fluid_sender": {
+    "borrowed": false,
+    "id": "advanced_fluid_sender",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_fluid_sender_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_fluid_sender_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_fluid_sender_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "advanced_fluid_stabilizer": {
+    "borrowed": false,
+    "id": "advanced_fluid_stabilizer",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_fluid_stabilizer_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_fluid_stabilizer_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_fluid_stabilizer_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "advanced_gel_generator": {
+    "borrowed": false,
+    "id": "advanced_gel_generator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_gel_generator_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_gel_generator_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_gel_generator_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "advanced_glue_activator": {
+    "borrowed": false,
+    "id": "advanced_glue_activator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_glue_activator_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_glue_activator_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_glue_activator_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "advanced_infusion_machine": {
+    "borrowed": false,
+    "id": "advanced_infusion_machine",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/infusion_machine_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/infusion_machine_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/infusion_machine_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "advanced_item_collector": {
+    "borrowed": false,
+    "id": "advanced_item_collector",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_item_collector.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "advanced_item_receiver": {
+    "borrowed": false,
+    "id": "advanced_item_receiver",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_item_receiver_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_item_receiver_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_item_receiver_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "advanced_item_sender": {
+    "borrowed": false,
+    "id": "advanced_item_sender",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_item_sender_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_item_sender_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_item_sender_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "advanced_life_extractor": {
+    "borrowed": false,
+    "id": "advanced_life_extractor",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/life_extractor_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/life_extractor_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/life_extractor_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "advanced_machine_settings_copier": {
+    "borrowed": false,
+    "id": "advanced_machine_settings_copier",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/advanced_machine_settings_copier.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "advanced_potion_brewer": {
+    "borrowed": false,
+    "id": "advanced_potion_brewer",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_potion_brewer.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "advanced_time_accelerator": {
+    "borrowed": false,
+    "id": "advanced_time_accelerator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/time2_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/time2_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "advanced_upgrade_storage": {
+    "borrowed": false,
+    "id": "advanced_upgrade_storage",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/advanced_upgrade_storage.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "ae_acceleration_upgrade": {
+    "borrowed": false,
+    "id": "ae_acceleration_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/overclock_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "ae_crafting_read_upgrade": {
+    "borrowed": false,
+    "id": "ae_crafting_read_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/ae_crafting_read_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "ae_extraction_upgrade": {
+    "borrowed": false,
+    "id": "ae_extraction_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/ae_extraction_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "ae_output_upgrade": {
+    "borrowed": false,
+    "id": "ae_output_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/ae_output_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "basic_fluid_receiver": {
+    "borrowed": false,
+    "id": "basic_fluid_receiver",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_fluid_receiver_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_fluid_receiver_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_fluid_receiver_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "basic_fluid_sender": {
+    "borrowed": false,
+    "id": "basic_fluid_sender",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_fluid_sender_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_fluid_sender_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_fluid_sender_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "basic_fluid_stabilizer": {
+    "borrowed": false,
+    "id": "basic_fluid_stabilizer",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_fluid_stabilizer_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_fluid_stabilizer_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_fluid_stabilizer_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "basic_glue_activator": {
+    "borrowed": false,
+    "id": "basic_glue_activator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_glue_activator_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_glue_activator_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_glue_activator_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "basic_item_receiver": {
+    "borrowed": false,
+    "id": "basic_item_receiver",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_item_receiver_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_item_receiver_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_item_receiver_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "basic_item_sender": {
+    "borrowed": false,
+    "id": "basic_item_sender",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_item_sender_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_item_sender_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_item_sender_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "basic_time_accelerator": {
+    "borrowed": false,
+    "id": "basic_time_accelerator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/time1_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/time1_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "big_fluid_tank": {
+    "borrowed": false,
+    "id": "big_fluid_tank",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/big_fluid_tank.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "bio_factory": {
+    "borrowed": true,
+    "id": "bio_factory",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/block/blazegold_block.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "cainiaoyo_fumo": {
+    "borrowed": false,
+    "id": "cainiaoyo_fumo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/cainiaoyo.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "capacity_upgrade": {
+    "borrowed": false,
+    "id": "capacity_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/capacity_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "charged_lightning_rod": {
+    "borrowed": false,
+    "id": "charged_lightning_rod",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/charged_lightning_rod_side.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "concentrated_solar_panel": {
+    "borrowed": false,
+    "id": "concentrated_solar_panel",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/time1_top.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "crafting_pattern": {
+    "borrowed": true,
+    "id": "crafting_pattern",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/paper.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "creative_energy_cell": {
+    "borrowed": false,
+    "id": "creative_energy_cell",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/creative_energy_cell_side.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "creative_solar_panel": {
+    "borrowed": true,
+    "id": "creative_solar_panel",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/block/diamond_block.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "creative_upgrade": {
+    "borrowed": false,
+    "id": "creative_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/creative_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "crystal_incubator": {
+    "borrowed": false,
+    "id": "crystal_incubator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/crystal_incubator.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "dimensional_collapse_solar_panel": {
+    "borrowed": false,
+    "id": "dimensional_collapse_solar_panel",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_gel_generator_top.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "eclipsealloy_wrench": {
+    "borrowed": false,
+    "id": "eclipsealloy_wrench",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/eclipsealloy_wrench.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "elder_guardian_essence": {
+    "borrowed": false,
+    "id": "elder_guardian_essence",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/item/elder_guardian_essence.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "ender_dragon_essence": {
+    "borrowed": false,
+    "id": "ender_dragon_essence",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/item/ender_dragon_essence.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "ender_dragon_spawn_egg": {
+    "borrowed": true,
+    "id": "ender_dragon_spawn_egg",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/spawn_egg.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/spawn_egg_overlay.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "energy_brewing_upgrade": {
+    "borrowed": false,
+    "id": "energy_brewing_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/energy_brewing_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "energy_overload_upgrade": {
+    "borrowed": false,
+    "id": "energy_overload_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/energy_overload_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "entity_acceleration_upgrade": {
+    "borrowed": false,
+    "id": "entity_acceleration_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/entity_acceleration_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "entity_suppressor": {
+    "borrowed": false,
+    "id": "entity_suppressor",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/entity_suppressor.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "essence_conversion_upgrade": {
+    "borrowed": false,
+    "id": "essence_conversion_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/essence_conversion_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "extended_bio_crusher": {
+    "borrowed": false,
+    "id": "extended_bio_crusher",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/advanced_bio_crusher_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_bio_crusher_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_bio_crusher_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "extended_bio_extractor": {
+    "borrowed": false,
+    "id": "extended_bio_extractor",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/bio_extractor_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_bio_extractor_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_bio_extractor_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "extended_block_breaker": {
+    "borrowed": false,
+    "id": "extended_block_breaker",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/blockbreakert3/blockbreakert3_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/blockbreakert3/blockbreakert3_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "extended_block_placer": {
+    "borrowed": false,
+    "id": "extended_block_placer",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/blockplacert3/blockplacert3_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/blockplacert3/blockplacert3_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "extended_block_swapper": {
+    "borrowed": false,
+    "id": "extended_block_swapper",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/blockswappert3/blockswappert3_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/blockswappert3/blockswappert3_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "extended_clicker": {
+    "borrowed": false,
+    "id": "extended_clicker",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/clickert3/clickert3_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/clickert3/clickert3_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "extended_dropper": {
+    "borrowed": false,
+    "id": "extended_dropper",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/droppert3/droppert3_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/droppert3/droppert3_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "extended_energy_transmitter": {
+    "borrowed": true,
+    "id": "extended_energy_transmitter",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/block/energytransmitter.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "extended_entity_accelerator": {
+    "borrowed": false,
+    "id": "extended_entity_accelerator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_entity_accelerator_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_entity_accelerator_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "extended_experience_holder": {
+    "borrowed": true,
+    "id": "extended_experience_holder",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/block/experienceholder.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "extended_fluid_collector": {
+    "borrowed": false,
+    "id": "extended_fluid_collector",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/fluidcollectort3/fluidcollectort3_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/fluidcollectort3/fluidcollectort3_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "extended_fluid_generator": {
+    "borrowed": true,
+    "id": "extended_fluid_generator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/block/generatorfluidt1_side.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "extended_fluid_mixer": {
+    "borrowed": false,
+    "id": "extended_fluid_mixer",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_fluid_receiver_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_fluid_receiver_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_fluid_receiver_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "extended_fluid_placer": {
+    "borrowed": false,
+    "id": "extended_fluid_placer",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/fluidplacert3/fluidplacert3_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/fluidplacert3/fluidplacert3_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "extended_fluid_receiver": {
+    "borrowed": false,
+    "id": "extended_fluid_receiver",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_fluid_receiver_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_fluid_receiver_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_fluid_receiver_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "extended_fluid_sender": {
+    "borrowed": false,
+    "id": "extended_fluid_sender",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_fluid_sender_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_fluid_sender_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_fluid_sender_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "extended_fluid_stabilizer": {
+    "borrowed": false,
+    "id": "extended_fluid_stabilizer",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/basic_fluid_stabilizer_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_fluid_stabilizer_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_fluid_stabilizer_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "extended_gel_generator": {
+    "borrowed": false,
+    "id": "extended_gel_generator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_gel_generator_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_gel_generator_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_gel_generator_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "extended_generator": {
+    "borrowed": true,
+    "id": "extended_generator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/block/generatort1_side.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "extended_glue_activator": {
+    "borrowed": false,
+    "id": "extended_glue_activator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_glue_activator_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_glue_activator_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_glue_activator_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "extended_infusion_machine": {
+    "borrowed": false,
+    "id": "extended_infusion_machine",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/infusion_machine_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_infusion_machine_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_infusion_machine_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "extended_item_receiver": {
+    "borrowed": false,
+    "id": "extended_item_receiver",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_item_receiver_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_item_receiver_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_item_receiver_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "extended_item_sender": {
+    "borrowed": false,
+    "id": "extended_item_sender",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_item_sender_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_item_sender_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_item_sender_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "extended_life_extractor": {
+    "borrowed": false,
+    "id": "extended_life_extractor",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/life_extractor_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_life_extractor_side.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_life_extractor_side.png"
+      }
+    ],
+    "shape": "orientable",
+    "unresolved": null
+  },
+  "extended_sensor": {
+    "borrowed": false,
+    "id": "extended_sensor",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/sensort3/sensort3_top.png"
+      },
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/block/sensort3/sensort3_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "extended_time_accelerator": {
+    "borrowed": false,
+    "id": "extended_time_accelerator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/time2_top.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/time2_side.png"
+      }
+    ],
+    "shape": "cube_column",
+    "unresolved": null
+  },
+  "extended_time_freezer": {
+    "borrowed": false,
+    "id": "extended_time_freezer",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/extended_time_freezer_clock_top.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "extended_upgrade": {
+    "borrowed": false,
+    "id": "extended_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/extended_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "factory_package": {
+    "borrowed": false,
+    "id": "factory_package",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/factory_package.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "factory_packer": {
+    "borrowed": false,
+    "id": "factory_packer",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/factory_packer.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "filter_upgrade": {
+    "borrowed": false,
+    "id": "filter_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/filter_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "fluid_storage_upgrade": {
+    "borrowed": false,
+    "id": "fluid_storage_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/fluid_storage_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "fluid_upgrade": {
+    "borrowed": false,
+    "id": "fluid_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/fluid_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "fortune_upgrade": {
+    "borrowed": false,
+    "id": "fortune_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/fortune_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "generator_upgrade": {
+    "borrowed": false,
+    "id": "generator_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/generator_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "greenhouse": {
+    "borrowed": true,
+    "id": "greenhouse",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/block/eclipsealloy_block.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "guide": {
+    "borrowed": false,
+    "id": "guide",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/capacity_upgrade.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "large_fuel_canister": {
+    "borrowed": false,
+    "id": "large_fuel_canister",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/large_fuel_canister.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "large_greenhouse": {
+    "borrowed": false,
+    "id": "large_greenhouse",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/large_greenhouse_glass_front.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "large_greenhouse_part": {
+    "borrowed": false,
+    "id": "large_greenhouse_part",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/large_greenhouse_glass_front.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "large_mineral_extractor": {
+    "borrowed": false,
+    "id": "large_mineral_extractor",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/large_mineral_extractor_front.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "large_mineral_extractor_part": {
+    "borrowed": false,
+    "id": "large_mineral_extractor_part",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/large_mineral_extractor_front.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "large_pocket_generator": {
+    "borrowed": false,
+    "id": "large_pocket_generator",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/large_pocket_generator.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "large_potion_canister": {
+    "borrowed": false,
+    "id": "large_potion_canister",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/large_potion_canister.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "life_apple": {
+    "borrowed": false,
+    "id": "life_apple",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/item/life_apple.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "life_breeder": {
+    "borrowed": false,
+    "id": "life_breeder",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/life_breeder.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "life_fluid_block": {
+    "borrowed": false,
+    "id": "life_fluid_block",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/life_fluid_still.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "life_fluid_bucket": {
+    "borrowed": false,
+    "id": "life_fluid_bucket",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/item/life_fluid_bucket.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "life_synthesis_part": {
+    "borrowed": false,
+    "id": "life_synthesis_part",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/life_synthesis_panel.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "life_synthesis_vat": {
+    "borrowed": false,
+    "id": "life_synthesis_vat",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/life_synthesis_frame.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "loot_fabricator": {
+    "borrowed": false,
+    "id": "loot_fabricator",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/loot_fabricator.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "looting_upgrade": {
+    "borrowed": true,
+    "id": "looting_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/item/abilityupgrades/potionarrow.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "maiqilin_fumo": {
+    "borrowed": false,
+    "id": "maiqilin_fumo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/maiqilin_fumo.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "mineral_extractor": {
+    "borrowed": true,
+    "id": "mineral_extractor",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/block/eclipsealloy_block.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "mineral_survey": {
+    "borrowed": false,
+    "id": "mineral_survey",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/mineral_survey.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "mixing_upgrade": {
+    "borrowed": false,
+    "id": "mixing_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/mixing_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "overclock_upgrade": {
+    "borrowed": false,
+    "id": "overclock_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/overclock_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "player_clone_module": {
+    "borrowed": false,
+    "id": "player_clone_module",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/player_clone_module.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "precision_upgrade": {
+    "borrowed": false,
+    "id": "precision_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/precision_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "range_blocker": {
+    "borrowed": false,
+    "id": "range_blocker",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/range_blocker.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "range_upgrade": {
+    "borrowed": false,
+    "id": "range_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/range_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "repair_talisman": {
+    "borrowed": false,
+    "id": "repair_talisman",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/repair_talisman.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "seed_conversion_upgrade": {
+    "borrowed": false,
+    "id": "seed_conversion_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/seed_conversion_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "sharpness_upgrade": {
+    "borrowed": true,
+    "id": "sharpness_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/item/abilityupgrades/negatefalldamage.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "singularity_solar_panel": {
+    "borrowed": false,
+    "id": "singularity_solar_panel",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/time2/time2_top.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "stellar_fusion_solar_panel": {
+    "borrowed": false,
+    "id": "stellar_fusion_solar_panel",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/advanced_gel_generator_top.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "thunderstorm_upgrade": {
+    "borrowed": true,
+    "id": "thunderstorm_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/overclock_upgrade.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/block/lightning_rod.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "time_fluid_catalyst": {
+    "borrowed": false,
+    "id": "time_fluid_catalyst",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/time_fluid_catalyst.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "time_freezer": {
+    "borrowed": false,
+    "id": "time_freezer",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/time_freezer_clock_top.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "time_multitool": {
+    "borrowed": true,
+    "id": "time_multitool",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/justdirethings/textures/item/eclipsealloy_paxel.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "ultimate_capacity_upgrade": {
+    "borrowed": false,
+    "id": "ultimate_capacity_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/ultimate_capacity_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "ultimate_essence_conversion_upgrade": {
+    "borrowed": false,
+    "id": "ultimate_essence_conversion_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/ultimate_essence_conversion_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "ultimate_mixing_parallel_upgrade": {
+    "borrowed": false,
+    "id": "ultimate_mixing_parallel_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/mixing_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "ultimate_overclock_upgrade": {
+    "borrowed": false,
+    "id": "ultimate_overclock_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/ultimate_overclock_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "ultimate_portal_gun": {
+    "borrowed": false,
+    "id": "ultimate_portal_gun",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/ultimate_portal_gun/base.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  },
+  "ultimate_time_wand": {
+    "borrowed": false,
+    "id": "ultimate_time_wand",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/ultimate_time_wand.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "underclock_upgrade": {
+    "borrowed": false,
+    "id": "underclock_upgrade",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/underclock_upgrade.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "upgrade_storage": {
+    "borrowed": false,
+    "id": "upgrade_storage",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/item/upgrade_storage.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "wither_essence": {
+    "borrowed": false,
+    "id": "wither_essence",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": [
+          16,
+          16
+        ],
+        "strip": true,
+        "texture": "assets/jdte/textures/item/wither_essence.png"
+      }
+    ],
+    "shape": "item",
+    "unresolved": null
+  },
+  "wither_spawn_egg": {
+    "borrowed": true,
+    "id": "wither_spawn_egg",
+    "kind": "item",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/spawn_egg.png"
+      },
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/minecraft/textures/item/spawn_egg_overlay.png"
+      }
+    ],
+    "shape": "override",
+    "unresolved": null
+  },
+  "xingye_fumo": {
+    "borrowed": false,
+    "id": "xingye_fumo",
+    "kind": "block",
+    "layers": [
+      {
+        "frame": null,
+        "strip": false,
+        "texture": "assets/jdte/textures/block/xingye_fumo.png"
+      }
+    ],
+    "shape": "noncube",
+    "unresolved": null
+  }
+}

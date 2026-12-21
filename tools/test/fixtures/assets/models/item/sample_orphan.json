@@ -1,0 +1,6 @@
+{
+  "parent": "justdirethings:item/missing_model",
+  "textures": {
+    "layer0": "jdte:item/sample_orphan"
+  }
+}

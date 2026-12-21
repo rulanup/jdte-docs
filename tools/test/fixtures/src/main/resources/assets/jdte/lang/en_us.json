@@ -1,0 +1,14 @@
+{
+  "block.jdte.sample_machine": "Sample Machine",
+  "item.jdte.sample_item": "Sample Item",
+  "item.jdte.guide.tooltip": "Guide tooltip",
+  "item.jdte.patchouli_guide.name": "Sample Guide",
+  "item.jdte.patchouli_guide.landing": "Guide landing",
+  "config.jdte.jdte.sample": "Sample Settings",
+  "config.jdte.jdte.sample.alpha": "Alpha",
+  "config.jdte.jdte.sample.alpha.desc": "Alpha description",
+  "config.jdte.jdte.sample.alpha.tooltip": "Alpha tooltip",
+  "config.jdte.jdte.sample.beta": "Beta",
+  "config.jdte.jdte.other": "Other Settings",
+  "config.jade.plugin_jdte.sample": "Jade plugin sample"
+}

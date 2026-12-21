@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "b": "jdte:item/sample_item"
+  }
+}

@@ -1,0 +1,33 @@
+## 安装与检查
+
+1. 使用 Java 21 启动 Minecraft 1.21.1，选择 NeoForge 实例。
+2. 先安装 [Just Dire Things](https://www.curseforge.com/minecraft/mc-mods/just-dire-things)，再从 [JDTE 发布页](https://github.com/rulanup/JDTE/releases)下载主模组。将两个模组的运行用 JAR 放入实例的 `mods` 目录。
+3. 多人游戏的客户端和服务端都需要安装。启动后在模组列表中查找 **JDT Extras**。若装有 JEI，可搜索 `@jdte` 查找物品和配方。
+
+::: tip 关于 AE2 加速
+主模组可以独立于 AE2 运行。要加速整个 ME 网络，需要在两端额外安装 AE2 和同版本的 JDTE-AE 附属。单独安装主模组时，[AE 加速升级](/upgrades/ae-acceleration-upgrade.html)仍能加速兼容的单个设备。
+:::
+
+## 第一条生产线
+
+### 制造时间流体
+
+先用多态催化剂和时间水晶合成[时间流体催化剂](/items/time-fluid-catalyst.html)。将它放入[流体稳定器](/machines/fluid-stabilizer.html)，在作用范围内准备水源。初级机型无需 FE。想在机器内部完成转换，也可以给[流体混合器](/machines/fluid-mixer.html)供水、供电并放入催化剂。
+
+### 加快机器运行
+
+把时间流体送入[初级时间加速器](/time/time-accelerator.html#basic_time_accelerator)，让范围覆盖需要加速的机器。它默认以 16 倍运行。两台 16 倍设备重叠时，目标共用一次原生更新，合计 31 倍。
+
+### 调整产能
+
+先观察原料、储能和输出空间。储能见底时先补足供电，输出堵塞时增加[物品接收器](/logistics/item-receiver.html)或开启自动输出。资源充足后，再按需安装[超频升级](/upgrades/overclock-upgrade.html)。
+
+## 新版机器界面
+
+温室、灌注机、流体混合器、生命合成舱、生物工厂、战利品制造机和矿物提取机采用统一布局。左侧查看能量和流体，中间查看处理进度，右侧调整设置。下方输出仓在一屏内展示所有槽位，灰色层级可用容量升级解锁。手持桶或流体容器点击界面的储罐即可装入或取出允许交换的流体。
+
+## 找不到配方时
+
+- 先检查需要的联动模组是否已安装。配方图旁会标出来自模组条件的要求。
+- 机器加工、动态战利品和整合包修改后的配方以游戏中加载的 JEI 数据为准。
+- 如果服务器禁用了机器或配方，请查看[通用配置](/config.html#common-content)中的禁用清单。

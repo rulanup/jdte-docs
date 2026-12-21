@@ -1,0 +1,600 @@
+capacity_upgrade:
+  category: upgrades
+  page: upgrades/capacity-upgrade
+  summary: 让机器容纳更多 FE 和流体，部分生产机器还能解锁输出槽。
+  limit: "3"
+  target: 通用
+ultimate_capacity_upgrade:
+  category: upgrades
+  page: upgrades/ultimate-capacity-upgrade
+  summary: 大幅提高储量，并一次解锁支持机器的全部输出槽。
+  limit: "1"
+  target: 通用
+overclock_upgrade:
+  category: upgrades
+  page: upgrades/overclock-upgrade
+  summary: 把普通机器的间隔缩短到 1 tick，每 tick 执行两次。
+  limit: "1"
+  target: 调速
+ultimate_overclock_upgrade:
+  category: upgrades
+  page: upgrades/ultimate-overclock-upgrade
+  summary: 以更高的耗电量换取每 tick 10 次操作，也可强化时间手杖。
+  limit: "1"
+  target: 调速
+underclock_upgrade:
+  category: upgrades
+  page: upgrades/underclock-upgrade
+  summary: 让低负载设备每 40 tick 工作一次，降低单次能耗。
+  limit: "1"
+  target: 调速
+fluid_upgrade:
+  category: upgrades
+  page: upgrades/fluid-upgrade
+  summary: 每张翻倍机器的流体容量，适合需要持续供液的生产线。
+  limit: "3"
+  target: 流体
+fluid_storage_upgrade:
+  category: upgrades
+  page: upgrades/fluid-storage-upgrade
+  summary: 给点击器添加内部储罐，自动补充槽位中的流体容器。
+  limit: "1"
+  target: 点击器
+generator_upgrade:
+  category: upgrades
+  page: upgrades/generator-upgrade
+  summary: 消耗双倍燃料，获得三倍发电量。
+  limit: "1"
+  target: 发电机
+range_upgrade:
+  category: upgrades
+  page: upgrades/range-upgrade
+  summary: 扩大区域机器可设置的作用范围。
+  limit: "2"
+  target: 区域机器
+filter_upgrade:
+  category: upgrades
+  page: upgrades/filter-upgrade
+  summary: 每张增加 9 个过滤槽，方便设置更长的过滤清单。
+  limit: "2"
+  target: 过滤
+creative_upgrade:
+  category: upgrades
+  page: upgrades/creative-upgrade
+  summary: 免除受支持设备的能量消耗，并提供超频效果。
+  limit: "1"
+  target: 通用
+fortune_upgrade:
+  category: upgrades
+  page: upgrades/fortune-upgrade
+  summary: 提高凝胶产量或晶体采收时的时运等级。
+  limit: "8"
+  target: 采收
+precision_upgrade:
+  category: upgrades
+  page: upgrades/precision-upgrade
+  summary: 让水晶培育机以精准采集方式收获晶体。
+  limit: "1"
+  target: 水晶培育机
+ae_acceleration_upgrade:
+  category: upgrades
+  page: upgrades/ae-acceleration-upgrade
+  summary: 用时间加速器推动 AE2 设备，装配套附属后可加速整个网络。
+  limit: "1"
+  target: AE2
+ae_crafting_read_upgrade:
+  category: upgrades
+  page: upgrades/ae-crafting-read-upgrade
+  summary: 读取绑定网络的合成任务，只在有任务时运行机器。
+  limit: "1"
+  target: AE2
+ae_output_upgrade:
+  category: upgrades
+  page: upgrades/ae-output-upgrade
+  summary: 把机器产物直接送入绑定的 ME 网络。
+  limit: "1"
+  target: AE2
+advanced_ae_output_upgrade:
+  category: upgrades
+  page: upgrades/advanced-ae-output-upgrade
+  summary: 加快物品和流体回传，适合高吞吐量生产线。
+  limit: "1"
+  target: AE2
+ae_extraction_upgrade:
+  category: upgrades
+  page: upgrades/ae-extraction-upgrade
+  summary: 从绑定的 ME 网络为随身设备补充流体或能量。
+  limit: "1"
+  target: AE2
+entity_acceleration_upgrade:
+  category: upgrades
+  page: upgrades/entity-acceleration-upgrade
+  summary: 通过锻造让时间工具支持实体加速。
+  limit: "1"
+  target: 时间工具
+essence_conversion_upgrade:
+  category: upgrades
+  page: upgrades/essence-conversion-upgrade
+  summary: 将温室收获的精华按合成样板转成目标物品。
+  limit: "1"
+  target: 温室
+seed_conversion_upgrade:
+  category: upgrades
+  page: upgrades/seed-conversion-upgrade
+  summary: 将温室产出的多余种子转化为精华。
+  limit: "1"
+  target: 温室
+looting_upgrade:
+  category: upgrades
+  page: upgrades/looting-upgrade
+  summary: 增加生物粉碎机或战利品制造机的额外掉落。
+  limit: 6 / 3
+  target: 战利品
+sharpness_upgrade:
+  category: upgrades
+  page: upgrades/sharpness-upgrade
+  summary: 提高生物粉碎机每次攻击造成的伤害。
+  limit: "6"
+  target: 生物粉碎机
+energy_brewing_upgrade:
+  category: upgrades
+  page: upgrades/energy-brewing-upgrade
+  summary: 用 FE 代替烈焰粉为高级炼药机充能。
+  limit: "1"
+  target: 高级炼药机
+energy_overload_upgrade:
+  category: upgrades
+  page: upgrades/energy-overload-upgrade
+  summary: 解除能量传输器的单次和每 tick 传输限制。
+  limit: "1"
+  target: 能量传输器
+upgrade_storage:
+  category: upgrades
+  page: upgrades/upgrade-storage
+  summary: 手持右键打开 20 格升级存储空间，每格最多 64 张。
+  limit: —
+  target: 收纳
+advanced_upgrade_storage:
+  category: upgrades
+  page: upgrades/upgrade-storage
+  summary: 在 36 个槽位中收纳升级，打开机器时可从侧栏直接安装。
+  limit: —
+  target: 收纳
+thunderstorm_upgrade:
+  category: upgrades
+  page: upgrades/thunderstorm-upgrade
+  summary: 让带电引雷针在晴天或其他维度也能工作。
+  limit: "1"
+  target: 带电引雷针
+mixing_upgrade:
+  category: upgrades
+  page: upgrades/mixing-upgrade
+  summary: 让流体混合器一次最多处理 8 批配方。
+  limit: "1"
+  target: 流体混合器
+ultimate_mixing_parallel_upgrade:
+  category: upgrades
+  page: upgrades/ultimate-mixing-parallel-upgrade
+  summary: 按输入、储能和输出空间确定实际并行批数。
+  limit: "1"
+  target: 流体混合器
+advanced_essence_conversion_upgrade:
+  category: upgrades
+  page: upgrades/advanced-essence-conversion-upgrade
+  summary: 为一张精华转化卡绑定最多 3 个合成样板。
+  limit: "1"
+  target: 温室
+ultimate_essence_conversion_upgrade:
+  category: upgrades
+  page: upgrades/ultimate-essence-conversion-upgrade
+  summary: 在同一张卡上管理大量样板，保留锻造前的绑定。
+  limit: "1"
+  target: 温室
+basic_time_accelerator:
+  category: time
+  page: time/time-accelerator
+  summary: 只消耗时间流体，默认加速到 16 倍，超频后为 32 倍。
+advanced_time_accelerator:
+  category: time
+  page: time/time-accelerator
+  summary: 用 FE 和时间流体加速到 64 倍，超频后为 128 倍。
+extended_time_accelerator:
+  category: extended
+  page: time/time-accelerator
+  summary: 提供 8 个升级槽，超频后最高可达 1024 倍。
+advanced_entity_accelerator:
+  category: time
+  page: time/entity-accelerator
+  summary: 在选区内加快生物更新，用刷怪蛋筛选目标。
+extended_entity_accelerator:
+  category: extended
+  page: time/entity-accelerator
+  summary: 在选区内加快生物更新，用刷怪蛋筛选目标。
+time_freezer:
+  category: time
+  page: time/time-freezer
+  summary: 分别锁定当前维度的昼夜时间和天气。
+extended_time_freezer:
+  category: extended
+  page: time/time-freezer
+  summary: 分别锁定当前维度的昼夜时间和天气。
+concentrated_solar_panel:
+  category: time
+  page: time/solar-panels
+  summary: 按光照发电，用内置缓冲储存暂时用不完的 FE。
+singularity_solar_panel:
+  category: time
+  page: time/solar-panels
+  summary: 按光照发电，用内置缓冲储存暂时用不完的 FE。
+stellar_fusion_solar_panel:
+  category: time
+  page: time/solar-panels
+  summary: 按光照发电，用内置缓冲储存暂时用不完的 FE。
+dimensional_collapse_solar_panel:
+  category: time
+  page: time/solar-panels
+  summary: 按光照发电，用内置缓冲储存暂时用不完的 FE。
+creative_solar_panel:
+  category: time
+  page: time/solar-panels
+  summary: 不受昼夜、天空或高度限制的创造模式电源。
+advanced_bio_crusher:
+  category: machines
+  page: machines/bio-crusher
+  summary: 用模拟玩家攻击收集战利品，把经验转成经验流体。
+extended_bio_crusher:
+  category: extended
+  page: machines/bio-crusher
+  summary: 用模拟玩家攻击收集战利品，把经验转成经验流体。
+advanced_bio_extractor:
+  category: machines
+  page: machines/bio-extractor
+  summary: 从活体生物身上采集牛奶、羊毛和鸡蛋等资源。
+extended_bio_extractor:
+  category: extended
+  page: machines/bio-extractor
+  summary: 从活体生物身上采集牛奶、羊毛和鸡蛋等资源。
+advanced_gel_generator:
+  category: machines
+  page: machines/gel-generator
+  summary: 根据投入的物品生成凝胶产物，支持时运升级。
+extended_gel_generator:
+  category: extended
+  page: machines/gel-generator
+  summary: 根据投入的物品生成凝胶产物，支持时运升级。
+basic_glue_activator:
+  category: machines
+  page: machines/glue-activator
+  summary: 自动激活选区内的 JDT 粘胶方块。
+advanced_glue_activator:
+  category: machines
+  page: machines/glue-activator
+  summary: 自动激活选区内的 JDT 粘胶方块。
+extended_glue_activator:
+  category: extended
+  page: machines/glue-activator
+  summary: 自动激活选区内的 JDT 粘胶方块。
+basic_fluid_stabilizer:
+  category: machines
+  page: machines/fluid-stabilizer
+  summary: 借助催化剂转换世界中的流体源方块。
+advanced_fluid_stabilizer:
+  category: machines
+  page: machines/fluid-stabilizer
+  summary: 借助催化剂转换世界中的流体源方块。
+extended_fluid_stabilizer:
+  category: extended
+  page: machines/fluid-stabilizer
+  summary: 借助催化剂转换世界中的流体源方块。
+advanced_fluid_mixer:
+  category: machines
+  page: machines/fluid-mixer
+  summary: 在机器内混合流体，可用水和催化剂生产时间流体。
+extended_fluid_mixer:
+  category: extended
+  page: machines/fluid-mixer
+  summary: 在机器内混合流体，可用水和催化剂生产时间流体。
+advanced_infusion_machine:
+  category: machines
+  page: machines/infusion-machine
+  summary: 把流体灌入物品，制作生命苹果和刷怪蛋。
+extended_infusion_machine:
+  category: extended
+  page: machines/infusion-machine
+  summary: 把流体灌入物品，制作生命苹果和刷怪蛋。
+advanced_potion_brewer:
+  category: machines
+  page: machines/potion-brewer
+  summary: 按顺序添加酿造材料，自动完成多步药水配方。
+loot_fabricator:
+  category: machines
+  page: machines/loot-fabricator
+  summary: 用可复用的刷怪蛋模板生产对应生物的掉落物。
+advanced_life_extractor:
+  category: machines
+  page: machines/life-extractor
+  summary: 按目标的剩余生命值提取生命流体，不产生战利品。
+extended_life_extractor:
+  category: extended
+  page: machines/life-extractor
+  summary: 按目标的剩余生命值提取生命流体，不产生战利品。
+life_breeder:
+  category: machines
+  page: machines/life-breeder
+  summary: 自动喂食、繁殖和催熟动物，收集周围的产物。
+life_synthesis_vat:
+  category: machines
+  page: machines/life-synthesis-vat
+  summary: 批量处理培养材料，持续生产生命流体。
+life_synthesis_part:
+  category: machines
+  page: machines/life-synthesis-vat
+  summary: 放置主机时自动形成，不能单独合成。
+greenhouse:
+  category: machines
+  page: machines/greenhouse
+  summary: 放入可复用的作物、花朵或树苗模板，自动收获产物。
+large_greenhouse:
+  category: machines
+  page: machines/large-greenhouse
+  summary: 在一座玻璃温室里并行种植九组植物。
+large_greenhouse_part:
+  category: machines
+  page: machines/large-greenhouse
+  summary: 放置主机时自动形成，不能单独合成。
+mineral_extractor:
+  category: machines
+  page: machines/mineral-extractor
+  summary: 根据矿物清单记录的群系生成矿石，基础生产只需 FE。
+large_mineral_extractor:
+  category: machines
+  page: machines/large-mineral-extractor
+  summary: 合并四份矿物清单，在一套结构内集中提取矿物。
+large_mineral_extractor_part:
+  category: machines
+  page: machines/large-mineral-extractor
+  summary: 放置主机时自动形成，不能单独合成。
+bio_factory:
+  category: machines
+  page: machines/bio-factory
+  summary: 以动物或蜜蜂样本生产物品和流体，无需在世界中饲养。
+crystal_incubator:
+  category: machines
+  page: machines/crystal-incubator
+  summary: 加快晶芽生长，自动采收成熟晶簇。
+charged_lightning_rod:
+  category: machines
+  page: machines/charged-lightning-rod
+  summary: 消耗 FE 生成真实闪电，支持独立开关闪电画面和声音。
+extended_clicker:
+  category: extended
+  page: extended/extended-machines
+  summary: 模拟使用手中物品，支持安装存储流体升级。
+extended_generator:
+  category: extended
+  page: extended/extended-machines
+  summary: 以固体燃料发电，支持发电机升级。
+extended_experience_holder:
+  category: extended
+  page: extended/extended-machines
+  summary: 收集附近经验，并按所有者和目标等级设置返还经验。
+extended_fluid_generator:
+  category: extended
+  page: extended/extended-machines
+  summary: 消耗液体燃料发电，提供 8 个升级槽。
+extended_block_breaker:
+  category: extended
+  page: extended/extended-machines
+  summary: 自动破坏选区中的目标方块。
+extended_block_placer:
+  category: extended
+  page: extended/extended-machines
+  summary: 在选区内放置输入槽中的方块。
+extended_block_swapper:
+  category: extended
+  page: extended/extended-machines
+  summary: 把选区中的目标方块替换成指定方块。
+extended_dropper:
+  category: extended
+  page: extended/extended-machines
+  summary: 按设定条件向世界中投出物品。
+extended_sensor:
+  category: extended
+  page: extended/extended-machines
+  summary: 检测选区内的目标，联动红石设备。
+extended_fluid_collector:
+  category: extended
+  page: extended/extended-machines
+  summary: 从选区中收集流体源方块。
+extended_fluid_placer:
+  category: extended
+  page: extended/extended-machines
+  summary: 将储罐中的流体放置到世界中。
+extended_upgrade:
+  category: extended
+  page: extended/extended-upgrade
+  summary: 手持升级卡右键兼容的机器，在原地转换为扩展版。
+basic_item_sender:
+  category: logistics
+  page: logistics/item-sender
+  summary: 把物品送到作用范围内的目标容器。
+advanced_item_sender:
+  category: logistics
+  page: logistics/item-sender
+  summary: 把物品送到作用范围内的目标容器。
+extended_item_sender:
+  category: extended
+  page: logistics/item-sender
+  summary: 把物品送到作用范围内的目标容器。
+basic_item_receiver:
+  category: logistics
+  page: logistics/item-receiver
+  summary: 从作用范围内的容器收取物品。
+advanced_item_receiver:
+  category: logistics
+  page: logistics/item-receiver
+  summary: 从作用范围内的容器收取物品。
+extended_item_receiver:
+  category: extended
+  page: logistics/item-receiver
+  summary: 从作用范围内的容器收取物品。
+basic_fluid_sender:
+  category: logistics
+  page: logistics/fluid-sender
+  summary: 向附近的容器输送流体，适合集中供液。
+advanced_fluid_sender:
+  category: logistics
+  page: logistics/fluid-sender
+  summary: 向附近的容器输送流体，适合集中供液。
+extended_fluid_sender:
+  category: extended
+  page: logistics/fluid-sender
+  summary: 向附近的容器输送流体，适合集中供液。
+basic_fluid_receiver:
+  category: logistics
+  page: logistics/fluid-receiver
+  summary: 从附近容器抽取流体，汇入机器储罐。
+advanced_fluid_receiver:
+  category: logistics
+  page: logistics/fluid-receiver
+  summary: 从附近容器抽取流体，汇入机器储罐。
+extended_fluid_receiver:
+  category: extended
+  page: logistics/fluid-receiver
+  summary: 从附近容器抽取流体，汇入机器储罐。
+advanced_item_collector:
+  category: logistics
+  page: logistics/item-collector
+  summary: 收集附近的掉落物，可将物品直接送入 ME 网络。
+advanced_energy_transmitter:
+  category: logistics
+  page: logistics/energy-transmitter
+  summary: 为选区设备分配 FE，高级版还能跨维度给玩家装备充电。
+extended_energy_transmitter:
+  category: extended
+  page: logistics/energy-transmitter
+  summary: 为选区供电，沿用 JDT 无线传电器的红石和过滤规则。
+factory_packer:
+  category: logistics
+  page: logistics/factory-packer
+  summary: 选定工厂区域并打包，连同机器数据一起搬迁。
+entity_suppressor:
+  category: logistics
+  page: logistics/entity-suppressor
+  summary: 控制区域内实体的更新、生成和渲染。
+range_blocker:
+  category: logistics
+  page: logistics/range-blocker
+  summary: 限制实体越界，屏蔽磁铁吸取或局部声音。
+creative_energy_cell:
+  category: logistics
+  page: logistics/creative-energy-cell
+  summary: 持续向六个方向输出无限 FE，用于创造模式测试。
+player_clone_module:
+  category: items
+  page: items/player-clone-module
+  summary: 部署分身，切换视角、互传物品，录制并回放操作。
+eclipsealloy_wrench:
+  category: items
+  page: items/eclipsealloy-wrench
+  summary: 旋转或拆卸机器、选择区域，批量调整机器设置。
+advanced_machine_settings_copier:
+  category: items
+  page: items/eclipsealloy-wrench
+  summary: 复制机器配置，并按目标机器需要补齐或退回升级卡。
+ultimate_time_wand:
+  category: items
+  page: items/ultimate-time-wand
+  summary: 手动加速单个目标，可用升级卡提高倍率上限。
+time_multitool:
+  category: items
+  page: items/time-multitool
+  summary: 一件工具完成挖掘、伐木、铲土和耕作，按方块消耗时间流体。
+ultimate_portal_gun:
+  category: items
+  page: items/ultimate-portal-gun
+  summary: 保存多个传送点，编辑坐标并在维度间传送。
+big_fluid_tank:
+  category: items
+  page: items/big-fluid-tank
+  summary: 随身储存流体，选择为哪些设备自动补充。
+large_fuel_canister:
+  category: items
+  page: items/large-fuel-canister
+  summary: 携带更多燃料，配合便携发电机使用。
+large_pocket_generator:
+  category: items
+  page: items/large-pocket-generator
+  summary: 用随身燃料发电，储能容量为基础版的四倍。
+large_potion_canister:
+  category: items
+  page: items/large-potion-canister
+  summary: 用一个容器携带最多 4,000 mB 药水。
+mineral_survey:
+  category: items
+  page: items/mineral-survey
+  summary: 记录当前群系的矿物组成，作为提取机的生产依据。
+crafting_pattern:
+  category: items
+  page: items/crafting-pattern
+  summary: 用九宫格记录配方，在铁砧上绑定精华转化升级。
+time_fluid_catalyst:
+  category: items
+  page: items/time-fluid-catalyst
+  summary: 让流体稳定器或混合器把水转成时间流体。
+life_apple:
+  category: items
+  page: items/life-apple
+  summary: 从苹果灌注而成，食用后永久增加生命和防御属性。
+life_fluid_bucket:
+  category: items
+  page: items/life-fluid-bucket
+  summary: 运送生命流体，为灌注机和战利品制造机供液。
+wither_essence:
+  category: items
+  page: items/boss-essences
+  summary: 生物粉碎机击杀凋灵时有 5% 基础概率掉落。
+ender_dragon_essence:
+  category: items
+  page: items/boss-essences
+  summary: 生物粉碎机击杀末影龙时有 10% 基础概率掉落。
+elder_guardian_essence:
+  category: items
+  page: items/boss-essences
+  summary: 由生物粉碎机击杀远古守卫者获得。
+wither_spawn_egg:
+  category: items
+  page: items/spawn-eggs
+  summary: 把精华灌注成刷怪蛋，供战利品制造机重复使用。
+ender_dragon_spawn_egg:
+  category: items
+  page: items/spawn-eggs
+  summary: 把精华灌注成刷怪蛋，供战利品制造机重复使用。
+repair_talisman:
+  category: items
+  page: items/repair-talisman
+  summary: 从背包中的储能物品取电，定期修复受损装备。
+factory_package:
+  category: items
+  page: items/factory-package
+  summary: 保存一座已打包的工厂，预览、旋转后放置到新位置。
+guide:
+  category: items
+  page: items/guide
+  summary: 在游戏中查阅机器说明、升级规则和配方。
+life_fluid_block:
+  category: machines
+  page: machines
+  summary: 生命提取器和生命合成舱的产物，可用于灌注和制造战利品。
+xingye_fumo:
+  category: items
+  page: items
+  summary: 装饰玩偶默认隐藏。将 jdte.content.showFumoDolls 设为 true 并重新进入世界后即可显示。
+cainiaoyo_fumo:
+  category: items
+  page: items
+  summary: 装饰玩偶默认隐藏。将 jdte.content.showFumoDolls 设为 true 并重新进入世界后即可显示。
+maiqilin_fumo:
+  category: items
+  page: items
+  summary: 装饰玩偶默认隐藏。将 jdte.content.showFumoDolls 设为 true 并重新进入世界后即可显示。

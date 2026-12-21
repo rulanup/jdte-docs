@@ -1,0 +1,6 @@
+{
+  "parent": "jdte:item/sample_ref_base",
+  "textures": {
+    "a": "#b"
+  }
+}

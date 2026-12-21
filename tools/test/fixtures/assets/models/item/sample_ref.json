@@ -1,0 +1,6 @@
+{
+  "parent": "jdte:item/sample_ref_mid",
+  "textures": {
+    "layer0": "#a"
+  }
+}

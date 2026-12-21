@@ -1,0 +1,15 @@
+entityAccelerator:
+  title: 实体加速器
+  advancedEnergyCapacity: 高级储能上限（FE）
+  extendedEnergyCapacity: 扩展储能上限（FE）
+  baseFluidCapacity: 基础储罐容量（mB）
+  advancedDefaultMultiplier: 高级默认倍率
+  advancedMaxMultiplier: 高级倍率上限
+  advancedOverclockMultiplier: 高级超频倍率
+  extendedMaxMultiplier: 扩展倍率上限
+  extendedOverclockMultiplier: 扩展超频倍率
+  fluidCostMultiplier: 时间流体消耗倍率
+  advancedTierFluidCostMultiplier: 高级流体消耗系数
+  extendedTierFluidCostMultiplier: 扩展流体消耗系数
+  advancedMaxEntitiesPerTick: 高级每 tick 最多处理的实体数
+  extendedMaxEntitiesPerTick: 扩展每 tick 最多处理的实体数

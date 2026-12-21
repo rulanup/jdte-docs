@@ -1,0 +1,3536 @@
+{
+  "byResult": {
+    "advanced_ae_output_upgrade": [
+      {
+        "category": "misc",
+        "file": "advanced_ae_output_upgrade.json",
+        "ingredients": [
+          {
+            "item": "jdte:ae_output_upgrade"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "minecraft:nether_star"
+          },
+          {
+            "item": "justdirethings:time_crystal"
+          }
+        ],
+        "neoforge:conditions": [
+          {
+            "modid": "ae2",
+            "type": "neoforge:mod_loaded"
+          }
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_ae_output_upgrade"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "advanced_bio_crusher": [
+      {
+        "category": "misc",
+        "file": "advanced_bio_crusher.json",
+        "key": {
+          "A": {
+            "item": "minecraft:diamond"
+          },
+          "B": {
+            "item": "minecraft:gold_ingot"
+          },
+          "C": {
+            "item": "minecraft:iron_ingot"
+          },
+          "D": {
+            "item": "minecraft:nether_star"
+          }
+        },
+        "pattern": [
+          "ABA",
+          "CDC",
+          "ABA"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_bio_crusher"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_bio_extractor": [
+      {
+        "category": "misc",
+        "file": "advanced_bio_extractor.json",
+        "key": {
+          "B": {
+            "item": "minecraft:bucket"
+          },
+          "D": {
+            "item": "minecraft:diamond"
+          },
+          "E": {
+            "item": "jdte:advanced_life_extractor"
+          },
+          "R": {
+            "item": "minecraft:redstone_block"
+          },
+          "S": {
+            "item": "minecraft:shears"
+          }
+        },
+        "pattern": [
+          "SDB",
+          "RER",
+          "BDS"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_bio_extractor"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_energy_transmitter": [
+      {
+        "category": "misc",
+        "file": "advanced_energy_transmitter.json",
+        "group": "jdte",
+        "key": {
+          "C": {
+            "item": "justdirethings:energytransmitter"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal_block"
+          }
+        },
+        "pattern": [
+          "ECE",
+          "CTC",
+          "ECE"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_energy_transmitter"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_entity_accelerator": [
+      {
+        "category": "misc",
+        "file": "advanced_entity_accelerator.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_time_accelerator"
+          },
+          "C": {
+            "item": "justdirethings:time_crystal"
+          },
+          "L": {
+            "item": "minecraft:lead"
+          },
+          "U": {
+            "item": "jdte:entity_acceleration_upgrade"
+          }
+        },
+        "pattern": [
+          "CLC",
+          "UAU",
+          "CLC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_entity_accelerator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_essence_conversion_upgrade": [
+      {
+        "addition": {
+          "item": "minecraft:diamond"
+        },
+        "base": {
+          "item": "jdte:essence_conversion_upgrade"
+        },
+        "file": "advanced_essence_conversion_upgrade.json",
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_essence_conversion_upgrade"
+        },
+        "template": {
+          "item": "minecraft:netherite_upgrade_smithing_template"
+        },
+        "type": "minecraft:smithing_transform"
+      }
+    ],
+    "advanced_fluid_mixer": [
+      {
+        "category": "misc",
+        "file": "advanced_fluid_mixer.json",
+        "key": {
+          "B": {
+            "item": "minecraft:bucket"
+          },
+          "C": {
+            "item": "minecraft:cauldron"
+          },
+          "F": {
+            "item": "jdte:fluid_upgrade"
+          },
+          "G": {
+            "item": "minecraft:gold_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "GRG",
+          "BCB",
+          "GFG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_fluid_mixer"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_fluid_receiver": [
+      {
+        "category": "misc",
+        "file": "advanced_fluid_receiver.json",
+        "key": {
+          "B": {
+            "item": "jdte:basic_fluid_receiver"
+          },
+          "D": {
+            "item": "minecraft:diamond"
+          },
+          "G": {
+            "item": "minecraft:gold_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "GRG",
+          "DBD",
+          "GRG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_fluid_receiver"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_fluid_sender": [
+      {
+        "category": "misc",
+        "file": "advanced_fluid_sender.json",
+        "key": {
+          "B": {
+            "item": "jdte:basic_fluid_sender"
+          },
+          "D": {
+            "item": "minecraft:diamond"
+          },
+          "G": {
+            "item": "minecraft:gold_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "GRG",
+          "DBD",
+          "GRG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_fluid_sender"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_fluid_stabilizer": [
+      {
+        "category": "misc",
+        "file": "advanced_fluid_stabilizer.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_time_accelerator"
+          },
+          "C": {
+            "item": "justdirethings:polymorphic_catalyst"
+          },
+          "F": {
+            "item": "jdte:fluid_upgrade"
+          },
+          "R": {
+            "item": "jdte:range_upgrade"
+          },
+          "T": {
+            "item": "jdte:time_fluid_catalyst"
+          }
+        },
+        "pattern": [
+          "RFR",
+          "CAT",
+          "RFR"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_fluid_stabilizer"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_gel_generator": [
+      {
+        "category": "misc",
+        "file": "advanced_gel_generator.json",
+        "key": {
+          "F": {
+            "item": "jdte:fluid_upgrade"
+          },
+          "G": {
+            "item": "minecraft:gold_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "minecraft:slime_ball"
+          }
+        },
+        "pattern": [
+          "GRG",
+          "SFS",
+          "GRG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_gel_generator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_glue_activator": [
+      {
+        "category": "misc",
+        "file": "advanced_glue_activator.json",
+        "key": {
+          "B": {
+            "item": "jdte:basic_glue_activator"
+          },
+          "D": {
+            "item": "minecraft:diamond"
+          },
+          "G": {
+            "item": "minecraft:gold_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "GRG",
+          "DBD",
+          "GRG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_glue_activator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_infusion_machine": [
+      {
+        "category": "misc",
+        "file": "advanced_infusion_machine.json",
+        "key": {
+          "B": {
+            "item": "jdte:basic_fluid_stabilizer"
+          },
+          "D": {
+            "item": "minecraft:diamond"
+          },
+          "G": {
+            "item": "minecraft:gold_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "GRG",
+          "DBD",
+          "GRG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_infusion_machine"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_item_collector": [
+      {
+        "category": "redstone",
+        "file": "advanced_item_collector.json",
+        "ingredients": [
+          {
+            "item": "justdirethings:itemcollector"
+          },
+          {
+            "item": "jdte:extended_upgrade"
+          }
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_item_collector"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "advanced_item_receiver": [
+      {
+        "category": "misc",
+        "file": "advanced_item_receiver.json",
+        "key": {
+          "B": {
+            "item": "jdte:basic_item_receiver"
+          },
+          "D": {
+            "item": "minecraft:diamond"
+          },
+          "G": {
+            "item": "minecraft:gold_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "GRG",
+          "DBD",
+          "GRG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_item_receiver"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_item_sender": [
+      {
+        "category": "misc",
+        "file": "advanced_item_sender.json",
+        "key": {
+          "B": {
+            "item": "jdte:basic_item_sender"
+          },
+          "D": {
+            "item": "minecraft:diamond"
+          },
+          "G": {
+            "item": "minecraft:gold_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "GRG",
+          "DBD",
+          "GRG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_item_sender"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_life_extractor": [
+      {
+        "category": "misc",
+        "file": "advanced_life_extractor.json",
+        "key": {
+          "D": {
+            "item": "minecraft:diamond"
+          },
+          "E": {
+            "item": "jdte:extended_bio_crusher"
+          },
+          "G": {
+            "item": "minecraft:gold_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "GRG",
+          "DED",
+          "GRG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_life_extractor"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_machine_settings_copier": [
+      {
+        "category": "misc",
+        "file": "advanced_machine_settings_copier.json",
+        "group": "justdirethings",
+        "key": {
+          "c": {
+            "item": "justdirethings:machinesettingscopier"
+          },
+          "e": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          }
+        },
+        "pattern": [
+          " e ",
+          "ece",
+          " e "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_machine_settings_copier"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_potion_brewer": [
+      {
+        "file": "advanced_potion_brewer.json",
+        "key": {
+          "B": {
+            "item": "minecraft:bucket"
+          },
+          "C": {
+            "item": "justdirethings:fluid_canister"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "ETE",
+          "CBC",
+          "ETE"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_potion_brewer"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_time_accelerator": [
+      {
+        "category": "misc",
+        "file": "advanced_time_accelerator.json",
+        "key": {
+          "B": {
+            "item": "jdte:basic_time_accelerator"
+          },
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "E": {
+            "item": "jdte:overclock_upgrade"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "TCT",
+          "EBE",
+          "TCT"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_time_accelerator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "advanced_upgrade_storage": [
+      {
+        "category": "misc",
+        "file": "advanced_upgrade_storage.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "S": {
+            "item": "jdte:upgrade_storage"
+          }
+        },
+        "pattern": [
+          "ECE",
+          "CSC",
+          "ECE"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:advanced_upgrade_storage"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "ae_acceleration_upgrade": [
+      {
+        "category": "misc",
+        "file": "ae_acceleration_upgrade.json",
+        "ingredients": [
+          {
+            "item": "ae2:speed_card"
+          },
+          {
+            "item": "jdte:overclock_upgrade"
+          },
+          {
+            "item": "justdirethings:time_crystal"
+          }
+        ],
+        "neoforge:conditions": [
+          {
+            "modid": "ae2",
+            "type": "neoforge:mod_loaded"
+          }
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:ae_acceleration_upgrade"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "ae_extraction_upgrade": [
+      {
+        "file": "ae_extraction_upgrade.json",
+        "ingredients": [
+          {
+            "item": "ae2:wireless_receiver"
+          },
+          {
+            "item": "ae2:export_bus"
+          },
+          {
+            "item": "jdte:capacity_upgrade"
+          }
+        ],
+        "neoforge:conditions": [
+          {
+            "modid": "ae2",
+            "type": "neoforge:mod_loaded"
+          }
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:ae_extraction_upgrade"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "ae_output_upgrade": [
+      {
+        "category": "misc",
+        "file": "ae_output_upgrade.json",
+        "ingredients": [
+          {
+            "item": "ae2:wireless_receiver"
+          },
+          {
+            "item": "ae2:import_bus"
+          },
+          {
+            "item": "jdte:capacity_upgrade"
+          }
+        ],
+        "neoforge:conditions": [
+          {
+            "modid": "ae2",
+            "type": "neoforge:mod_loaded"
+          }
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:ae_output_upgrade"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "basic_fluid_receiver": [
+      {
+        "category": "misc",
+        "file": "basic_fluid_receiver.json",
+        "key": {
+          "B": {
+            "item": "minecraft:bucket"
+          },
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          " R ",
+          "BIB",
+          " R "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:basic_fluid_receiver"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "basic_fluid_sender": [
+      {
+        "category": "misc",
+        "file": "basic_fluid_sender.json",
+        "key": {
+          "B": {
+            "item": "minecraft:bucket"
+          },
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          " R ",
+          "BIB",
+          " R "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:basic_fluid_sender"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "basic_fluid_stabilizer": [
+      {
+        "category": "misc",
+        "file": "basic_fluid_stabilizer.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:polymorphic_catalyst"
+          },
+          "F": {
+            "item": "jdte:fluid_upgrade"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "T": {
+            "item": "jdte:time_fluid_catalyst"
+          }
+        },
+        "pattern": [
+          "RFR",
+          "CTC",
+          "RFR"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:basic_fluid_stabilizer"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "basic_glue_activator": [
+      {
+        "category": "misc",
+        "file": "basic_glue_activator.json",
+        "key": {
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "minecraft:slime_ball"
+          }
+        },
+        "pattern": [
+          "SRS",
+          "I I",
+          "SRS"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:basic_glue_activator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "basic_item_receiver": [
+      {
+        "category": "misc",
+        "file": "basic_item_receiver.json",
+        "key": {
+          "H": {
+            "item": "minecraft:hopper"
+          },
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          " R ",
+          "HIH",
+          " R "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:basic_item_receiver"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "basic_item_sender": [
+      {
+        "category": "misc",
+        "file": "basic_item_sender.json",
+        "key": {
+          "C": {
+            "item": "minecraft:chest"
+          },
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          " R ",
+          "CIC",
+          " R "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:basic_item_sender"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "basic_time_accelerator": [
+      {
+        "category": "misc",
+        "file": "basic_time_accelerator.json",
+        "key": {
+          "C": {
+            "item": "minecraft:copper_block"
+          },
+          "F": {
+            "item": "jdte:fluid_upgrade"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "TCT",
+          "CFC",
+          "TCT"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:basic_time_accelerator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "big_fluid_tank": [
+      {
+        "file": "big_fluid_tank.json",
+        "key": {
+          "F": {
+            "item": "jdte:time_fluid_catalyst"
+          },
+          "G": {
+            "item": "minecraft:glass"
+          },
+          "I": {
+            "item": "minecraft:iron_ingot"
+          }
+        },
+        "pattern": [
+          "IGI",
+          "GFG",
+          "IGI"
+        ],
+        "result": {
+          "id": "jdte:big_fluid_tank"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "bio_factory": [
+      {
+        "category": "misc",
+        "file": "bio_factory.json",
+        "key": {
+          "B": {
+            "item": "justdirethings:blazegold_ingot"
+          },
+          "G": {
+            "item": "minecraft:glass"
+          },
+          "L": {
+            "item": "jdte:loot_fabricator"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "GBG",
+          "BLB",
+          "GTG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:bio_factory"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "capacity_upgrade": [
+      {
+        "category": "misc",
+        "file": "capacity_upgrade.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "D": {
+            "item": "minecraft:diamond"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "RCR",
+          "CDC",
+          "RCR"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:capacity_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "charged_lightning_rod": [
+      {
+        "category": "misc",
+        "file": "charged_lightning_rod.json",
+        "key": {
+          "C": {
+            "item": "minecraft:copper_block"
+          },
+          "L": {
+            "item": "minecraft:lightning_rod"
+          },
+          "R": {
+            "item": "minecraft:redstone_block"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          " C ",
+          "RLR",
+          "CTC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:charged_lightning_rod"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "concentrated_solar_panel": [
+      {
+        "category": "redstone",
+        "file": "concentrated_solar_panel.json",
+        "key": {
+          "A": {
+            "item": "justdynathings:eclipse_alloy_solar_panel"
+          },
+          "B": {
+            "item": "jdte:overclock_upgrade"
+          }
+        },
+        "neoforge:conditions": [
+          {
+            "modid": "justdynathings",
+            "type": "neoforge:mod_loaded"
+          }
+        ],
+        "pattern": [
+          "AAA",
+          "ABA",
+          "AAA"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:concentrated_solar_panel"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "crafting_pattern": [
+      {
+        "category": "misc",
+        "file": "crafting_pattern.json",
+        "key": {
+          "C": {
+            "item": "minecraft:crafting_table"
+          },
+          "P": {
+            "item": "minecraft:paper"
+          }
+        },
+        "pattern": [
+          "PPP",
+          "PCP",
+          "PPP"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:crafting_pattern"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "creative_upgrade": [
+      {
+        "category": "misc",
+        "file": "creative_upgrade.json",
+        "key": {
+          "C": {
+            "item": "minecraft:command_block"
+          },
+          "D": {
+            "item": "minecraft:diamond_block"
+          },
+          "N": {
+            "item": "minecraft:nether_star"
+          },
+          "O": {
+            "item": "jdte:overclock_upgrade"
+          }
+        },
+        "pattern": [
+          "DOD",
+          "ONO",
+          "DCD"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:creative_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "crystal_incubator": [
+      {
+        "category": "misc",
+        "file": "crystal_incubator.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:time_crystal"
+          },
+          "I": {
+            "item": "jdte:extended_item_receiver"
+          },
+          "R": {
+            "item": "jdte:range_upgrade"
+          },
+          "T": {
+            "item": "jdte:time_fluid_catalyst"
+          }
+        },
+        "pattern": [
+          " C ",
+          "RIR",
+          " T "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:crystal_incubator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "dimensional_collapse_solar_panel": [
+      {
+        "category": "redstone",
+        "file": "dimensional_collapse_solar_panel.json",
+        "key": {
+          "A": {
+            "item": "jdte:stellar_fusion_solar_panel"
+          },
+          "B": {
+            "item": "minecraft:nether_star"
+          }
+        },
+        "neoforge:conditions": [
+          {
+            "modid": "justdynathings",
+            "type": "neoforge:mod_loaded"
+          }
+        ],
+        "pattern": [
+          "AAA",
+          "ABA",
+          "AAA"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:dimensional_collapse_solar_panel"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "eclipsealloy_wrench": [
+      {
+        "category": "misc",
+        "file": "eclipsealloy_wrench.json",
+        "group": "justdirethings",
+        "key": {
+          "i": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          }
+        },
+        "pattern": [
+          " i ",
+          " ii",
+          "i  "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:eclipsealloy_wrench"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "energy_brewing_upgrade": [
+      {
+        "category": "misc",
+        "file": "energy_brewing_upgrade.json",
+        "key": {
+          "B": {
+            "item": "minecraft:blaze_rod"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone_block"
+          }
+        },
+        "pattern": [
+          " E ",
+          "EBE",
+          " R "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:energy_brewing_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "energy_overload_upgrade": [
+      {
+        "category": "misc",
+        "file": "energy_overload_upgrade.json",
+        "key": {
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "O": {
+            "item": "jdte:overclock_upgrade"
+          },
+          "R": {
+            "item": "minecraft:redstone_block"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "RTR",
+          "EOE",
+          "RTR"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:energy_overload_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "entity_acceleration_upgrade": [
+      {
+        "category": "misc",
+        "file": "entity_acceleration_upgrade.json",
+        "key": {
+          "C": {
+            "item": "minecraft:clock"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "L": {
+            "item": "minecraft:lead"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "TET",
+          "LCL",
+          "TET"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:entity_acceleration_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "entity_suppressor": [
+      {
+        "file": "entity_suppressor.json",
+        "key": {
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "R": {
+            "item": "minecraft:ender_eye"
+          },
+          "S": {
+            "item": "justdirethings:sensort2"
+          }
+        },
+        "pattern": [
+          "ERE",
+          "RSR",
+          "ERE"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:entity_suppressor"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "essence_conversion_upgrade": [
+      {
+        "category": "misc",
+        "file": "essence_conversion_upgrade.json",
+        "key": {
+          "E": {
+            "item": "mysticalagriculture:inferium_essence"
+          },
+          "P": {
+            "item": "mysticalagriculture:prosperity_shard"
+          },
+          "S": {
+            "item": "justdirethings:upgrade_smelter"
+          }
+        },
+        "neoforge:conditions": [
+          {
+            "modid": "mysticalagriculture",
+            "type": "neoforge:mod_loaded"
+          }
+        ],
+        "pattern": [
+          "PEP",
+          "ESE",
+          "PEP"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:essence_conversion_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_bio_crusher": [
+      {
+        "category": "misc",
+        "file": "extended_bio_crusher.json",
+        "key": {
+          "A": {
+            "item": "minecraft:diamond"
+          },
+          "B": {
+            "item": "minecraft:netherite_ingot"
+          },
+          "C": {
+            "item": "minecraft:ender_pearl"
+          },
+          "D": {
+            "item": "jdte:advanced_bio_crusher"
+          }
+        },
+        "pattern": [
+          "ABA",
+          "CDC",
+          "ABA"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_bio_crusher"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_bio_extractor": [
+      {
+        "category": "misc",
+        "file": "extended_bio_extractor.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_bio_extractor"
+          },
+          "E": {
+            "item": "jdte:extended_upgrade"
+          }
+        },
+        "pattern": [
+          " E ",
+          " A ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_bio_extractor"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_block_breaker": [
+      {
+        "file": "extended_block_breaker.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:blockbreakert2"
+          },
+          "D": {
+            "item": "minecraft:diamond_block"
+          },
+          "U": {
+            "item": "jdte:capacity_upgrade"
+          }
+        },
+        "pattern": [
+          "CUC",
+          "UDU",
+          "CUC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_block_breaker"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_block_placer": [
+      {
+        "file": "extended_block_placer.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:blockplacert2"
+          },
+          "D": {
+            "item": "minecraft:diamond_block"
+          },
+          "U": {
+            "item": "jdte:capacity_upgrade"
+          }
+        },
+        "pattern": [
+          "CUC",
+          "UDU",
+          "CUC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_block_placer"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_block_swapper": [
+      {
+        "file": "extended_block_swapper.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:blockswappert2"
+          },
+          "D": {
+            "item": "minecraft:diamond_block"
+          },
+          "U": {
+            "item": "jdte:capacity_upgrade"
+          }
+        },
+        "pattern": [
+          "CUC",
+          "UDU",
+          "CUC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_block_swapper"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_clicker": [
+      {
+        "file": "extended_clicker.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:clickert2"
+          },
+          "D": {
+            "item": "minecraft:diamond_block"
+          },
+          "U": {
+            "item": "jdte:capacity_upgrade"
+          }
+        },
+        "pattern": [
+          "CUC",
+          "UDU",
+          "CUC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_clicker"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_dropper": [
+      {
+        "file": "extended_dropper.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:droppert2"
+          },
+          "D": {
+            "item": "minecraft:diamond_block"
+          },
+          "U": {
+            "item": "jdte:capacity_upgrade"
+          }
+        },
+        "pattern": [
+          "CUC",
+          "UDU",
+          "CUC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_dropper"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_energy_transmitter": [
+      {
+        "category": "misc",
+        "file": "extended_energy_transmitter.json",
+        "key": {
+          "E": {
+            "item": "jdte:extended_upgrade"
+          },
+          "M": {
+            "item": "justdirethings:energytransmitter"
+          }
+        },
+        "pattern": [
+          " E ",
+          " M ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_energy_transmitter"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_entity_accelerator": [
+      {
+        "category": "misc",
+        "file": "extended_entity_accelerator.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_entity_accelerator"
+          },
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "D": {
+            "item": "minecraft:diamond_block"
+          },
+          "E": {
+            "item": "jdte:extended_upgrade"
+          }
+        },
+        "pattern": [
+          "CDC",
+          "EAE",
+          "CDC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_entity_accelerator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_experience_holder": [
+      {
+        "category": "misc",
+        "file": "extended_experience_holder.json",
+        "key": {
+          "E": {
+            "item": "jdte:extended_upgrade"
+          },
+          "M": {
+            "item": "justdirethings:experienceholder"
+          }
+        },
+        "pattern": [
+          " E ",
+          " M ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_experience_holder"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_fluid_collector": [
+      {
+        "file": "extended_fluid_collector.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:fluidcollectort2"
+          },
+          "D": {
+            "item": "minecraft:diamond_block"
+          },
+          "U": {
+            "item": "jdte:capacity_upgrade"
+          }
+        },
+        "pattern": [
+          "CUC",
+          "UDU",
+          "CUC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_fluid_collector"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_fluid_generator": [
+      {
+        "category": "misc",
+        "file": "extended_fluid_generator.json",
+        "key": {
+          "E": {
+            "item": "jdte:extended_upgrade"
+          },
+          "M": {
+            "item": "justdirethings:generatorfluidt1"
+          }
+        },
+        "pattern": [
+          " E ",
+          " M ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_fluid_generator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_fluid_mixer": [
+      {
+        "category": "misc",
+        "file": "extended_fluid_mixer.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_fluid_mixer"
+          },
+          "E": {
+            "item": "jdte:extended_upgrade"
+          }
+        },
+        "pattern": [
+          " E ",
+          " A ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_fluid_mixer"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_fluid_placer": [
+      {
+        "file": "extended_fluid_placer.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:fluidplacert2"
+          },
+          "D": {
+            "item": "minecraft:diamond_block"
+          },
+          "U": {
+            "item": "jdte:capacity_upgrade"
+          }
+        },
+        "pattern": [
+          "CUC",
+          "UDU",
+          "CUC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_fluid_placer"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_fluid_receiver": [
+      {
+        "category": "misc",
+        "file": "extended_fluid_receiver.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_fluid_receiver"
+          },
+          "E": {
+            "item": "jdte:extended_upgrade"
+          }
+        },
+        "pattern": [
+          " E ",
+          " A ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_fluid_receiver"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_fluid_sender": [
+      {
+        "category": "misc",
+        "file": "extended_fluid_sender.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_fluid_sender"
+          },
+          "E": {
+            "item": "jdte:extended_upgrade"
+          }
+        },
+        "pattern": [
+          " E ",
+          " A ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_fluid_sender"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_fluid_stabilizer": [
+      {
+        "category": "misc",
+        "file": "extended_fluid_stabilizer.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_fluid_stabilizer"
+          },
+          "E": {
+            "item": "jdte:extended_upgrade"
+          }
+        },
+        "pattern": [
+          " E ",
+          " A ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_fluid_stabilizer"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_gel_generator": [
+      {
+        "category": "misc",
+        "file": "extended_gel_generator.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_gel_generator"
+          },
+          "E": {
+            "item": "jdte:extended_upgrade"
+          }
+        },
+        "pattern": [
+          " E ",
+          " A ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_gel_generator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_generator": [
+      {
+        "category": "misc",
+        "file": "extended_generator.json",
+        "key": {
+          "E": {
+            "item": "jdte:extended_upgrade"
+          },
+          "M": {
+            "item": "justdirethings:generatort1"
+          }
+        },
+        "pattern": [
+          " E ",
+          " M ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_generator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_glue_activator": [
+      {
+        "category": "misc",
+        "file": "extended_glue_activator.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_glue_activator"
+          },
+          "E": {
+            "item": "jdte:extended_upgrade"
+          }
+        },
+        "pattern": [
+          " E ",
+          " A ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_glue_activator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_infusion_machine": [
+      {
+        "category": "misc",
+        "file": "extended_infusion_machine.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_infusion_machine"
+          },
+          "E": {
+            "item": "jdte:extended_upgrade"
+          }
+        },
+        "pattern": [
+          " E ",
+          " A ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_infusion_machine"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_item_receiver": [
+      {
+        "category": "misc",
+        "file": "extended_item_receiver.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_item_receiver"
+          },
+          "E": {
+            "item": "jdte:extended_upgrade"
+          }
+        },
+        "pattern": [
+          " E ",
+          " A ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_item_receiver"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_item_sender": [
+      {
+        "category": "misc",
+        "file": "extended_item_sender.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_item_sender"
+          },
+          "E": {
+            "item": "jdte:extended_upgrade"
+          }
+        },
+        "pattern": [
+          " E ",
+          " A ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_item_sender"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_life_extractor": [
+      {
+        "category": "misc",
+        "file": "extended_life_extractor.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_life_extractor"
+          },
+          "E": {
+            "item": "jdte:extended_upgrade"
+          }
+        },
+        "pattern": [
+          " E ",
+          " A ",
+          "   "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_life_extractor"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_sensor": [
+      {
+        "file": "extended_sensor.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:sensort2"
+          },
+          "D": {
+            "item": "minecraft:diamond_block"
+          },
+          "U": {
+            "item": "jdte:capacity_upgrade"
+          }
+        },
+        "pattern": [
+          "CUC",
+          "UDU",
+          "CUC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_sensor"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_time_accelerator": [
+      {
+        "category": "misc",
+        "file": "extended_time_accelerator.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_time_accelerator"
+          },
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "D": {
+            "item": "minecraft:diamond_block"
+          }
+        },
+        "pattern": [
+          "CDC",
+          "DAD",
+          "CDC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_time_accelerator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "extended_upgrade": [
+      {
+        "file": "extended_upgrade.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "D": {
+            "item": "minecraft:diamond_block"
+          },
+          "U": {
+            "item": "jdte:capacity_upgrade"
+          }
+        },
+        "pattern": [
+          "CUC",
+          "UDU",
+          "CUC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:extended_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "factory_package": [
+      {
+        "file": "factory_package.json",
+        "key": {
+          "C": {
+            "item": "minecraft:chest"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "P": {
+            "item": "minecraft:paper"
+          }
+        },
+        "pattern": [
+          "PEP",
+          "ECE",
+          "PEP"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:factory_package"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "factory_packer": [
+      {
+        "file": "factory_packer.json",
+        "key": {
+          "B": {
+            "item": "justdirethings:blockswappert2"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "P": {
+            "item": "minecraft:piston"
+          },
+          "R": {
+            "item": "minecraft:redstone_block"
+          }
+        },
+        "pattern": [
+          "EPE",
+          "RBR",
+          "EPE"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:factory_packer"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "filter_upgrade": [
+      {
+        "file": "filter_upgrade.json",
+        "key": {
+          "F": {
+            "item": "minecraft:iron_bars"
+          },
+          "H": {
+            "item": "minecraft:hopper"
+          },
+          "P": {
+            "item": "minecraft:paper"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "FPF",
+          "RHR",
+          "FPF"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:filter_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "fluid_storage_upgrade": [
+      {
+        "category": "misc",
+        "file": "fluid_storage_upgrade.json",
+        "key": {
+          "B": {
+            "item": "minecraft:bucket"
+          },
+          "C": {
+            "item": "justdirethings:clickert1"
+          },
+          "F": {
+            "item": "jdte:fluid_upgrade"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "BTB",
+          "TFT",
+          "BCB"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:fluid_storage_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "fluid_upgrade": [
+      {
+        "category": "misc",
+        "file": "fluid_upgrade.json",
+        "key": {
+          "B": {
+            "item": "minecraft:bucket"
+          },
+          "C": {
+            "item": "justdirethings:fluid_canister"
+          },
+          "G": {
+            "item": "minecraft:gold_ingot"
+          },
+          "P": {
+            "item": "minecraft:prismarine_crystals"
+          }
+        },
+        "pattern": [
+          "PBP",
+          "GCG",
+          "PBP"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:fluid_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "fortune_upgrade": [
+      {
+        "category": "misc",
+        "file": "fortune_upgrade.json",
+        "key": {
+          "E": {
+            "item": "minecraft:emerald"
+          },
+          "I": {
+            "item": "justdirethings:upgrade_instabreak"
+          },
+          "L": {
+            "item": "minecraft:lapis_lazuli"
+          }
+        },
+        "pattern": [
+          "LEL",
+          "EIE",
+          "LEL"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:fortune_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "generator_upgrade": [
+      {
+        "category": "misc",
+        "file": "generator_upgrade.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:coal_t2"
+          },
+          "G": {
+            "item": "justdirethings:generatort1"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "pattern": [
+          "RCR",
+          "CGC",
+          "RCR"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:generator_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "greenhouse": [
+      {
+        "category": "misc",
+        "file": "greenhouse.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "G": {
+            "item": "minecraft:glass"
+          },
+          "I": {
+            "item": "jdte:crystal_incubator"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "GCG",
+          "EIE",
+          "GTG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:greenhouse"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "large_fuel_canister": [
+      {
+        "file": "large_fuel_canister.json",
+        "ingredients": [
+          {
+            "item": "justdirethings:fuel_canister"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "jdte:time_fluid_catalyst"
+          }
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:large_fuel_canister"
+        },
+        "sourceType": "jdte:large_portable_container",
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "large_greenhouse": [
+      {
+        "category": "misc",
+        "file": "large_greenhouse.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "G": {
+            "item": "minecraft:tinted_glass"
+          },
+          "H": {
+            "item": "jdte:greenhouse"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "GCG",
+          "EHE",
+          "GTG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:large_greenhouse"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "large_mineral_extractor": [
+      {
+        "category": "misc",
+        "file": "large_mineral_extractor.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "M": {
+            "item": "jdte:mineral_extractor"
+          },
+          "V": {
+            "item": "jdte:life_synthesis_vat"
+          }
+        },
+        "pattern": [
+          "CMC",
+          "MVM",
+          "CMC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:large_mineral_extractor"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "large_pocket_generator": [
+      {
+        "file": "large_pocket_generator.json",
+        "ingredients": [
+          {
+            "item": "justdirethings:pocket_generator"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "jdte:time_fluid_catalyst"
+          }
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:large_pocket_generator"
+        },
+        "sourceType": "jdte:large_portable_container",
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "large_potion_canister": [
+      {
+        "file": "large_potion_canister.json",
+        "ingredients": [
+          {
+            "item": "justdirethings:potion_canister"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          {
+            "item": "jdte:time_fluid_catalyst"
+          }
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:large_potion_canister"
+        },
+        "sourceType": "jdte:large_portable_container",
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "life_breeder": [
+      {
+        "category": "misc",
+        "file": "life_breeder.json",
+        "key": {
+          "A": {
+            "item": "jdte:advanced_item_collector"
+          },
+          "B": {
+            "item": "justdirethings:blazegold_ingot"
+          },
+          "L": {
+            "item": "jdte:life_apple"
+          },
+          "R": {
+            "item": "jdte:extended_fluid_receiver"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          },
+          "W": {
+            "item": "minecraft:wheat"
+          }
+        },
+        "pattern": [
+          "BWB",
+          "RLA",
+          "BTB"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:life_breeder"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "life_synthesis_vat": [
+      {
+        "category": "misc",
+        "file": "life_synthesis_vat.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "G": {
+            "item": "minecraft:red_stained_glass"
+          },
+          "H": {
+            "item": "jdte:large_greenhouse"
+          }
+        },
+        "pattern": [
+          "GCG",
+          "EHE",
+          "GEG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:life_synthesis_vat"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "loot_fabricator": [
+      {
+        "category": "misc",
+        "file": "loot_fabricator.json",
+        "key": {
+          "C": {
+            "item": "jdte:capacity_upgrade"
+          },
+          "L": {
+            "item": "jdte:looting_upgrade"
+          },
+          "N": {
+            "item": "minecraft:nether_star"
+          },
+          "P": {
+            "item": "jdte:extended_block_placer"
+          },
+          "S": {
+            "item": "jdte:extended_life_extractor"
+          },
+          "T": {
+            "item": "jdte:advanced_time_accelerator"
+          }
+        },
+        "pattern": [
+          "CLC",
+          "PNS",
+          "CTC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:loot_fabricator"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "looting_upgrade": [
+      {
+        "category": "misc",
+        "file": "looting_upgrade.json",
+        "key": {
+          "A": {
+            "item": "minecraft:diamond"
+          },
+          "B": {
+            "item": "minecraft:gold_ingot"
+          },
+          "C": {
+            "item": "minecraft:lapis_lazuli"
+          }
+        },
+        "pattern": [
+          "ABA",
+          "BCB",
+          "ABA"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:looting_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "mineral_extractor": [
+      {
+        "category": "misc",
+        "file": "mineral_extractor.json",
+        "key": {
+          "C": {
+            "item": "jdte:capacity_upgrade"
+          },
+          "D": {
+            "item": "minecraft:diamond_pickaxe"
+          },
+          "F": {
+            "item": "jdte:filter_upgrade"
+          },
+          "N": {
+            "item": "minecraft:nether_star"
+          },
+          "T": {
+            "item": "jdte:advanced_time_accelerator"
+          }
+        },
+        "pattern": [
+          "CFC",
+          "DND",
+          "CTC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:mineral_extractor"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "mineral_survey": [
+      {
+        "category": "misc",
+        "file": "mineral_survey.json",
+        "group": "jdte",
+        "key": {
+          "A": {
+            "item": "minecraft:amethyst_shard"
+          },
+          "C": {
+            "item": "minecraft:compass"
+          },
+          "P": {
+            "item": "minecraft:paper"
+          }
+        },
+        "pattern": [
+          "PPP",
+          "ACA",
+          "PPP"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:mineral_survey"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "mixing_upgrade": [
+      {
+        "category": "misc",
+        "file": "mixing_upgrade.json",
+        "key": {
+          "C": {
+            "item": "minecraft:cauldron"
+          },
+          "E": {
+            "item": "justdirethings:blazegold_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone_block"
+          }
+        },
+        "pattern": [
+          " E ",
+          "ECE",
+          " R "
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:mixing_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "overclock_upgrade": [
+      {
+        "category": "misc",
+        "file": "overclock_upgrade.json",
+        "key": {
+          "B": {
+            "item": "justdirethings:blazegold_ingot"
+          },
+          "C": {
+            "item": "minecraft:clock"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "RTR",
+          "TCT",
+          "RBR"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:overclock_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "player_clone_module": [
+      {
+        "category": "misc",
+        "file": "player_clone_module.json",
+        "key": {
+          "c": {
+            "item": "minecraft:ender_eye"
+          },
+          "e": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "s": {
+            "item": "justdirethings:blazegold_ingot"
+          }
+        },
+        "pattern": [
+          "ses",
+          "ece",
+          "ses"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:player_clone_module"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "precision_upgrade": [
+      {
+        "category": "misc",
+        "file": "precision_upgrade.json",
+        "key": {
+          "A": {
+            "item": "minecraft:amethyst_shard"
+          },
+          "I": {
+            "item": "justdirethings:upgrade_oreminer"
+          },
+          "L": {
+            "item": "minecraft:lapis_lazuli"
+          }
+        },
+        "pattern": [
+          "ALA",
+          "LIL",
+          "ALA"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:precision_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "range_blocker": [
+      {
+        "file": "range_blocker.json",
+        "key": {
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "L": {
+            "item": "minecraft:lodestone"
+          },
+          "R": {
+            "item": "minecraft:redstone_block"
+          },
+          "S": {
+            "item": "justdirethings:itemcollector"
+          }
+        },
+        "pattern": [
+          "ELE",
+          "RSR",
+          "ELE"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:range_blocker"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "range_upgrade": [
+      {
+        "category": "misc",
+        "file": "range_upgrade.json",
+        "key": {
+          "C": {
+            "item": "minecraft:compass"
+          },
+          "E": {
+            "item": "minecraft:ender_eye"
+          },
+          "R": {
+            "item": "justdirethings:celestigem"
+          }
+        },
+        "pattern": [
+          "RER",
+          "ECE",
+          "RER"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:range_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "repair_talisman": [
+      {
+        "category": "misc",
+        "file": "repair_talisman.json",
+        "key": {
+          "E": {
+            "item": "justdirethings:eclipsealloy_block"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal_block"
+          }
+        },
+        "pattern": [
+          "ETE",
+          "E E",
+          "ETE"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:repair_talisman"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "seed_conversion_upgrade": [
+      {
+        "category": "misc",
+        "file": "seed_conversion_upgrade.json",
+        "key": {
+          "E": {
+            "item": "mysticalagriculture:inferium_essence"
+          },
+          "L": {
+            "item": "justdirethings:upgrade_lawnmower"
+          },
+          "P": {
+            "item": "mysticalagriculture:prosperity_seed_base"
+          }
+        },
+        "neoforge:conditions": [
+          {
+            "modid": "mysticalagriculture",
+            "type": "neoforge:mod_loaded"
+          }
+        ],
+        "pattern": [
+          "PEP",
+          "ELE",
+          "PEP"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:seed_conversion_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "sharpness_upgrade": [
+      {
+        "category": "misc",
+        "file": "sharpness_upgrade.json",
+        "key": {
+          "A": {
+            "item": "minecraft:diamond"
+          },
+          "B": {
+            "item": "minecraft:iron_ingot"
+          },
+          "C": {
+            "item": "minecraft:flint"
+          }
+        },
+        "pattern": [
+          "ABA",
+          "BCB",
+          "ABA"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:sharpness_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "singularity_solar_panel": [
+      {
+        "category": "redstone",
+        "file": "singularity_solar_panel.json",
+        "key": {
+          "A": {
+            "item": "jdte:concentrated_solar_panel"
+          },
+          "B": {
+            "item": "minecraft:nether_star"
+          }
+        },
+        "neoforge:conditions": [
+          {
+            "modid": "justdynathings",
+            "type": "neoforge:mod_loaded"
+          }
+        ],
+        "pattern": [
+          "AAA",
+          "ABA",
+          "AAA"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:singularity_solar_panel"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "stellar_fusion_solar_panel": [
+      {
+        "category": "redstone",
+        "file": "stellar_fusion_solar_panel.json",
+        "key": {
+          "A": {
+            "item": "jdte:singularity_solar_panel"
+          },
+          "B": {
+            "item": "minecraft:netherite_block"
+          }
+        },
+        "neoforge:conditions": [
+          {
+            "modid": "justdynathings",
+            "type": "neoforge:mod_loaded"
+          }
+        ],
+        "pattern": [
+          "AAA",
+          "ABA",
+          "AAA"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:stellar_fusion_solar_panel"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "thunderstorm_upgrade": [
+      {
+        "category": "misc",
+        "file": "thunderstorm_upgrade.json",
+        "key": {
+          "B": {
+            "item": "minecraft:book"
+          },
+          "C": {
+            "item": "minecraft:copper_ingot"
+          },
+          "L": {
+            "item": "minecraft:lightning_rod"
+          },
+          "R": {
+            "item": "minecraft:redstone_block"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "CLC",
+          "RTR",
+          "CBC"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:thunderstorm_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "time_fluid_catalyst": [
+      {
+        "category": "misc",
+        "file": "time_fluid_catalyst.json",
+        "ingredients": [
+          {
+            "item": "justdirethings:polymorphic_catalyst"
+          },
+          {
+            "item": "justdirethings:time_crystal"
+          }
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:time_fluid_catalyst"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "time_multitool": [
+      {
+        "category": "equipment",
+        "file": "time_multitool.json",
+        "ingredients": [
+          {
+            "item": "justdirethings:eclipsealloy_paxel"
+          },
+          {
+            "item": "jdte:big_fluid_tank"
+          },
+          {
+            "item": "jdte:time_fluid_catalyst"
+          }
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:time_multitool"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "ultimate_capacity_upgrade": [
+      {
+        "category": "misc",
+        "file": "ultimate_capacity_upgrade.json",
+        "key": {
+          "C": {
+            "item": "jdte:capacity_upgrade"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "G": {
+            "item": "justdirethings:celestigem_block"
+          },
+          "N": {
+            "item": "minecraft:nether_star"
+          }
+        },
+        "pattern": [
+          "GEG",
+          "NCN",
+          "GEG"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:ultimate_capacity_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "ultimate_essence_conversion_upgrade": [
+      {
+        "addition": {
+          "item": "justdirethings:time_crystal"
+        },
+        "base": {
+          "item": "jdte:advanced_essence_conversion_upgrade"
+        },
+        "file": "ultimate_essence_conversion_upgrade.json",
+        "result": {
+          "count": 1,
+          "id": "jdte:ultimate_essence_conversion_upgrade"
+        },
+        "template": {
+          "item": "minecraft:netherite_upgrade_smithing_template"
+        },
+        "type": "minecraft:smithing_transform"
+      }
+    ],
+    "ultimate_mixing_parallel_upgrade": [
+      {
+        "category": "misc",
+        "file": "ultimate_mixing_parallel_upgrade.json",
+        "key": {
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "M": {
+            "item": "jdte:mixing_upgrade"
+          },
+          "N": {
+            "item": "minecraft:nether_star"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          },
+          "U": {
+            "item": "jdte:ultimate_overclock_upgrade"
+          }
+        },
+        "pattern": [
+          "TET",
+          "NMN",
+          "TUT"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:ultimate_mixing_parallel_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "ultimate_overclock_upgrade": [
+      {
+        "category": "misc",
+        "file": "ultimate_overclock_upgrade.json",
+        "key": {
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "N": {
+            "item": "minecraft:nether_star"
+          },
+          "O": {
+            "item": "jdte:overclock_upgrade"
+          },
+          "T": {
+            "item": "justdirethings:time_crystal"
+          }
+        },
+        "pattern": [
+          "TET",
+          "NON",
+          "TET"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:ultimate_overclock_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "ultimate_portal_gun": [
+      {
+        "file": "ultimate_portal_gun.json",
+        "key": {
+          "E": {
+            "item": "jdte:time_fluid_catalyst"
+          },
+          "G": {
+            "item": "justdirethings:portalgun_v2"
+          },
+          "P": {
+            "item": "minecraft:ender_pearl"
+          }
+        },
+        "pattern": [
+          " P ",
+          "PGP",
+          " E "
+        ],
+        "result": {
+          "id": "jdte:ultimate_portal_gun"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "ultimate_time_wand": [
+      {
+        "category": "equipment",
+        "file": "ultimate_time_wand.json",
+        "ingredients": [
+          {
+            "item": "justdirethings:eclipsealloy_paxel"
+          },
+          {
+            "item": "jdte:big_fluid_tank"
+          },
+          {
+            "item": "jdte:time_fluid_catalyst"
+          },
+          {
+            "item": "jdte:ae_acceleration_upgrade"
+          }
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:ultimate_time_wand"
+        },
+        "type": "minecraft:crafting_shapeless"
+      }
+    ],
+    "underclock_upgrade": [
+      {
+        "category": "misc",
+        "file": "underclock_upgrade.json",
+        "key": {
+          "F": {
+            "item": "justdirethings:ferricore_ingot"
+          },
+          "Q": {
+            "item": "minecraft:quartz"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "T": {
+            "item": "minecraft:redstone_torch"
+          }
+        },
+        "pattern": [
+          "RQR",
+          "QFQ",
+          "RTR"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:underclock_upgrade"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ],
+    "upgrade_storage": [
+      {
+        "category": "misc",
+        "file": "upgrade_storage.json",
+        "key": {
+          "C": {
+            "item": "justdirethings:celestigem"
+          },
+          "E": {
+            "item": "justdirethings:eclipsealloy_ingot"
+          },
+          "S": {
+            "item": "minecraft:chest"
+          }
+        },
+        "pattern": [
+          "ECE",
+          "CSC",
+          "ECE"
+        ],
+        "result": {
+          "count": 1,
+          "id": "jdte:upgrade_storage"
+        },
+        "type": "minecraft:crafting_shaped"
+      }
+    ]
+  },
+  "counts": {
+    "jdte:ae_extraction_smithing": 1,
+    "jdte:bio_extractor": 9,
+    "jdte:bio_factory": 20,
+    "jdte:entity_acceleration_smithing": 1,
+    "jdte:fluid_mixer": 1,
+    "jdte:greenhouse": 17,
+    "jdte:infusion": 5,
+    "jdte:large_portable_container": 3,
+    "jdte:life_synthesis": 30,
+    "jdte:mineral_extractor_resources": 1,
+    "jdte:ultimate_time_wand_entity_upgrade": 1,
+    "justdirethings:fluiddrop": 1,
+    "minecraft:crafting_shaped": 101,
+    "minecraft:crafting_shapeless": 8,
+    "minecraft:smithing_transform": 2
+  },
+  "special": [
+    {
+      "file": "ae_extraction_upgrade_apply.json",
+      "type": "jdte:ae_extraction_smithing"
+    },
+    {
+      "file": "bio_extractor/bee.json",
+      "type": "jdte:bio_extractor"
+    },
+    {
+      "file": "bio_extractor/chicken.json",
+      "type": "jdte:bio_extractor"
+    },
+    {
+      "file": "bio_extractor/cow.json",
+      "type": "jdte:bio_extractor"
+    },
+    {
+      "file": "bio_extractor/glow_squid.json",
+      "type": "jdte:bio_extractor"
+    },
+    {
+      "file": "bio_extractor/goat.json",
+      "type": "jdte:bio_extractor"
+    },
+    {
+      "file": "bio_extractor/mooshroom.json",
+      "type": "jdte:bio_extractor"
+    },
+    {
+      "file": "bio_extractor/sheep.json",
+      "type": "jdte:bio_extractor"
+    },
+    {
+      "file": "bio_extractor/sniffer.json",
+      "type": "jdte:bio_extractor"
+    },
+    {
+      "file": "bio_extractor/squid.json",
+      "type": "jdte:bio_extractor"
+    },
+    {
+      "file": "bio_factory/armadillo.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/bee_honeycomb.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/cat_gifts.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/chicken.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/cow.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/ender_dragon.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/frog_ochre.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/frog_pearlescent.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/frog_verdant.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/goat.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/goat_horn.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/mooshroom.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/mooshroom_milk.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/mooshroom_suspicious_stew.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/panda.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/sheep.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/sheep_dyed_wool.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/sniffer.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/snow_golem.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "bio_factory/turtle.json",
+      "type": "jdte:bio_factory"
+    },
+    {
+      "file": "elder_guardian_spawn_egg_infusion.json",
+      "type": "jdte:infusion"
+    },
+    {
+      "file": "ender_dragon_spawn_egg_infusion.json",
+      "type": "jdte:infusion"
+    },
+    {
+      "file": "entity_acceleration_upgrade_apply.json",
+      "type": "jdte:entity_acceleration_smithing"
+    },
+    {
+      "file": "fluid_mixer/time_fluid_mixing.json",
+      "type": "jdte:fluid_mixer"
+    },
+    {
+      "file": "greenhouse/acacia_sapling.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/beetroot.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/birch_sapling.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/carrot.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/cherry_sapling.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/cocoa.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/dark_oak_sapling.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/forbidden_arcanus_edelwood.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/jungle_sapling.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/mangrove_propagule.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/melon.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/nether_wart.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/oak_sapling.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/potato.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/pumpkin.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/spruce_sapling.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "greenhouse/wheat.json",
+      "type": "jdte:greenhouse"
+    },
+    {
+      "file": "life_apple_infusion.json",
+      "type": "jdte:infusion"
+    },
+    {
+      "file": "life_fluid_bee_spawn_egg_infusion.json",
+      "type": "jdte:infusion"
+    },
+    {
+      "file": "life_synthesis/enriched/boss_essence.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/enriched/enchanted_golden_apple.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/enriched/golden_apple.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/enriched/nether_star.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/enriched/wither_skeleton_skull.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/aquatic.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/beetroot.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/carrot.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/crops.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/flower.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/grass.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/leaves.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/melon.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/melon_slice.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/misc_plants.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/mushrooms.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/potato.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/pumpkin.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/sapling.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/seeds.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/plant/wheat.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/protein/beef.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/protein/chicken.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/protein/egg.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/protein/fish.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/protein/honey_bottle.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/protein/milk_bucket.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/protein/mutton.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/protein/porkchop.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "life_synthesis/protein/rabbit.json",
+      "type": "jdte:life_synthesis"
+    },
+    {
+      "file": "mineral_extractor_resources.json",
+      "type": "jdte:mineral_extractor_resources"
+    },
+    {
+      "file": "time_fluid_direct_fluiddrop.json",
+      "type": "justdirethings:fluiddrop"
+    },
+    {
+      "file": "ultimate_time_wand_entity_upgrade.json",
+      "type": "jdte:ultimate_time_wand_entity_upgrade"
+    },
+    {
+      "file": "wither_spawn_egg_infusion.json",
+      "type": "jdte:infusion"
+    }
+  ]
+}

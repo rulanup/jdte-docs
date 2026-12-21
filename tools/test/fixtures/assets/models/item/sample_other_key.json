@@ -1,0 +1,25 @@
+{
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#custom"
+        }
+      }
+    }
+  ],
+  "textures": {
+    "particle": "jdte:item/b",
+    "custom": "jdte:item/a"
+  }
+}

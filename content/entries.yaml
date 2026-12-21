@@ -918,3 +918,99 @@ recovery_module:
   category: items
   page: items/player-clone-module
   summary: 圈出掉落物区域后交给克隆体。给它留背包空间和可通行的小路，方便拾取散落物品。
+life_fluid_source:
+  category: fluids
+  page: fluids/life
+  summary: 由生命提取器或生命合成舱生产，用于灌注、培育克隆体，也能给生命凝胶补充储量。
+rockmarrow_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 让液流经过煤、铜或铁矿石，培育能反复长出晶簇的矿物母岩。接触核源铁块可制作粗岩纹铁矿簇。
+embercalyx_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 用烬萼凝胶混合制得。可催化金、红石和青金石矿石，也能将烈焰金块转成粗烬花金矿簇。
+starpendant_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 用垂星凝胶混合制得。用钻石或绿宝石矿石培育母岩，用苍穹晶块制作粗星棱矿簇。
+dusktide_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 让液流接触远古残骸以培育母岩，或用蚀空合金块制成粗回刻合金矿簇。
+primogel_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 将原初浆凝胶混入多态流体，沿铁块铺设水道，按 JDT 一阶凝胶配方催化。
+blazebloom_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 用烈焰蕾凝胶制成。让液流流经金块，按 JDT 二阶凝胶配方催化。
+voidshimmer_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 用虚空辉凝胶制成。让液流接触钻石块，按 JDT 三阶凝胶配方催化。
+shadowpulse_goo_fluid_source:
+  category: fluids
+  page: fluids/goo
+  summary: 用暗影脉凝胶制成。让液流接触远古残骸，按 JDT 四阶凝胶配方催化。
+life_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 给源头注入生命流体。生物接触支流时，消耗源头的生命流体并转化为生物母岩。
+parasitic_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 让液流紧贴能被加速的机器，寄生效果沿面相连的同类机器蔓延。重叠覆盖只额外运行一次。
+terrain_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 先用地貌凝胶潜行右键取样，再混合成流体。流经的区块会逐步变成样本群系。
+pattern_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 用方块取样器给源头设定材质。沿墙顶浇下，让接触到的方块换上样本外观。
+pattern_restore_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 用纹铸复原凝胶制成。沿墙面引流，清除流体接触到的伪装，恢复原材质。
+glow_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 用荧光凝胶制成。让液流沿墙面流下，接触到的方块会发光，适合临时照明。
+morph_goo_fluid_source:
+  category: fluids
+  page: fluids/special
+  summary: 接触遮光玻璃时制成折相方块，接触传送流体源时制成潮幕水闸。
+unrefined_flintvein_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 将燧脉煤炭投入多态流体的源头。用岩髓凝胶精炼后才可供发电器使用。
+flintvein_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 用岩髓凝胶精炼得到。每毫桶提供 450 FE，一桶可发出 450,000 FE。
+unrefined_scarlet_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 将绯焰烬质投入燧脉燃液或烈焰燃液的源头。用烬萼凝胶精炼后才可供发电器使用。
+scarlet_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 用烬萼凝胶精炼得到。每毫桶提供 1,350 FE，一桶可发出 1,350,000 FE。
+unrefined_starcrown_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 将星冕煤炭投入绯焰燃液或虚炎燃液的源头。用垂星凝胶精炼后才可供发电器使用。
+starcrown_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 用垂星凝胶精炼得到。每毫桶提供 4,050 FE，一桶可发出 4,050,000 FE。
+unrefined_dusk_eclipse_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 将晦蚀烬质投入星冕燃液或蚀空燃液的源头。用晦潮凝胶精炼后才可供发电器使用。
+dusk_eclipse_fuel_source:
+  category: fluids
+  page: fluids/fuel
+  summary: 用晦潮凝胶精炼得到。每毫桶提供 12,150 FE，一桶可发出 12,150,000 FE。

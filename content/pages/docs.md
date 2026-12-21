@@ -30,6 +30,8 @@
 
 把时间流体送入[初级时间加速器](/time/time-accelerator.html#basic_time_accelerator)，让范围覆盖需要加速的机器。它默认以 16 倍运行。两台 16 倍设备重叠时，目标共用一次原生更新，合计 31 倍。
 
+需要生产生命流体、凝胶流体或发电燃液时，可查阅[流体分类](/fluids.html)。
+
 ### 调整产能
 
 先观察原料、储能和输出空间。储能见底时先补足供电，输出堵塞时增加[物品接收器](/logistics/item-receiver.html)或开启自动输出。资源充足后，再按需安装[超频升级](/upgrades/overclock-upgrade.html)。

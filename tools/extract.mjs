@@ -33,7 +33,23 @@ export function collectNames(root) {
   const journal = readJson(path.join(root,'src/main/resources/assets/jdte/journal/items.json'));
   const mismatch = [...ids.symmetricDifference(new Set(Object.keys(journal)))];
   if (mismatch.length) throw Error('物品注册与工程手记不一致 '+mismatch.join(', '));
-  const { entries, kinds } = entryNames(readLang(root, LOCALE), [], ids);
+  const lang = readLang(root, LOCALE);
+  const { entries, kinds } = entryNames(lang, [], ids);
+
+  // 工程手记只列物品。独立注册的流体按源 ID 收录，流动状态与液体方块共用该条目。
+  const sources = [...fluids.matchAll(/\bFLUIDS\.register\(\s*"(\w+)_source"/g)].map(m=>m[1]);
+  for (const bucket of Object.keys(tints)) sources.push(bucket.replace(/_bucket$/, ''));
+  for (const base of sources) {
+    const source = base+'_source';
+    const name = lang['fluid_type.jdte.'+base+'_type'];
+    if (!name || !ids.has(base+'_bucket') || entries[source]) throw Error('流体注册信息不完整或重复 '+source);
+    if (tints[base+'_bucket']) tints[source] = tints[base+'_bucket'];
+    kinds[source] = 'fluid';
+    entries[source] = name;
+  }
+  const lifeTint = java('client/JDTEClientSetup').match(/LifeFluidType\.FLOWING_TEXTURE,\s*0xff([a-f\d]{6})/i);
+  if (!lifeTint) throw Error('未找到生命流体的显示颜色');
+  tints.life_fluid_source = '#'+lifeTint[1].toLowerCase();
   return { names:{ locale: LOCALE, entries, kinds }, tints };
 }
 
@@ -52,6 +68,13 @@ function collectMeta(sourceRoot, site) {
 function collectIcons(root, site, names, tints) {
   const sources = resolveIconSources(root, site);
   const specs = Object.entries(names.kinds).map(([id,kind])=> {
+    if (kind==='fluid') {
+      const texture = id==='life_fluid_source' ? 'jdte:block/life_fluid_still' :
+        id.endsWith('_fuel_source') ? 'jdte:block/fuel_still' : 'minecraft:block/water_still';
+      const spec = resolveIcon(sources,id,kind,{[id]:texture});
+      if (!tints[id]) throw Error('未找到流体颜色 '+id);
+      return {...spec, tint:tints[id]};
+    }
     if (!tints[id]) return resolveIcon(sources,id,kind,site.icons.overrides);
     const spec = resolveIcon(sources,id,kind,{[id]:['minecraft:item/bucket','minecraft:item/water_bucket']});
     return {...spec, tint:tints[id]};
@@ -89,7 +112,7 @@ export function extract(root = requireSource(), site = readSiteConfig(), write =
   const data = { meta, names, icons, recipes, config, facts:collectFacts(root) };
   if (write) for (const [key,value] of Object.entries(data)) writeJson(path.join(generatedDir(),key+'.json'),value);
   console.log(write ? '写入快照' : '检查快照', meta.modVersion, { 条目:Object.keys(names.entries).length }, {
-    图标: Object.keys(icons).length, 配方产物: Object.keys(recipes.byResult).length, 其他配方: recipes.special.length,
+    流体: Object.values(names.kinds).filter(k=>k==='fluid').length, 图标: Object.keys(icons).length, 配方产物: Object.keys(recipes.byResult).length, 其他配方: recipes.special.length,
     配置节: config.sections.length, 配置项: config.sections.flatMap(s=>s.options).length, 已排除旧键: config.staleLangKeys.length,
   });
   return data;

@@ -27,7 +27,7 @@ npm run preview
 ## 随模组版本更新
 
 1. 核对 JDTE 源码提交、发布标签和 `gradle.properties`。开发版将 `preview` 设为 `true`，`publishedRevision` 记录上一个公开版本的提交，最新日志的日期填 `null`。正式发布后更新日期和源码提交，将 `preview` 改为 `false`。将 `JDTE_SRC` 指向该版本的源码根目录。未设置时读取 `content/site.yaml` 中的 `source.root`。源码版本与站点不一致时，提取器拒绝写入。
-2. 在 `content/site.yaml` 更新 `version` 和 `revision`，核对 JDT 资产目录与 Minecraft 资源 JAR 路径。先运行 `npm run extract -- --check`，确认名称、配置和模型均可解析，再运行 `npm run extract` 更新 `content/generated/`。提取器从 `JDTEItems`、`JDTEFluids` 和 `GooFluid` 读取物品与桶的注册名，并与 `assets/jdte/journal/items.json` 核对。只有实际注册的物品才会出现在目录和搜索中。快照与站点一起保留。命令不会更改 JDTE 源码。
+2. 在 `content/site.yaml` 更新 `version` 和 `revision`，核对 JDT 资产目录与 Minecraft 资源 JAR 路径。先运行 `npm run extract -- --check`，确认名称、配置和模型均可解析，再运行 `npm run extract` 更新 `content/generated/`。提取器从 `JDTEItems`、`JDTEFluids` 和 `GooFluid` 读取物品与桶的注册名，并与 `assets/jdte/journal/items.json` 核对。核对物品后，按流体注册信息和中文流体名称单独加入流体。每种流体使用源 ID（`_source`）作为目录条目，流动态和方块 ID 作为搜索别名。流体和对应的桶相互链接。流体图标用静止贴图和游戏配色绘制成水滴，方便与方块和桶区分。快照与站点一起保留。命令不会更改 JDTE 源码。
 3. 对照新快照更新条目、分类、版本说明和正文。运行 `node tools/guide.mjs machines/greenhouse` 可以查看对应凝胶工程手记的转换结果，命令只输出到终端，不覆盖校订过的正文。机器数值以当前实现为准。生物提取机使用 `{{AdvancedBioExtractor.OUTPUT_SLOTS}}` 等占位符引用 `facts.json`。
 4. 贴图或模型变化时重新制作图标。执行 `python tools/build-icons.py`，再执行 `python tools/cover.py`。脚本需要 Pillow、NumPy 和 PyYAML，使用已有的 JDT、Minecraft 资源以及 Gradle 缓存中的 AE2 19.2.17、神秘农业 8344249 和 Just Dyna Things 7851999。可用 `GRADLE_USER_HOME` 指定缓存根目录。仅重绘个别条目可在图标命令后加注册名，例如 `python tools/build-icons.py player_clone_module`。
 5. 运行 `npm run check`，检查预览和 Git 差异。只需重新提取数据再生成网页时，也可运行 `npm run build -- --refresh`。该选项不改写正文、图标或版本摘要。
@@ -36,4 +36,4 @@ npm run preview
 
 ## 静态站点文件
 
-发布时需要根目录 HTML、七个分类目录的 HTML、`assets/`、`css/site.css` 和 `js/site.js`。原有机器页中路径改变的 24 个地址保留跳转。未匹配的深层地址通过根目录 `404.html` 提供搜索与导航。本地构建和预览不会提交代码、推送远端或发布站点。
+发布时需要根目录 HTML、八个分类目录的 HTML、`assets/`、`css/site.css` 和 `js/site.js`。原有机器页中路径改变的 24 个地址保留跳转。未匹配的深层地址通过根目录 `404.html` 提供搜索与导航。本地构建和预览不会提交代码、推送远端或发布站点。

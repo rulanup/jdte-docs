@@ -194,8 +194,27 @@ def project(elements, textures):
     return Image.fromarray(out.reshape(SIZE,SIZE,4).clip(0,255).astype("uint8"))
 
 
+def fluid_drop(spec):
+    """Clip the still texture to a pixel drop so it is distinct from a block or bucket."""
+    still = layers(spec)[0].resize((16, 16), Image.Resampling.NEAREST)
+    color = np.array(ImageColor.getrgb(spec["tint"]))
+    rgb = np.asarray(still)[:, :, :3] * color / 255
+    widths = [0, 1, 1, 2, 2, 3, 4, 5, 6, 6, 6, 6, 5, 4, 2, 0]
+    y, x = np.indices((16, 16))
+    inside = np.abs(x - 7.5) < np.array(widths)[:, None]
+    core = inside & np.roll(inside, 1, 0) & np.roll(inside, -1, 0)
+    core &= np.roll(inside, 1, 1) & np.roll(inside, -1, 1)
+    rgb[~core] = color * .48
+    rgb[core & ((x > 10) | (y > 11))] *= .77
+    rgb[core & (x < 7)] = rgb[core & (x < 7)] * .7 + 76
+    rgb[[7, 8, 9, 10], [6, 5, 5, 5]] = 246
+    return Image.fromarray(np.dstack((rgb, inside * 255)).astype("uint8"))
+
+
 def render(spec):
     item = spec["id"]
+    if spec["kind"] == "fluid":
+        return fluid_drop(spec)
     if spec["shape"] in ("item", "override"):
         return flat(layers(spec))
     if spec["shape"] == "noncube":

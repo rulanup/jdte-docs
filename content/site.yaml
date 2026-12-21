@@ -6,6 +6,7 @@ revision: ac92fdea1bccdcc07cdf2106cc0a186c8dd7c6d4
 publishedRevision: 4931cb7f3de0c9612549be8b290ad8ab1c180163
 categories:
   goo: 凝胶工程
+  fluids: 流体
   upgrades: 升级卡
   time: 时间机器
   machines: 自动化机器

@@ -1712,6 +1712,222 @@
     "icon": "assets/icons/recovery_module.png"
   },
   {
+    "id": "life_fluid_source",
+    "name": "生命流体",
+    "category": "流体",
+    "summary": "由生命提取器或生命合成舱生产，用于灌注、培育克隆体，也能给生命凝胶补充储量。",
+    "page": "fluids/life.html#life_fluid_source",
+    "icon": "assets/icons/life_fluid_source.png",
+    "keywords": "life_fluid_flowing life_fluid_block"
+  },
+  {
+    "id": "rockmarrow_goo_fluid_source",
+    "name": "岩髓凝胶流体",
+    "category": "流体",
+    "summary": "让液流经过煤、铜或铁矿石，培育能反复长出晶簇的矿物母岩。接触核源铁块可制作粗岩纹铁矿簇。",
+    "page": "fluids/goo.html#rockmarrow_goo_fluid_source",
+    "icon": "assets/icons/rockmarrow_goo_fluid_source.png",
+    "keywords": "rockmarrow_goo_fluid_flowing rockmarrow_goo_fluid_block"
+  },
+  {
+    "id": "embercalyx_goo_fluid_source",
+    "name": "烬萼凝胶流体",
+    "category": "流体",
+    "summary": "用烬萼凝胶混合制得。可催化金、红石和青金石矿石，也能将烈焰金块转成粗烬花金矿簇。",
+    "page": "fluids/goo.html#embercalyx_goo_fluid_source",
+    "icon": "assets/icons/embercalyx_goo_fluid_source.png",
+    "keywords": "embercalyx_goo_fluid_flowing embercalyx_goo_fluid_block"
+  },
+  {
+    "id": "starpendant_goo_fluid_source",
+    "name": "垂星凝胶流体",
+    "category": "流体",
+    "summary": "用垂星凝胶混合制得。用钻石或绿宝石矿石培育母岩，用苍穹晶块制作粗星棱矿簇。",
+    "page": "fluids/goo.html#starpendant_goo_fluid_source",
+    "icon": "assets/icons/starpendant_goo_fluid_source.png",
+    "keywords": "starpendant_goo_fluid_flowing starpendant_goo_fluid_block"
+  },
+  {
+    "id": "dusktide_goo_fluid_source",
+    "name": "晦潮凝胶流体",
+    "category": "流体",
+    "summary": "让液流接触远古残骸以培育母岩，或用蚀空合金块制成粗回刻合金矿簇。",
+    "page": "fluids/goo.html#dusktide_goo_fluid_source",
+    "icon": "assets/icons/dusktide_goo_fluid_source.png",
+    "keywords": "dusktide_goo_fluid_flowing dusktide_goo_fluid_block"
+  },
+  {
+    "id": "primogel_goo_fluid_source",
+    "name": "原初浆凝胶流体",
+    "category": "流体",
+    "summary": "将原初浆凝胶混入多态流体，沿铁块铺设水道，按 JDT 一阶凝胶配方催化。",
+    "page": "fluids/goo.html#primogel_goo_fluid_source",
+    "icon": "assets/icons/primogel_goo_fluid_source.png",
+    "keywords": "primogel_goo_fluid_flowing primogel_goo_fluid_block"
+  },
+  {
+    "id": "blazebloom_goo_fluid_source",
+    "name": "烈焰蕾凝胶流体",
+    "category": "流体",
+    "summary": "用烈焰蕾凝胶制成。让液流流经金块，按 JDT 二阶凝胶配方催化。",
+    "page": "fluids/goo.html#blazebloom_goo_fluid_source",
+    "icon": "assets/icons/blazebloom_goo_fluid_source.png",
+    "keywords": "blazebloom_goo_fluid_flowing blazebloom_goo_fluid_block"
+  },
+  {
+    "id": "voidshimmer_goo_fluid_source",
+    "name": "虚空辉凝胶流体",
+    "category": "流体",
+    "summary": "用虚空辉凝胶制成。让液流接触钻石块，按 JDT 三阶凝胶配方催化。",
+    "page": "fluids/goo.html#voidshimmer_goo_fluid_source",
+    "icon": "assets/icons/voidshimmer_goo_fluid_source.png",
+    "keywords": "voidshimmer_goo_fluid_flowing voidshimmer_goo_fluid_block"
+  },
+  {
+    "id": "shadowpulse_goo_fluid_source",
+    "name": "暗影脉凝胶流体",
+    "category": "流体",
+    "summary": "用暗影脉凝胶制成。让液流接触远古残骸，按 JDT 四阶凝胶配方催化。",
+    "page": "fluids/goo.html#shadowpulse_goo_fluid_source",
+    "icon": "assets/icons/shadowpulse_goo_fluid_source.png",
+    "keywords": "shadowpulse_goo_fluid_flowing shadowpulse_goo_fluid_block"
+  },
+  {
+    "id": "life_goo_fluid_source",
+    "name": "生命凝胶流体",
+    "category": "流体",
+    "summary": "给源头注入生命流体。生物接触支流时，消耗源头的生命流体并转化为生物母岩。",
+    "page": "fluids/special.html#life_goo_fluid_source",
+    "icon": "assets/icons/life_goo_fluid_source.png",
+    "keywords": "life_goo_fluid_flowing life_goo_fluid_block"
+  },
+  {
+    "id": "parasitic_goo_fluid_source",
+    "name": "寄生凝胶流体",
+    "category": "流体",
+    "summary": "让液流紧贴能被加速的机器，寄生效果沿面相连的同类机器蔓延。重叠覆盖只额外运行一次。",
+    "page": "fluids/special.html#parasitic_goo_fluid_source",
+    "icon": "assets/icons/parasitic_goo_fluid_source.png",
+    "keywords": "parasitic_goo_fluid_flowing parasitic_goo_fluid_block"
+  },
+  {
+    "id": "terrain_goo_fluid_source",
+    "name": "地貌凝胶流体",
+    "category": "流体",
+    "summary": "先用地貌凝胶潜行右键取样，再混合成流体。流经的区块会逐步变成样本群系。",
+    "page": "fluids/special.html#terrain_goo_fluid_source",
+    "icon": "assets/icons/terrain_goo_fluid_source.png",
+    "keywords": "terrain_goo_fluid_flowing terrain_goo_fluid_block"
+  },
+  {
+    "id": "pattern_goo_fluid_source",
+    "name": "纹铸凝胶流体",
+    "category": "流体",
+    "summary": "用方块取样器给源头设定材质。沿墙顶浇下，让接触到的方块换上样本外观。",
+    "page": "fluids/special.html#pattern_goo_fluid_source",
+    "icon": "assets/icons/pattern_goo_fluid_source.png",
+    "keywords": "pattern_goo_fluid_flowing pattern_goo_fluid_block"
+  },
+  {
+    "id": "pattern_restore_goo_fluid_source",
+    "name": "纹铸复原凝胶流体",
+    "category": "流体",
+    "summary": "用纹铸复原凝胶制成。沿墙面引流，清除流体接触到的伪装，恢复原材质。",
+    "page": "fluids/special.html#pattern_restore_goo_fluid_source",
+    "icon": "assets/icons/pattern_restore_goo_fluid_source.png",
+    "keywords": "pattern_restore_goo_fluid_flowing pattern_restore_goo_fluid_block"
+  },
+  {
+    "id": "glow_goo_fluid_source",
+    "name": "荧光凝胶流体",
+    "category": "流体",
+    "summary": "用荧光凝胶制成。让液流沿墙面流下，接触到的方块会发光，适合临时照明。",
+    "page": "fluids/special.html#glow_goo_fluid_source",
+    "icon": "assets/icons/glow_goo_fluid_source.png",
+    "keywords": "glow_goo_fluid_flowing glow_goo_fluid_block"
+  },
+  {
+    "id": "morph_goo_fluid_source",
+    "name": "形态凝胶流体",
+    "category": "流体",
+    "summary": "接触遮光玻璃时制成折相方块，接触传送流体源时制成潮幕水闸。",
+    "page": "fluids/special.html#morph_goo_fluid_source",
+    "icon": "assets/icons/morph_goo_fluid_source.png",
+    "keywords": "morph_goo_fluid_flowing morph_goo_fluid_block"
+  },
+  {
+    "id": "unrefined_flintvein_fuel_source",
+    "name": "未精炼的燧脉燃液",
+    "category": "流体",
+    "summary": "将燧脉煤炭投入多态流体的源头。用岩髓凝胶精炼后才可供发电器使用。",
+    "page": "fluids/fuel.html#unrefined_flintvein_fuel_source",
+    "icon": "assets/icons/unrefined_flintvein_fuel_source.png",
+    "keywords": "unrefined_flintvein_fuel_flowing unrefined_flintvein_fuel_block"
+  },
+  {
+    "id": "flintvein_fuel_source",
+    "name": "燧脉燃液",
+    "category": "流体",
+    "summary": "用岩髓凝胶精炼得到。每毫桶提供 450 FE，一桶可发出 450,000 FE。",
+    "page": "fluids/fuel.html#flintvein_fuel_source",
+    "icon": "assets/icons/flintvein_fuel_source.png",
+    "keywords": "flintvein_fuel_flowing flintvein_fuel_block"
+  },
+  {
+    "id": "unrefined_scarlet_fuel_source",
+    "name": "未精炼的绯焰燃液",
+    "category": "流体",
+    "summary": "将绯焰烬质投入燧脉燃液或烈焰燃液的源头。用烬萼凝胶精炼后才可供发电器使用。",
+    "page": "fluids/fuel.html#unrefined_scarlet_fuel_source",
+    "icon": "assets/icons/unrefined_scarlet_fuel_source.png",
+    "keywords": "unrefined_scarlet_fuel_flowing unrefined_scarlet_fuel_block"
+  },
+  {
+    "id": "scarlet_fuel_source",
+    "name": "绯焰燃液",
+    "category": "流体",
+    "summary": "用烬萼凝胶精炼得到。每毫桶提供 1,350 FE，一桶可发出 1,350,000 FE。",
+    "page": "fluids/fuel.html#scarlet_fuel_source",
+    "icon": "assets/icons/scarlet_fuel_source.png",
+    "keywords": "scarlet_fuel_flowing scarlet_fuel_block"
+  },
+  {
+    "id": "unrefined_starcrown_fuel_source",
+    "name": "未精炼的星冕燃液",
+    "category": "流体",
+    "summary": "将星冕煤炭投入绯焰燃液或虚炎燃液的源头。用垂星凝胶精炼后才可供发电器使用。",
+    "page": "fluids/fuel.html#unrefined_starcrown_fuel_source",
+    "icon": "assets/icons/unrefined_starcrown_fuel_source.png",
+    "keywords": "unrefined_starcrown_fuel_flowing unrefined_starcrown_fuel_block"
+  },
+  {
+    "id": "starcrown_fuel_source",
+    "name": "星冕燃液",
+    "category": "流体",
+    "summary": "用垂星凝胶精炼得到。每毫桶提供 4,050 FE，一桶可发出 4,050,000 FE。",
+    "page": "fluids/fuel.html#starcrown_fuel_source",
+    "icon": "assets/icons/starcrown_fuel_source.png",
+    "keywords": "starcrown_fuel_flowing starcrown_fuel_block"
+  },
+  {
+    "id": "unrefined_dusk_eclipse_fuel_source",
+    "name": "未精炼的晦蚀燃液",
+    "category": "流体",
+    "summary": "将晦蚀烬质投入星冕燃液或蚀空燃液的源头。用晦潮凝胶精炼后才可供发电器使用。",
+    "page": "fluids/fuel.html#unrefined_dusk_eclipse_fuel_source",
+    "icon": "assets/icons/unrefined_dusk_eclipse_fuel_source.png",
+    "keywords": "unrefined_dusk_eclipse_fuel_flowing unrefined_dusk_eclipse_fuel_block"
+  },
+  {
+    "id": "dusk_eclipse_fuel_source",
+    "name": "晦蚀燃液",
+    "category": "流体",
+    "summary": "用晦潮凝胶精炼得到。每毫桶提供 12,150 FE，一桶可发出 12,150,000 FE。",
+    "page": "fluids/fuel.html#dusk_eclipse_fuel_source",
+    "icon": "assets/icons/dusk_eclipse_fuel_source.png",
+    "keywords": "dusk_eclipse_fuel_flowing dusk_eclipse_fuel_block"
+  },
+  {
     "name": "首页",
     "page": "index.html",
     "category": "文档"
@@ -1734,6 +1950,11 @@
   {
     "name": "凝胶工程",
     "page": "goo.html",
+    "category": "文档"
+  },
+  {
+    "name": "流体",
+    "page": "fluids.html",
     "category": "文档"
   },
   {
@@ -1909,7 +2130,7 @@
     "icon": "assets/icons/flintvein_coal.png"
   },
   {
-    "name": "燃液精炼",
+    "name": "燃液桶",
     "page": "goo/fuel.html",
     "category": "凝胶工程",
     "icon": "assets/icons/dusk_eclipse_fuel_bucket.png"
@@ -1939,7 +2160,7 @@
     "icon": "assets/icons/glow_goo.png"
   },
   {
-    "name": "凝胶流体",
+    "name": "凝胶流体桶",
     "page": "goo/fluids.html",
     "category": "凝胶工程",
     "icon": "assets/icons/blazebloom_goo_fluid_bucket.png"
@@ -1961,6 +2182,24 @@
     "page": "items/player-clone-module.html",
     "category": "工具与材料",
     "icon": "assets/icons/player_clone_module.png"
+  },
+  {
+    "name": "矿化与 JDT 凝胶流体",
+    "page": "fluids/goo.html",
+    "category": "流体",
+    "icon": "assets/icons/rockmarrow_goo_fluid_source.png"
+  },
+  {
+    "name": "功能凝胶流体",
+    "page": "fluids/special.html",
+    "category": "流体",
+    "icon": "assets/icons/life_goo_fluid_source.png"
+  },
+  {
+    "name": "未精炼燃液与发电燃液",
+    "page": "fluids/fuel.html",
+    "category": "流体",
+    "icon": "assets/icons/unrefined_flintvein_fuel_source.png"
   },
   {
     "name": "升级系统设置",

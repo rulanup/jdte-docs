@@ -77,7 +77,33 @@ test('快照覆盖凝胶工程、分身配方与三种配置作用域',()=>{
   assert(!cfg.get('common/senderReceiver').some(o=>o.key==='basicItemSenderRate'));
 });
 
-test('目录和搜索只展示物品，预览版不链接未公开的提交或发行文件',()=>{
+test('流体源使用独立图标与条目，流动状态、方块和桶能找到对应说明',()=>{
+  const fluids=site.byCategory.fluids;
+  assert.equal(fluids.length,24);
+  assert.equal(fluids.filter(e=>e.id.endsWith('_goo_fluid_source')).length,15);
+  assert.equal(fluids.filter(e=>e.id.endsWith('_fuel_source')).length,8);
+  assert.equal(site.items.life_fluid_source.name,'生命流体');
+  const search=JSON.parse(output.get('assets/search-index.json'));
+  for (const fluid of fluids) {
+    const base=fluid.id.replace(/_source$/,'');
+    const bucket=site.items[base+'_bucket'];
+    assert.equal(fluid.kind,'fluid');
+    assert.notEqual(bucket.icon,fluid.icon);
+    assert.equal(bucket.fluid,fluid.id);
+    assert.equal(fluid.bucket,bucket.id);
+    assert(output.get(fluid.page+'.html').includes(site.base+bucket.url));
+    assert(output.get(bucket.page+'.html').includes(site.base+fluid.url));
+    const hit=search.find(e=>e.id===fluid.id);
+    assert.equal(hit.category,'流体');
+    assert.equal(hit.page,fluid.url);
+    for (const suffix of ['_block','_flowing']) {
+      assert(hit.keywords.includes(base+suffix));
+      assert(!site.items[base+suffix]);
+    }
+  }
+});
+
+test('目录排除机器占位方块，预览版不链接未公开的提交或发行文件',()=>{
   const search=JSON.parse(output.get('assets/search-index.json'));
   assert(search.some(e=>e.id==='rockmarrow_goo_fluid_bucket'));
   for (const id of Object.keys(site.items)) assert.doesNotMatch(id,/_part$|_fluid_block$|^guide$|^extended_energy_transmitter$/);

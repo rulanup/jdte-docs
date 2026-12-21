@@ -14,6 +14,21 @@ const errors=[];
 let browser;
 
 async function interactions(page) {
+  await page.goto(base+'fluids.html');
+  await page.fill('[data-filter]','jdte:life_fluid_block');
+  assert.equal(await page.locator('.card:visible').count(),1);
+  await page.locator('#life_fluid_source').click();
+  await page.waitForURL('**/fluids/life.html#life_fluid_source');
+  await page.locator('.variant a[href$="#life_fluid_bucket"]').click();
+  await page.waitForURL('**/items/life-fluid-bucket.html#life_fluid_bucket');
+  await page.locator('[data-search]').click();
+  for (const q of ['生命流体','jdte:life_fluid_source','life_fluid_flowing','life_fluid_block']) {
+    await page.fill('dialog input',q);
+    await page.waitForSelector('#hit-0[href$="#life_fluid_source"]');
+  }
+  await page.fill('dialog input','生命流体桶');
+  await page.waitForSelector('#hit-0[href$="#life_fluid_bucket"]');
+  await page.keyboard.press('Escape');
   await page.goto(base+'goo.html');
   await page.fill('[data-filter]','凝胶网络控制器');
   await page.locator('.card:visible[href$="#goo_controller"]').click();

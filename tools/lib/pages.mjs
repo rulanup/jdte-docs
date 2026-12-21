@@ -15,7 +15,7 @@ export function home(s) {
     <div class="buttons"><a class="primary" href="${s.base}docs.html">阅读文档 ${svg('arrow')}</a><a href="${s.site.repository}/releases">${svg('download')}已发布版本</a></div>
     </div><div class="cover"><img src="${s.base}assets/factory.png" alt="由大型矿物提取机、大型温室和自动化设备组成的像素工厂"></div>
   </section>
-  <section class="browse"><div class="section-bar"><h2>浏览分类</h2><span>${Object.keys(s.items).length} 个条目</span></div>${categoryGrid(s)}</section>
+  <section class="browse"><div class="section-bar"><h2>浏览分类</h2><span>${Object.keys(s.items).length-s.byCategory.fluids.length} 个物品 · ${s.byCategory.fluids.length} 种流体</span></div>${categoryGrid(s)}</section>
   <section class="quick"><h2>常用参考</h2><div>${[['config','tune','配置参考'],['changelog','history','更新日志'],['docs#安装与检查','book','安装与依赖']].map(([slug,i,title])=>`<a href="${s.base}${slug.replace(/^([a-z]+)/,'$1.html')}">${svg(i)}${title}${svg('next')}</a>`).join('')}</div></section>`;
 }
 
@@ -25,7 +25,7 @@ export function category(s,key,toc) {
   const cards = entries.map(e=>{
     const dest = e.page!==key;
     const tag = dest?'a':'section';
-    return `<${tag} ${dest?'href="'+s.base+e.url+'"':''} class="card" id="${e.id}" data-match="${esc(e.summary+' '+e.id+' '+e.name)}">
+    return `<${tag} ${dest?'href="'+s.base+e.url+'"':''} class="card" id="${e.id}" data-match="${esc(e.summary+' '+e.id+' '+e.name+' '+(e.keywords||''))}">
       ${icon(s,e.id,46)}<div><strong>${esc(e.name)}</strong><p>${esc(e.summary)}</p><code>jdte:${e.id}</code></div>${dest?svg('next'):''}</${tag}>`;
   }).join('');
   let table='';
@@ -96,12 +96,14 @@ export function detail(s,p,toc) {
   const stats = values.length?`<div class="stats">${values.map(([n,label])=>`<div><span>${label}</span><strong>${n}</strong></div>`).join('')}</div>`:'';
   const jumps = multi?`<nav class="variants" aria-label="相关条目">${entries.map(e=>`<a href="#${e.id}">${icon(s,e.id,22)}${esc(e.name)}</a>`).join('')}</nav>`:'';
   toc.push(...p.toc);
-  const recipes = heading(toc,'recipes',multi?'各条目与配方':'获取方式')+entries.map(e=>{
+  const recipes = heading(toc,'recipes',first.kind==='fluid' ? (multi?'流体与用途':'装桶与运输') : multi?'各条目与配方':'获取方式')+entries.map(e=>{
     const recipes = s.recipes.byResult[e.id]||[];
     const recipe = recipes.map(r=>recipeGrid(s,r)).join('');
-    const extra = sources[e.id] || e.summary;
+    const extra = sources[e.id] || (e.bucket && !multi ? '用空桶从储罐中取出 1,000 mB，即可装满一桶。' : e.summary);
+    const related = e.bucket ? '装桶后得到 '+link(s,e.bucket) :
+      e.fluid ? '桶内流体 '+link(s,e.fluid) : '';
     const intro = multi?`<div class="variant-head">${icon(s,e.id,40)}<h3>${esc(e.name)}</h3>${chip(e.id)}</div>`:'';
-    return `<section class="variant" ${multi?'id="'+e.id+'"':''}>${intro}${multi && e.summary!==p.summary && recipe?'<p>'+esc(e.summary)+'</p>':''}${recipe || '<p>'+esc(extra)+'</p>'}${multi?'<a class="overview-link" href="#main">↑ 查看'+esc(p.title)+'使用说明</a>':''}</section>`;
+    return `<section class="variant" ${multi?'id="'+e.id+'"':''}>${intro}${multi && e.summary!==p.summary && recipe?'<p>'+esc(e.summary)+'</p>':''}${recipe || '<p>'+esc(extra)+'</p>'}${related && '<p>'+related+'</p>'}${multi?'<a class="overview-link" href="#main">↑ 查看'+esc(p.title)+'使用说明</a>':''}</section>`;
   }).join('');
   const settings = p.config?.length?heading(toc,'settings','相关配置')+p.config.map(key=>configTable(s,s.config.sections.find(c=>c.id===key))).join(''):'';
   const n = s.details.indexOf(p);

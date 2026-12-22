@@ -8,6 +8,7 @@
     "validate": "node tools/validate.mjs",
     "preview": "node tools/serve.mjs",
     "check": "npm run build && npm test && npm run validate",
+    "check:i18n": "node tools/validate.mjs",
     "test:browser": "node tools/browser-check.mjs",
     "test": "node --test tools/test/*.test.mjs"
   },

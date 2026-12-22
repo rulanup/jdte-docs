@@ -1,0 +1,1162 @@
+{
+  "common/upgrades": {
+    "title": "업그레이드 시스템 설정",
+    "options": {
+      "filterSlotsPerUpgrade": {
+        "name": "업그레이드당 필터 슬롯 수",
+        "desc": "필터 업그레이드 카드당 추가되는 필터 슬롯 수입니다."
+      },
+      "underclockEnergyMultiplier": {
+        "name": "언더클럭 에너지 소비 배율",
+        "desc": "언더클럭 에너지 소비 배율(0.2 = 원래의 20%)입니다."
+      },
+      "overclockEnergyMultiplier": {
+        "name": "오버클럭 에너지 소비 배율",
+        "desc": "오버클럭 에너지 소비 배율(3 = 원래의 3배)입니다."
+      },
+      "underclockTickSpeed": {
+        "name": "언더클럭 틱 속도",
+        "desc": "언더클럭 틱 속도(기계를 이 틱 간격으로 고정)입니다."
+      },
+      "overclockTickSpeed": {
+        "name": "오버클럭 틱 속도",
+        "desc": "오버클럭 틱 속도(기계를 이 틱 간격으로 고정)입니다."
+      },
+      "baseAreaRadius": {
+        "name": "기본 영역 반경",
+        "desc": "범위 업그레이드의 기본 영역 반경입니다."
+      },
+      "baseAreaOffset": {
+        "name": "기본 영역 오프셋",
+        "desc": "범위 업그레이드의 기본 영역 오프셋입니다."
+      }
+    }
+  },
+  "common/timeAccelerator": {
+    "title": "시간 가속기 설정",
+    "options": {
+      "timeAcceleratorBaseFluidCapacity": {
+        "name": "기본 유체 용량",
+        "desc": "시간 가속기의 기본 유체 용량(mB)입니다."
+      },
+      "timeAcceleratorFluidCostMultiplier": {
+        "name": "유체 소비 배율",
+        "desc": "기본/고급/확장형 등급의 1/2/5배 비용이 적용되기 전의 기본 시간 유체 소비 배율입니다. 1.0은 JDT 시간 지팡이로 30초 동안 소비되는 양을 기준으로 환산한 값입니다."
+      },
+      "basicTimeAcceleratorDefaultMultiplier": {
+        "name": "기본 시간 가속기의 기본 배율",
+        "desc": "기본 시간 가속기의 기본 배율입니다."
+      },
+      "basicTimeAcceleratorOverclockMultiplier": {
+        "name": "기본 시간 가속기의 오버클럭 배율",
+        "desc": "기본 시간 가속기의 오버클럭 배율입니다."
+      },
+      "advancedTimeAcceleratorEnergyCapacity": {
+        "name": "고급 시간 가속기의 에너지 용량",
+        "desc": "고급 시간 가속기의 에너지 용량입니다."
+      },
+      "advancedTimeAcceleratorMaxMultiplier": {
+        "name": "고급 시간 가속기의 최대 배율",
+        "desc": "고급 시간 가속기에서 조절할 수 있는 최대 배율입니다."
+      },
+      "advancedTimeAcceleratorOverclockMultiplier": {
+        "name": "고급 시간 가속기의 오버클럭 배율",
+        "desc": "고급 시간 가속기의 오버클럭 배율입니다."
+      },
+      "advancedTimeAcceleratorDefaultMultiplier": {
+        "name": "고급 시간 가속기의 기본 배율",
+        "desc": "고급 시간 가속기의 기본 배율입니다."
+      },
+      "extendedTimeAcceleratorMaxMultiplier": {
+        "name": "확장형 고급 시간 가속기의 최대 배율",
+        "desc": "확장형 고급 시간 가속기에서 조절할 수 있는 최대 배율입니다."
+      },
+      "extendedTimeAcceleratorOverclockMultiplier": {
+        "name": "확장형 고급 시간 가속기의 오버클럭 배율",
+        "desc": "확장형 고급 시간 가속기에 오버클럭 업그레이드 또는 크리에이티브 업그레이드를 설치했을 때의 배율입니다."
+      },
+      "timeAcceleratorMaxExecutionsPerTick": {
+        "name": "틱당 최대 실행 횟수",
+        "desc": "서버 틱당 실행되는 관리 대상 가상 틱의 최대 수입니다. 초과분은 계속 대기열에 남으며 현재 MSPT의 영향을 받지 않습니다."
+      },
+      "timeAcceleratorMaxScannedBlocksPerTick": {
+        "name": "틱당 최대 스캔 수",
+        "desc": "서버 틱당 최대로 스캔할 수 있는 랜덤 틱 블록 위치 수입니다."
+      },
+      "timeAcceleratorMaxPendingTicks": {
+        "name": "실행 대기 틱 상한",
+        "desc": "활성 대상마다 보유할 수 있는 결제 완료된 가상 틱의 최대 수입니다."
+      },
+      "timeAcceleratorExecutionBatchSize": {
+        "name": "실행 배치 크기",
+        "desc": "다른 대상으로 차례가 넘어가기 전에 현재 대상에 대해 실행하는 가상 틱 수입니다."
+      },
+      "timeAcceleratorRandomRefreshInterval": {
+        "name": "랜덤 틱 대상 갱신 간격",
+        "desc": "랜덤 틱 블록 대상 캐시를 갱신하는 간격(틱)입니다."
+      },
+      "timeAcceleratorMachineRefreshInterval": {
+        "name": "기계 대상 갱신 간격",
+        "desc": "블록 엔티티 기계 대상 캐시를 갱신하는 간격(틱)입니다."
+      },
+      "timeAcceleratorAE2Enabled": {
+        "name": "AE2 가속",
+        "desc": "AE 가속 업그레이드가 설치된 시간 가속기가 AE2를 가속할 수 있도록 허용합니다. JDTE-AE 애드온은 Grid의 전체 수명 주기를 활성화합니다."
+      },
+      "timeAcceleratorEffectsEnabled": {
+        "name": "시간 가속기 시각 효과",
+        "desc": "가속된 블록 위에 표시되는 시각적 오버레이 엔티티를 활성화합니다. false로 설정하면 효과 엔티티를 완전히 비활성화하고 네트워크 패킷 오버헤드를 줄일 수 있습니다."
+      },
+      "ultimateTimeWandFluidCapacity": {
+        "name": "궁극의 시간 지팡이의 시간 유체 용량",
+        "desc": "궁극의 시간 지팡이의 시간 유체 용량(mB)입니다."
+      },
+      "ultimateTimeWandEnergyCapacity": {
+        "name": "궁극의 시간 지팡이의 에너지 용량",
+        "desc": "궁극의 시간 지팡이의 FE 용량입니다."
+      },
+      "ultimateTimeWandDuration": {
+        "name": "궁극의 시간 지팡이의 지속 시간",
+        "desc": "궁극의 시간 지팡이의 효과 지속 시간(틱)입니다."
+      },
+      "ultimateTimeWandBaseCostMultiplier": {
+        "name": "궁극의 시간 지팡이의 시간 유체 소비 배율",
+        "desc": "궁극의 시간 지팡이의 기본 비용 배율입니다."
+      },
+      "ultimateTimeWandEnergyCostMultiplier": {
+        "name": "궁극의 시간 지팡이의 에너지 소비 배율",
+        "desc": "궁극의 시간 지팡이의 FE 기본 비용 배율입니다."
+      },
+      "ultimateTimeWandFractionalFluidSettlement": {
+        "name": "궁극의 시간 지팡이의 소수점 이하 유체 소비 유지",
+        "desc": "정산 사이에 궁극의 시간 지팡이의 소수점 이하 유체 비용을 유지합니다."
+      }
+    }
+  },
+  "common/entityAccelerator": {
+    "title": "엔티티 가속기",
+    "options": {
+      "advancedEnergyCapacity": {
+        "name": "고급 에너지 저장 상한(FE)"
+      },
+      "extendedEnergyCapacity": {
+        "name": "확장형 에너지 저장 상한(FE)"
+      },
+      "baseFluidCapacity": {
+        "name": "기본 탱크 용량(mB)"
+      },
+      "advancedDefaultMultiplier": {
+        "name": "고급 기본 배율"
+      },
+      "advancedMaxMultiplier": {
+        "name": "고급 배율 상한"
+      },
+      "advancedOverclockMultiplier": {
+        "name": "고급 오버클럭 배율"
+      },
+      "extendedMaxMultiplier": {
+        "name": "확장형 배율 상한"
+      },
+      "extendedOverclockMultiplier": {
+        "name": "확장형 오버클럭 배율"
+      },
+      "fluidCostMultiplier": {
+        "name": "시간 유체 소비 배율"
+      },
+      "advancedTierFluidCostMultiplier": {
+        "name": "고급 유체 소비 계수"
+      },
+      "extendedTierFluidCostMultiplier": {
+        "name": "확장형 유체 소비 계수"
+      },
+      "advancedMaxEntitiesPerTick": {
+        "name": "고급 틱당 최대 처리 엔티티 수"
+      },
+      "extendedMaxEntitiesPerTick": {
+        "name": "확장형 틱당 최대 처리 엔티티 수"
+      }
+    }
+  },
+  "common/timeFreezer": {
+    "title": "시간 정지기 설정",
+    "options": {
+      "fluidCapacity": {
+        "name": "시간 유체 용량",
+        "desc": "시간 정지기와 확장형 시간 정지기의 시간 유체 탱크 용량(mB)입니다."
+      },
+      "fluidPerTick": {
+        "name": "틱당 시간 유체 소비",
+        "desc": "시간과 날씨를 정지시킬 때 매 틱 소비되는 시간 유체입니다."
+      },
+      "energyCapacity": {
+        "name": "에너지 용량",
+        "desc": "시간 정지기와 확장형 시간 정지기의 FE 용량입니다."
+      },
+      "energyPerTick": {
+        "name": "틱당 에너지 소비",
+        "desc": "시간과 날씨를 정지시킬 때 매 틱 소비되는 FE입니다."
+      }
+    }
+  },
+  "common/ultimatePortalGun": {
+    "title": "궁극의 포탈 건 설정",
+    "options": {
+      "fluidCapacity": {
+        "name": "포탈 유체 용량",
+        "desc": "포탈 유체 탱크의 용량(mB, 기본값 1000 B)입니다."
+      },
+      "energyCapacity": {
+        "name": "에너지 용량",
+        "desc": "궁극의 포탈 건의 FE 용량입니다."
+      },
+      "energyCost": {
+        "name": "텔레포트당 에너지 소비량",
+        "desc": "텔레포트할 때마다 소비되는 FE입니다."
+      },
+      "teleportDimensionBlacklist": {
+        "name": "텔레포트 차원 블랙리스트",
+        "desc": "텔레포트 대상 차원 선택 목록에서 숨겨지는 차원(리소스 위치 ID)입니다."
+      }
+    }
+  },
+  "common/bioCrusher": {
+    "title": "바이오 분쇄기 설정",
+    "options": {
+      "bioCrusherFluidCapacity": {
+        "name": "유체 용량",
+        "desc": "바이오 분쇄기의 기본 유체 용량(mB)입니다."
+      },
+      "bioCrusherEnergyCost": {
+        "name": "에너지 소비량",
+        "desc": "작업당 기본 에너지 소비량입니다."
+      },
+      "bioCrusherBaseRadius": {
+        "name": "기본 반경",
+        "desc": "바이오 분쇄기의 기본 탐색 반경입니다."
+      },
+      "experienceFluidPerPoint": {
+        "name": "경험치 포인트당 경험치 유체량",
+        "desc": "엔티티가 실제로 드롭하는 경험치 포인트당 몇 mB의 경험치 유체로 변환되는지를 나타냅니다."
+      },
+      "bioCrusherOutputSlotsPerCapacityUpgradeMultiplier": {
+        "name": "용량 업그레이드 슬롯 배율",
+        "desc": "용량 업그레이드 한 장마다 열리는 출력 슬롯 수의 배율입니다(기본 9칸, 기본값 2배이므로 업그레이드당 +18칸)."
+      },
+      "bioCrusherBaseDamage": {
+        "name": "기본 피해량",
+        "desc": "바이오 분쇄기의 기본 피해량입니다."
+      },
+      "bioCrusherProcessTime": {
+        "name": "처리 시간",
+        "desc": "처리 시간(틱)입니다."
+      },
+      "respectDamageRestrictions": {
+        "name": "피해 제한 준수",
+        "desc": "가짜 플레이어의 공격 후에도 엔티티가 살아 있으면 더 이상 강제로 처치하지 않습니다. 기본적으로 비활성화되어 있습니다."
+      },
+      "allowDestroyChaosGuardianCrystals": {
+        "name": "카오스 가디언 수정 파괴 허용",
+        "desc": "바이오 분쇄기가 Draconic Evolution의 외곽 카오스 가디언 수정을 자동으로 파괴하도록 허용합니다. 기본적으로 비활성화되어 있습니다."
+      },
+      "allowInstantKillChaosGuardian": {
+        "name": "카오스 가디언 즉시 처치 허용",
+        "desc": "바이오 분쇄기가 가짜 플레이어 귀속이 적용된 피해로 Draconic Evolution의 카오스 가디언을 즉시 처치하도록 허용합니다. 기본적으로 비활성화되어 있습니다."
+      },
+      "lootingExtraDropChance": {
+        "name": "약탈 추가 드롭 확률",
+        "desc": "약탈 레벨당 추가 드롭 확률입니다(0.5 = 50%)."
+      },
+      "advancedBioCrusherEnergyCapacity": {
+        "name": "고급 에너지 용량",
+        "desc": "고급 바이오 분쇄기의 에너지 용량입니다."
+      },
+      "extendedBioCrusherEnergyCapacity": {
+        "name": "확장형 에너지 용량",
+        "desc": "확장형 바이오 분쇄기의 에너지 용량입니다."
+      },
+      "advancedBioCrusherMaxEntities": {
+        "name": "고급 최대 엔티티 수",
+        "desc": "틱당 처리되는 최대 엔티티 수(고급)입니다."
+      },
+      "extendedBioCrusherMaxEntities": {
+        "name": "확장형 최대 엔티티 수",
+        "desc": "틱당 처리되는 최대 엔티티 수(확장형)입니다."
+      }
+    }
+  },
+  "common/lifeExtractor": {
+    "title": "생명 추출기 설정",
+    "options": {
+      "fluidPerHealth": {
+        "name": "현재 생명력 한 점당 산출량",
+        "desc": "엔티티의 현재 생명력 한 점당 기본 생명 유체량(mB)입니다. 기본값은 0.1이며, 기계가 최종적으로 5배의 산출량 배율을 적용합니다."
+      },
+      "highHealthLossPercent": {
+        "name": "높은 생명력 구간 한계 손실",
+        "desc": "처음 100 생명력을 초과하면 생명력 100 구간마다 단위 산출량이 감소하는 비율(%, 기본값 10)입니다."
+      }
+    }
+  },
+  "common/lootFabricator": {
+    "title": "전리품 제조기 설정",
+    "options": {
+      "recipeGenerationEnabled": {
+        "name": "레시피 생성 활성화",
+        "desc": "비활성화하면 전리품 제조기의 동적 JEI 레시피가 더 이상 생성되지 않으며, 기계는 계속 정상적으로 사용할 수 있습니다."
+      },
+      "lifeFluidCostV2": {
+        "name": "생명 유체 소비",
+        "desc": "전리품 제조에 성공할 때마다 소비되는 생명 유체량(mB)입니다."
+      },
+      "baseTimeFluidCost": {
+        "name": "기본 시간 유체 소비",
+        "desc": "전리품 제조에 성공할 때마다 적용되는 기본 시간 유체 소비 단위이며, 단위당 0.2 mB입니다. 기계 속도가 빠를수록 정수배로 증가하며, 1 mB 미만의 비용은 배치를 넘어 누적됩니다."
+      },
+      "lootingFluidCostIncreasePercent": {
+        "name": "약탈 유체 소비 증가",
+        "desc": "전리품 제조기에 설치된 약탈 업그레이드 한 장당 추가로 증가하는 생명 유체와 시간 유체 소비의 백분율입니다."
+      }
+    }
+  },
+  "common/mineralExtractor": {
+    "title": "광물 추출기 설정",
+    "options": {
+      "energyCapacity": {
+        "name": "에너지 용량"
+      },
+      "fluidCapacity": {
+        "name": "경험치/시간 유체 용량"
+      },
+      "energyPerCycle": {
+        "name": "배치당 에너지 소비"
+      },
+      "experienceFluidPerCycle": {
+        "name": "배치당 행운 유체 소비",
+        "desc": "행운 추가 산출이 적용되는 배치마다 선택적으로 소비되는 유체량입니다. 공급하지 않아도 정상적으로 생산할 수 있습니다. 0으로 설정하면 행운 보너스를 무료로 얻을 수 있습니다."
+      },
+      "timeFluidPerAcceleratedCycle": {
+        "name": "추가 가속 배치당 시간 유체 소비",
+        "desc": "기본 1x를 초과하는 추가 배치에서만 이 유체를 소비하며, 기본 배치에서는 소비하지 않습니다. 0으로 설정하면 가속 시 유체가 소비되지 않습니다."
+      },
+      "fortuneBonusPercent": {
+        "name": "행운 산출량 보너스"
+      },
+      "processTicks": {
+        "name": "기본 처리 시간"
+      },
+      "settlementInterval": {
+        "name": "정산 간격"
+      },
+      "defaultMultiplier": {
+        "name": "기본 속도 배율"
+      },
+      "maxMultiplier": {
+        "name": "일반 최대 속도 배율"
+      },
+      "overclockMaxMultiplier": {
+        "name": "오버클럭 최대 속도 배율"
+      },
+      "maxCyclesPerSettlement": {
+        "name": "회당 최대 정산 배치 수"
+      },
+      "maxPendingWork": {
+        "name": "최대 대기 작업량"
+      }
+    }
+  },
+  "common/senderReceiver": {
+    "title": "송신기/수신기 설정",
+    "options": {
+      "senderStorageSlots": {
+        "name": "저장 슬롯",
+        "desc": "아이템 송신기/수신기의 내부 저장 슬롯 수입니다."
+      },
+      "advancedItemSenderEnergyCapacity": {
+        "name": "고급 아이템 에너지 용량",
+        "desc": "고급 아이템 송신기의 에너지 용량입니다."
+      },
+      "advancedItemSenderEnergyCost": {
+        "name": "고급 아이템 에너지 소비",
+        "desc": "고급 아이템 송신기의 작업당 에너지 소비량입니다."
+      },
+      "extendedItemSenderEnergyCapacity": {
+        "name": "확장형 아이템 에너지 용량",
+        "desc": "확장형 아이템 송신기의 에너지 용량입니다."
+      },
+      "advancedFluidSenderEnergyCapacity": {
+        "name": "고급 유체 에너지 용량",
+        "desc": "고급 유체 송신기의 에너지 용량입니다."
+      },
+      "advancedFluidSenderEnergyCost": {
+        "name": "고급 유체 에너지 소비",
+        "desc": "고급 유체 송신기의 작업당 에너지 소비량입니다."
+      },
+      "extendedFluidSenderEnergyCapacity": {
+        "name": "확장형 유체 에너지 용량",
+        "desc": "확장형 유체 송신기의 에너지 용량입니다."
+      },
+      "fluidSenderFluidCapacity": {
+        "name": "유체 용량",
+        "desc": "유체 송신기/수신기의 기본 유체 용량(mB)입니다."
+      },
+      "fluidSenderUnlimitedTransfer": {
+        "name": "유체 송신기 무제한 배치",
+        "desc": "유체 송신기가 작업마다 내부의 사용 가능한 유체 전부를 전송하며, 일반 및 오버클럭 배치 상한에 제한되지 않습니다."
+      },
+      "autoIoItemTransferRate": {
+        "name": "자동 I/O 아이템 배치",
+        "desc": "방향마다 한 번의 자동 I/O 작업으로 전송할 수 있는 최대 아이템 수입니다."
+      },
+      "autoIoFluidTransferRate": {
+        "name": "자동 I/O 유체 배치",
+        "desc": "방향마다 한 번의 자동 I/O 작업으로 전송할 수 있는 최대 유체량(mB)입니다."
+      },
+      "senderReceiverItemTransferRate": {
+        "name": "아이템 전송 배치",
+        "desc": "오버클럭 업그레이드가 설치되지 않은 경우, 송신기/수신기가 작업 한 번에 최대 전송할 수 있는 아이템 수입니다."
+      },
+      "senderReceiverOverclockItemTransferRate": {
+        "name": "오버클럭 아이템 배치",
+        "desc": "오버클럭 또는 크리에이티브 업그레이드가 설치된 경우, 송신기/수신기가 작업 한 번에 최대 전송할 수 있는 아이템 수입니다."
+      },
+      "senderReceiverFluidTransferRate": {
+        "name": "유체 전송 배치",
+        "desc": "오버클럭 업그레이드가 설치되지 않은 경우, 송신기/수신기가 작업 한 번에 최대 전송할 수 있는 유체량(mB)입니다."
+      },
+      "senderReceiverOverclockFluidTransferRate": {
+        "name": "오버클럭 유체 배치",
+        "desc": "오버클럭 또는 크리에이티브 업그레이드가 설치된 경우, 송신기/수신기가 작업 한 번에 최대 전송할 수 있는 유체량(mB)입니다."
+      },
+      "transferFailureBackoffStart": {
+        "name": "유휴 재시도 초기 간격",
+        "desc": "전송이 아무것도 옮기지 못한 뒤의 초기 재시도 간격(틱)입니다."
+      },
+      "transferFailureBackoffMax": {
+        "name": "유휴 재시도 최대 간격",
+        "desc": "계속 유휴 상태일 때의 최대 재시도 간격(틱)입니다."
+      }
+    }
+  },
+  "common/advancedItemCollector": {
+    "title": "고급 아이템 수집기 설정",
+    "options": {
+      "preDrainEnabled": {
+        "name": "파괴 전 초대형 스택 직접 전송",
+        "desc": "블록을 파괴하여 드롭 엔티티가 생성되기 전에 컨테이너에 있는 초대형 스택을 직접 전송합니다."
+      },
+      "preDrainThreshold": {
+        "name": "파괴 전 직접 전송 임계값",
+        "desc": "원본 컨테이너의 슬롯 하나가 이 아이템 수에 도달하면 파괴 전 직접 전송이 활성화됩니다."
+      },
+      "meDirectTransferEnabled": {
+        "name": "ME 네트워크 직접 전송",
+        "desc": "ME 인터페이스의 일반 아이템 기능이 드롭 아이템을 온전히 수용할 수 없을 때 AE2 ME 저장소에 직접 기록합니다."
+      },
+      "existingItemScanEnabled": {
+        "name": "기존 드롭 아이템 수집",
+        "desc": "설정된 범위 안에 이미 존재하는 드롭 엔티티를 주기적으로 수집합니다."
+      },
+      "existingItemScanInterval": {
+        "name": "기존 드롭 아이템 스캔 간격",
+        "desc": "각 수집기가 기존 드롭 아이템을 두 번 스캔하는 사이의 최소 틱 수입니다."
+      },
+      "existingItemScanLimit": {
+        "name": "기존 드롭 아이템 스캔 상한",
+        "desc": "각 수집기가 스캔 한 번으로 최대 처리할 수 있는 기존 드롭 엔티티 수입니다."
+      }
+    }
+  },
+  "common/entitySuppressor": {
+    "title": "엔티티 억제기",
+    "options": {
+      "energyCapacity": {
+        "name": "에너지 용량"
+      },
+      "energyPerTick": {
+        "name": "작동 틱당 에너지 소비량"
+      },
+      "protectNamed": {
+        "name": "이름 있는 엔티티 보호"
+      },
+      "protectTamed": {
+        "name": "길들인 엔티티 보호"
+      },
+      "protectBosses": {
+        "name": "보스 엔티티 보호"
+      },
+      "removeExistingEntities": {
+        "name": "기존의 일치하는 엔티티 제거",
+        "desc": "블록 엔티티 모드가 활성화되어 있는 동안 일치하는 기존 엔티티를 주기적으로 제거합니다."
+      }
+    }
+  },
+  "common/rangeBlocker": {
+    "title": "범위 차단기",
+    "options": {
+      "energyCapacity": {
+        "name": "에너지 용량"
+      },
+      "containmentEnergyPerTick": {
+        "name": "봉쇄 모드 작업 틱당 에너지 소비"
+      },
+      "demagnetizationEnergyPerTick": {
+        "name": "탈자화 모드 작업 틱당 에너지 소비",
+        "desc": "탈자화 모드가 활성화된 틱마다 소비되는 FE입니다."
+      },
+      "silenceEnergyPerTick": {
+        "name": "소음 차단 모드 틱당 에너지 소비",
+        "desc": "소음 차단 모드가 활성화되어 있는 동안 매 틱 소비되는 FE입니다."
+      },
+      "protectNamed": {
+        "name": "이름 있는 엔티티 보호"
+      },
+      "protectTamed": {
+        "name": "길들인 엔티티 보호"
+      },
+      "protectBosses": {
+        "name": "보스 엔티티 보호"
+      },
+      "mekanismIntegration": {
+        "name": "Mekanism 탈자화 호환",
+        "desc": "Mekanism의 MekaSuit 자력 흡인이 탈자화 필드를 따르도록 합니다."
+      },
+      "containProjectiles": {
+        "name": "비플레이어 투사체 봉쇄",
+        "desc": "플레이어가 아닌 투사체가 봉쇄 필드 경계를 넘기 전에 파괴합니다."
+      },
+      "containOwnerlessProjectiles": {
+        "name": "소유자 없는 투사체 봉쇄",
+        "desc": "소유자가 없는 투사체를 봉쇄하며, 소유자를 노출하지 않는 모드 투사체도 포함됩니다."
+      },
+      "containProjectileExplosions": {
+        "name": "투사체 폭발 영향 범위 제한",
+        "desc": "봉쇄된 투사체의 폭발이 필드 밖의 블록과 엔티티에 영향을 미치지 않도록 합니다."
+      }
+    }
+  },
+  "common/repairTalisman": {
+    "title": "수리 부적 설정",
+    "options": {
+      "amountPerCycle": {
+        "name": "주기당 수리 내구도",
+        "desc": "인벤토리에 수리 부적을 지니고 있을 때, 수리 주기마다 손상된 아이템 각각에 대해 수리되는 내구도 수치입니다."
+      },
+      "cycleInterval": {
+        "name": "수리 주기(틱)",
+        "desc": "두 번의 수리 사이의 틱 수입니다. 0으로 설정하면 부적이 작동하지 않습니다."
+      },
+      "energyPerDurability": {
+        "name": "내구도 한 점당 FE 비용",
+        "desc": "내구도 1을 수리할 때마다 플레이어 인벤토리의 충전된 에너지 아이템에서 차감되는 FE입니다. 0으로 설정하면 무료로 수리합니다."
+      }
+    }
+  },
+  "common/aeOutput": {
+    "title": "AE 출력 업그레이드 설정",
+    "options": {
+      "returnInterval": {
+        "name": "반환 간격(틱)",
+        "desc": "AE 출력 업그레이드가 설치된 기계가 산출물을 AE로 반환하는 두 회차 사이의 간격(틱)입니다."
+      }
+    }
+  },
+  "common/factoryPacker": {
+    "title": "공장 포장기",
+    "options": {
+      "energyCapacity": {
+        "name": "에너지 용량"
+      },
+      "baseRadius": {
+        "name": "기본 범위 반경",
+        "desc": "공장 포장기의 기본 X/Y/Z 반경입니다. 범위 업그레이드를 설치할 때마다 두 배씩 곱해집니다."
+      },
+      "energyPerBlock": {
+        "name": "포장 블록당 에너지 소비량",
+        "desc": "공기가 아닌 블록을 하나 포착할 때마다 FE가 소비됩니다."
+      },
+      "blocksPerTick": {
+        "name": "틱당 작업 수",
+        "desc": "서버 틱당 수행할 수 있는 최대 포착, 절단, 설치 또는 업데이트 작업 수입니다. 오버클럭과 크리에이티브에서는 이 예산의 네 배를 사용합니다."
+      },
+      "sourceChangeRetries": {
+        "name": "소스 영역 변경 시 재포착 횟수",
+        "desc": "포장 중에 소스 토폴로지가 변경될 때 상한 내에서 재포착을 시도하는 횟수입니다."
+      },
+      "maxAxis": {
+        "name": "축당 최대 길이",
+        "desc": "축당 절대 안전 상한입니다. 65 미만의 기존 값은 새로운 기본값으로 보정됩니다."
+      },
+      "maxVolume": {
+        "name": "최대 범위 부피",
+        "desc": "선택된 부피의 절대 안전 상한입니다. 65536 미만의 기존 값은 새로운 기본값으로 보정됩니다."
+      },
+      "maxCompressedBytes": {
+        "name": "패키지 최대 압축 바이트 수"
+      },
+      "maxUncompressedBytes": {
+        "name": "패키지 최대 로드 바이트 수"
+      },
+      "previewMaxBlocks": {
+        "name": "최대 미리보기 블록 수",
+        "desc": "들고 있는 패키지 구조 미리보기를 위해 클라이언트 하나에 전송되는 최대 블록 위치 수입니다."
+      },
+      "maxEntities": {
+        "name": "최대 포장 루트 엔티티 수",
+        "desc": "각 루트 엔티티에 탑승한 엔티티들의 트리 구조까지 포함하여, 패키지 하나에 저장되는 최대 루트 엔티티 수입니다."
+      },
+      "energyPerEntity": {
+        "name": "포장 엔티티당 에너지 소비량"
+      },
+      "moveEntities": {
+        "name": "엔티티 이동"
+      },
+      "moveScheduledTicks": {
+        "name": "이동 예약 틱"
+      },
+      "remapInternalLinks": {
+        "name": "내부 좌표 링크 재매핑",
+        "desc": "포장된 영역 안쪽을 가리키는 것으로 인식된 절대 블록 위치를 새 위치로 재배치합니다."
+      },
+      "useModMoveStrategies": {
+        "name": "모드 이동 전략 사용",
+        "desc": "사용 가능한 경우, AE2 블록 엔티티 이동 훅을 포함하여 모드가 공개한 이동 전략을 사용합니다."
+      },
+      "chatNotifications": {
+        "name": "채팅창으로 작업 메시지 전송",
+        "desc": "작업을 시작한 플레이어의 채팅창으로 작업 단계, 재시도, 자세한 소스 변경 사항 및 결과를 전송합니다."
+      }
+    }
+  },
+  "common/advancedPotionBrewer": {
+    "title": "고급 물약 양조기",
+    "options": {
+      "rejectPatternProviderFuelInput": {
+        "name": "패턴 공급기에서 연료 슬롯으로의 입력 거부",
+        "desc": "인접한 AE2 패턴 공급기로부터 연료 슬롯으로의 블레이즈 가루 삽입을 거부합니다."
+      },
+      "energyPerBlazePowder": {
+        "name": "에너지 연료 비용(FE/블레이즈 가루 한 개당)",
+        "desc": "에너지 양조 업그레이드를 설치하면 블레이즈 가루 하나에 해당하는 연료 충전(양조 20회분)을 한 번 구매할 때마다 소비되는 FE입니다. 0으로 설정하면 에너지 연료가 무료가 됩니다."
+      }
+    }
+  },
+  "common/crystalIncubator": {
+    "title": "수정 배양기",
+    "options": {
+      "fluidCapacity": {
+        "name": "시간 유체 용량"
+      },
+      "energyCapacity": {
+        "name": "에너지 용량"
+      },
+      "energyCostMultiplier": {
+        "name": "에너지 소비 배율",
+        "desc": "JDT 시간 지팡이에 상응하는 FE 사용량에 적용되는 배율입니다."
+      },
+      "maxMultiplier": {
+        "name": "최대 조절 가능 성장 촉진 배율"
+      },
+      "overclockMultiplier": {
+        "name": "오버클럭 성장 촉진 배율"
+      },
+      "fluidCostMultiplier": {
+        "name": "시간 유체 소비 배율",
+        "desc": "JDT 시간 지팡이에 상응하는 유체 사용량에 적용되는 배율입니다."
+      },
+      "regularGrowthAcceleratorsAt8x": {
+        "name": "8x에서의 AE2 성장 가속기 환산 수량",
+        "desc": "8x 배율에서 일반 모체암 블록에 사용되는 AE2 성장 가속기의 환산 수량이며, 각 성장 가속기는 10틱마다 randomTick을 한 번 호출합니다."
+      },
+      "scanBatchSize": {
+        "name": "범위 스캔 배치"
+      },
+      "cacheRefreshInterval": {
+        "name": "모체암 캐시 갱신 간격"
+      },
+      "motherBatchSize": {
+        "name": "틱당 처리 모체암 수"
+      },
+      "growthOperationsPerTick": {
+        "name": "틱당 최대 성장 촉진 작업 수"
+      },
+      "harvestOperationsPerTick": {
+        "name": "틱당 최대 회수 작업 수"
+      },
+      "dynaGrowthAttempts": {
+        "name": "Just Dyna Things 모체암 블록당 성장 촉진 시도 횟수"
+      }
+    }
+  },
+  "common/greenhouse": {
+    "title": "온실",
+    "options": {
+      "recipeGenerationEnabled": {
+        "name": "레시피 생성 활성화",
+        "desc": "비활성화하면 온실과 대형 온실의 동적 JEI 레시피가 더 이상 생성되지 않으며, 데이터팩 레시피는 계속 사용할 수 있습니다."
+      },
+      "fluidCapacity": {
+        "name": "유체 용량"
+      },
+      "energyCapacity": {
+        "name": "에너지 용량"
+      },
+      "baseMultiplier": {
+        "name": "1배 속도 성장 작업량"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "기본 속도 배율"
+      },
+      "maxSpeedMultiplier": {
+        "name": "최대 속도 배율"
+      },
+      "overclockMaxSpeedMultiplier": {
+        "name": "오버클럭 최대 속도 배율"
+      },
+      "fluidCostDivisor": {
+        "name": "레시피 유체 소비 제수"
+      },
+      "settlementInterval": {
+        "name": "일괄 정산 간격",
+        "desc": "일괄 생산 정산 사이의 틱 수입니다."
+      },
+      "defaultGrowthWork": {
+        "name": "수확당 기본 성장 작업량"
+      },
+      "energyPerHarvestV2": {
+        "name": "수확당 에너지 소비"
+      },
+      "mysticalBaseFluidCost": {
+        "name": "Mystical Agriculture 기본 유체 비용",
+        "desc": "Mystical Agriculture 시간 유체 비용은 이 값에 작물 티어의 제곱을 곱한 값입니다."
+      },
+      "mysticalTierGrowthPercent": {
+        "name": "Mystical Agriculture 티어별 성장 작업량 증가율(%)",
+        "desc": "티어 1을 초과하는 티어마다 Mystical Agriculture 작물의 성장 작업량이 증가하는 비율(%)입니다."
+      },
+      "genericFluidCost": {
+        "name": "일반 작물 유체 비용"
+      },
+      "maxHarvestsPerSettlementV2": {
+        "name": "정산당 최대 수확 횟수"
+      },
+      "maxPendingWork": {
+        "name": "씨앗 슬롯당 최대 미정산 작업량",
+        "desc": "온실의 씨앗 슬롯당 저장되는 최대 작업 부채량입니다."
+      },
+      "eventOutputItemBudget": {
+        "name": "인접 컨테이너별 틱당 자동 출력 아이템 상한",
+        "desc": "온실 하나가 실제 서버 틱마다 인접한 아이템 핸들러 하나에 밀어 넣을 수 있는 최대 아이템 수입니다."
+      },
+      "eventOutputTypeBudget": {
+        "name": "인접 컨테이너별 틱당 자동 출력 아이템 종류 상한",
+        "desc": "온실 하나가 실제 서버 틱마다 인접한 아이템 핸들러 하나에 제공할 수 있는 서로 다른 아이템 종류의 최대 수입니다."
+      },
+      "dynamicHarvestCallsPerTick": {
+        "name": "틱당 동적 수확 제공자 호출 상한",
+        "desc": "온실 하나가 실제 서버 틱마다 공유하는 정확한 동적 수확 제공자 호출의 최대 수입니다."
+      }
+    }
+  },
+  "common/lifeSynthesisVat": {
+    "title": "생명 합성조",
+    "options": {
+      "energyCapacity": {
+        "name": "에너지 용량"
+      },
+      "fluidCapacity": {
+        "name": "유체 탱크 용량"
+      },
+      "baseWorkRate": {
+        "name": "기본 배양 작업 속도",
+        "desc": "경과한 틱마다 속도 배율에 따라 누적되는 배양 작업량입니다."
+      },
+      "defaultSpeedMultiplier": {
+        "name": "기본 속도 배율"
+      },
+      "maxSpeedMultiplier": {
+        "name": "최대 속도 배율"
+      },
+      "overclockMaxSpeedMultiplier": {
+        "name": "오버클럭 최대 속도 배율"
+      },
+      "settlementInterval": {
+        "name": "일괄 정산 간격",
+        "desc": "일괄 생산 정산 사이의 틱 간격입니다."
+      },
+      "timeFluidPerBatch": {
+        "name": "가속된 배치당 시간 유체 소비량",
+        "desc": "가속 중 완료된 배치마다 소모되는 시간 유체의 양입니다(0이면 가속이 비활성화됩니다)."
+      },
+      "pendingLifeFluidCap": {
+        "name": "증류 대기 중인 생명 유체 상한",
+        "desc": "증류 대기 중인(아직 증류되지 않은) 생명 유체의 최대 적체량(밀리버킷)입니다."
+      },
+      "maxBatchesPerSettlement": {
+        "name": "정산당 최대 배치 수",
+        "desc": "한 번의 정산에서 처리되는 완료된 배치의 최대 수입니다."
+      }
+    }
+  },
+  "common/bioFactory": {
+    "title": "바이오 공장",
+    "options": {
+      "recipeGenerationEnabled": {
+        "name": "레시피 생성 활성화",
+        "desc": "비활성화하면 바이오 공장의 동적 JEI 레시피가 더 이상 생성되지 않으며, 데이터팩 레시피는 계속 사용할 수 있습니다."
+      },
+      "fluidCapacity": {
+        "name": "유체 탱크 용량"
+      },
+      "energyCapacity": {
+        "name": "에너지 용량"
+      },
+      "energyPerCycle": {
+        "name": "기본 회당 에너지 소비"
+      },
+      "baseProcessTicks": {
+        "name": "기본 생산 주기"
+      },
+      "settlementInterval": {
+        "name": "일괄 정산 간격",
+        "desc": "경량 생산 정산 사이의 틱 간격입니다."
+      },
+      "timeFluidPerCycle": {
+        "name": "가속 주기당 시간 유체 소비"
+      },
+      "maxSpeedMultiplier": {
+        "name": "최대 속도 배율"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "기본 속도 배율"
+      },
+      "overclockMaxSpeedMultiplier": {
+        "name": "오버클럭 최대 속도 배율"
+      },
+      "lifeFluidPerCycle": {
+        "name": "증산 주기당 생명 유체 소비"
+      },
+      "lifeYieldMultiplier": {
+        "name": "생명 유체 생산량 배율"
+      },
+      "processFluidPerCycle": {
+        "name": "Productive Bees 최소 개화 유체(소비되지 않음)",
+        "desc": "Productive Bees에 필요한 최소 개화 유체입니다. 이 유체는 재사용 가능한 촉매이며 소비되지 않습니다."
+      },
+      "externalTimeFluidCostMultiplier": {
+        "name": "외부 레시피 시간 유체 소비 배율"
+      },
+      "externalLifeFluidCostMultiplier": {
+        "name": "외부 레시피 생명 유체 소비 배율"
+      }
+    }
+  },
+  "common/lifeBreeder": {
+    "title": "생명 번식기",
+    "options": {
+      "energyCapacity": {
+        "name": "에너지 용량"
+      },
+      "fluidCapacity": {
+        "name": "생명 유체 용량"
+      },
+      "breedEnergyCost": {
+        "name": "번식당 에너지 소비"
+      },
+      "breedFluidCost": {
+        "name": "번식당 생명 유체 소비"
+      },
+      "energyPerGrowthTick": {
+        "name": "생물 틱당 에너지 소비",
+        "desc": "생물학적 나이 틱이나 번식 쿨다운 틱을 건너뛸 때마다 소비되는 FE입니다."
+      },
+      "growthTicksPerMb": {
+        "name": "mB당 가속되는 생물 틱 수",
+        "desc": "생명 유체 mB당 건너뛰는 생물학적 나이 또는 번식 쿨다운 틱 수입니다."
+      },
+      "fluidCostMultiplierV3": {
+        "name": "생명 유체 소비 배율",
+        "desc": "생물학적 시간을 생명 유체로 환산한 뒤 적용되는 배율입니다."
+      },
+      "breedingCooldownTicks": {
+        "name": "번식 비용 환산 시간",
+        "desc": "완료된 번식 한 회의 비용을 산정하는 데 사용하는 생물학적 시간입니다. 바닐라 동물과 주민은 6000틱을 사용합니다."
+      },
+      "processingInterval": {
+        "name": "처리 간격",
+        "desc": "제한된 영역을 대상으로 하는 처리 주기 사이의 틱 간격입니다."
+      },
+      "maxEntitiesInspected": {
+        "name": "회당 최대 검사 엔티티 수"
+      },
+      "maxPairsPerCycle": {
+        "name": "회당 최대 번식 쌍 수"
+      },
+      "maxAnimalsGrownPerCycle": {
+        "name": "회당 최대 성장 가속 개체 수"
+      },
+      "maxAnimalsPerType": {
+        "name": "종류별 최대 개체 수",
+        "desc": "개체 수가 이 값에 도달한 종류는 번식을 일시 중지합니다. 0으로 설정하면 밀도 보호 기능을 비활성화합니다."
+      },
+      "maxDropsCollectedPerCycle": {
+        "name": "회당 최대 회수 드롭 아이템 수"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "기본 속도 배율"
+      },
+      "maxSpeedMultiplier": {
+        "name": "최대 속도 배율"
+      }
+    }
+  },
+  "common/gelGenerator": {
+    "title": "점액 생성기 설정",
+    "options": {
+      "gelGeneratorInputSlots": {
+        "name": "입력 슬롯",
+        "desc": "입력 슬롯 수입니다."
+      },
+      "gelGeneratorOutputSlots": {
+        "name": "출력 슬롯",
+        "desc": "출력 슬롯 수입니다."
+      },
+      "gelGeneratorFluidCapacity": {
+        "name": "유체 용량",
+        "desc": "기본 유체 용량(mB)입니다."
+      },
+      "gelGeneratorEnergyCapacity": {
+        "name": "에너지 용량",
+        "desc": "기본 에너지 용량입니다."
+      },
+      "gelGeneratorFluidConversionAmount": {
+        "name": "유체 변환량",
+        "desc": "작업당 유체 변환량(mB)입니다."
+      },
+      "gelGeneratorFuelUsesPerItem": {
+        "name": "아이템당 연료 사용 횟수",
+        "desc": "음식 아이템당 사용 횟수입니다."
+      },
+      "gelGeneratorEnergyCost": {
+        "name": "에너지 소비",
+        "desc": "변환당 기본 에너지 소비량입니다."
+      }
+    }
+  },
+  "common/generatorUpgrade": {
+    "title": "발전기 업그레이드 설정",
+    "options": {
+      "generatorUpgradeEnergyMultiplier": {
+        "name": "에너지 배율",
+        "desc": "발전기 업그레이드의 에너지 출력 배율입니다."
+      },
+      "generatorUpgradeFluidCost": {
+        "name": "유체 소비량",
+        "desc": "발전기 업그레이드의 틱당 유체 소비량(mB)입니다."
+      }
+    }
+  },
+  "common/upgradeItems": {
+    "title": "업그레이드 아이템 설정",
+    "options": {
+      "maxSharpnessUpgrades": {
+        "name": "최대 날카로움 업그레이드 수",
+        "desc": "중첩할 수 있는 날카로움 업그레이드의 최대 수입니다."
+      },
+      "sharpnessDamagePerUpgrade": {
+        "name": "업그레이드당 피해량",
+        "desc": "날카로움 업그레이드 하나당 추가되는 피해량입니다."
+      },
+      "maxLootingUpgrades": {
+        "name": "최대 약탈 업그레이드 수",
+        "desc": "중첩할 수 있는 약탈 업그레이드의 최대 수입니다."
+      }
+    }
+  },
+  "common/advancedEnergyTransmitter": {
+    "title": "고급 에너지 전송기 설정",
+    "options": {
+      "energyCapacity": {
+        "name": "에너지 용량(FE)",
+        "desc": "내부 에너지 버퍼의 크기(FE)입니다."
+      },
+      "baseTickDelay": {
+        "name": "기본 작동 간격",
+        "desc": "두 번의 전송 작업 사이의 기본 틱 간격입니다."
+      },
+      "targetRefreshInterval": {
+        "name": "대상 캐시 갱신 간격",
+        "desc": "대상 스캔을 한 번 마친 뒤 다음 분할 스캔을 시작할 때까지의 틱 간격입니다."
+      },
+      "scanBlocksPerTick": {
+        "name": "틱당 스캔 블록 수",
+        "desc": "대상 캐시를 재구축할 때 서버 틱마다 검사하는 최대 블록 위치 수입니다."
+      },
+      "maxTargetsPerTick": {
+        "name": "작업당 최대 시도 대상 수",
+        "desc": "전송 작업마다 검사하는 최대 캐시 대상 수이며, 가득 찬 대상이나 유효하지 않은 대상도 예산에 포함됩니다."
+      },
+      "maxTransferPerTarget": {
+        "name": "대상당 전송 상한(FE)",
+        "desc": "작업당 단일 대상에게 전송하는 최대 FE이며, 0은 제한 없음을 의미합니다."
+      },
+      "transferBudgetPerTick": {
+        "name": "작업당 총 전송 예산(FE)",
+        "desc": "오버클럭 배율이 적용되기 전에 작업당 모든 대상에게 전송할 수 있는 최대 FE 총량입니다."
+      },
+      "overclockTransferMultiplier": {
+        "name": "오버클럭 전송 배율",
+        "desc": "오버클럭 업그레이드를 설치한 후 총 전송 예산과 ME 전력 추출 예산에 적용되는 배율입니다."
+      },
+      "meExtractionLimitPerTick": {
+        "name": "작업당 ME 전력 추출 상한(FE)",
+        "desc": "오버클럭 배율이 적용되기 전에 작업당 Applied Flux의 ME 에너지 저장소에서 추출할 수 있는 최대 FE이며, 0은 비활성화를 의미합니다."
+      },
+      "excludeTransmitters": {
+        "name": "다른 고급 에너지 전송기 제외",
+        "desc": "고급 에너지 전송기끼리 서로 충전하는 순환이 형성되지 않도록 합니다."
+      },
+      "showParticlesByDefault": {
+        "name": "기본적으로 파티클 표시",
+        "desc": "새로 설치한 전송기가 기본적으로 파티클 효과를 표시하는지 여부입니다."
+      },
+      "maxParticleTargetsPerTick": {
+        "name": "작업당 최대 파티클 대상 수",
+        "desc": "전송 작업마다 파티클을 하나씩 생성할 수 있는 성공한 대상의 최대 수입니다."
+      },
+      "playerChargeMaxItemsPerTick": {
+        "name": "작업당 최대 플레이어 장비 수",
+        "desc": "작업마다 바인딩된 플레이어의 단축바, 방어구, 보조 손, 장신구에 있는 장비를 최대 몇 개까지 검사하는지 나타냅니다."
+      },
+      "playerChargeMaxCallsPerItem": {
+        "name": "장비당 최대 충전 호출 수",
+        "desc": "호출당 수신량이 제한된 장비와 호환할 때, 작업마다 장비 하나당 허용되는 최대 충전 호출 수입니다."
+      }
+    }
+  },
+  "common/infusion": {
+    "title": "주입기 설정",
+    "options": {
+      "spawnEggModBlacklist": {
+        "name": "생성 알 모드 블랙리스트",
+        "desc": "모드 ID(예: \"occultism\")를 지정하면 해당 모드의 생성 알은 주입기의 동적 생성 알 레시피 생성에 참여하지 않습니다. 전체 아이템/엔티티 ID도 허용합니다."
+      }
+    }
+  },
+  "common/solarPanel": {
+    "title": "등급별 태양광 패널 설정",
+    "options": {
+      "concentratedGeneration": {
+        "name": "집광형 태양광 패널의 발전량"
+      },
+      "concentratedCapacity": {
+        "name": "집광형 태양광 패널의 용량"
+      },
+      "singularityGeneration": {
+        "name": "특이점 태양광 패널의 발전량"
+      },
+      "singularityCapacity": {
+        "name": "특이점 태양광 패널의 용량"
+      },
+      "stellarFusionGeneration": {
+        "name": "항성 융합 태양광 패널의 발전량"
+      },
+      "stellarFusionCapacity": {
+        "name": "항성 융합 태양광 패널의 용량"
+      },
+      "dimensionalCollapseGeneration": {
+        "name": "차원 붕괴 태양광 패널의 발전량"
+      },
+      "dimensionalCollapseCapacity": {
+        "name": "차원 붕괴 태양광 패널의 용량"
+      }
+    }
+  },
+  "common/content": {
+    "title": "콘텐츠 사용 가능 여부",
+    "options": {
+      "disabledBlocks": {
+        "name": "비활성화할 블록",
+        "desc": "비활성화할 블록 ID 또는 디렉터리 접두사를 입력합니다. 네임스페이스를 생략하면 기본값은 jdte입니다."
+      },
+      "disabledRecipes": {
+        "name": "비활성화할 레시피",
+        "desc": "비활성화할 레시피 ID 또는 디렉터리 접두사를 입력합니다. 네임스페이스를 생략하면 기본값은 jdte이며, greenhouse를 입력하면 greenhouse/wheat 같은 하위 레시피도 일치합니다."
+      },
+      "timeAcceleratorEnabled": {
+        "name": "시간 가속기 활성화",
+        "desc": "비활성화하면 기본 시간 가속기, 고급 시간 가속기, 확장형 고급 시간 가속기는 세이브 호환성을 위해 등록 ID를 계속 유지하지만, 설치하거나 열거나 작동시킬 수 없습니다."
+      },
+      "timeFreezerEnabled": {
+        "name": "시간 정지기 활성화",
+        "desc": "비활성화하면 시간 정지기와 확장형 시간 정지기는 세이브 호환성을 위해 등록 ID를 계속 유지하지만, 설치하거나 열거나 작동시킬 수 없습니다."
+      },
+      "showFumoDolls": {
+        "name": "인형 표시",
+        "desc": "크리에이티브 인벤토리, 크리에이티브 검색, JEI에 싱예 후모 인형, 윈여우완 후모 인형, 마이치린 후모 인형을 표시합니다. 기본적으로 비활성화되어 있습니다. 변경한 후에는 월드에 다시 들어가야 합니다."
+      }
+    }
+  },
+  "server/timeAccelerator": {
+    "title": "서버 시간 가속기 설정",
+    "options": {
+      "timeAcceleratorAccelerateAllMachines": {
+        "name": "한 번의 스케줄링으로 모든 기계 처리",
+        "desc": "서버 권위 방식의 옵션입니다. 한 번의 스케줄링으로 발견된 모든 기계를 처리하면 서버에 렉이 발생할 수 있습니다. 월드가 실행 중일 때는 읽기 전용입니다.",
+        "tooltip": "서버 권위 방식의 옵션입니다. 활성화하면 한 번의 스케줄링으로 발견된 모든 기계를 처리하며, 기계가 많으면 서버에 렉이 발생할 수 있습니다. 월드가 실행 중일 때는 읽기 전용입니다. 전용 또는 원격 서버 관리자는 반드시 서버를 먼저 중지한 뒤 world/serverconfig/jdte/time-accelerator-server.toml을 편집하고, 변경 사항을 불러오기 위해 서버를 재시작해야 합니다."
+      },
+      "timeAcceleratorAccelerationDurationSeconds": {
+        "name": "가속 지속 시간(초)",
+        "desc": "서버 권위 방식의 단일 가속 지속 시간이며, 범위는 1-60초입니다. 월드가 실행 중일 때는 읽기 전용이고, 서버가 시작될 때 서버 설정에서 불러옵니다.",
+        "tooltip": "서버 권위 방식의 단일 가속 지속 시간이며, 범위는 1-60초입니다. 월드가 실행 중일 때는 읽기 전용입니다. 전용 또는 원격 서버 관리자는 반드시 서버를 먼저 중지한 뒤 world/serverconfig/jdte/time-accelerator-server.toml을 편집하고, 변경 사항을 불러오기 위해 서버를 재시작해야 합니다."
+      }
+    }
+  },
+  "local/timeAccelerator": {
+    "title": "로컬 싱글플레이 시간 가속기 기본값",
+    "options": {
+      "timeAcceleratorAccelerateAllMachines": {
+        "name": "한 번의 스케줄링으로 모든 기계 처리(싱글플레이 기본값)",
+        "desc": "로컬 싱글플레이에서 한 번의 스케줄링으로 발견된 모든 기계를 처리하는 기본값입니다.",
+        "tooltip": "메인 메뉴에서 편집할 수 있으며, 내장 싱글플레이 서버가 시작될 때만 적용됩니다. 발견된 모든 기계를 처리하면 서버에 렉이 발생할 수 있습니다. 월드에 들어간 뒤에는 읽기 전용이며, 전용 서버나 원격 멀티플레이 서버는 절대 변경하지 않습니다."
+      },
+      "timeAcceleratorAccelerationDurationSeconds": {
+        "name": "가속 지속 시간(싱글플레이 기본값)",
+        "desc": "로컬 싱글플레이의 가속 지속 시간 기본값이며, 범위는 1-60초입니다.",
+        "tooltip": "메인 메뉴에서 1-60초 범위로 편집할 수 있으며, 다음에 내장 싱글플레이 서버가 시작될 때 적용됩니다. 월드에 들어간 뒤에는 읽기 전용이며, 전용 서버나 원격 멀티플레이 서버는 절대 변경하지 않습니다."
+      }
+    }
+  },
+  "local/timeMultitool": {
+    "title": "다기능 시간 도구 입력 설정",
+    "options": {
+      "continuousMiningHoldDelayMillis": {
+        "name": "연속 채굴 길게 누르기 지연(밀리초)",
+        "desc": "공격 키를 이 시간 동안 누르고 있으면 다른 블록도 계속 채굴할 수 있습니다. 기본값은 250밀리초입니다.",
+        "tooltip": "짧게 누르면 처음 조준한 블록에 그대로 머뭅니다. 200 또는 300밀리초로 설정할 수 있으며, 0으로 설정하면 지연이 꺼집니다. 공격 키에서 손을 떼면 초기화됩니다."
+      }
+    }
+  },
+  "server/clones": {
+    "title": "클론 설정",
+    "options": {
+      "maxClones": {
+        "name": "플레이어당 총 클론 수 상한"
+      },
+      "maxDeployed": {
+        "name": "플레이어당 배치 상한"
+      },
+      "actionsPerTick": {
+        "name": "틱당 클론 동작 예산"
+      },
+      "lifePerSecond": {
+        "name": "생명 유체 소비(mB/초)"
+      },
+      "energyPerSecond": {
+        "name": "생명 유지 에너지 소비(FE/초)"
+      },
+      "recallSeconds": {
+        "name": "공급 중단 시 회수 대기 시간(초)"
+      }
+    }
+  }
+}

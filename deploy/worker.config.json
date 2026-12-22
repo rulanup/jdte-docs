@@ -1,0 +1,13 @@
+{
+  "name": "jdte-docs",
+  "compatibilityDate": "2026-09-01",
+  "domains": ["jdte.xingyea.xyz"],
+  "workersDev": false,
+  "previewUrls": false,
+  "assets": {
+    "htmlHandling": "none",
+    "notFoundHandling": "404-page",
+    "runWorkerFirst": true
+  },
+  "env": { "ASSETS": { "type": "assets" } }
+}

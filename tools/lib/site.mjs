@@ -27,8 +27,7 @@ export const legacy = {
     .map(key => [key+'-upgrade',key.replaceAll('-','_')+'_upgrade'])),
 };
 
-export function readSite() {
-  const site = readSiteConfig();
+export function readSite(site = readSiteConfig()) {
   const {basePath:base, categories:groups} = site;
   if (!/^\/(?:[\w-]+\/)*$/.test(base)) throw Error('无效 basePath');
   const meta = snapshot('meta'), names = snapshot('names'), recipes = snapshot('recipes'), config = snapshot('config'), icons = snapshot('icons');

@@ -1,0 +1,7 @@
+# fr — pages-06 review notes
+
+- Output: `.i18n/out/fr/pages-06.json` (13 pages). Required check: PASS pages-06, 0 errors, 0 warnings.
+- Mekanism names are contextual renderings not present in the supplied glossary: `infuseur chimique` (Chemical Infuser), `mélangeur de pigments` (Pigment Mixer), `réacteur à fission` and `unité d'attraction magnétique`. Confirm against official Mekanism fr_FR strings.
+- Productive Bees wording is an own rendering: `abeille Fluide de vie`, `Oeuf d'apparition d'abeille Fluide de vie`, `rayons de miel au Fluide de vie`, `bloc de pollinisation`, `ruches`, `cire d'abeille`, `centrifugeuse`. The mod name `Productive Bees` is retained.
+- Range Blocker: interface and state labels are contextual French renderings that should be checked if the mod exposes official translations: `Mode confinement`, `Mode démagnétisation`, `Mode silence`, `Non vivant`, `Tous les types`, `crânes de Wither`, `boules de feu de l'Ender Dragon`, `chaînes de véhicules`, `entités racines`, `ticks planifiés`, `découpage par lots` and `retour arrière`. `Unbreakable` is retained as the component name.
+- Other recurring choices: `Fluide polymorphe` follows earlier units; `Gel de restauration de motif`, `Escaliers à motif`, `Échantillonneur de blocs`, `Motte d'argile`, `Pinceau à gel luisant`, `Gel de relief`, `Gel de motif` and the upgrade names follow the glossary exactly. `Grand générateur de poche` and `Générateur de poche` are also glossary targets.

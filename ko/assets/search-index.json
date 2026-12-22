@@ -1,0 +1,4551 @@
+[
+  {
+    "id": "capacity_upgrade",
+    "name": "용량 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "기계가 더 많은 FE와 유체를 저장할 수 있게 하며, 일부 생산 기계에서는 출력 슬롯도 해금합니다.",
+    "page": "upgrades/capacity-upgrade.html#capacity_upgrade",
+    "icon": "assets/icons/capacity_upgrade.png",
+    "alias": "Capacity Upgrade"
+  },
+  {
+    "id": "ultimate_capacity_upgrade",
+    "name": "궁극의 용량 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "저장량을 대폭 늘리고, 지원되는 기계의 출력 슬롯을 한 번에 모두 해금합니다.",
+    "page": "upgrades/ultimate-capacity-upgrade.html#ultimate_capacity_upgrade",
+    "icon": "assets/icons/ultimate_capacity_upgrade.png",
+    "alias": "Ultimate Capacity Upgrade"
+  },
+  {
+    "id": "overclock_upgrade",
+    "name": "오버클럭 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "일반 기계의 작업 간격을 1틱으로 단축하고, 매 틱 두 번 실행합니다.",
+    "page": "upgrades/overclock-upgrade.html#overclock_upgrade",
+    "icon": "assets/icons/overclock_upgrade.png",
+    "alias": "Overclock Upgrade"
+  },
+  {
+    "id": "ultimate_overclock_upgrade",
+    "name": "궁극의 오버클럭 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "더 높은 전력 소모를 대가로 틱당 10회 작업을 수행하며, 시간 지팡이도 강화할 수 있습니다.",
+    "page": "upgrades/ultimate-overclock-upgrade.html#ultimate_overclock_upgrade",
+    "icon": "assets/icons/ultimate_overclock_upgrade.png",
+    "alias": "Ultimate Overclock Upgrade"
+  },
+  {
+    "id": "underclock_upgrade",
+    "name": "언더클럭 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "저부하 기계가 40틱마다 한 번씩 작동하게 하여 작업당 에너지 소비를 줄입니다.",
+    "page": "upgrades/underclock-upgrade.html#underclock_upgrade",
+    "icon": "assets/icons/underclock_upgrade.png",
+    "alias": "Underclock Upgrade"
+  },
+  {
+    "id": "fluid_upgrade",
+    "name": "유체 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "카드마다 기계의 유체 용량을 두 배로 늘리며, 지속적인 유체 공급이 필요한 생산 라인에 적합합니다.",
+    "page": "upgrades/fluid-upgrade.html#fluid_upgrade",
+    "icon": "assets/icons/fluid_upgrade.png",
+    "alias": "Fluid Upgrade"
+  },
+  {
+    "id": "fluid_storage_upgrade",
+    "name": "유체 저장 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "클리커에 내부 탱크를 추가해 슬롯에 있는 유체 용기를 자동으로 채워 줍니다.",
+    "page": "upgrades/fluid-storage-upgrade.html#fluid_storage_upgrade",
+    "icon": "assets/icons/fluid_storage_upgrade.png",
+    "alias": "Fluid Storage Upgrade"
+  },
+  {
+    "id": "generator_upgrade",
+    "name": "발전기 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "연료를 두 배로 소모하고 세 배의 발전량을 얻습니다.",
+    "page": "upgrades/generator-upgrade.html#generator_upgrade",
+    "icon": "assets/icons/generator_upgrade.png",
+    "alias": "Generator Upgrade"
+  },
+  {
+    "id": "range_upgrade",
+    "name": "범위 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "영역 기계가 설정할 수 있는 작용 범위를 넓힙니다.",
+    "page": "upgrades/range-upgrade.html#range_upgrade",
+    "icon": "assets/icons/range_upgrade.png",
+    "alias": "Range Upgrade"
+  },
+  {
+    "id": "filter_upgrade",
+    "name": "필터 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "카드 한 장당 필터 슬롯이 9개씩 늘어나, 더 긴 필터 목록을 설정할 수 있습니다.",
+    "page": "upgrades/filter-upgrade.html#filter_upgrade",
+    "icon": "assets/icons/filter_upgrade.png",
+    "alias": "Filter Upgrade"
+  },
+  {
+    "id": "creative_upgrade",
+    "name": "크리에이티브 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "지원되는 장비의 에너지 소모를 면제하고 오버클럭 효과를 제공합니다.",
+    "page": "upgrades/creative-upgrade.html#creative_upgrade",
+    "icon": "assets/icons/creative_upgrade.png",
+    "alias": "Creative Upgrade"
+  },
+  {
+    "id": "fortune_upgrade",
+    "name": "행운 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "점액 생산량이나 수정 수확 시의 행운 레벨을 높입니다.",
+    "page": "upgrades/fortune-upgrade.html#fortune_upgrade",
+    "icon": "assets/icons/fortune_upgrade.png",
+    "alias": "Fortune Upgrade"
+  },
+  {
+    "id": "precision_upgrade",
+    "name": "정밀 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "수정 배양기가 섬세한 손길 방식으로 수정을 수확하게 합니다.",
+    "page": "upgrades/precision-upgrade.html#precision_upgrade",
+    "icon": "assets/icons/precision_upgrade.png",
+    "alias": "Precision Upgrade"
+  },
+  {
+    "id": "ae_acceleration_upgrade",
+    "name": "AE 가속 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "시간 가속기로 AE2 장치를 가속하며, 애드온을 설치하면 네트워크 전체를 가속합니다.",
+    "page": "upgrades/ae-acceleration-upgrade.html#ae_acceleration_upgrade",
+    "icon": "assets/icons/ae_acceleration_upgrade.png",
+    "alias": "AE Acceleration Upgrade"
+  },
+  {
+    "id": "ae_crafting_read_upgrade",
+    "name": "AE 제작 읽기 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "바인딩된 네트워크의 제작 작업을 읽고, 작업이 있을 때만 기계를 가동합니다.",
+    "page": "upgrades/ae-crafting-read-upgrade.html#ae_crafting_read_upgrade",
+    "icon": "assets/icons/ae_crafting_read_upgrade.png",
+    "alias": "AE Crafting Read Upgrade"
+  },
+  {
+    "id": "ae_output_upgrade",
+    "name": "AE 출력 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "기계의 산출물을 바인딩된 ME 네트워크로 직접 보냅니다.",
+    "page": "upgrades/ae-output-upgrade.html#ae_output_upgrade",
+    "icon": "assets/icons/ae_output_upgrade.png",
+    "alias": "AE Output Upgrade"
+  },
+  {
+    "id": "advanced_ae_output_upgrade",
+    "name": "고급 AE 출력 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "아이템과 유체의 반송을 가속하며, 높은 처리량의 생산 라인에 적합합니다.",
+    "page": "upgrades/advanced-ae-output-upgrade.html#advanced_ae_output_upgrade",
+    "icon": "assets/icons/advanced_ae_output_upgrade.png",
+    "alias": "Advanced AE Output Upgrade"
+  },
+  {
+    "id": "ae_extraction_upgrade",
+    "name": "AE 추출 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "바인딩된 ME 네트워크에서 휴대 장비의 유체나 에너지를 보충합니다.",
+    "page": "upgrades/ae-extraction-upgrade.html#ae_extraction_upgrade",
+    "icon": "assets/icons/ae_extraction_upgrade.png",
+    "alias": "AE Extraction Upgrade"
+  },
+  {
+    "id": "entity_acceleration_upgrade",
+    "name": "엔티티 가속 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "대장장이 작업대 제작을 통해 시간 도구에 엔티티 가속 기능을 추가합니다.",
+    "page": "upgrades/entity-acceleration-upgrade.html#entity_acceleration_upgrade",
+    "icon": "assets/icons/entity_acceleration_upgrade.png",
+    "alias": "Entity Acceleration Upgrade"
+  },
+  {
+    "id": "essence_conversion_upgrade",
+    "name": "에센스 변환 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "온실에서 수확한 에센스를 제작 패턴에 따라 목표 아이템으로 변환합니다.",
+    "page": "upgrades/essence-conversion-upgrade.html#essence_conversion_upgrade",
+    "icon": "assets/icons/essence_conversion_upgrade.png",
+    "alias": "Essence Conversion Upgrade"
+  },
+  {
+    "id": "seed_conversion_upgrade",
+    "name": "씨앗 변환 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "온실에서 나온 여분의 씨앗을 에센스로 변환합니다.",
+    "page": "upgrades/seed-conversion-upgrade.html#seed_conversion_upgrade",
+    "icon": "assets/icons/seed_conversion_upgrade.png",
+    "alias": "Seed-to-Essence Upgrade"
+  },
+  {
+    "id": "looting_upgrade",
+    "name": "약탈 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "바이오 분쇄기 또는 전리품 제조기의 추가 드롭을 늘립니다.",
+    "page": "upgrades/looting-upgrade.html#looting_upgrade",
+    "icon": "assets/icons/looting_upgrade.png",
+    "alias": "Looting Upgrade"
+  },
+  {
+    "id": "sharpness_upgrade",
+    "name": "날카로움 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "바이오 분쇄기의 공격당 피해량을 높입니다.",
+    "page": "upgrades/sharpness-upgrade.html#sharpness_upgrade",
+    "icon": "assets/icons/sharpness_upgrade.png",
+    "alias": "Sharpness Upgrade"
+  },
+  {
+    "id": "energy_brewing_upgrade",
+    "name": "에너지 양조 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "블레이즈 가루 대신 FE로 고급 물약 양조기를 충전합니다.",
+    "page": "upgrades/energy-brewing-upgrade.html#energy_brewing_upgrade",
+    "icon": "assets/icons/energy_brewing_upgrade.png",
+    "alias": "Energy Brewing Upgrade"
+  },
+  {
+    "id": "energy_overload_upgrade",
+    "name": "에너지 과부하 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "에너지 전송기의 단일 작업 및 틱당 전송 제한을 해제합니다.",
+    "page": "upgrades/energy-overload-upgrade.html#energy_overload_upgrade",
+    "icon": "assets/icons/energy_overload_upgrade.png",
+    "alias": "Energy Overload Upgrade"
+  },
+  {
+    "id": "upgrade_storage",
+    "name": "업그레이드 저장소",
+    "category": "업그레이드 카드",
+    "summary": "손에 들고 우클릭하면 업그레이드 슬롯 20칸이 열리며, 칸마다 최대 64장까지 넣을 수 있습니다.",
+    "page": "upgrades/upgrade-storage.html#upgrade_storage",
+    "icon": "assets/icons/upgrade_storage.png",
+    "alias": "Upgrade Storage"
+  },
+  {
+    "id": "advanced_upgrade_storage",
+    "name": "고급 업그레이드 저장소",
+    "category": "업그레이드 카드",
+    "summary": "36개 슬롯에 업그레이드를 수납하며, 기계를 열면 측면 패널에서 바로 설치할 수 있습니다.",
+    "page": "upgrades/upgrade-storage.html#advanced_upgrade_storage",
+    "icon": "assets/icons/advanced_upgrade_storage.png",
+    "alias": "Advanced Upgrade Storage"
+  },
+  {
+    "id": "thunderstorm_upgrade",
+    "name": "뇌우 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "충전된 피뢰침이 맑은 날씨나 다른 차원에서도 작동하도록 합니다.",
+    "page": "upgrades/thunderstorm-upgrade.html#thunderstorm_upgrade",
+    "icon": "assets/icons/thunderstorm_upgrade.png",
+    "alias": "Thunderstorm Upgrade"
+  },
+  {
+    "id": "mixing_upgrade",
+    "name": "병렬 혼합 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "유체 혼합기가 한 번에 최대 8배치의 레시피를 처리하게 합니다.",
+    "page": "upgrades/mixing-upgrade.html#mixing_upgrade",
+    "icon": "assets/icons/mixing_upgrade.png",
+    "alias": "Mixing Parallel Upgrade"
+  },
+  {
+    "id": "ultimate_mixing_parallel_upgrade",
+    "name": "궁극의 병렬 혼합 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "입력, 저장된 에너지, 출력 공간에 따라 실제 병렬 배치 수가 결정됩니다.",
+    "page": "upgrades/ultimate-mixing-parallel-upgrade.html#ultimate_mixing_parallel_upgrade",
+    "icon": "assets/icons/ultimate_mixing_parallel_upgrade.png",
+    "alias": "Ultimate Mixing Parallel Upgrade"
+  },
+  {
+    "id": "advanced_essence_conversion_upgrade",
+    "name": "고급 에센스 변환 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "하나의 에센스 변환 카드에 최대 3개의 제작 패턴을 바인딩합니다.",
+    "page": "upgrades/advanced-essence-conversion-upgrade.html#advanced_essence_conversion_upgrade",
+    "icon": "assets/icons/advanced_essence_conversion_upgrade.png",
+    "alias": "Advanced Essence Conversion Upgrade"
+  },
+  {
+    "id": "ultimate_essence_conversion_upgrade",
+    "name": "궁극의 에센스 변환 업그레이드",
+    "category": "업그레이드 카드",
+    "summary": "한 장의 카드에 대량의 패턴을 관리하며, 단조 전의 바인딩을 유지합니다.",
+    "page": "upgrades/ultimate-essence-conversion-upgrade.html#ultimate_essence_conversion_upgrade",
+    "icon": "assets/icons/ultimate_essence_conversion_upgrade.png",
+    "alias": "Ultimate Essence Conversion Upgrade"
+  },
+  {
+    "id": "basic_time_accelerator",
+    "name": "기본 시간 가속기",
+    "category": "시간 기계",
+    "summary": "시간 유체만 소모하며, 기본적으로 16배, 오버클럭 시 32배로 가속합니다.",
+    "page": "time/time-accelerator.html#basic_time_accelerator",
+    "icon": "assets/icons/basic_time_accelerator.png",
+    "alias": "Basic Time Accelerator"
+  },
+  {
+    "id": "advanced_time_accelerator",
+    "name": "고급 시간 가속기",
+    "category": "시간 기계",
+    "summary": "FE와 시간 유체로 64배까지 가속하며, 오버클럭 시 128배가 됩니다.",
+    "page": "time/time-accelerator.html#advanced_time_accelerator",
+    "icon": "assets/icons/advanced_time_accelerator.png",
+    "alias": "Advanced Time Accelerator"
+  },
+  {
+    "id": "extended_time_accelerator",
+    "name": "확장형 고급 시간 가속기",
+    "category": "확장형 기계",
+    "summary": "업그레이드 슬롯을 8개 제공하며, 오버클럭 시 최대 1,024배까지 가속합니다.",
+    "page": "time/time-accelerator.html#extended_time_accelerator",
+    "icon": "assets/icons/extended_time_accelerator.png",
+    "alias": "Extended Time Accelerator"
+  },
+  {
+    "id": "advanced_entity_accelerator",
+    "name": "고급 엔티티 가속기",
+    "category": "시간 기계",
+    "summary": "선택 영역에서 생물 업데이트를 가속하며, 생성 알로 대상을 필터링합니다.",
+    "page": "time/entity-accelerator.html#advanced_entity_accelerator",
+    "icon": "assets/icons/advanced_entity_accelerator.png",
+    "alias": "Advanced Entity Accelerator"
+  },
+  {
+    "id": "extended_entity_accelerator",
+    "name": "확장형 엔티티 가속기",
+    "category": "확장형 기계",
+    "summary": "선택 영역에서 생물 업데이트를 가속하며, 생성 알로 대상을 필터링합니다.",
+    "page": "time/entity-accelerator.html#extended_entity_accelerator",
+    "icon": "assets/icons/extended_entity_accelerator.png",
+    "alias": "Extended Entity Accelerator"
+  },
+  {
+    "id": "time_freezer",
+    "name": "시간 정지기",
+    "category": "시간 기계",
+    "summary": "현재 차원의 낮과 밤 시간과 날씨를 각각 고정합니다.",
+    "page": "time/time-freezer.html#time_freezer",
+    "icon": "assets/icons/time_freezer.png",
+    "alias": "Time Freezer"
+  },
+  {
+    "id": "extended_time_freezer",
+    "name": "확장형 시간 정지기",
+    "category": "확장형 기계",
+    "summary": "현재 차원의 낮과 밤 시간과 날씨를 각각 고정합니다.",
+    "page": "time/time-freezer.html#extended_time_freezer",
+    "icon": "assets/icons/extended_time_freezer.png",
+    "alias": "Extended Time Freezer"
+  },
+  {
+    "id": "concentrated_solar_panel",
+    "name": "집광형 태양광 패널",
+    "category": "시간 기계",
+    "summary": "빛에 따라 발전하며, 당장 사용하지 못한 FE를 내장 버퍼에 저장합니다.",
+    "page": "time/solar-panels.html#concentrated_solar_panel",
+    "icon": "assets/icons/concentrated_solar_panel.png",
+    "alias": "Concentrated Solar Panel"
+  },
+  {
+    "id": "singularity_solar_panel",
+    "name": "특이점 태양광 패널",
+    "category": "시간 기계",
+    "summary": "빛에 따라 발전하며, 당장 사용하지 못한 FE를 내장 버퍼에 저장합니다.",
+    "page": "time/solar-panels.html#singularity_solar_panel",
+    "icon": "assets/icons/singularity_solar_panel.png",
+    "alias": "Singularity Solar Panel"
+  },
+  {
+    "id": "stellar_fusion_solar_panel",
+    "name": "항성 융합 태양광 패널",
+    "category": "시간 기계",
+    "summary": "빛에 따라 발전하며, 당장 사용하지 못한 FE를 내장 버퍼에 저장합니다.",
+    "page": "time/solar-panels.html#stellar_fusion_solar_panel",
+    "icon": "assets/icons/stellar_fusion_solar_panel.png",
+    "alias": "Stellar Fusion Solar Panel"
+  },
+  {
+    "id": "dimensional_collapse_solar_panel",
+    "name": "차원 붕괴 태양광 패널",
+    "category": "시간 기계",
+    "summary": "빛에 따라 발전하며, 당장 사용하지 못한 FE를 내장 버퍼에 저장합니다.",
+    "page": "time/solar-panels.html#dimensional_collapse_solar_panel",
+    "icon": "assets/icons/dimensional_collapse_solar_panel.png",
+    "alias": "Dimensional Collapse Solar Panel"
+  },
+  {
+    "id": "creative_solar_panel",
+    "name": "크리에이티브 태양광 패널",
+    "category": "시간 기계",
+    "summary": "빛에 따라 발전하며, 당장 사용하지 못한 FE를 내장 버퍼에 저장합니다.",
+    "page": "time/solar-panels.html#creative_solar_panel",
+    "icon": "assets/icons/creative_solar_panel.png",
+    "alias": "Creative Solar Panel"
+  },
+  {
+    "id": "advanced_bio_crusher",
+    "name": "고급 바이오 분쇄기",
+    "category": "자동화 기계",
+    "summary": "모의 플레이어 공격으로 전리품을 모으고, 경험치를 경험 유체로 변환합니다.",
+    "page": "machines/bio-crusher.html#advanced_bio_crusher",
+    "icon": "assets/icons/advanced_bio_crusher.png",
+    "alias": "Advanced Bio Crusher"
+  },
+  {
+    "id": "extended_bio_crusher",
+    "name": "확장형 바이오 분쇄기",
+    "category": "확장형 기계",
+    "summary": "모의 플레이어 공격으로 전리품을 모으고, 경험치를 경험 유체로 변환합니다.",
+    "page": "machines/bio-crusher.html#extended_bio_crusher",
+    "icon": "assets/icons/extended_bio_crusher.png",
+    "alias": "Extended Bio Crusher"
+  },
+  {
+    "id": "advanced_bio_extractor",
+    "name": "고급 바이오 추출기",
+    "category": "자동화 기계",
+    "summary": "살아 있는 생물에서 우유, 양털, 달걀 등의 자원을 수집합니다.",
+    "page": "machines/bio-extractor.html#advanced_bio_extractor",
+    "icon": "assets/icons/advanced_bio_extractor.png",
+    "alias": "Advanced Bio Extractor"
+  },
+  {
+    "id": "extended_bio_extractor",
+    "name": "확장형 바이오 추출기",
+    "category": "확장형 기계",
+    "summary": "살아 있는 생물에서 우유, 양털, 달걀 등의 자원을 수집합니다.",
+    "page": "machines/bio-extractor.html#extended_bio_extractor",
+    "icon": "assets/icons/extended_bio_extractor.png",
+    "alias": "Extended Bio Extractor"
+  },
+  {
+    "id": "advanced_gel_generator",
+    "name": "고급 점액 생성기",
+    "category": "자동화 기계",
+    "summary": "투입한 아이템에 따라 점액 산출물을 생성하며, 행운 업그레이드를 지원합니다.",
+    "page": "machines/gel-generator.html#advanced_gel_generator",
+    "icon": "assets/icons/advanced_gel_generator.png",
+    "alias": "Advanced Gel Generator"
+  },
+  {
+    "id": "extended_gel_generator",
+    "name": "확장형 점액 생성기",
+    "category": "확장형 기계",
+    "summary": "투입한 아이템에 따라 점액 산출물을 생성하며, 행운 업그레이드를 지원합니다.",
+    "page": "machines/gel-generator.html#extended_gel_generator",
+    "icon": "assets/icons/extended_gel_generator.png",
+    "alias": "Extended Gel Generator"
+  },
+  {
+    "id": "basic_glue_activator",
+    "name": "기본 접착제 활성기",
+    "category": "자동화 기계",
+    "summary": "범위 안에서 휴면 중인 JDT 및 JDTE 점액에 먹이를 자동으로 공급합니다.",
+    "page": "machines/glue-activator.html#basic_glue_activator",
+    "icon": "assets/icons/basic_glue_activator.png",
+    "alias": "Basic Glue Activator"
+  },
+  {
+    "id": "advanced_glue_activator",
+    "name": "고급 접착제 활성기",
+    "category": "자동화 기계",
+    "summary": "범위 안에서 휴면 중인 JDT 및 JDTE 점액에 먹이를 자동으로 공급합니다.",
+    "page": "machines/glue-activator.html#advanced_glue_activator",
+    "icon": "assets/icons/advanced_glue_activator.png",
+    "alias": "Advanced Glue Activator"
+  },
+  {
+    "id": "extended_glue_activator",
+    "name": "확장형 접착제 활성기",
+    "category": "확장형 기계",
+    "summary": "범위 안에서 휴면 중인 JDT 및 JDTE 점액에 먹이를 자동으로 공급합니다.",
+    "page": "machines/glue-activator.html#extended_glue_activator",
+    "icon": "assets/icons/extended_glue_activator.png",
+    "alias": "Extended Glue Activator"
+  },
+  {
+    "id": "basic_fluid_stabilizer",
+    "name": "기본 유체 안정기",
+    "category": "자동화 기계",
+    "summary": "촉매를 이용해 세계의 유체 원천 블록을 변환합니다.",
+    "page": "machines/fluid-stabilizer.html#basic_fluid_stabilizer",
+    "icon": "assets/icons/basic_fluid_stabilizer.png",
+    "alias": "Basic Fluid Stabilizer"
+  },
+  {
+    "id": "advanced_fluid_stabilizer",
+    "name": "고급 유체 안정기",
+    "category": "자동화 기계",
+    "summary": "촉매를 이용해 세계의 유체 원천 블록을 변환합니다.",
+    "page": "machines/fluid-stabilizer.html#advanced_fluid_stabilizer",
+    "icon": "assets/icons/advanced_fluid_stabilizer.png",
+    "alias": "Advanced Fluid Stabilizer"
+  },
+  {
+    "id": "extended_fluid_stabilizer",
+    "name": "확장형 유체 안정기",
+    "category": "확장형 기계",
+    "summary": "촉매를 이용해 세계의 유체 원천 블록을 변환합니다.",
+    "page": "machines/fluid-stabilizer.html#extended_fluid_stabilizer",
+    "icon": "assets/icons/extended_fluid_stabilizer.png",
+    "alias": "Extended Fluid Stabilizer"
+  },
+  {
+    "id": "advanced_fluid_mixer",
+    "name": "고급 유체 혼합기",
+    "category": "자동화 기계",
+    "summary": "기계 내부에서 유체를 혼합하며, 물과 촉매로 시간 유체를 생산할 수 있습니다.",
+    "page": "machines/fluid-mixer.html#advanced_fluid_mixer",
+    "icon": "assets/icons/advanced_fluid_mixer.png",
+    "alias": "Advanced Fluid Mixer"
+  },
+  {
+    "id": "extended_fluid_mixer",
+    "name": "확장형 유체 혼합기",
+    "category": "확장형 기계",
+    "summary": "기계 내부에서 유체를 혼합하며, 물과 촉매로 시간 유체를 생산할 수 있습니다.",
+    "page": "machines/fluid-mixer.html#extended_fluid_mixer",
+    "icon": "assets/icons/extended_fluid_mixer.png",
+    "alias": "Extended Fluid Mixer"
+  },
+  {
+    "id": "advanced_infusion_machine",
+    "name": "고급 주입기",
+    "category": "자동화 기계",
+    "summary": "유체를 아이템에 주입하여 생명 사과와 생성 알을 만듭니다.",
+    "page": "machines/infusion-machine.html#advanced_infusion_machine",
+    "icon": "assets/icons/advanced_infusion_machine.png",
+    "alias": "Advanced Infusion Machine"
+  },
+  {
+    "id": "extended_infusion_machine",
+    "name": "확장형 주입기",
+    "category": "확장형 기계",
+    "summary": "유체를 아이템에 주입하여 생명 사과와 생성 알을 만듭니다.",
+    "page": "machines/infusion-machine.html#extended_infusion_machine",
+    "icon": "assets/icons/extended_infusion_machine.png",
+    "alias": "Extended Infusion Machine"
+  },
+  {
+    "id": "advanced_potion_brewer",
+    "name": "고급 물약 양조기",
+    "category": "자동화 기계",
+    "summary": "양조 재료를 순서대로 넣어 여러 단계의 물약 레시피를 자동으로 완성합니다.",
+    "page": "machines/potion-brewer.html#advanced_potion_brewer",
+    "icon": "assets/icons/advanced_potion_brewer.png",
+    "alias": "Advanced Potion Brewer"
+  },
+  {
+    "id": "loot_fabricator",
+    "name": "전리품 제조기",
+    "category": "자동화 기계",
+    "summary": "재사용 가능한 생성 알 템플릿으로 해당 생물의 드롭을 생산합니다.",
+    "page": "machines/loot-fabricator.html#loot_fabricator",
+    "icon": "assets/icons/loot_fabricator.png",
+    "alias": "Loot Fabricator"
+  },
+  {
+    "id": "advanced_life_extractor",
+    "name": "고급 생명 추출기",
+    "category": "자동화 기계",
+    "summary": "대상의 남은 체력을 기준으로 생명 유체를 추출하며, 전리품을 생성하지 않습니다.",
+    "page": "machines/life-extractor.html#advanced_life_extractor",
+    "icon": "assets/icons/advanced_life_extractor.png",
+    "alias": "Advanced Life Extractor"
+  },
+  {
+    "id": "extended_life_extractor",
+    "name": "확장형 생명 추출기",
+    "category": "확장형 기계",
+    "summary": "대상의 남은 체력을 기준으로 생명 유체를 추출하며, 전리품을 생성하지 않습니다.",
+    "page": "machines/life-extractor.html#extended_life_extractor",
+    "icon": "assets/icons/extended_life_extractor.png",
+    "alias": "Extended Life Extractor"
+  },
+  {
+    "id": "life_breeder",
+    "name": "생명 번식기",
+    "category": "자동화 기계",
+    "summary": "동물에게 자동으로 먹이를 주고 번식시키며 성장을 앞당기고, 주변의 산출물을 수집합니다.",
+    "page": "machines/life-breeder.html#life_breeder",
+    "icon": "assets/icons/life_breeder.png",
+    "alias": "Life Breeder"
+  },
+  {
+    "id": "life_synthesis_vat",
+    "name": "생명 합성조",
+    "category": "자동화 기계",
+    "summary": "배양 재료를 일괄 처리하여 생명 유체를 지속적으로 생산합니다.",
+    "page": "machines/life-synthesis-vat.html#life_synthesis_vat",
+    "icon": "assets/icons/life_synthesis_vat.png",
+    "alias": "Life Synthesis Vat"
+  },
+  {
+    "id": "greenhouse",
+    "name": "온실",
+    "category": "자동화 기계",
+    "summary": "재사용 가능한 작물, 꽃, 묘목 템플릿을 넣으면 산출물을 자동으로 수확합니다.",
+    "page": "machines/greenhouse.html#greenhouse",
+    "icon": "assets/icons/greenhouse.png",
+    "alias": "Greenhouse"
+  },
+  {
+    "id": "large_greenhouse",
+    "name": "대형 온실",
+    "category": "자동화 기계",
+    "summary": "12개의 템플릿 슬롯으로 병렬 재배하며, 모든 작물이 하나의 출력 인벤토리를 공유합니다.",
+    "page": "machines/large-greenhouse.html#large_greenhouse",
+    "icon": "assets/icons/large_greenhouse.png",
+    "alias": "Large Greenhouse"
+  },
+  {
+    "id": "mineral_extractor",
+    "name": "광물 추출기",
+    "category": "자동화 기계",
+    "summary": "광물 조사 목록에 기록된 바이옴을 바탕으로 광물을 생성하며, 기본 생산에는 FE만 필요합니다.",
+    "page": "machines/mineral-extractor.html#mineral_extractor",
+    "icon": "assets/icons/mineral_extractor.png",
+    "alias": "Mineral Extractor"
+  },
+  {
+    "id": "large_mineral_extractor",
+    "name": "대형 광물 추출기",
+    "category": "자동화 기계",
+    "summary": "네 개의 광물 조사 목록을 합쳐 하나의 구조물에서 광물을 집중 추출합니다.",
+    "page": "machines/large-mineral-extractor.html#large_mineral_extractor",
+    "icon": "assets/icons/large_mineral_extractor.png",
+    "alias": "Large Mineral Extractor"
+  },
+  {
+    "id": "bio_factory",
+    "name": "바이오 공장",
+    "category": "자동화 기계",
+    "summary": "동물이나 벌 표본으로 아이템과 유체를 생산하며, 세계에서 사육할 필요가 없습니다.",
+    "page": "machines/bio-factory.html#bio_factory",
+    "icon": "assets/icons/bio_factory.png",
+    "alias": "Bio Factory"
+  },
+  {
+    "id": "crystal_incubator",
+    "name": "수정 배양기",
+    "category": "자동화 기계",
+    "summary": "수정 싹의 성장을 앞당기고 성숙한 수정 군집을 자동으로 수확합니다.",
+    "page": "machines/crystal-incubator.html#crystal_incubator",
+    "icon": "assets/icons/crystal_incubator.png",
+    "alias": "Crystal Incubator"
+  },
+  {
+    "id": "charged_lightning_rod",
+    "name": "충전된 피뢰침",
+    "category": "자동화 기계",
+    "summary": "FE를 소비해 실제 번개를 생성하며, 번개 화면 효과와 소리를 각각 켜고 끌 수 있습니다.",
+    "page": "machines/charged-lightning-rod.html#charged_lightning_rod",
+    "icon": "assets/icons/charged_lightning_rod.png",
+    "alias": "Charged Lightning Rod"
+  },
+  {
+    "id": "extended_clicker",
+    "name": "확장형 고급 클리커",
+    "category": "확장형 기계",
+    "summary": "손에 든 아이템을 사용하는 동작을 흉내 내며, 유체 저장 업그레이드를 설치할 수 있습니다.",
+    "page": "extended/extended-machines.html#extended_clicker",
+    "icon": "assets/icons/extended_clicker.png",
+    "alias": "Extended Clicker T2"
+  },
+  {
+    "id": "extended_generator",
+    "name": "확장형 석탄 발전기",
+    "category": "확장형 기계",
+    "summary": "고체 연료로 발전하며, 발전기 업그레이드를 지원합니다.",
+    "page": "extended/extended-machines.html#extended_generator",
+    "icon": "assets/icons/extended_generator.png",
+    "alias": "Extended Coal Generator"
+  },
+  {
+    "id": "extended_experience_holder",
+    "name": "확장형 경험치 저장소",
+    "category": "확장형 기계",
+    "summary": "주변의 경험치를 모으고, 소유자와 대상 레벨 설정에 따라 경험치를 돌려줍니다.",
+    "page": "extended/extended-machines.html#extended_experience_holder",
+    "icon": "assets/icons/extended_experience_holder.png",
+    "alias": "Extended Experience Holder"
+  },
+  {
+    "id": "extended_fluid_generator",
+    "name": "확장형 액체 연료 발전기",
+    "category": "확장형 기계",
+    "summary": "액체 연료를 소모해 발전하며, 업그레이드 슬롯을 8개 제공합니다.",
+    "page": "extended/extended-machines.html#extended_fluid_generator",
+    "icon": "assets/icons/extended_fluid_generator.png",
+    "alias": "Extended Fluid Generator"
+  },
+  {
+    "id": "extended_block_breaker",
+    "name": "확장형 고급 블록 파괴기",
+    "category": "확장형 기계",
+    "summary": "선택 영역 안의 대상 블록을 자동으로 파괴합니다.",
+    "page": "extended/extended-machines.html#extended_block_breaker",
+    "icon": "assets/icons/extended_block_breaker.png",
+    "alias": "Extended Block Breaker T2"
+  },
+  {
+    "id": "extended_block_placer",
+    "name": "확장형 고급 블록 설치기",
+    "category": "확장형 기계",
+    "summary": "선택 영역 안에 입력 슬롯의 블록을 설치합니다.",
+    "page": "extended/extended-machines.html#extended_block_placer",
+    "icon": "assets/icons/extended_block_placer.png",
+    "alias": "Extended Block Placer T2"
+  },
+  {
+    "id": "extended_block_swapper",
+    "name": "확장형 고급 블록 교체기",
+    "category": "확장형 기계",
+    "summary": "선택 영역 안의 대상 블록을 지정한 블록으로 교체합니다.",
+    "page": "extended/extended-machines.html#extended_block_swapper",
+    "icon": "assets/icons/extended_block_swapper.png",
+    "alias": "Extended Block Swapper T2"
+  },
+  {
+    "id": "extended_dropper",
+    "name": "확장형 고급 드로퍼",
+    "category": "확장형 기계",
+    "summary": "설정한 조건에 따라 아이템을 세계로 던져 내보냅니다.",
+    "page": "extended/extended-machines.html#extended_dropper",
+    "icon": "assets/icons/extended_dropper.png",
+    "alias": "Extended Dropper T2"
+  },
+  {
+    "id": "extended_sensor",
+    "name": "확장형 고급 센서",
+    "category": "확장형 기계",
+    "summary": "선택 영역 안의 대상을 감지하고 레드스톤 장치와 연동합니다.",
+    "page": "extended/extended-machines.html#extended_sensor",
+    "icon": "assets/icons/extended_sensor.png",
+    "alias": "Extended Sensor T2"
+  },
+  {
+    "id": "extended_fluid_collector",
+    "name": "확장형 고급 유체 수집기",
+    "category": "확장형 기계",
+    "summary": "선택 영역에서 유체 원천 블록을 수집합니다.",
+    "page": "extended/extended-machines.html#extended_fluid_collector",
+    "icon": "assets/icons/extended_fluid_collector.png",
+    "alias": "Extended Fluid Collector T2"
+  },
+  {
+    "id": "extended_fluid_placer",
+    "name": "확장형 고급 유체 설치기",
+    "category": "확장형 기계",
+    "summary": "탱크의 유체를 세계에 설치합니다.",
+    "page": "extended/extended-machines.html#extended_fluid_placer",
+    "icon": "assets/icons/extended_fluid_placer.png",
+    "alias": "Extended Fluid Placer T2"
+  },
+  {
+    "id": "extended_upgrade",
+    "name": "확장형 업그레이드",
+    "category": "확장형 기계",
+    "summary": "업그레이드 카드를 들고 호환되는 기계를 우클릭하면 제자리에서 확장형 버전으로 변환됩니다.",
+    "page": "extended/extended-upgrade.html#extended_upgrade",
+    "icon": "assets/icons/extended_upgrade.png",
+    "alias": "Extended Upgrade"
+  },
+  {
+    "id": "basic_item_sender",
+    "name": "기본 아이템 송신기",
+    "category": "물류와 에너지",
+    "summary": "작동 범위 안의 대상 컨테이너로 아이템을 보냅니다.",
+    "page": "logistics/item-sender.html#basic_item_sender",
+    "icon": "assets/icons/basic_item_sender.png",
+    "alias": "Basic Item Sender"
+  },
+  {
+    "id": "advanced_item_sender",
+    "name": "고급 아이템 송신기",
+    "category": "물류와 에너지",
+    "summary": "작동 범위 안의 대상 컨테이너로 아이템을 보냅니다.",
+    "page": "logistics/item-sender.html#advanced_item_sender",
+    "icon": "assets/icons/advanced_item_sender.png",
+    "alias": "Advanced Item Sender"
+  },
+  {
+    "id": "extended_item_sender",
+    "name": "확장형 아이템 송신기",
+    "category": "확장형 기계",
+    "summary": "작동 범위 안의 대상 컨테이너로 아이템을 보냅니다.",
+    "page": "logistics/item-sender.html#extended_item_sender",
+    "icon": "assets/icons/extended_item_sender.png",
+    "alias": "Extended Item Sender"
+  },
+  {
+    "id": "basic_item_receiver",
+    "name": "기본 아이템 수신기",
+    "category": "물류와 에너지",
+    "summary": "작용 범위 안의 컨테이너에서 아이템을 수거합니다.",
+    "page": "logistics/item-receiver.html#basic_item_receiver",
+    "icon": "assets/icons/basic_item_receiver.png",
+    "alias": "Basic Item Receiver"
+  },
+  {
+    "id": "advanced_item_receiver",
+    "name": "고급 아이템 수신기",
+    "category": "물류와 에너지",
+    "summary": "작용 범위 안의 컨테이너에서 아이템을 수거합니다.",
+    "page": "logistics/item-receiver.html#advanced_item_receiver",
+    "icon": "assets/icons/advanced_item_receiver.png",
+    "alias": "Advanced Item Receiver"
+  },
+  {
+    "id": "extended_item_receiver",
+    "name": "확장형 아이템 수신기",
+    "category": "확장형 기계",
+    "summary": "작용 범위 안의 컨테이너에서 아이템을 수거합니다.",
+    "page": "logistics/item-receiver.html#extended_item_receiver",
+    "icon": "assets/icons/extended_item_receiver.png",
+    "alias": "Extended Item Receiver"
+  },
+  {
+    "id": "basic_fluid_sender",
+    "name": "기본 유체 송신기",
+    "category": "물류와 에너지",
+    "summary": "근처 컨테이너로 유체를 보내며, 중앙 집중식 유체 공급에 적합합니다.",
+    "page": "logistics/fluid-sender.html#basic_fluid_sender",
+    "icon": "assets/icons/basic_fluid_sender.png",
+    "alias": "Basic Fluid Sender"
+  },
+  {
+    "id": "advanced_fluid_sender",
+    "name": "고급 유체 송신기",
+    "category": "물류와 에너지",
+    "summary": "근처 컨테이너로 유체를 보내며, 중앙 집중식 유체 공급에 적합합니다.",
+    "page": "logistics/fluid-sender.html#advanced_fluid_sender",
+    "icon": "assets/icons/advanced_fluid_sender.png",
+    "alias": "Advanced Fluid Sender"
+  },
+  {
+    "id": "extended_fluid_sender",
+    "name": "확장형 유체 송신기",
+    "category": "확장형 기계",
+    "summary": "근처 컨테이너로 유체를 보내며, 중앙 집중식 유체 공급에 적합합니다.",
+    "page": "logistics/fluid-sender.html#extended_fluid_sender",
+    "icon": "assets/icons/extended_fluid_sender.png",
+    "alias": "Extended Fluid Sender"
+  },
+  {
+    "id": "basic_fluid_receiver",
+    "name": "기본 유체 수신기",
+    "category": "물류와 에너지",
+    "summary": "주변 컨테이너에서 유체를 뽑아 기계 탱크로 모읍니다.",
+    "page": "logistics/fluid-receiver.html#basic_fluid_receiver",
+    "icon": "assets/icons/basic_fluid_receiver.png",
+    "alias": "Basic Fluid Receiver"
+  },
+  {
+    "id": "advanced_fluid_receiver",
+    "name": "고급 유체 수신기",
+    "category": "물류와 에너지",
+    "summary": "주변 컨테이너에서 유체를 뽑아 기계 탱크로 모읍니다.",
+    "page": "logistics/fluid-receiver.html#advanced_fluid_receiver",
+    "icon": "assets/icons/advanced_fluid_receiver.png",
+    "alias": "Advanced Fluid Receiver"
+  },
+  {
+    "id": "extended_fluid_receiver",
+    "name": "확장형 유체 수신기",
+    "category": "확장형 기계",
+    "summary": "주변 컨테이너에서 유체를 뽑아 기계 탱크로 모읍니다.",
+    "page": "logistics/fluid-receiver.html#extended_fluid_receiver",
+    "icon": "assets/icons/extended_fluid_receiver.png",
+    "alias": "Extended Fluid Receiver"
+  },
+  {
+    "id": "advanced_item_collector",
+    "name": "고급 아이템 수집기",
+    "category": "물류와 에너지",
+    "summary": "주변의 드롭 아이템을 수집하며, 아이템을 ME 네트워크로 직접 보낼 수 있습니다.",
+    "page": "logistics/item-collector.html#advanced_item_collector",
+    "icon": "assets/icons/advanced_item_collector.png",
+    "alias": "Advanced Item Collector"
+  },
+  {
+    "id": "advanced_energy_transmitter",
+    "name": "고급 에너지 전송기",
+    "category": "물류와 에너지",
+    "summary": "선택 영역의 장비에 FE를 공급하며, 차원을 넘어 플레이어 장비까지 충전합니다.",
+    "page": "logistics/energy-transmitter.html#advanced_energy_transmitter",
+    "icon": "assets/icons/advanced_energy_transmitter.png",
+    "alias": "Advanced Energy Transmitter"
+  },
+  {
+    "id": "factory_packer",
+    "name": "공장 포장기",
+    "category": "물류와 에너지",
+    "summary": "공장 영역을 선택해 포장하고, 기계 데이터와 함께 이전합니다.",
+    "page": "logistics/factory-packer.html#factory_packer",
+    "icon": "assets/icons/factory_packer.png",
+    "alias": "Factory Packer"
+  },
+  {
+    "id": "entity_suppressor",
+    "name": "엔티티 억제기",
+    "category": "물류와 에너지",
+    "summary": "영역 안 엔티티의 업데이트, 생성, 렌더링을 제어합니다.",
+    "page": "logistics/entity-suppressor.html#entity_suppressor",
+    "icon": "assets/icons/entity_suppressor.png",
+    "alias": "Entity Suppressor"
+  },
+  {
+    "id": "range_blocker",
+    "name": "범위 차단기",
+    "category": "물류와 에너지",
+    "summary": "엔티티의 경계 이탈을 제한하고, 자석 흡입이나 국소 소리를 차단합니다.",
+    "page": "logistics/range-blocker.html#range_blocker",
+    "icon": "assets/icons/range_blocker.png",
+    "alias": "Range Blocker"
+  },
+  {
+    "id": "creative_energy_cell",
+    "name": "크리에이티브 에너지 셀",
+    "category": "물류와 에너지",
+    "summary": "여섯 면에 인접한 장치에 무한한 FE를 공급하며, 더스크타이드 점액이나 유적의 숨겨진 상자에서 얻을 수 있습니다.",
+    "page": "logistics/creative-energy-cell.html#creative_energy_cell",
+    "icon": "assets/icons/creative_energy_cell.png",
+    "alias": "Creative Energy Cell"
+  },
+  {
+    "id": "eclipsealloy_wrench",
+    "name": "이클립스 합금 렌치",
+    "category": "도구와 재료",
+    "summary": "기계를 회전시키거나 철거하고, 영역을 선택하며, 기계 설정을 일괄 조정합니다.",
+    "page": "items/eclipsealloy-wrench.html#eclipsealloy_wrench",
+    "icon": "assets/icons/eclipsealloy_wrench.png",
+    "alias": "Eclipse Alloy Wrench"
+  },
+  {
+    "id": "advanced_machine_settings_copier",
+    "name": "고급 기계 설정 복사기",
+    "category": "도구와 재료",
+    "summary": "기계 설정을 복사하고, 대상 기계에 필요한 만큼 업그레이드 카드를 보충하거나 돌려줍니다.",
+    "page": "items/eclipsealloy-wrench.html#advanced_machine_settings_copier",
+    "icon": "assets/icons/advanced_machine_settings_copier.png",
+    "alias": "Advanced Machine Settings Copier"
+  },
+  {
+    "id": "ultimate_time_wand",
+    "name": "궁극의 시간 지팡이",
+    "category": "도구와 재료",
+    "summary": "하나의 대상을 수동으로 가속하며, 업그레이드 카드로 배율 상한을 높일 수 있습니다.",
+    "page": "items/ultimate-time-wand.html#ultimate_time_wand",
+    "icon": "assets/icons/ultimate_time_wand.png",
+    "alias": "Ultimate Time Wand"
+  },
+  {
+    "id": "time_multitool",
+    "name": "다기능 시간 도구",
+    "category": "도구와 재료",
+    "summary": "하나의 도구로 채굴, 벌목, 삽질, 경작을 수행하며, 블록당 시간 유체를 소비합니다.",
+    "page": "items/time-multitool.html#time_multitool",
+    "icon": "assets/icons/time_multitool.png",
+    "alias": "Time Multitool"
+  },
+  {
+    "id": "ultimate_portal_gun",
+    "name": "궁극의 포탈 건",
+    "category": "도구와 재료",
+    "summary": "여러 목적지를 저장하고 좌표를 편집하며 차원 간 이동이 가능합니다.",
+    "page": "items/ultimate-portal-gun.html#ultimate_portal_gun",
+    "icon": "assets/icons/ultimate_portal_gun.png",
+    "alias": "Ultimate Portal Gun"
+  },
+  {
+    "id": "big_fluid_tank",
+    "name": "대형 유체 탱크",
+    "category": "도구와 재료",
+    "summary": "유체를 휴대하며 어떤 장비에 자동으로 보충할지 선택합니다.",
+    "page": "items/big-fluid-tank.html#big_fluid_tank",
+    "icon": "assets/icons/big_fluid_tank.png",
+    "alias": "Big Fluid Tank"
+  },
+  {
+    "id": "large_fuel_canister",
+    "name": "대형 연료 용기",
+    "category": "도구와 재료",
+    "summary": "더 많은 연료를 휴대하고, 휴대용 발전기와 함께 사용합니다.",
+    "page": "items/large-fuel-canister.html#large_fuel_canister",
+    "icon": "assets/icons/large_fuel_canister.png",
+    "alias": "Large Fuel Canister"
+  },
+  {
+    "id": "large_pocket_generator",
+    "name": "대형 휴대용 발전기",
+    "category": "도구와 재료",
+    "summary": "휴대 연료로 발전하며, 저장 용량은 기본 버전의 네 배입니다.",
+    "page": "items/large-pocket-generator.html#large_pocket_generator",
+    "icon": "assets/icons/large_pocket_generator.png",
+    "alias": "Large Pocket Generator"
+  },
+  {
+    "id": "large_potion_canister",
+    "name": "대형 물약 용기",
+    "category": "도구와 재료",
+    "summary": "용기 하나로 최대 4,000 mB의 물약을 휴대할 수 있습니다.",
+    "page": "items/large-potion-canister.html#large_potion_canister",
+    "icon": "assets/icons/large_potion_canister.png",
+    "alias": "Large Potion Canister"
+  },
+  {
+    "id": "mineral_survey",
+    "name": "광물 조사 목록",
+    "category": "도구와 재료",
+    "summary": "현재 생물 군계의 광물 구성을 기록하여 추출기의 생산 기준으로 사용합니다.",
+    "page": "items/mineral-survey.html#mineral_survey",
+    "icon": "assets/icons/mineral_survey.png",
+    "alias": "Mineral Survey"
+  },
+  {
+    "id": "crafting_pattern",
+    "name": "제작 패턴",
+    "category": "도구와 재료",
+    "summary": "아홉 칸 격자에 레시피를 기록해 모루에서 에센스 변환 업그레이드에 바인딩합니다.",
+    "page": "items/crafting-pattern.html#crafting_pattern",
+    "icon": "assets/icons/crafting_pattern.png",
+    "alias": "Crafting Pattern"
+  },
+  {
+    "id": "time_fluid_catalyst",
+    "name": "시간 유체 촉매",
+    "category": "도구와 재료",
+    "summary": "유체 안정기 또는 혼합기가 물을 시간 유체로 변환하도록 합니다.",
+    "page": "items/time-fluid-catalyst.html#time_fluid_catalyst",
+    "icon": "assets/icons/time_fluid_catalyst.png",
+    "alias": "Time Fluid Catalyst"
+  },
+  {
+    "id": "life_apple",
+    "name": "생명 사과",
+    "category": "도구와 재료",
+    "summary": "사과에 주입하여 만들며, 먹으면 생명력과 방어 능력이 영구히 증가합니다.",
+    "page": "items/life-apple.html#life_apple",
+    "icon": "assets/icons/life_apple.png",
+    "alias": "Life Apple"
+  },
+  {
+    "id": "life_fluid_bucket",
+    "name": "생명 유체 양동이",
+    "category": "도구와 재료",
+    "summary": "생명 유체를 운반하며, 주입기와 생명 점액, 클론 배양 챔버에 유체를 공급합니다.",
+    "page": "items/life-fluid-bucket.html#life_fluid_bucket",
+    "icon": "assets/icons/life_fluid_bucket.png",
+    "alias": "Life Fluid Bucket"
+  },
+  {
+    "id": "wither_essence",
+    "name": "위더 에센스",
+    "category": "도구와 재료",
+    "summary": "바이오 분쇄기로 보스 에센스를 획득해 특수 생성 알의 재료로 사용합니다.",
+    "page": "items/boss-essences.html#wither_essence",
+    "icon": "assets/icons/wither_essence.png",
+    "alias": "Wither Essence"
+  },
+  {
+    "id": "ender_dragon_essence",
+    "name": "엔더 드래곤 에센스",
+    "category": "도구와 재료",
+    "summary": "바이오 분쇄기로 보스 에센스를 획득해 특수 생성 알의 재료로 사용합니다.",
+    "page": "items/boss-essences.html#ender_dragon_essence",
+    "icon": "assets/icons/ender_dragon_essence.png",
+    "alias": "Ender Dragon Essence"
+  },
+  {
+    "id": "elder_guardian_essence",
+    "name": "엘더 가디언 에센스",
+    "category": "도구와 재료",
+    "summary": "바이오 분쇄기로 보스 에센스를 획득해 특수 생성 알의 재료로 사용합니다.",
+    "page": "items/boss-essences.html#elder_guardian_essence",
+    "icon": "assets/icons/elder_guardian_essence.png",
+    "alias": "Elder Guardian Essence"
+  },
+  {
+    "id": "wither_spawn_egg",
+    "name": "위더 생성 알",
+    "category": "도구와 재료",
+    "summary": "에센스를 주입해 생성 알을 만들고, 전리품 제조기에서 반복 사용합니다.",
+    "page": "items/spawn-eggs.html#wither_spawn_egg",
+    "icon": "assets/icons/wither_spawn_egg.png",
+    "alias": "Wither Spawn Egg"
+  },
+  {
+    "id": "ender_dragon_spawn_egg",
+    "name": "엔더 드래곤 생성 알",
+    "category": "도구와 재료",
+    "summary": "에센스를 주입해 생성 알을 만들고, 전리품 제조기에서 반복 사용합니다.",
+    "page": "items/spawn-eggs.html#ender_dragon_spawn_egg",
+    "icon": "assets/icons/ender_dragon_spawn_egg.png",
+    "alias": "Ender Dragon Spawn Egg"
+  },
+  {
+    "id": "repair_talisman",
+    "name": "수리 부적",
+    "category": "도구와 재료",
+    "summary": "인벤토리의 에너지 저장 아이템에서 전력을 끌어와 손상된 장비를 주기적으로 수리합니다.",
+    "page": "items/repair-talisman.html#repair_talisman",
+    "icon": "assets/icons/repair_talisman.png",
+    "alias": "Repair Talisman"
+  },
+  {
+    "id": "factory_package",
+    "name": "공장 패키지",
+    "category": "도구와 재료",
+    "summary": "포장된 공장을 저장하고, 미리 보고 회전하여 새 위치에 설치합니다.",
+    "page": "items/factory-package.html#factory_package",
+    "icon": "assets/icons/factory_package.png",
+    "alias": "Factory Package"
+  },
+  {
+    "id": "xingye_fumo",
+    "name": "싱예 후모 인형",
+    "category": "도구와 재료",
+    "summary": "장식용 인형",
+    "page": "items.html#xingye_fumo",
+    "icon": "assets/icons/xingye_fumo.png",
+    "alias": "Xingye Fumo"
+  },
+  {
+    "id": "cainiaoyo_fumo",
+    "name": "윈여우완 후모 인형",
+    "category": "도구와 재료",
+    "summary": "장식용 인형",
+    "page": "items.html#cainiaoyo_fumo",
+    "icon": "assets/icons/cainiaoyo_fumo.png",
+    "alias": "Yunyouwan Fumo"
+  },
+  {
+    "id": "maiqilin_fumo",
+    "name": "마이치린 후모 인형",
+    "category": "도구와 재료",
+    "summary": "장식용 인형",
+    "page": "items.html#maiqilin_fumo",
+    "icon": "assets/icons/maiqilin_fumo.png",
+    "alias": "Maiqilin Fumo"
+  },
+  {
+    "id": "engineering_journal",
+    "name": "점액 공학 수첩",
+    "category": "도구와 재료",
+    "summary": "수첩을 휴대하며 아이템 레시피, 시연, 실습 강좌를 확인합니다.",
+    "page": "items/guide.html#engineering_journal",
+    "icon": "assets/icons/engineering_journal.png",
+    "alias": "Goo Field Notes"
+  },
+  {
+    "id": "rockmarrow_goo",
+    "name": "록매로 점액",
+    "category": "점액 공학",
+    "summary": "JDT 재료 블록으로 새로운 합금을 생산하거나, 광석을 키워 반복적으로 채굴할 수 있는 모체암으로 만듭니다.",
+    "page": "goo/rockmarrow-goo.html#rockmarrow_goo",
+    "icon": "assets/icons/rockmarrow_goo.png",
+    "alias": "Rockmarrow Goo"
+  },
+  {
+    "id": "embercalyx_goo",
+    "name": "엠버칼릭스 점액",
+    "category": "점액 공학",
+    "summary": "JDT 재료 블록으로 새로운 합금을 생산하거나, 광석을 키워 반복적으로 채굴할 수 있는 모체암으로 만듭니다.",
+    "page": "goo/rockmarrow-goo.html#embercalyx_goo",
+    "icon": "assets/icons/embercalyx_goo.png",
+    "alias": "Embercalyx Goo"
+  },
+  {
+    "id": "starpendant_goo",
+    "name": "스타펜던트 점액",
+    "category": "점액 공학",
+    "summary": "JDT 재료 블록으로 새로운 합금을 생산하거나, 광석을 키워 반복적으로 채굴할 수 있는 모체암으로 만듭니다.",
+    "page": "goo/rockmarrow-goo.html#starpendant_goo",
+    "icon": "assets/icons/starpendant_goo.png",
+    "alias": "Starpendant Goo"
+  },
+  {
+    "id": "dusktide_goo",
+    "name": "더스크타이드 점액",
+    "category": "점액 공학",
+    "summary": "JDT 재료 블록으로 새로운 합금을 생산하거나, 광석을 키워 반복적으로 채굴할 수 있는 모체암으로 만듭니다.",
+    "page": "goo/rockmarrow-goo.html#dusktide_goo",
+    "icon": "assets/icons/dusktide_goo.png",
+    "alias": "Dusktide Goo"
+  },
+  {
+    "id": "mineral_mother_rock",
+    "name": "광물 모체암",
+    "category": "점액 공학",
+    "summary": "JDT 재료 블록으로 새로운 합금을 생산하거나, 광석을 키워 반복적으로 채굴할 수 있는 모체암으로 만듭니다.",
+    "page": "goo/rockmarrow-goo.html#mineral_mother_rock",
+    "icon": "assets/icons/mineral_mother_rock.png",
+    "alias": "Mineral Mother Rock"
+  },
+  {
+    "id": "raw_rockvein_iron_cluster",
+    "name": "록베인 철 원석 군집",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#raw_rockvein_iron_cluster",
+    "icon": "assets/icons/raw_rockvein_iron_cluster.png",
+    "alias": "Raw Rockvein Iron Cluster"
+  },
+  {
+    "id": "raw_rockvein_iron",
+    "name": "록베인 철 원석",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#raw_rockvein_iron",
+    "icon": "assets/icons/raw_rockvein_iron.png",
+    "alias": "Raw Rockvein Iron"
+  },
+  {
+    "id": "rockvein_iron_ingot",
+    "name": "록베인 철 주괴",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#rockvein_iron_ingot",
+    "icon": "assets/icons/rockvein_iron_ingot.png",
+    "alias": "Rockvein Iron Ingot"
+  },
+  {
+    "id": "rockvein_iron_block",
+    "name": "록베인 철 블록",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#rockvein_iron_block",
+    "icon": "assets/icons/rockvein_iron_block.png",
+    "alias": "Block of Rockvein Iron"
+  },
+  {
+    "id": "raw_ashbloom_gold_cluster",
+    "name": "애시블룸 골드 원석 군집",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#raw_ashbloom_gold_cluster",
+    "icon": "assets/icons/raw_ashbloom_gold_cluster.png",
+    "alias": "Raw Ashbloom Gold Cluster"
+  },
+  {
+    "id": "raw_ashbloom_gold",
+    "name": "애시블룸 골드 원석",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#raw_ashbloom_gold",
+    "icon": "assets/icons/raw_ashbloom_gold.png",
+    "alias": "Raw Ashbloom Gold"
+  },
+  {
+    "id": "ashbloom_gold_ingot",
+    "name": "애시블룸 골드 주괴",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#ashbloom_gold_ingot",
+    "icon": "assets/icons/ashbloom_gold_ingot.png",
+    "alias": "Ashbloom Gold Ingot"
+  },
+  {
+    "id": "ashbloom_gold_block",
+    "name": "애시블룸 골드 블록",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#ashbloom_gold_block",
+    "icon": "assets/icons/ashbloom_gold_block.png",
+    "alias": "Block of Ashbloom Gold"
+  },
+  {
+    "id": "raw_starprism_cluster",
+    "name": "스타프리즘 원석 군집",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#raw_starprism_cluster",
+    "icon": "assets/icons/raw_starprism_cluster.png",
+    "alias": "Raw Starprism Cluster"
+  },
+  {
+    "id": "raw_starprism",
+    "name": "스타프리즘 원석",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#raw_starprism",
+    "icon": "assets/icons/raw_starprism.png",
+    "alias": "Raw Starprism"
+  },
+  {
+    "id": "starprism_ingot",
+    "name": "스타프리즘 주괴",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#starprism_ingot",
+    "icon": "assets/icons/starprism_ingot.png",
+    "alias": "Starprism Ingot"
+  },
+  {
+    "id": "starprism_block",
+    "name": "스타프리즘 블록",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#starprism_block",
+    "icon": "assets/icons/starprism_block.png",
+    "alias": "Block of Starprism"
+  },
+  {
+    "id": "raw_tide_etched_alloy_cluster",
+    "name": "타이드 에칭 합금 원석 군집",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#raw_tide_etched_alloy_cluster",
+    "icon": "assets/icons/raw_tide_etched_alloy_cluster.png",
+    "alias": "Raw Tide-Etched Alloy Cluster"
+  },
+  {
+    "id": "raw_tide_etched_alloy",
+    "name": "타이드 에칭 합금 원석",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#raw_tide_etched_alloy",
+    "icon": "assets/icons/raw_tide_etched_alloy.png",
+    "alias": "Raw Tide-Etched Alloy"
+  },
+  {
+    "id": "tide_etched_alloy_ingot",
+    "name": "타이드 에칭 합금 주괴",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#tide_etched_alloy_ingot",
+    "icon": "assets/icons/tide_etched_alloy_ingot.png",
+    "alias": "Tide-Etched Alloy Ingot"
+  },
+  {
+    "id": "tide_etched_alloy_block",
+    "name": "타이드 에칭 합금 블록",
+    "category": "점액 공학",
+    "summary": "원석 군집에서 합금 주괴까지, 제작할 기계에 맞춰 재료를 고릅니다.",
+    "page": "goo/alloys.html#tide_etched_alloy_block",
+    "icon": "assets/icons/tide_etched_alloy_block.png",
+    "alias": "Block of Tide-Etched Alloy"
+  },
+  {
+    "id": "rockmarrow_soil",
+    "name": "록매로 점액 토양",
+    "category": "점액 공학",
+    "summary": "관수 없이도 수분을 유지하고 밟아도 망가지지 않으며, 서로 연결된 밭 전체가 컨테이너 하나를 공유할 수 있습니다.",
+    "page": "goo/soil.html#rockmarrow_soil",
+    "icon": "assets/icons/rockmarrow_soil.png",
+    "alias": "Rockmarrow Soil"
+  },
+  {
+    "id": "embercalyx_soil",
+    "name": "엠버칼릭스 점액 토양",
+    "category": "점액 공학",
+    "summary": "관수 없이도 수분을 유지하고 밟아도 망가지지 않으며, 서로 연결된 밭 전체가 컨테이너 하나를 공유할 수 있습니다.",
+    "page": "goo/soil.html#embercalyx_soil",
+    "icon": "assets/icons/embercalyx_soil.png",
+    "alias": "Embercalyx Soil"
+  },
+  {
+    "id": "starpendant_soil",
+    "name": "스타펜던트 점액 토양",
+    "category": "점액 공학",
+    "summary": "관수 없이도 수분을 유지하고 밟아도 망가지지 않으며, 서로 연결된 밭 전체가 컨테이너 하나를 공유할 수 있습니다.",
+    "page": "goo/soil.html#starpendant_soil",
+    "icon": "assets/icons/starpendant_soil.png",
+    "alias": "Starpendant Soil"
+  },
+  {
+    "id": "dusktide_soil",
+    "name": "더스크타이드 점액 토양",
+    "category": "점액 공학",
+    "summary": "관수 없이도 수분을 유지하고 밟아도 망가지지 않으며, 서로 연결된 밭 전체가 컨테이너 하나를 공유할 수 있습니다.",
+    "page": "goo/soil.html#dusktide_soil",
+    "icon": "assets/icons/dusktide_soil.png",
+    "alias": "Dusktide Soil"
+  },
+  {
+    "id": "flintvein_coal",
+    "name": "플린트베인 석탄",
+    "category": "점액 공학",
+    "summary": "네 등급의 광물화 점액으로 고열량 고체 연료를 제작합니다.",
+    "page": "goo/catalyzed-coal.html#flintvein_coal",
+    "icon": "assets/icons/flintvein_coal.png",
+    "alias": "Flintvein Coal"
+  },
+  {
+    "id": "raw_flintvein_coal_cluster",
+    "name": "플린트베인 석탄 원석",
+    "category": "점액 공학",
+    "summary": "네 등급의 광물화 점액으로 고열량 고체 연료를 제작합니다.",
+    "page": "goo/catalyzed-coal.html#raw_flintvein_coal_cluster",
+    "icon": "assets/icons/raw_flintvein_coal_cluster.png",
+    "alias": "Raw Flintvein Coal"
+  },
+  {
+    "id": "flintvein_coal_block",
+    "name": "플린트베인 석탄 블록",
+    "category": "점액 공학",
+    "summary": "네 등급의 광물화 점액으로 고열량 고체 연료를 제작합니다.",
+    "page": "goo/catalyzed-coal.html#flintvein_coal_block",
+    "icon": "assets/icons/flintvein_coal_block.png",
+    "alias": "Flintvein Coal Block"
+  },
+  {
+    "id": "scarlet_ember",
+    "name": "스칼렛 엠버",
+    "category": "점액 공학",
+    "summary": "네 등급의 광물화 점액으로 고열량 고체 연료를 제작합니다.",
+    "page": "goo/catalyzed-coal.html#scarlet_ember",
+    "icon": "assets/icons/scarlet_ember.png",
+    "alias": "Scarlet Ember"
+  },
+  {
+    "id": "raw_scarlet_ember_cluster",
+    "name": "스칼렛 엠버 원석",
+    "category": "점액 공학",
+    "summary": "네 등급의 광물화 점액으로 고열량 고체 연료를 제작합니다.",
+    "page": "goo/catalyzed-coal.html#raw_scarlet_ember_cluster",
+    "icon": "assets/icons/raw_scarlet_ember_cluster.png",
+    "alias": "Raw Scarlet Ember"
+  },
+  {
+    "id": "scarlet_ember_block",
+    "name": "스칼렛 엠버 블록",
+    "category": "점액 공학",
+    "summary": "네 등급의 광물화 점액으로 고열량 고체 연료를 제작합니다.",
+    "page": "goo/catalyzed-coal.html#scarlet_ember_block",
+    "icon": "assets/icons/scarlet_ember_block.png",
+    "alias": "Scarlet Ember Block"
+  },
+  {
+    "id": "starcrown_coal",
+    "name": "스타크라운 석탄",
+    "category": "점액 공학",
+    "summary": "네 등급의 광물화 점액으로 고열량 고체 연료를 제작합니다.",
+    "page": "goo/catalyzed-coal.html#starcrown_coal",
+    "icon": "assets/icons/starcrown_coal.png",
+    "alias": "Starcrown Coal"
+  },
+  {
+    "id": "raw_starcrown_coal_cluster",
+    "name": "스타크라운 석탄 원석",
+    "category": "점액 공학",
+    "summary": "네 등급의 광물화 점액으로 고열량 고체 연료를 제작합니다.",
+    "page": "goo/catalyzed-coal.html#raw_starcrown_coal_cluster",
+    "icon": "assets/icons/raw_starcrown_coal_cluster.png",
+    "alias": "Raw Starcrown Coal"
+  },
+  {
+    "id": "starcrown_coal_block",
+    "name": "스타크라운 석탄 블록",
+    "category": "점액 공학",
+    "summary": "네 등급의 광물화 점액으로 고열량 고체 연료를 제작합니다.",
+    "page": "goo/catalyzed-coal.html#starcrown_coal_block",
+    "icon": "assets/icons/starcrown_coal_block.png",
+    "alias": "Starcrown Coal Block"
+  },
+  {
+    "id": "dusk_eclipse_ember",
+    "name": "더스크 이클립스 엠버",
+    "category": "점액 공학",
+    "summary": "네 등급의 광물화 점액으로 고열량 고체 연료를 제작합니다.",
+    "page": "goo/catalyzed-coal.html#dusk_eclipse_ember",
+    "icon": "assets/icons/dusk_eclipse_ember.png",
+    "alias": "Dusk Eclipse Ember"
+  },
+  {
+    "id": "raw_dusk_eclipse_ember_cluster",
+    "name": "더스크 이클립스 엠버 원석",
+    "category": "점액 공학",
+    "summary": "네 등급의 광물화 점액으로 고열량 고체 연료를 제작합니다.",
+    "page": "goo/catalyzed-coal.html#raw_dusk_eclipse_ember_cluster",
+    "icon": "assets/icons/raw_dusk_eclipse_ember_cluster.png",
+    "alias": "Raw Dusk Eclipse Ember"
+  },
+  {
+    "id": "dusk_eclipse_ember_block",
+    "name": "더스크 이클립스 엠버 블록",
+    "category": "점액 공학",
+    "summary": "네 등급의 광물화 점액으로 고열량 고체 연료를 제작합니다.",
+    "page": "goo/catalyzed-coal.html#dusk_eclipse_ember_block",
+    "icon": "assets/icons/dusk_eclipse_ember_block.png",
+    "alias": "Dusk Eclipse Ember Block"
+  },
+  {
+    "id": "dusk_eclipse_fuel_bucket",
+    "name": "더스크 이클립스 액체 연료 양동이",
+    "category": "점액 공학",
+    "summary": "미정제 액체 연료와 바로 발전에 사용할 수 있는 정제 액체 연료를 각각 운반합니다.",
+    "page": "goo/fuel.html#dusk_eclipse_fuel_bucket",
+    "icon": "assets/icons/dusk_eclipse_fuel_bucket.png",
+    "alias": "Dusk Eclipse Fuel Bucket"
+  },
+  {
+    "id": "flintvein_fuel_bucket",
+    "name": "플린트베인 액체 연료 양동이",
+    "category": "점액 공학",
+    "summary": "미정제 액체 연료와 바로 발전에 사용할 수 있는 정제 액체 연료를 각각 운반합니다.",
+    "page": "goo/fuel.html#flintvein_fuel_bucket",
+    "icon": "assets/icons/flintvein_fuel_bucket.png",
+    "alias": "Flintvein Fuel Bucket"
+  },
+  {
+    "id": "scarlet_fuel_bucket",
+    "name": "스칼렛 액체 연료 양동이",
+    "category": "점액 공학",
+    "summary": "미정제 액체 연료와 바로 발전에 사용할 수 있는 정제 액체 연료를 각각 운반합니다.",
+    "page": "goo/fuel.html#scarlet_fuel_bucket",
+    "icon": "assets/icons/scarlet_fuel_bucket.png",
+    "alias": "Scarlet Fuel Bucket"
+  },
+  {
+    "id": "starcrown_fuel_bucket",
+    "name": "스타크라운 액체 연료 양동이",
+    "category": "점액 공학",
+    "summary": "미정제 액체 연료와 바로 발전에 사용할 수 있는 정제 액체 연료를 각각 운반합니다.",
+    "page": "goo/fuel.html#starcrown_fuel_bucket",
+    "icon": "assets/icons/starcrown_fuel_bucket.png",
+    "alias": "Starcrown Fuel Bucket"
+  },
+  {
+    "id": "unrefined_dusk_eclipse_fuel_bucket",
+    "name": "미정제 더스크 이클립스 액체 연료 양동이",
+    "category": "점액 공학",
+    "summary": "미정제 액체 연료와 바로 발전에 사용할 수 있는 정제 액체 연료를 각각 운반합니다.",
+    "page": "goo/fuel.html#unrefined_dusk_eclipse_fuel_bucket",
+    "icon": "assets/icons/unrefined_dusk_eclipse_fuel_bucket.png",
+    "alias": "Unrefined Dusk Eclipse Fuel Bucket"
+  },
+  {
+    "id": "unrefined_flintvein_fuel_bucket",
+    "name": "미정제 플린트베인 액체 연료 양동이",
+    "category": "점액 공학",
+    "summary": "미정제 액체 연료와 바로 발전에 사용할 수 있는 정제 액체 연료를 각각 운반합니다.",
+    "page": "goo/fuel.html#unrefined_flintvein_fuel_bucket",
+    "icon": "assets/icons/unrefined_flintvein_fuel_bucket.png",
+    "alias": "Unrefined Flintvein Fuel Bucket"
+  },
+  {
+    "id": "unrefined_scarlet_fuel_bucket",
+    "name": "미정제 스칼렛 액체 연료 양동이",
+    "category": "점액 공학",
+    "summary": "미정제 액체 연료와 바로 발전에 사용할 수 있는 정제 액체 연료를 각각 운반합니다.",
+    "page": "goo/fuel.html#unrefined_scarlet_fuel_bucket",
+    "icon": "assets/icons/unrefined_scarlet_fuel_bucket.png",
+    "alias": "Unrefined Scarlet Fuel Bucket"
+  },
+  {
+    "id": "unrefined_starcrown_fuel_bucket",
+    "name": "미정제 스타크라운 액체 연료 양동이",
+    "category": "점액 공학",
+    "summary": "미정제 액체 연료와 바로 발전에 사용할 수 있는 정제 액체 연료를 각각 운반합니다.",
+    "page": "goo/fuel.html#unrefined_starcrown_fuel_bucket",
+    "icon": "assets/icons/unrefined_starcrown_fuel_bucket.png",
+    "alias": "Unrefined Starcrown Fuel Bucket"
+  },
+  {
+    "id": "bio_mother_rock",
+    "name": "바이오 모체암",
+    "category": "점액 공학",
+    "summary": "생명 유체로 생물을 변환하고, 다 자란 꼬투리에서 전리품을 반복 수확합니다.",
+    "page": "goo/bio-mother-rock.html#bio_mother_rock",
+    "icon": "assets/icons/bio_mother_rock.png",
+    "alias": "Bio Mother Rock"
+  },
+  {
+    "id": "life_goo",
+    "name": "생명 점액",
+    "category": "점액 공학",
+    "summary": "생명 유체로 생물을 변환하고, 다 자란 꼬투리에서 전리품을 반복 수확합니다.",
+    "page": "goo/bio-mother-rock.html#life_goo",
+    "icon": "assets/icons/life_goo.png",
+    "alias": "Life Goo"
+  },
+  {
+    "id": "block_sampler",
+    "name": "블록 샘플러",
+    "category": "점액 공학",
+    "summary": "기존 블록에 샘플의 텍스처를 입히고, 원래의 형태와 기능을 유지합니다.",
+    "page": "goo/pattern-goo.html#block_sampler",
+    "icon": "assets/icons/block_sampler.png",
+    "alias": "Block Sampler"
+  },
+  {
+    "id": "pattern_goo",
+    "name": "패턴 점액",
+    "category": "점액 공학",
+    "summary": "기존 블록에 샘플의 텍스처를 입히고, 원래의 형태와 기능을 유지합니다.",
+    "page": "goo/pattern-goo.html#pattern_goo",
+    "icon": "assets/icons/pattern_goo.png",
+    "alias": "Pattern Goo"
+  },
+  {
+    "id": "pattern_restore_goo",
+    "name": "패턴 복원 점액",
+    "category": "점액 공학",
+    "summary": "기존 블록에 샘플의 텍스처를 입히고, 원래의 형태와 기능을 유지합니다.",
+    "page": "goo/pattern-goo.html#pattern_restore_goo",
+    "icon": "assets/icons/pattern_restore_goo.png",
+    "alias": "Pattern Restore Goo"
+  },
+  {
+    "id": "sampled_stairs",
+    "name": "패턴 계단",
+    "category": "점액 공학",
+    "summary": "기존 블록에 샘플의 텍스처를 입히고, 원래의 형태와 기능을 유지합니다.",
+    "page": "goo/pattern-goo.html#sampled_stairs",
+    "icon": "assets/icons/sampled_stairs.png",
+    "alias": "Patterned Stairs"
+  },
+  {
+    "id": "morph_goo",
+    "name": "변형 점액",
+    "category": "점액 공학",
+    "summary": "변형 점액으로 연동되는 문과 생물이 통행할 수 있는 조수 수문을 만듭니다.",
+    "page": "goo/morph-goo.html#morph_goo",
+    "icon": "assets/icons/morph_goo.png",
+    "alias": "Morph Goo"
+  },
+  {
+    "id": "phase_block",
+    "name": "페이즈 블록",
+    "category": "점액 공학",
+    "summary": "변형 점액으로 연동되는 문과 생물이 통행할 수 있는 조수 수문을 만듭니다.",
+    "page": "goo/morph-goo.html#phase_block",
+    "icon": "assets/icons/phase_block.png",
+    "alias": "Phase Block"
+  },
+  {
+    "id": "tide_gate",
+    "name": "조수 수문",
+    "category": "점액 공학",
+    "summary": "변형 점액으로 연동되는 문과 생물이 통행할 수 있는 조수 수문을 만듭니다.",
+    "page": "goo/morph-goo.html#tide_gate",
+    "icon": "assets/icons/tide_gate.png",
+    "alias": "Tide Gate"
+  },
+  {
+    "id": "terrain_goo",
+    "name": "지형 점액",
+    "category": "점액 공학",
+    "summary": "바이옴 표본을 기록하여 대상 청크의 바이옴과 일부 천연 지표를 바꿉니다.",
+    "page": "goo/terrain-goo.html#terrain_goo",
+    "icon": "assets/icons/terrain_goo.png",
+    "alias": "Terrain Goo"
+  },
+  {
+    "id": "glow_goo",
+    "name": "발광 점액",
+    "category": "점액 공학",
+    "summary": "같은 종류의 블록이 이어서 빛나게 하거나, 브러시로 조명 범위를 지정합니다.",
+    "page": "goo/glow-goo.html#glow_goo",
+    "icon": "assets/icons/glow_goo.png",
+    "alias": "Glow Goo"
+  },
+  {
+    "id": "glow_goo_brush",
+    "name": "발광 점액 브러시",
+    "category": "점액 공학",
+    "summary": "같은 종류의 블록이 이어서 빛나게 하거나, 브러시로 조명 범위를 지정합니다.",
+    "page": "goo/glow-goo.html#glow_goo_brush",
+    "icon": "assets/icons/glow_goo_brush.png",
+    "alias": "Glow Goo Brush"
+  },
+  {
+    "id": "warm_light_torch",
+    "name": "따뜻한 빛 횃불",
+    "category": "점액 공학",
+    "summary": "수평 및 수직 조명 범위를 설정하고, 레드스톤으로 켜고 끕니다.",
+    "page": "goo/warm-light-torch.html#warm_light_torch",
+    "icon": "assets/icons/warm_light_torch.png",
+    "alias": "Warm Light Torch"
+  },
+  {
+    "id": "blazebloom_goo_fluid_bucket",
+    "name": "블레이즈블룸 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#blazebloom_goo_fluid_bucket",
+    "icon": "assets/icons/blazebloom_goo_fluid_bucket.png",
+    "alias": "Blazebloom Goo Fluid Bucket"
+  },
+  {
+    "id": "dusktide_goo_fluid_bucket",
+    "name": "더스크타이드 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#dusktide_goo_fluid_bucket",
+    "icon": "assets/icons/dusktide_goo_fluid_bucket.png",
+    "alias": "Dusktide Goo Fluid Bucket"
+  },
+  {
+    "id": "embercalyx_goo_fluid_bucket",
+    "name": "엠버칼릭스 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#embercalyx_goo_fluid_bucket",
+    "icon": "assets/icons/embercalyx_goo_fluid_bucket.png",
+    "alias": "Embercalyx Goo Fluid Bucket"
+  },
+  {
+    "id": "glow_goo_fluid_bucket",
+    "name": "발광 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#glow_goo_fluid_bucket",
+    "icon": "assets/icons/glow_goo_fluid_bucket.png",
+    "alias": "Glow Goo Fluid Bucket"
+  },
+  {
+    "id": "life_goo_fluid_bucket",
+    "name": "생명 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#life_goo_fluid_bucket",
+    "icon": "assets/icons/life_goo_fluid_bucket.png",
+    "alias": "Life Goo Fluid Bucket"
+  },
+  {
+    "id": "morph_goo_fluid_bucket",
+    "name": "변형 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#morph_goo_fluid_bucket",
+    "icon": "assets/icons/morph_goo_fluid_bucket.png",
+    "alias": "Morph Goo Fluid Bucket"
+  },
+  {
+    "id": "parasitic_goo_fluid_bucket",
+    "name": "기생 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#parasitic_goo_fluid_bucket",
+    "icon": "assets/icons/parasitic_goo_fluid_bucket.png",
+    "alias": "Parasitic Goo Fluid Bucket"
+  },
+  {
+    "id": "pattern_goo_fluid_bucket",
+    "name": "패턴 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#pattern_goo_fluid_bucket",
+    "icon": "assets/icons/pattern_goo_fluid_bucket.png",
+    "alias": "Pattern Goo Fluid Bucket"
+  },
+  {
+    "id": "pattern_restore_goo_fluid_bucket",
+    "name": "패턴 복원 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#pattern_restore_goo_fluid_bucket",
+    "icon": "assets/icons/pattern_restore_goo_fluid_bucket.png",
+    "alias": "Pattern Restore Goo Fluid Bucket"
+  },
+  {
+    "id": "primogel_goo_fluid_bucket",
+    "name": "프리모겔 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#primogel_goo_fluid_bucket",
+    "icon": "assets/icons/primogel_goo_fluid_bucket.png",
+    "alias": "Primogel Goo Fluid Bucket"
+  },
+  {
+    "id": "rockmarrow_goo_fluid_bucket",
+    "name": "록매로 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#rockmarrow_goo_fluid_bucket",
+    "icon": "assets/icons/rockmarrow_goo_fluid_bucket.png",
+    "alias": "Rockmarrow Goo Fluid Bucket"
+  },
+  {
+    "id": "shadowpulse_goo_fluid_bucket",
+    "name": "섀도펄스 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#shadowpulse_goo_fluid_bucket",
+    "icon": "assets/icons/shadowpulse_goo_fluid_bucket.png",
+    "alias": "Shadowpulse Goo Fluid Bucket"
+  },
+  {
+    "id": "starpendant_goo_fluid_bucket",
+    "name": "스타펜던트 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#starpendant_goo_fluid_bucket",
+    "icon": "assets/icons/starpendant_goo_fluid_bucket.png",
+    "alias": "Starpendant Goo Fluid Bucket"
+  },
+  {
+    "id": "terrain_goo_fluid_bucket",
+    "name": "지형 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#terrain_goo_fluid_bucket",
+    "icon": "assets/icons/terrain_goo_fluid_bucket.png",
+    "alias": "Terrain Goo Fluid Bucket"
+  },
+  {
+    "id": "voidshimmer_goo_fluid_bucket",
+    "name": "보이드시머 점액 유체 양동이",
+    "category": "점액 공학",
+    "summary": "남은 시간이나 샘플이 담긴 점액 유체를 회수해 운반하고 다시 설치합니다.",
+    "page": "goo/fluids.html#voidshimmer_goo_fluid_bucket",
+    "icon": "assets/icons/voidshimmer_goo_fluid_bucket.png",
+    "alias": "VoidShimmer Goo Fluid Bucket"
+  },
+  {
+    "id": "parasitic_goo",
+    "name": "기생 점액",
+    "category": "점액 공학",
+    "summary": "연결된 동종 기계의 속도를 높이고, 기생 점액 브러시로 물류 경로를 구축합니다.",
+    "page": "goo/parasitic-goo.html#parasitic_goo",
+    "icon": "assets/icons/parasitic_goo.png",
+    "alias": "Parasitic Goo"
+  },
+  {
+    "id": "goo_brush",
+    "name": "기생 점액 브러시",
+    "category": "점액 공학",
+    "summary": "연결된 동종 기계의 속도를 높이고, 기생 점액 브러시로 물류 경로를 구축합니다.",
+    "page": "goo/parasitic-goo.html#goo_brush",
+    "icon": "assets/icons/goo_brush.png",
+    "alias": "Parasitic Goo Brush"
+  },
+  {
+    "id": "goo_controller",
+    "name": "점액 네트워크 컨트롤러",
+    "category": "점액 공학",
+    "summary": "컨트롤러를 코팅 네트워크에 연결합니다. 노드 편집기에서 채널을 선택하고, 공급원에서 목적지로 선을 끌어 놓은 뒤 선을 클릭해 필터를 설정합니다.",
+    "page": "goo/network.html#goo_controller",
+    "icon": "assets/icons/goo_controller.png",
+    "alias": "Goo Network Controller"
+  },
+  {
+    "id": "goo_terminal",
+    "name": "휴대용 점액 터미널",
+    "category": "점액 공학",
+    "summary": "먼저 점액 네트워크 컨트롤러에 바인딩합니다. 터미널에 기록된 차원과 좌표를 확인한 뒤, 터미널에서 대상 네트워크를 엽니다.",
+    "page": "goo/network.html#goo_terminal",
+    "icon": "assets/icons/goo_terminal.png",
+    "alias": "Goo Terminal"
+  },
+  {
+    "id": "player_clone_module",
+    "name": "클론 모듈",
+    "category": "도구와 재료",
+    "summary": "몸체를 전환하고 클론을 배양하며, 메모리 칩으로 동작을 재생해 클론이 수확과 아이템 줍기를 맡도록 합니다.",
+    "page": "items/player-clone-module.html#player_clone_module",
+    "icon": "assets/icons/player_clone_module.png",
+    "alias": "Clone Module"
+  },
+  {
+    "id": "clone_chamber",
+    "name": "클론 배양 챔버",
+    "category": "도구와 재료",
+    "summary": "챔버에 생명 유체를 주입하고, 샘플을 채취한 의식 코어로 우클릭합니다. 일반 배양에는 애시블룸 골드 주괴 4개를 소지해야 합니다.",
+    "page": "items/player-clone-module.html#clone_chamber",
+    "icon": "assets/icons/clone_chamber.png",
+    "alias": "Clone Chamber"
+  },
+  {
+    "id": "consciousness_core",
+    "name": "의식 코어",
+    "category": "도구와 재료",
+    "summary": "몸체를 전환하고 클론을 배양하며, 메모리 칩으로 동작을 재생해 클론이 수확과 아이템 줍기를 맡도록 합니다.",
+    "page": "items/player-clone-module.html#consciousness_core",
+    "icon": "assets/icons/consciousness_core.png",
+    "alias": "Consciousness Core"
+  },
+  {
+    "id": "advanced_consciousness_core",
+    "name": "고급 의식 코어",
+    "category": "도구와 재료",
+    "summary": "몸체를 전환하고 클론을 배양하며, 메모리 칩으로 동작을 재생해 클론이 수확과 아이템 줍기를 맡도록 합니다.",
+    "page": "items/player-clone-module.html#advanced_consciousness_core",
+    "icon": "assets/icons/advanced_consciousness_core.png",
+    "alias": "Advanced Consciousness Core"
+  },
+  {
+    "id": "clone_life_support",
+    "name": "클론 생명 유지 스테이션",
+    "category": "도구와 재료",
+    "summary": "터미널에서 몸체를 선택하고 클론 모듈로 생명 유지 스테이션을 우클릭해 연결합니다. FE와 생명 유체를 공급한 뒤 배치하며, 레드스톤으로 일시 중지할 수 있습니다.",
+    "page": "items/player-clone-module.html#clone_life_support",
+    "icon": "assets/icons/clone_life_support.png",
+    "alias": "Clone Life Support Station"
+  },
+  {
+    "id": "memory_chip",
+    "name": "메모리 칩",
+    "category": "도구와 재료",
+    "summary": "원본 몸체를 선택하고 칩을 우클릭해 네 개의 녹화를 기록한 뒤, 웅크린 채 우클릭해 반복 간격을 고르고, 칩을 대상 몸체에 넘겨 반복을 시작합니다.",
+    "page": "items/player-clone-module.html#memory_chip",
+    "icon": "assets/icons/memory_chip.png",
+    "alias": "Memory Chip"
+  },
+  {
+    "id": "life_support_module",
+    "name": "클론 생명 유지 모듈",
+    "category": "도구와 재료",
+    "summary": "몸체를 전환하고 클론을 배양하며, 메모리 칩으로 동작을 재생해 클론이 수확과 아이템 줍기를 맡도록 합니다.",
+    "page": "items/player-clone-module.html#life_support_module",
+    "icon": "assets/icons/life_support_module.png",
+    "alias": "Clone Life Support Module"
+  },
+  {
+    "id": "harvest_module",
+    "name": "클론 수확 모듈",
+    "category": "도구와 재료",
+    "summary": "몸체를 전환하고 클론을 배양하며, 메모리 칩으로 동작을 재생해 클론이 수확과 아이템 줍기를 맡도록 합니다.",
+    "page": "items/player-clone-module.html#harvest_module",
+    "icon": "assets/icons/harvest_module.png",
+    "alias": "Clone Harvest Module"
+  },
+  {
+    "id": "recovery_module",
+    "name": "클론 회수 모듈",
+    "category": "도구와 재료",
+    "summary": "몸체를 전환하고 클론을 배양하며, 메모리 칩으로 동작을 재생해 클론이 수확과 아이템 줍기를 맡도록 합니다.",
+    "page": "items/player-clone-module.html#recovery_module",
+    "icon": "assets/icons/recovery_module.png",
+    "alias": "Clone Recovery Module"
+  },
+  {
+    "id": "life_fluid_source",
+    "name": "생명 유체",
+    "category": "유체",
+    "summary": "생물이나 작물로 생명 유체를 생산해 주입기, 클론 장비, 생명 점액에 공급합니다.",
+    "page": "fluids/life.html#life_fluid_source",
+    "icon": "assets/icons/life_fluid_source.png",
+    "keywords": "life_fluid_flowing life_fluid_block",
+    "alias": "Life Fluid"
+  },
+  {
+    "id": "rockmarrow_goo_fluid_source",
+    "name": "록매로 점액 유체",
+    "category": "유체",
+    "summary": "도랑 하나로 그 경로에 놓인 광석, 재료 블록 또는 액체 연료를 한꺼번에 촉매합니다.",
+    "page": "fluids/goo.html#rockmarrow_goo_fluid_source",
+    "icon": "assets/icons/rockmarrow_goo_fluid_source.png",
+    "keywords": "rockmarrow_goo_fluid_flowing rockmarrow_goo_fluid_block",
+    "alias": "Rockmarrow Goo Fluid"
+  },
+  {
+    "id": "embercalyx_goo_fluid_source",
+    "name": "엠버칼릭스 점액 유체",
+    "category": "유체",
+    "summary": "도랑 하나로 그 경로에 놓인 광석, 재료 블록 또는 액체 연료를 한꺼번에 촉매합니다.",
+    "page": "fluids/goo.html#embercalyx_goo_fluid_source",
+    "icon": "assets/icons/embercalyx_goo_fluid_source.png",
+    "keywords": "embercalyx_goo_fluid_flowing embercalyx_goo_fluid_block",
+    "alias": "Embercalyx Goo Fluid"
+  },
+  {
+    "id": "starpendant_goo_fluid_source",
+    "name": "스타펜던트 점액 유체",
+    "category": "유체",
+    "summary": "도랑 하나로 그 경로에 놓인 광석, 재료 블록 또는 액체 연료를 한꺼번에 촉매합니다.",
+    "page": "fluids/goo.html#starpendant_goo_fluid_source",
+    "icon": "assets/icons/starpendant_goo_fluid_source.png",
+    "keywords": "starpendant_goo_fluid_flowing starpendant_goo_fluid_block",
+    "alias": "Starpendant Goo Fluid"
+  },
+  {
+    "id": "dusktide_goo_fluid_source",
+    "name": "더스크타이드 점액 유체",
+    "category": "유체",
+    "summary": "도랑 하나로 그 경로에 놓인 광석, 재료 블록 또는 액체 연료를 한꺼번에 촉매합니다.",
+    "page": "fluids/goo.html#dusktide_goo_fluid_source",
+    "icon": "assets/icons/dusktide_goo_fluid_source.png",
+    "keywords": "dusktide_goo_fluid_flowing dusktide_goo_fluid_block",
+    "alias": "Dusktide Goo Fluid"
+  },
+  {
+    "id": "primogel_goo_fluid_source",
+    "name": "프리모겔 점액 유체",
+    "category": "유체",
+    "summary": "도랑 하나로 그 경로에 놓인 광석, 재료 블록 또는 액체 연료를 한꺼번에 촉매합니다.",
+    "page": "fluids/goo.html#primogel_goo_fluid_source",
+    "icon": "assets/icons/primogel_goo_fluid_source.png",
+    "keywords": "primogel_goo_fluid_flowing primogel_goo_fluid_block",
+    "alias": "Primogel Goo Fluid"
+  },
+  {
+    "id": "blazebloom_goo_fluid_source",
+    "name": "블레이즈블룸 점액 유체",
+    "category": "유체",
+    "summary": "도랑 하나로 그 경로에 놓인 광석, 재료 블록 또는 액체 연료를 한꺼번에 촉매합니다.",
+    "page": "fluids/goo.html#blazebloom_goo_fluid_source",
+    "icon": "assets/icons/blazebloom_goo_fluid_source.png",
+    "keywords": "blazebloom_goo_fluid_flowing blazebloom_goo_fluid_block",
+    "alias": "Blazebloom Goo Fluid"
+  },
+  {
+    "id": "voidshimmer_goo_fluid_source",
+    "name": "보이드시머 점액 유체",
+    "category": "유체",
+    "summary": "도랑 하나로 그 경로에 놓인 광석, 재료 블록 또는 액체 연료를 한꺼번에 촉매합니다.",
+    "page": "fluids/goo.html#voidshimmer_goo_fluid_source",
+    "icon": "assets/icons/voidshimmer_goo_fluid_source.png",
+    "keywords": "voidshimmer_goo_fluid_flowing voidshimmer_goo_fluid_block",
+    "alias": "VoidShimmer Goo Fluid"
+  },
+  {
+    "id": "shadowpulse_goo_fluid_source",
+    "name": "섀도펄스 점액 유체",
+    "category": "유체",
+    "summary": "도랑 하나로 그 경로에 놓인 광석, 재료 블록 또는 액체 연료를 한꺼번에 촉매합니다.",
+    "page": "fluids/goo.html#shadowpulse_goo_fluid_source",
+    "icon": "assets/icons/shadowpulse_goo_fluid_source.png",
+    "keywords": "shadowpulse_goo_fluid_flowing shadowpulse_goo_fluid_block",
+    "alias": "Shadowpulse Goo Fluid"
+  },
+  {
+    "id": "life_goo_fluid_source",
+    "name": "생명 점액 유체",
+    "category": "유체",
+    "summary": "유체 흐름으로 생물을 변환하고, 기계를 가속하며, 생물 군계를 바꾸거나, 건축물의 텍스처와 조명을 바꿉니다.",
+    "page": "fluids/special.html#life_goo_fluid_source",
+    "icon": "assets/icons/life_goo_fluid_source.png",
+    "keywords": "life_goo_fluid_flowing life_goo_fluid_block",
+    "alias": "Life Goo Fluid"
+  },
+  {
+    "id": "parasitic_goo_fluid_source",
+    "name": "기생 점액 유체",
+    "category": "유체",
+    "summary": "유체 흐름으로 생물을 변환하고, 기계를 가속하며, 생물 군계를 바꾸거나, 건축물의 텍스처와 조명을 바꿉니다.",
+    "page": "fluids/special.html#parasitic_goo_fluid_source",
+    "icon": "assets/icons/parasitic_goo_fluid_source.png",
+    "keywords": "parasitic_goo_fluid_flowing parasitic_goo_fluid_block",
+    "alias": "Parasitic Goo Fluid"
+  },
+  {
+    "id": "terrain_goo_fluid_source",
+    "name": "지형 점액 유체",
+    "category": "유체",
+    "summary": "유체 흐름으로 생물을 변환하고, 기계를 가속하며, 생물 군계를 바꾸거나, 건축물의 텍스처와 조명을 바꿉니다.",
+    "page": "fluids/special.html#terrain_goo_fluid_source",
+    "icon": "assets/icons/terrain_goo_fluid_source.png",
+    "keywords": "terrain_goo_fluid_flowing terrain_goo_fluid_block",
+    "alias": "Terrain Goo Fluid"
+  },
+  {
+    "id": "pattern_goo_fluid_source",
+    "name": "패턴 점액 유체",
+    "category": "유체",
+    "summary": "유체 흐름으로 생물을 변환하고, 기계를 가속하며, 생물 군계를 바꾸거나, 건축물의 텍스처와 조명을 바꿉니다.",
+    "page": "fluids/special.html#pattern_goo_fluid_source",
+    "icon": "assets/icons/pattern_goo_fluid_source.png",
+    "keywords": "pattern_goo_fluid_flowing pattern_goo_fluid_block",
+    "alias": "Pattern Goo Fluid"
+  },
+  {
+    "id": "pattern_restore_goo_fluid_source",
+    "name": "패턴 복원 점액 유체",
+    "category": "유체",
+    "summary": "유체 흐름으로 생물을 변환하고, 기계를 가속하며, 생물 군계를 바꾸거나, 건축물의 텍스처와 조명을 바꿉니다.",
+    "page": "fluids/special.html#pattern_restore_goo_fluid_source",
+    "icon": "assets/icons/pattern_restore_goo_fluid_source.png",
+    "keywords": "pattern_restore_goo_fluid_flowing pattern_restore_goo_fluid_block",
+    "alias": "Pattern Restore Goo Fluid"
+  },
+  {
+    "id": "glow_goo_fluid_source",
+    "name": "발광 점액 유체",
+    "category": "유체",
+    "summary": "유체 흐름으로 생물을 변환하고, 기계를 가속하며, 생물 군계를 바꾸거나, 건축물의 텍스처와 조명을 바꿉니다.",
+    "page": "fluids/special.html#glow_goo_fluid_source",
+    "icon": "assets/icons/glow_goo_fluid_source.png",
+    "keywords": "glow_goo_fluid_flowing glow_goo_fluid_block",
+    "alias": "Glow Goo Fluid"
+  },
+  {
+    "id": "morph_goo_fluid_source",
+    "name": "변형 점액 유체",
+    "category": "유체",
+    "summary": "유체 흐름으로 생물을 변환하고, 기계를 가속하며, 생물 군계를 바꾸거나, 건축물의 텍스처와 조명을 바꿉니다.",
+    "page": "fluids/special.html#morph_goo_fluid_source",
+    "icon": "assets/icons/morph_goo_fluid_source.png",
+    "keywords": "morph_goo_fluid_flowing morph_goo_fluid_block",
+    "alias": "Morph Goo Fluid"
+  },
+  {
+    "id": "unrefined_flintvein_fuel_source",
+    "name": "미정제 플린트베인 액체 연료",
+    "category": "유체",
+    "summary": "촉매 석탄을 미정제 액체 연료로 만들고, 같은 등급의 점액으로 정제해 액체 연료 발전기에 공급합니다.",
+    "page": "fluids/fuel.html#unrefined_flintvein_fuel_source",
+    "icon": "assets/icons/unrefined_flintvein_fuel_source.png",
+    "keywords": "unrefined_flintvein_fuel_flowing unrefined_flintvein_fuel_block",
+    "alias": "Unrefined Flintvein Fuel"
+  },
+  {
+    "id": "flintvein_fuel_source",
+    "name": "플린트베인 액체 연료",
+    "category": "유체",
+    "summary": "촉매 석탄을 미정제 액체 연료로 만들고, 같은 등급의 점액으로 정제해 액체 연료 발전기에 공급합니다.",
+    "page": "fluids/fuel.html#flintvein_fuel_source",
+    "icon": "assets/icons/flintvein_fuel_source.png",
+    "keywords": "flintvein_fuel_flowing flintvein_fuel_block",
+    "alias": "Flintvein Fuel"
+  },
+  {
+    "id": "unrefined_scarlet_fuel_source",
+    "name": "미정제 스칼렛 액체 연료",
+    "category": "유체",
+    "summary": "촉매 석탄을 미정제 액체 연료로 만들고, 같은 등급의 점액으로 정제해 액체 연료 발전기에 공급합니다.",
+    "page": "fluids/fuel.html#unrefined_scarlet_fuel_source",
+    "icon": "assets/icons/unrefined_scarlet_fuel_source.png",
+    "keywords": "unrefined_scarlet_fuel_flowing unrefined_scarlet_fuel_block",
+    "alias": "Unrefined Scarlet Fuel"
+  },
+  {
+    "id": "scarlet_fuel_source",
+    "name": "스칼렛 액체 연료",
+    "category": "유체",
+    "summary": "촉매 석탄을 미정제 액체 연료로 만들고, 같은 등급의 점액으로 정제해 액체 연료 발전기에 공급합니다.",
+    "page": "fluids/fuel.html#scarlet_fuel_source",
+    "icon": "assets/icons/scarlet_fuel_source.png",
+    "keywords": "scarlet_fuel_flowing scarlet_fuel_block",
+    "alias": "Scarlet Fuel"
+  },
+  {
+    "id": "unrefined_starcrown_fuel_source",
+    "name": "미정제 스타크라운 액체 연료",
+    "category": "유체",
+    "summary": "촉매 석탄을 미정제 액체 연료로 만들고, 같은 등급의 점액으로 정제해 액체 연료 발전기에 공급합니다.",
+    "page": "fluids/fuel.html#unrefined_starcrown_fuel_source",
+    "icon": "assets/icons/unrefined_starcrown_fuel_source.png",
+    "keywords": "unrefined_starcrown_fuel_flowing unrefined_starcrown_fuel_block",
+    "alias": "Unrefined Starcrown Fuel"
+  },
+  {
+    "id": "starcrown_fuel_source",
+    "name": "스타크라운 액체 연료",
+    "category": "유체",
+    "summary": "촉매 석탄을 미정제 액체 연료로 만들고, 같은 등급의 점액으로 정제해 액체 연료 발전기에 공급합니다.",
+    "page": "fluids/fuel.html#starcrown_fuel_source",
+    "icon": "assets/icons/starcrown_fuel_source.png",
+    "keywords": "starcrown_fuel_flowing starcrown_fuel_block",
+    "alias": "Starcrown Fuel"
+  },
+  {
+    "id": "unrefined_dusk_eclipse_fuel_source",
+    "name": "미정제 더스크 이클립스 액체 연료",
+    "category": "유체",
+    "summary": "촉매 석탄을 미정제 액체 연료로 만들고, 같은 등급의 점액으로 정제해 액체 연료 발전기에 공급합니다.",
+    "page": "fluids/fuel.html#unrefined_dusk_eclipse_fuel_source",
+    "icon": "assets/icons/unrefined_dusk_eclipse_fuel_source.png",
+    "keywords": "unrefined_dusk_eclipse_fuel_flowing unrefined_dusk_eclipse_fuel_block",
+    "alias": "Unrefined Dusk Eclipse Fuel"
+  },
+  {
+    "id": "dusk_eclipse_fuel_source",
+    "name": "더스크 이클립스 액체 연료",
+    "category": "유체",
+    "summary": "촉매 석탄을 미정제 액체 연료로 만들고, 같은 등급의 점액으로 정제해 액체 연료 발전기에 공급합니다.",
+    "page": "fluids/fuel.html#dusk_eclipse_fuel_source",
+    "icon": "assets/icons/dusk_eclipse_fuel_source.png",
+    "keywords": "dusk_eclipse_fuel_flowing dusk_eclipse_fuel_block",
+    "alias": "Dusk Eclipse Fuel"
+  },
+  {
+    "name": "홈",
+    "page": "index.html",
+    "category": "문서"
+  },
+  {
+    "name": "입문 가이드",
+    "page": "docs.html",
+    "category": "문서"
+  },
+  {
+    "name": "점액 공학 유적",
+    "page": "ruins.html",
+    "category": "문서"
+  },
+  {
+    "name": "KubeJS 레시피",
+    "page": "kubejs.html",
+    "category": "문서"
+  },
+  {
+    "name": "점액 공학",
+    "page": "goo.html",
+    "category": "문서"
+  },
+  {
+    "name": "유체",
+    "page": "fluids.html",
+    "category": "문서"
+  },
+  {
+    "name": "업그레이드 카드",
+    "page": "upgrades.html",
+    "category": "문서"
+  },
+  {
+    "name": "시간 기계",
+    "page": "time.html",
+    "category": "문서"
+  },
+  {
+    "name": "자동화 기계",
+    "page": "machines.html",
+    "category": "문서"
+  },
+  {
+    "name": "확장형 기계",
+    "page": "extended.html",
+    "category": "문서"
+  },
+  {
+    "name": "물류와 에너지",
+    "page": "logistics.html",
+    "category": "문서"
+  },
+  {
+    "name": "도구와 재료",
+    "page": "items.html",
+    "category": "문서"
+  },
+  {
+    "name": "설정 레퍼런스",
+    "page": "config.html",
+    "category": "문서"
+  },
+  {
+    "name": "업데이트 내역",
+    "page": "changelog.html",
+    "category": "문서"
+  },
+  {
+    "name": "시간 가속기",
+    "page": "time/time-accelerator.html",
+    "category": "시간 기계",
+    "icon": "assets/icons/basic_time_accelerator.png"
+  },
+  {
+    "name": "엔티티 가속기",
+    "page": "time/entity-accelerator.html",
+    "category": "시간 기계",
+    "icon": "assets/icons/advanced_entity_accelerator.png"
+  },
+  {
+    "name": "등급별 태양광 패널",
+    "page": "time/solar-panels.html",
+    "category": "시간 기계",
+    "icon": "assets/icons/concentrated_solar_panel.png"
+  },
+  {
+    "name": "바이오 분쇄기",
+    "page": "machines/bio-crusher.html",
+    "category": "자동화 기계",
+    "icon": "assets/icons/advanced_bio_crusher.png"
+  },
+  {
+    "name": "바이오 추출기",
+    "page": "machines/bio-extractor.html",
+    "category": "자동화 기계",
+    "icon": "assets/icons/advanced_bio_extractor.png"
+  },
+  {
+    "name": "점액 생성기",
+    "page": "machines/gel-generator.html",
+    "category": "자동화 기계",
+    "icon": "assets/icons/advanced_gel_generator.png"
+  },
+  {
+    "name": "접착제 활성기",
+    "page": "machines/glue-activator.html",
+    "category": "자동화 기계",
+    "icon": "assets/icons/basic_glue_activator.png"
+  },
+  {
+    "name": "유체 안정기",
+    "page": "machines/fluid-stabilizer.html",
+    "category": "자동화 기계",
+    "icon": "assets/icons/basic_fluid_stabilizer.png"
+  },
+  {
+    "name": "유체 혼합기",
+    "page": "machines/fluid-mixer.html",
+    "category": "자동화 기계",
+    "icon": "assets/icons/advanced_fluid_mixer.png"
+  },
+  {
+    "name": "주입기",
+    "page": "machines/infusion-machine.html",
+    "category": "자동화 기계",
+    "icon": "assets/icons/advanced_infusion_machine.png"
+  },
+  {
+    "name": "생명 추출기",
+    "page": "machines/life-extractor.html",
+    "category": "자동화 기계",
+    "icon": "assets/icons/advanced_life_extractor.png"
+  },
+  {
+    "name": "확장형 기계",
+    "page": "extended/extended-machines.html",
+    "category": "확장형 기계",
+    "icon": "assets/icons/extended_clicker.png"
+  },
+  {
+    "name": "아이템 송신기",
+    "page": "logistics/item-sender.html",
+    "category": "물류와 에너지",
+    "icon": "assets/icons/basic_item_sender.png"
+  },
+  {
+    "name": "아이템 수신기",
+    "page": "logistics/item-receiver.html",
+    "category": "물류와 에너지",
+    "icon": "assets/icons/basic_item_receiver.png"
+  },
+  {
+    "name": "유체 송신기",
+    "page": "logistics/fluid-sender.html",
+    "category": "물류와 에너지",
+    "icon": "assets/icons/basic_fluid_sender.png"
+  },
+  {
+    "name": "유체 수신기",
+    "page": "logistics/fluid-receiver.html",
+    "category": "물류와 에너지",
+    "icon": "assets/icons/basic_fluid_receiver.png"
+  },
+  {
+    "name": "BOSS 에센스",
+    "page": "items/boss-essences.html",
+    "category": "도구와 재료",
+    "icon": "assets/icons/wither_essence.png"
+  },
+  {
+    "name": "생성 알",
+    "page": "items/spawn-eggs.html",
+    "category": "도구와 재료",
+    "icon": "assets/icons/wither_spawn_egg.png"
+  },
+  {
+    "name": "록매로 점액과 광물 모체암",
+    "page": "goo/rockmarrow-goo.html",
+    "category": "점액 공학",
+    "icon": "assets/icons/rockmarrow_goo.png"
+  },
+  {
+    "name": "합금 원석 군집과 제련",
+    "page": "goo/alloys.html",
+    "category": "점액 공학",
+    "icon": "assets/icons/raw_rockvein_iron_cluster.png"
+  },
+  {
+    "name": "점액 토양과 자동 수확",
+    "page": "goo/soil.html",
+    "category": "점액 공학",
+    "icon": "assets/icons/rockmarrow_soil.png"
+  },
+  {
+    "name": "촉매 석탄",
+    "page": "goo/catalyzed-coal.html",
+    "category": "점액 공학",
+    "icon": "assets/icons/flintvein_coal.png"
+  },
+  {
+    "name": "액체 연료 양동이",
+    "page": "goo/fuel.html",
+    "category": "점액 공학",
+    "icon": "assets/icons/dusk_eclipse_fuel_bucket.png"
+  },
+  {
+    "name": "생명 점액과 바이오 모체암",
+    "page": "goo/bio-mother-rock.html",
+    "category": "점액 공학",
+    "icon": "assets/icons/bio_mother_rock.png"
+  },
+  {
+    "name": "패턴 점액과 텍스처 복원",
+    "page": "goo/pattern-goo.html",
+    "category": "점액 공학",
+    "icon": "assets/icons/block_sampler.png"
+  },
+  {
+    "name": "변형 점액, 페이즈 블록, 조수 수문",
+    "page": "goo/morph-goo.html",
+    "category": "점액 공학",
+    "icon": "assets/icons/morph_goo.png"
+  },
+  {
+    "name": "발광 점액과 칠하기",
+    "page": "goo/glow-goo.html",
+    "category": "점액 공학",
+    "icon": "assets/icons/glow_goo.png"
+  },
+  {
+    "name": "점액 유체 양동이",
+    "page": "goo/fluids.html",
+    "category": "점액 공학",
+    "icon": "assets/icons/blazebloom_goo_fluid_bucket.png"
+  },
+  {
+    "name": "기생 점액과 코팅",
+    "page": "goo/parasitic-goo.html",
+    "category": "점액 공학",
+    "icon": "assets/icons/parasitic_goo.png"
+  },
+  {
+    "name": "점액 네트워크 컨트롤러와 휴대용 점액 터미널",
+    "page": "goo/network.html",
+    "category": "점액 공학",
+    "icon": "assets/icons/goo_controller.png"
+  },
+  {
+    "name": "클론 모듈과 클론",
+    "page": "items/player-clone-module.html",
+    "category": "도구와 재료",
+    "icon": "assets/icons/player_clone_module.png"
+  },
+  {
+    "name": "광물화와 JDT 점액 유체",
+    "page": "fluids/goo.html",
+    "category": "유체",
+    "icon": "assets/icons/rockmarrow_goo_fluid_source.png"
+  },
+  {
+    "name": "기능성 점액 유체",
+    "page": "fluids/special.html",
+    "category": "유체",
+    "icon": "assets/icons/life_goo_fluid_source.png"
+  },
+  {
+    "name": "미정제 액체 연료와 발전용 액체 연료",
+    "page": "fluids/fuel.html",
+    "category": "유체",
+    "icon": "assets/icons/unrefined_flintvein_fuel_source.png"
+  },
+  {
+    "name": "업그레이드 시스템 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-upgrades",
+    "keywords": "jdte.upgrades"
+  },
+  {
+    "name": "업그레이드당 필터 슬롯 수",
+    "category": "설정 · COMMON",
+    "key": "filterSlotsPerUpgrade",
+    "page": "config.html#common-upgrades-filterSlotsPerUpgrade",
+    "keywords": "jdte.upgrades.filterSlotsPerUpgrade"
+  },
+  {
+    "name": "언더클럭 에너지 소비 배율",
+    "category": "설정 · COMMON",
+    "key": "underclockEnergyMultiplier",
+    "page": "config.html#common-upgrades-underclockEnergyMultiplier",
+    "keywords": "jdte.upgrades.underclockEnergyMultiplier"
+  },
+  {
+    "name": "오버클럭 에너지 소비 배율",
+    "category": "설정 · COMMON",
+    "key": "overclockEnergyMultiplier",
+    "page": "config.html#common-upgrades-overclockEnergyMultiplier",
+    "keywords": "jdte.upgrades.overclockEnergyMultiplier"
+  },
+  {
+    "name": "언더클럭 틱 속도",
+    "category": "설정 · COMMON",
+    "key": "underclockTickSpeed",
+    "page": "config.html#common-upgrades-underclockTickSpeed",
+    "keywords": "jdte.upgrades.underclockTickSpeed"
+  },
+  {
+    "name": "오버클럭 틱 속도",
+    "category": "설정 · COMMON",
+    "key": "overclockTickSpeed",
+    "page": "config.html#common-upgrades-overclockTickSpeed",
+    "keywords": "jdte.upgrades.overclockTickSpeed"
+  },
+  {
+    "name": "기본 영역 반경",
+    "category": "설정 · COMMON",
+    "key": "baseAreaRadius",
+    "page": "config.html#common-upgrades-baseAreaRadius",
+    "keywords": "jdte.upgrades.baseAreaRadius"
+  },
+  {
+    "name": "기본 영역 오프셋",
+    "category": "설정 · COMMON",
+    "key": "baseAreaOffset",
+    "page": "config.html#common-upgrades-baseAreaOffset",
+    "keywords": "jdte.upgrades.baseAreaOffset"
+  },
+  {
+    "name": "시간 가속기 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-timeAccelerator",
+    "keywords": "jdte.timeAccelerator"
+  },
+  {
+    "name": "기본 유체 용량",
+    "category": "설정 · COMMON",
+    "key": "timeAcceleratorBaseFluidCapacity",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorBaseFluidCapacity",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorBaseFluidCapacity"
+  },
+  {
+    "name": "유체 소비 배율",
+    "category": "설정 · COMMON",
+    "key": "timeAcceleratorFluidCostMultiplier",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorFluidCostMultiplier",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorFluidCostMultiplier"
+  },
+  {
+    "name": "기본 시간 가속기의 기본 배율",
+    "category": "설정 · COMMON",
+    "key": "basicTimeAcceleratorDefaultMultiplier",
+    "page": "config.html#common-timeAccelerator-basicTimeAcceleratorDefaultMultiplier",
+    "keywords": "jdte.timeAccelerator.basicTimeAcceleratorDefaultMultiplier"
+  },
+  {
+    "name": "기본 시간 가속기의 오버클럭 배율",
+    "category": "설정 · COMMON",
+    "key": "basicTimeAcceleratorOverclockMultiplier",
+    "page": "config.html#common-timeAccelerator-basicTimeAcceleratorOverclockMultiplier",
+    "keywords": "jdte.timeAccelerator.basicTimeAcceleratorOverclockMultiplier"
+  },
+  {
+    "name": "고급 시간 가속기의 에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "advancedTimeAcceleratorEnergyCapacity",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorEnergyCapacity",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorEnergyCapacity"
+  },
+  {
+    "name": "고급 시간 가속기의 최대 배율",
+    "category": "설정 · COMMON",
+    "key": "advancedTimeAcceleratorMaxMultiplier",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorMaxMultiplier",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorMaxMultiplier"
+  },
+  {
+    "name": "고급 시간 가속기의 오버클럭 배율",
+    "category": "설정 · COMMON",
+    "key": "advancedTimeAcceleratorOverclockMultiplier",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorOverclockMultiplier",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorOverclockMultiplier"
+  },
+  {
+    "name": "고급 시간 가속기의 기본 배율",
+    "category": "설정 · COMMON",
+    "key": "advancedTimeAcceleratorDefaultMultiplier",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorDefaultMultiplier",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorDefaultMultiplier"
+  },
+  {
+    "name": "확장형 고급 시간 가속기의 최대 배율",
+    "category": "설정 · COMMON",
+    "key": "extendedTimeAcceleratorMaxMultiplier",
+    "page": "config.html#common-timeAccelerator-extendedTimeAcceleratorMaxMultiplier",
+    "keywords": "jdte.timeAccelerator.extendedTimeAcceleratorMaxMultiplier"
+  },
+  {
+    "name": "확장형 고급 시간 가속기의 오버클럭 배율",
+    "category": "설정 · COMMON",
+    "key": "extendedTimeAcceleratorOverclockMultiplier",
+    "page": "config.html#common-timeAccelerator-extendedTimeAcceleratorOverclockMultiplier",
+    "keywords": "jdte.timeAccelerator.extendedTimeAcceleratorOverclockMultiplier"
+  },
+  {
+    "name": "틱당 최대 실행 횟수",
+    "category": "설정 · COMMON",
+    "key": "timeAcceleratorMaxExecutionsPerTick",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMaxExecutionsPerTick",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMaxExecutionsPerTick"
+  },
+  {
+    "name": "틱당 최대 스캔 수",
+    "category": "설정 · COMMON",
+    "key": "timeAcceleratorMaxScannedBlocksPerTick",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMaxScannedBlocksPerTick",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMaxScannedBlocksPerTick"
+  },
+  {
+    "name": "실행 대기 틱 상한",
+    "category": "설정 · COMMON",
+    "key": "timeAcceleratorMaxPendingTicks",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMaxPendingTicks",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMaxPendingTicks"
+  },
+  {
+    "name": "실행 배치 크기",
+    "category": "설정 · COMMON",
+    "key": "timeAcceleratorExecutionBatchSize",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorExecutionBatchSize",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorExecutionBatchSize"
+  },
+  {
+    "name": "랜덤 틱 대상 갱신 간격",
+    "category": "설정 · COMMON",
+    "key": "timeAcceleratorRandomRefreshInterval",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorRandomRefreshInterval",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorRandomRefreshInterval"
+  },
+  {
+    "name": "기계 대상 갱신 간격",
+    "category": "설정 · COMMON",
+    "key": "timeAcceleratorMachineRefreshInterval",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMachineRefreshInterval",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMachineRefreshInterval"
+  },
+  {
+    "name": "AE2 가속",
+    "category": "설정 · COMMON",
+    "key": "timeAcceleratorAE2Enabled",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorAE2Enabled",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAE2Enabled"
+  },
+  {
+    "name": "시간 가속기 시각 효과",
+    "category": "설정 · COMMON",
+    "key": "timeAcceleratorEffectsEnabled",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorEffectsEnabled",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorEffectsEnabled"
+  },
+  {
+    "name": "궁극의 시간 지팡이의 시간 유체 용량",
+    "category": "설정 · COMMON",
+    "key": "ultimateTimeWandFluidCapacity",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandFluidCapacity",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandFluidCapacity"
+  },
+  {
+    "name": "궁극의 시간 지팡이의 에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "ultimateTimeWandEnergyCapacity",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandEnergyCapacity",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandEnergyCapacity"
+  },
+  {
+    "name": "궁극의 시간 지팡이의 지속 시간",
+    "category": "설정 · COMMON",
+    "key": "ultimateTimeWandDuration",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandDuration",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandDuration"
+  },
+  {
+    "name": "궁극의 시간 지팡이의 시간 유체 소비 배율",
+    "category": "설정 · COMMON",
+    "key": "ultimateTimeWandBaseCostMultiplier",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandBaseCostMultiplier",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandBaseCostMultiplier"
+  },
+  {
+    "name": "궁극의 시간 지팡이의 에너지 소비 배율",
+    "category": "설정 · COMMON",
+    "key": "ultimateTimeWandEnergyCostMultiplier",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandEnergyCostMultiplier",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandEnergyCostMultiplier"
+  },
+  {
+    "name": "궁극의 시간 지팡이의 소수점 이하 유체 소비 유지",
+    "category": "설정 · COMMON",
+    "key": "ultimateTimeWandFractionalFluidSettlement",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandFractionalFluidSettlement",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandFractionalFluidSettlement"
+  },
+  {
+    "name": "엔티티 가속기",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-entityAccelerator",
+    "keywords": "jdte.entityAccelerator"
+  },
+  {
+    "name": "고급 에너지 저장 상한(FE)",
+    "category": "설정 · COMMON",
+    "key": "advancedEnergyCapacity",
+    "page": "config.html#common-entityAccelerator-advancedEnergyCapacity",
+    "keywords": "jdte.entityAccelerator.advancedEnergyCapacity"
+  },
+  {
+    "name": "확장형 에너지 저장 상한(FE)",
+    "category": "설정 · COMMON",
+    "key": "extendedEnergyCapacity",
+    "page": "config.html#common-entityAccelerator-extendedEnergyCapacity",
+    "keywords": "jdte.entityAccelerator.extendedEnergyCapacity"
+  },
+  {
+    "name": "기본 탱크 용량(mB)",
+    "category": "설정 · COMMON",
+    "key": "baseFluidCapacity",
+    "page": "config.html#common-entityAccelerator-baseFluidCapacity",
+    "keywords": "jdte.entityAccelerator.baseFluidCapacity"
+  },
+  {
+    "name": "고급 기본 배율",
+    "category": "설정 · COMMON",
+    "key": "advancedDefaultMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedDefaultMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedDefaultMultiplier"
+  },
+  {
+    "name": "고급 배율 상한",
+    "category": "설정 · COMMON",
+    "key": "advancedMaxMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedMaxMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedMaxMultiplier"
+  },
+  {
+    "name": "고급 오버클럭 배율",
+    "category": "설정 · COMMON",
+    "key": "advancedOverclockMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedOverclockMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedOverclockMultiplier"
+  },
+  {
+    "name": "확장형 배율 상한",
+    "category": "설정 · COMMON",
+    "key": "extendedMaxMultiplier",
+    "page": "config.html#common-entityAccelerator-extendedMaxMultiplier",
+    "keywords": "jdte.entityAccelerator.extendedMaxMultiplier"
+  },
+  {
+    "name": "확장형 오버클럭 배율",
+    "category": "설정 · COMMON",
+    "key": "extendedOverclockMultiplier",
+    "page": "config.html#common-entityAccelerator-extendedOverclockMultiplier",
+    "keywords": "jdte.entityAccelerator.extendedOverclockMultiplier"
+  },
+  {
+    "name": "시간 유체 소비 배율",
+    "category": "설정 · COMMON",
+    "key": "fluidCostMultiplier",
+    "page": "config.html#common-entityAccelerator-fluidCostMultiplier",
+    "keywords": "jdte.entityAccelerator.fluidCostMultiplier"
+  },
+  {
+    "name": "고급 유체 소비 계수",
+    "category": "설정 · COMMON",
+    "key": "advancedTierFluidCostMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedTierFluidCostMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedTierFluidCostMultiplier"
+  },
+  {
+    "name": "확장형 유체 소비 계수",
+    "category": "설정 · COMMON",
+    "key": "extendedTierFluidCostMultiplier",
+    "page": "config.html#common-entityAccelerator-extendedTierFluidCostMultiplier",
+    "keywords": "jdte.entityAccelerator.extendedTierFluidCostMultiplier"
+  },
+  {
+    "name": "고급 틱당 최대 처리 엔티티 수",
+    "category": "설정 · COMMON",
+    "key": "advancedMaxEntitiesPerTick",
+    "page": "config.html#common-entityAccelerator-advancedMaxEntitiesPerTick",
+    "keywords": "jdte.entityAccelerator.advancedMaxEntitiesPerTick"
+  },
+  {
+    "name": "확장형 틱당 최대 처리 엔티티 수",
+    "category": "설정 · COMMON",
+    "key": "extendedMaxEntitiesPerTick",
+    "page": "config.html#common-entityAccelerator-extendedMaxEntitiesPerTick",
+    "keywords": "jdte.entityAccelerator.extendedMaxEntitiesPerTick"
+  },
+  {
+    "name": "시간 정지기 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-timeFreezer",
+    "keywords": "jdte.timeFreezer"
+  },
+  {
+    "name": "시간 유체 용량",
+    "category": "설정 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-timeFreezer-fluidCapacity",
+    "keywords": "jdte.timeFreezer.fluidCapacity"
+  },
+  {
+    "name": "틱당 시간 유체 소비",
+    "category": "설정 · COMMON",
+    "key": "fluidPerTick",
+    "page": "config.html#common-timeFreezer-fluidPerTick",
+    "keywords": "jdte.timeFreezer.fluidPerTick"
+  },
+  {
+    "name": "에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-timeFreezer-energyCapacity",
+    "keywords": "jdte.timeFreezer.energyCapacity"
+  },
+  {
+    "name": "틱당 에너지 소비",
+    "category": "설정 · COMMON",
+    "key": "energyPerTick",
+    "page": "config.html#common-timeFreezer-energyPerTick",
+    "keywords": "jdte.timeFreezer.energyPerTick"
+  },
+  {
+    "name": "궁극의 포탈 건 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-ultimatePortalGun",
+    "keywords": "jdte.ultimatePortalGun"
+  },
+  {
+    "name": "포탈 유체 용량",
+    "category": "설정 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-ultimatePortalGun-fluidCapacity",
+    "keywords": "jdte.ultimatePortalGun.fluidCapacity"
+  },
+  {
+    "name": "에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-ultimatePortalGun-energyCapacity",
+    "keywords": "jdte.ultimatePortalGun.energyCapacity"
+  },
+  {
+    "name": "텔레포트당 에너지 소비량",
+    "category": "설정 · COMMON",
+    "key": "energyCost",
+    "page": "config.html#common-ultimatePortalGun-energyCost",
+    "keywords": "jdte.ultimatePortalGun.energyCost"
+  },
+  {
+    "name": "텔레포트 차원 블랙리스트",
+    "category": "설정 · COMMON",
+    "key": "teleportDimensionBlacklist",
+    "page": "config.html#common-ultimatePortalGun-teleportDimensionBlacklist",
+    "keywords": "jdte.ultimatePortalGun.teleportDimensionBlacklist"
+  },
+  {
+    "name": "바이오 분쇄기 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-bioCrusher",
+    "keywords": "jdte.bioCrusher"
+  },
+  {
+    "name": "유체 용량",
+    "category": "설정 · COMMON",
+    "key": "bioCrusherFluidCapacity",
+    "page": "config.html#common-bioCrusher-bioCrusherFluidCapacity",
+    "keywords": "jdte.bioCrusher.bioCrusherFluidCapacity"
+  },
+  {
+    "name": "에너지 소비량",
+    "category": "설정 · COMMON",
+    "key": "bioCrusherEnergyCost",
+    "page": "config.html#common-bioCrusher-bioCrusherEnergyCost",
+    "keywords": "jdte.bioCrusher.bioCrusherEnergyCost"
+  },
+  {
+    "name": "기본 반경",
+    "category": "설정 · COMMON",
+    "key": "bioCrusherBaseRadius",
+    "page": "config.html#common-bioCrusher-bioCrusherBaseRadius",
+    "keywords": "jdte.bioCrusher.bioCrusherBaseRadius"
+  },
+  {
+    "name": "경험치 포인트당 경험치 유체량",
+    "category": "설정 · COMMON",
+    "key": "experienceFluidPerPoint",
+    "page": "config.html#common-bioCrusher-experienceFluidPerPoint",
+    "keywords": "jdte.bioCrusher.experienceFluidPerPoint"
+  },
+  {
+    "name": "용량 업그레이드 슬롯 배율",
+    "category": "설정 · COMMON",
+    "key": "bioCrusherOutputSlotsPerCapacityUpgradeMultiplier",
+    "page": "config.html#common-bioCrusher-bioCrusherOutputSlotsPerCapacityUpgradeMultiplier",
+    "keywords": "jdte.bioCrusher.bioCrusherOutputSlotsPerCapacityUpgradeMultiplier"
+  },
+  {
+    "name": "기본 피해량",
+    "category": "설정 · COMMON",
+    "key": "bioCrusherBaseDamage",
+    "page": "config.html#common-bioCrusher-bioCrusherBaseDamage",
+    "keywords": "jdte.bioCrusher.bioCrusherBaseDamage"
+  },
+  {
+    "name": "처리 시간",
+    "category": "설정 · COMMON",
+    "key": "bioCrusherProcessTime",
+    "page": "config.html#common-bioCrusher-bioCrusherProcessTime",
+    "keywords": "jdte.bioCrusher.bioCrusherProcessTime"
+  },
+  {
+    "name": "피해 제한 준수",
+    "category": "설정 · COMMON",
+    "key": "respectDamageRestrictions",
+    "page": "config.html#common-bioCrusher-respectDamageRestrictions",
+    "keywords": "jdte.bioCrusher.respectDamageRestrictions"
+  },
+  {
+    "name": "카오스 가디언 수정 파괴 허용",
+    "category": "설정 · COMMON",
+    "key": "allowDestroyChaosGuardianCrystals",
+    "page": "config.html#common-bioCrusher-allowDestroyChaosGuardianCrystals",
+    "keywords": "jdte.bioCrusher.allowDestroyChaosGuardianCrystals"
+  },
+  {
+    "name": "카오스 가디언 즉시 처치 허용",
+    "category": "설정 · COMMON",
+    "key": "allowInstantKillChaosGuardian",
+    "page": "config.html#common-bioCrusher-allowInstantKillChaosGuardian",
+    "keywords": "jdte.bioCrusher.allowInstantKillChaosGuardian"
+  },
+  {
+    "name": "약탈 추가 드롭 확률",
+    "category": "설정 · COMMON",
+    "key": "lootingExtraDropChance",
+    "page": "config.html#common-bioCrusher-lootingExtraDropChance",
+    "keywords": "jdte.bioCrusher.lootingExtraDropChance"
+  },
+  {
+    "name": "고급 에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "advancedBioCrusherEnergyCapacity",
+    "page": "config.html#common-bioCrusher-advancedBioCrusherEnergyCapacity",
+    "keywords": "jdte.bioCrusher.advancedBioCrusherEnergyCapacity"
+  },
+  {
+    "name": "확장형 에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "extendedBioCrusherEnergyCapacity",
+    "page": "config.html#common-bioCrusher-extendedBioCrusherEnergyCapacity",
+    "keywords": "jdte.bioCrusher.extendedBioCrusherEnergyCapacity"
+  },
+  {
+    "name": "고급 최대 엔티티 수",
+    "category": "설정 · COMMON",
+    "key": "advancedBioCrusherMaxEntities",
+    "page": "config.html#common-bioCrusher-advancedBioCrusherMaxEntities",
+    "keywords": "jdte.bioCrusher.advancedBioCrusherMaxEntities"
+  },
+  {
+    "name": "확장형 최대 엔티티 수",
+    "category": "설정 · COMMON",
+    "key": "extendedBioCrusherMaxEntities",
+    "page": "config.html#common-bioCrusher-extendedBioCrusherMaxEntities",
+    "keywords": "jdte.bioCrusher.extendedBioCrusherMaxEntities"
+  },
+  {
+    "name": "생명 추출기 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-lifeExtractor",
+    "keywords": "jdte.lifeExtractor"
+  },
+  {
+    "name": "현재 생명력 한 점당 산출량",
+    "category": "설정 · COMMON",
+    "key": "fluidPerHealth",
+    "page": "config.html#common-lifeExtractor-fluidPerHealth",
+    "keywords": "jdte.lifeExtractor.fluidPerHealth"
+  },
+  {
+    "name": "높은 생명력 구간 한계 손실",
+    "category": "설정 · COMMON",
+    "key": "highHealthLossPercent",
+    "page": "config.html#common-lifeExtractor-highHealthLossPercent",
+    "keywords": "jdte.lifeExtractor.highHealthLossPercent"
+  },
+  {
+    "name": "전리품 제조기 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-lootFabricator",
+    "keywords": "jdte.lootFabricator"
+  },
+  {
+    "name": "레시피 생성 활성화",
+    "category": "설정 · COMMON",
+    "key": "recipeGenerationEnabled",
+    "page": "config.html#common-lootFabricator-recipeGenerationEnabled",
+    "keywords": "jdte.lootFabricator.recipeGenerationEnabled"
+  },
+  {
+    "name": "생명 유체 소비",
+    "category": "설정 · COMMON",
+    "key": "lifeFluidCostV2",
+    "page": "config.html#common-lootFabricator-lifeFluidCostV2",
+    "keywords": "jdte.lootFabricator.lifeFluidCostV2"
+  },
+  {
+    "name": "기본 시간 유체 소비",
+    "category": "설정 · COMMON",
+    "key": "baseTimeFluidCost",
+    "page": "config.html#common-lootFabricator-baseTimeFluidCost",
+    "keywords": "jdte.lootFabricator.baseTimeFluidCost"
+  },
+  {
+    "name": "약탈 유체 소비 증가",
+    "category": "설정 · COMMON",
+    "key": "lootingFluidCostIncreasePercent",
+    "page": "config.html#common-lootFabricator-lootingFluidCostIncreasePercent",
+    "keywords": "jdte.lootFabricator.lootingFluidCostIncreasePercent"
+  },
+  {
+    "name": "광물 추출기 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-mineralExtractor",
+    "keywords": "jdte.mineralExtractor"
+  },
+  {
+    "name": "에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-mineralExtractor-energyCapacity",
+    "keywords": "jdte.mineralExtractor.energyCapacity"
+  },
+  {
+    "name": "경험치/시간 유체 용량",
+    "category": "설정 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-mineralExtractor-fluidCapacity",
+    "keywords": "jdte.mineralExtractor.fluidCapacity"
+  },
+  {
+    "name": "배치당 에너지 소비",
+    "category": "설정 · COMMON",
+    "key": "energyPerCycle",
+    "page": "config.html#common-mineralExtractor-energyPerCycle",
+    "keywords": "jdte.mineralExtractor.energyPerCycle"
+  },
+  {
+    "name": "배치당 행운 유체 소비",
+    "category": "설정 · COMMON",
+    "key": "experienceFluidPerCycle",
+    "page": "config.html#common-mineralExtractor-experienceFluidPerCycle",
+    "keywords": "jdte.mineralExtractor.experienceFluidPerCycle"
+  },
+  {
+    "name": "추가 가속 배치당 시간 유체 소비",
+    "category": "설정 · COMMON",
+    "key": "timeFluidPerAcceleratedCycle",
+    "page": "config.html#common-mineralExtractor-timeFluidPerAcceleratedCycle",
+    "keywords": "jdte.mineralExtractor.timeFluidPerAcceleratedCycle"
+  },
+  {
+    "name": "행운 산출량 보너스",
+    "category": "설정 · COMMON",
+    "key": "fortuneBonusPercent",
+    "page": "config.html#common-mineralExtractor-fortuneBonusPercent",
+    "keywords": "jdte.mineralExtractor.fortuneBonusPercent"
+  },
+  {
+    "name": "기본 처리 시간",
+    "category": "설정 · COMMON",
+    "key": "processTicks",
+    "page": "config.html#common-mineralExtractor-processTicks",
+    "keywords": "jdte.mineralExtractor.processTicks"
+  },
+  {
+    "name": "정산 간격",
+    "category": "설정 · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-mineralExtractor-settlementInterval",
+    "keywords": "jdte.mineralExtractor.settlementInterval"
+  },
+  {
+    "name": "기본 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "defaultMultiplier",
+    "page": "config.html#common-mineralExtractor-defaultMultiplier",
+    "keywords": "jdte.mineralExtractor.defaultMultiplier"
+  },
+  {
+    "name": "일반 최대 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "maxMultiplier",
+    "page": "config.html#common-mineralExtractor-maxMultiplier",
+    "keywords": "jdte.mineralExtractor.maxMultiplier"
+  },
+  {
+    "name": "오버클럭 최대 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "overclockMaxMultiplier",
+    "page": "config.html#common-mineralExtractor-overclockMaxMultiplier",
+    "keywords": "jdte.mineralExtractor.overclockMaxMultiplier"
+  },
+  {
+    "name": "회당 최대 정산 배치 수",
+    "category": "설정 · COMMON",
+    "key": "maxCyclesPerSettlement",
+    "page": "config.html#common-mineralExtractor-maxCyclesPerSettlement",
+    "keywords": "jdte.mineralExtractor.maxCyclesPerSettlement"
+  },
+  {
+    "name": "최대 대기 작업량",
+    "category": "설정 · COMMON",
+    "key": "maxPendingWork",
+    "page": "config.html#common-mineralExtractor-maxPendingWork",
+    "keywords": "jdte.mineralExtractor.maxPendingWork"
+  },
+  {
+    "name": "송신기/수신기 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-senderReceiver",
+    "keywords": "jdte.senderReceiver"
+  },
+  {
+    "name": "저장 슬롯",
+    "category": "설정 · COMMON",
+    "key": "senderStorageSlots",
+    "page": "config.html#common-senderReceiver-senderStorageSlots",
+    "keywords": "jdte.senderReceiver.senderStorageSlots"
+  },
+  {
+    "name": "고급 아이템 에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "advancedItemSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-advancedItemSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.advancedItemSenderEnergyCapacity"
+  },
+  {
+    "name": "고급 아이템 에너지 소비",
+    "category": "설정 · COMMON",
+    "key": "advancedItemSenderEnergyCost",
+    "page": "config.html#common-senderReceiver-advancedItemSenderEnergyCost",
+    "keywords": "jdte.senderReceiver.advancedItemSenderEnergyCost"
+  },
+  {
+    "name": "확장형 아이템 에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "extendedItemSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-extendedItemSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.extendedItemSenderEnergyCapacity"
+  },
+  {
+    "name": "고급 유체 에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "advancedFluidSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-advancedFluidSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.advancedFluidSenderEnergyCapacity"
+  },
+  {
+    "name": "고급 유체 에너지 소비",
+    "category": "설정 · COMMON",
+    "key": "advancedFluidSenderEnergyCost",
+    "page": "config.html#common-senderReceiver-advancedFluidSenderEnergyCost",
+    "keywords": "jdte.senderReceiver.advancedFluidSenderEnergyCost"
+  },
+  {
+    "name": "확장형 유체 에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "extendedFluidSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-extendedFluidSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.extendedFluidSenderEnergyCapacity"
+  },
+  {
+    "name": "유체 용량",
+    "category": "설정 · COMMON",
+    "key": "fluidSenderFluidCapacity",
+    "page": "config.html#common-senderReceiver-fluidSenderFluidCapacity",
+    "keywords": "jdte.senderReceiver.fluidSenderFluidCapacity"
+  },
+  {
+    "name": "유체 송신기 무제한 배치",
+    "category": "설정 · COMMON",
+    "key": "fluidSenderUnlimitedTransfer",
+    "page": "config.html#common-senderReceiver-fluidSenderUnlimitedTransfer",
+    "keywords": "jdte.senderReceiver.fluidSenderUnlimitedTransfer"
+  },
+  {
+    "name": "자동 I/O 아이템 배치",
+    "category": "설정 · COMMON",
+    "key": "autoIoItemTransferRate",
+    "page": "config.html#common-senderReceiver-autoIoItemTransferRate",
+    "keywords": "jdte.senderReceiver.autoIoItemTransferRate"
+  },
+  {
+    "name": "자동 I/O 유체 배치",
+    "category": "설정 · COMMON",
+    "key": "autoIoFluidTransferRate",
+    "page": "config.html#common-senderReceiver-autoIoFluidTransferRate",
+    "keywords": "jdte.senderReceiver.autoIoFluidTransferRate"
+  },
+  {
+    "name": "아이템 전송 배치",
+    "category": "설정 · COMMON",
+    "key": "senderReceiverItemTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverItemTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverItemTransferRate"
+  },
+  {
+    "name": "오버클럭 아이템 배치",
+    "category": "설정 · COMMON",
+    "key": "senderReceiverOverclockItemTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverOverclockItemTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverOverclockItemTransferRate"
+  },
+  {
+    "name": "유체 전송 배치",
+    "category": "설정 · COMMON",
+    "key": "senderReceiverFluidTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverFluidTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverFluidTransferRate"
+  },
+  {
+    "name": "오버클럭 유체 배치",
+    "category": "설정 · COMMON",
+    "key": "senderReceiverOverclockFluidTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverOverclockFluidTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverOverclockFluidTransferRate"
+  },
+  {
+    "name": "유휴 재시도 초기 간격",
+    "category": "설정 · COMMON",
+    "key": "transferFailureBackoffStart",
+    "page": "config.html#common-senderReceiver-transferFailureBackoffStart",
+    "keywords": "jdte.senderReceiver.transferFailureBackoffStart"
+  },
+  {
+    "name": "유휴 재시도 최대 간격",
+    "category": "설정 · COMMON",
+    "key": "transferFailureBackoffMax",
+    "page": "config.html#common-senderReceiver-transferFailureBackoffMax",
+    "keywords": "jdte.senderReceiver.transferFailureBackoffMax"
+  },
+  {
+    "name": "고급 아이템 수집기 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-advancedItemCollector",
+    "keywords": "jdte.advancedItemCollector"
+  },
+  {
+    "name": "파괴 전 초대형 스택 직접 전송",
+    "category": "설정 · COMMON",
+    "key": "preDrainEnabled",
+    "page": "config.html#common-advancedItemCollector-preDrainEnabled",
+    "keywords": "jdte.advancedItemCollector.preDrainEnabled"
+  },
+  {
+    "name": "파괴 전 직접 전송 임계값",
+    "category": "설정 · COMMON",
+    "key": "preDrainThreshold",
+    "page": "config.html#common-advancedItemCollector-preDrainThreshold",
+    "keywords": "jdte.advancedItemCollector.preDrainThreshold"
+  },
+  {
+    "name": "ME 네트워크 직접 전송",
+    "category": "설정 · COMMON",
+    "key": "meDirectTransferEnabled",
+    "page": "config.html#common-advancedItemCollector-meDirectTransferEnabled",
+    "keywords": "jdte.advancedItemCollector.meDirectTransferEnabled"
+  },
+  {
+    "name": "기존 드롭 아이템 수집",
+    "category": "설정 · COMMON",
+    "key": "existingItemScanEnabled",
+    "page": "config.html#common-advancedItemCollector-existingItemScanEnabled",
+    "keywords": "jdte.advancedItemCollector.existingItemScanEnabled"
+  },
+  {
+    "name": "기존 드롭 아이템 스캔 간격",
+    "category": "설정 · COMMON",
+    "key": "existingItemScanInterval",
+    "page": "config.html#common-advancedItemCollector-existingItemScanInterval",
+    "keywords": "jdte.advancedItemCollector.existingItemScanInterval"
+  },
+  {
+    "name": "기존 드롭 아이템 스캔 상한",
+    "category": "설정 · COMMON",
+    "key": "existingItemScanLimit",
+    "page": "config.html#common-advancedItemCollector-existingItemScanLimit",
+    "keywords": "jdte.advancedItemCollector.existingItemScanLimit"
+  },
+  {
+    "name": "엔티티 억제기",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-entitySuppressor",
+    "keywords": "jdte.entitySuppressor"
+  },
+  {
+    "name": "에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-entitySuppressor-energyCapacity",
+    "keywords": "jdte.entitySuppressor.energyCapacity"
+  },
+  {
+    "name": "작동 틱당 에너지 소비량",
+    "category": "설정 · COMMON",
+    "key": "energyPerTick",
+    "page": "config.html#common-entitySuppressor-energyPerTick",
+    "keywords": "jdte.entitySuppressor.energyPerTick"
+  },
+  {
+    "name": "이름 있는 엔티티 보호",
+    "category": "설정 · COMMON",
+    "key": "protectNamed",
+    "page": "config.html#common-entitySuppressor-protectNamed",
+    "keywords": "jdte.entitySuppressor.protectNamed"
+  },
+  {
+    "name": "길들인 엔티티 보호",
+    "category": "설정 · COMMON",
+    "key": "protectTamed",
+    "page": "config.html#common-entitySuppressor-protectTamed",
+    "keywords": "jdte.entitySuppressor.protectTamed"
+  },
+  {
+    "name": "보스 엔티티 보호",
+    "category": "설정 · COMMON",
+    "key": "protectBosses",
+    "page": "config.html#common-entitySuppressor-protectBosses",
+    "keywords": "jdte.entitySuppressor.protectBosses"
+  },
+  {
+    "name": "기존의 일치하는 엔티티 제거",
+    "category": "설정 · COMMON",
+    "key": "removeExistingEntities",
+    "page": "config.html#common-entitySuppressor-removeExistingEntities",
+    "keywords": "jdte.entitySuppressor.removeExistingEntities"
+  },
+  {
+    "name": "범위 차단기",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-rangeBlocker",
+    "keywords": "jdte.rangeBlocker"
+  },
+  {
+    "name": "에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-rangeBlocker-energyCapacity",
+    "keywords": "jdte.rangeBlocker.energyCapacity"
+  },
+  {
+    "name": "봉쇄 모드 작업 틱당 에너지 소비",
+    "category": "설정 · COMMON",
+    "key": "containmentEnergyPerTick",
+    "page": "config.html#common-rangeBlocker-containmentEnergyPerTick",
+    "keywords": "jdte.rangeBlocker.containmentEnergyPerTick"
+  },
+  {
+    "name": "탈자화 모드 작업 틱당 에너지 소비",
+    "category": "설정 · COMMON",
+    "key": "demagnetizationEnergyPerTick",
+    "page": "config.html#common-rangeBlocker-demagnetizationEnergyPerTick",
+    "keywords": "jdte.rangeBlocker.demagnetizationEnergyPerTick"
+  },
+  {
+    "name": "소음 차단 모드 틱당 에너지 소비",
+    "category": "설정 · COMMON",
+    "key": "silenceEnergyPerTick",
+    "page": "config.html#common-rangeBlocker-silenceEnergyPerTick",
+    "keywords": "jdte.rangeBlocker.silenceEnergyPerTick"
+  },
+  {
+    "name": "이름 있는 엔티티 보호",
+    "category": "설정 · COMMON",
+    "key": "protectNamed",
+    "page": "config.html#common-rangeBlocker-protectNamed",
+    "keywords": "jdte.rangeBlocker.protectNamed"
+  },
+  {
+    "name": "길들인 엔티티 보호",
+    "category": "설정 · COMMON",
+    "key": "protectTamed",
+    "page": "config.html#common-rangeBlocker-protectTamed",
+    "keywords": "jdte.rangeBlocker.protectTamed"
+  },
+  {
+    "name": "보스 엔티티 보호",
+    "category": "설정 · COMMON",
+    "key": "protectBosses",
+    "page": "config.html#common-rangeBlocker-protectBosses",
+    "keywords": "jdte.rangeBlocker.protectBosses"
+  },
+  {
+    "name": "Mekanism 탈자화 호환",
+    "category": "설정 · COMMON",
+    "key": "mekanismIntegration",
+    "page": "config.html#common-rangeBlocker-mekanismIntegration",
+    "keywords": "jdte.rangeBlocker.mekanismIntegration"
+  },
+  {
+    "name": "비플레이어 투사체 봉쇄",
+    "category": "설정 · COMMON",
+    "key": "containProjectiles",
+    "page": "config.html#common-rangeBlocker-containProjectiles",
+    "keywords": "jdte.rangeBlocker.containProjectiles"
+  },
+  {
+    "name": "소유자 없는 투사체 봉쇄",
+    "category": "설정 · COMMON",
+    "key": "containOwnerlessProjectiles",
+    "page": "config.html#common-rangeBlocker-containOwnerlessProjectiles",
+    "keywords": "jdte.rangeBlocker.containOwnerlessProjectiles"
+  },
+  {
+    "name": "투사체 폭발 영향 범위 제한",
+    "category": "설정 · COMMON",
+    "key": "containProjectileExplosions",
+    "page": "config.html#common-rangeBlocker-containProjectileExplosions",
+    "keywords": "jdte.rangeBlocker.containProjectileExplosions"
+  },
+  {
+    "name": "수리 부적 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-repairTalisman",
+    "keywords": "jdte.repairTalisman"
+  },
+  {
+    "name": "주기당 수리 내구도",
+    "category": "설정 · COMMON",
+    "key": "amountPerCycle",
+    "page": "config.html#common-repairTalisman-amountPerCycle",
+    "keywords": "jdte.repairTalisman.amountPerCycle"
+  },
+  {
+    "name": "수리 주기(틱)",
+    "category": "설정 · COMMON",
+    "key": "cycleInterval",
+    "page": "config.html#common-repairTalisman-cycleInterval",
+    "keywords": "jdte.repairTalisman.cycleInterval"
+  },
+  {
+    "name": "내구도 한 점당 FE 비용",
+    "category": "설정 · COMMON",
+    "key": "energyPerDurability",
+    "page": "config.html#common-repairTalisman-energyPerDurability",
+    "keywords": "jdte.repairTalisman.energyPerDurability"
+  },
+  {
+    "name": "AE 출력 업그레이드 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-aeOutput",
+    "keywords": "jdte.aeOutput"
+  },
+  {
+    "name": "반환 간격(틱)",
+    "category": "설정 · COMMON",
+    "key": "returnInterval",
+    "page": "config.html#common-aeOutput-returnInterval",
+    "keywords": "jdte.aeOutput.returnInterval"
+  },
+  {
+    "name": "공장 포장기",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-factoryPacker",
+    "keywords": "jdte.factoryPacker"
+  },
+  {
+    "name": "에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-factoryPacker-energyCapacity",
+    "keywords": "jdte.factoryPacker.energyCapacity"
+  },
+  {
+    "name": "기본 범위 반경",
+    "category": "설정 · COMMON",
+    "key": "baseRadius",
+    "page": "config.html#common-factoryPacker-baseRadius",
+    "keywords": "jdte.factoryPacker.baseRadius"
+  },
+  {
+    "name": "포장 블록당 에너지 소비량",
+    "category": "설정 · COMMON",
+    "key": "energyPerBlock",
+    "page": "config.html#common-factoryPacker-energyPerBlock",
+    "keywords": "jdte.factoryPacker.energyPerBlock"
+  },
+  {
+    "name": "틱당 작업 수",
+    "category": "설정 · COMMON",
+    "key": "blocksPerTick",
+    "page": "config.html#common-factoryPacker-blocksPerTick",
+    "keywords": "jdte.factoryPacker.blocksPerTick"
+  },
+  {
+    "name": "소스 영역 변경 시 재포착 횟수",
+    "category": "설정 · COMMON",
+    "key": "sourceChangeRetries",
+    "page": "config.html#common-factoryPacker-sourceChangeRetries",
+    "keywords": "jdte.factoryPacker.sourceChangeRetries"
+  },
+  {
+    "name": "축당 최대 길이",
+    "category": "설정 · COMMON",
+    "key": "maxAxis",
+    "page": "config.html#common-factoryPacker-maxAxis",
+    "keywords": "jdte.factoryPacker.maxAxis"
+  },
+  {
+    "name": "최대 범위 부피",
+    "category": "설정 · COMMON",
+    "key": "maxVolume",
+    "page": "config.html#common-factoryPacker-maxVolume",
+    "keywords": "jdte.factoryPacker.maxVolume"
+  },
+  {
+    "name": "패키지 최대 압축 바이트 수",
+    "category": "설정 · COMMON",
+    "key": "maxCompressedBytes",
+    "page": "config.html#common-factoryPacker-maxCompressedBytes",
+    "keywords": "jdte.factoryPacker.maxCompressedBytes"
+  },
+  {
+    "name": "패키지 최대 로드 바이트 수",
+    "category": "설정 · COMMON",
+    "key": "maxUncompressedBytes",
+    "page": "config.html#common-factoryPacker-maxUncompressedBytes",
+    "keywords": "jdte.factoryPacker.maxUncompressedBytes"
+  },
+  {
+    "name": "최대 미리보기 블록 수",
+    "category": "설정 · COMMON",
+    "key": "previewMaxBlocks",
+    "page": "config.html#common-factoryPacker-previewMaxBlocks",
+    "keywords": "jdte.factoryPacker.previewMaxBlocks"
+  },
+  {
+    "name": "최대 포장 루트 엔티티 수",
+    "category": "설정 · COMMON",
+    "key": "maxEntities",
+    "page": "config.html#common-factoryPacker-maxEntities",
+    "keywords": "jdte.factoryPacker.maxEntities"
+  },
+  {
+    "name": "포장 엔티티당 에너지 소비량",
+    "category": "설정 · COMMON",
+    "key": "energyPerEntity",
+    "page": "config.html#common-factoryPacker-energyPerEntity",
+    "keywords": "jdte.factoryPacker.energyPerEntity"
+  },
+  {
+    "name": "엔티티 이동",
+    "category": "설정 · COMMON",
+    "key": "moveEntities",
+    "page": "config.html#common-factoryPacker-moveEntities",
+    "keywords": "jdte.factoryPacker.moveEntities"
+  },
+  {
+    "name": "이동 예약 틱",
+    "category": "설정 · COMMON",
+    "key": "moveScheduledTicks",
+    "page": "config.html#common-factoryPacker-moveScheduledTicks",
+    "keywords": "jdte.factoryPacker.moveScheduledTicks"
+  },
+  {
+    "name": "내부 좌표 링크 재매핑",
+    "category": "설정 · COMMON",
+    "key": "remapInternalLinks",
+    "page": "config.html#common-factoryPacker-remapInternalLinks",
+    "keywords": "jdte.factoryPacker.remapInternalLinks"
+  },
+  {
+    "name": "모드 이동 전략 사용",
+    "category": "설정 · COMMON",
+    "key": "useModMoveStrategies",
+    "page": "config.html#common-factoryPacker-useModMoveStrategies",
+    "keywords": "jdte.factoryPacker.useModMoveStrategies"
+  },
+  {
+    "name": "채팅창으로 작업 메시지 전송",
+    "category": "설정 · COMMON",
+    "key": "chatNotifications",
+    "page": "config.html#common-factoryPacker-chatNotifications",
+    "keywords": "jdte.factoryPacker.chatNotifications"
+  },
+  {
+    "name": "고급 물약 양조기",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-advancedPotionBrewer",
+    "keywords": "jdte.advancedPotionBrewer"
+  },
+  {
+    "name": "패턴 공급기에서 연료 슬롯으로의 입력 거부",
+    "category": "설정 · COMMON",
+    "key": "rejectPatternProviderFuelInput",
+    "page": "config.html#common-advancedPotionBrewer-rejectPatternProviderFuelInput",
+    "keywords": "jdte.advancedPotionBrewer.rejectPatternProviderFuelInput"
+  },
+  {
+    "name": "에너지 연료 비용(FE/블레이즈 가루 한 개당)",
+    "category": "설정 · COMMON",
+    "key": "energyPerBlazePowder",
+    "page": "config.html#common-advancedPotionBrewer-energyPerBlazePowder",
+    "keywords": "jdte.advancedPotionBrewer.energyPerBlazePowder"
+  },
+  {
+    "name": "수정 배양기",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-crystalIncubator",
+    "keywords": "jdte.crystalIncubator"
+  },
+  {
+    "name": "시간 유체 용량",
+    "category": "설정 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-crystalIncubator-fluidCapacity",
+    "keywords": "jdte.crystalIncubator.fluidCapacity"
+  },
+  {
+    "name": "에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-crystalIncubator-energyCapacity",
+    "keywords": "jdte.crystalIncubator.energyCapacity"
+  },
+  {
+    "name": "에너지 소비 배율",
+    "category": "설정 · COMMON",
+    "key": "energyCostMultiplier",
+    "page": "config.html#common-crystalIncubator-energyCostMultiplier",
+    "keywords": "jdte.crystalIncubator.energyCostMultiplier"
+  },
+  {
+    "name": "최대 조절 가능 성장 촉진 배율",
+    "category": "설정 · COMMON",
+    "key": "maxMultiplier",
+    "page": "config.html#common-crystalIncubator-maxMultiplier",
+    "keywords": "jdte.crystalIncubator.maxMultiplier"
+  },
+  {
+    "name": "오버클럭 성장 촉진 배율",
+    "category": "설정 · COMMON",
+    "key": "overclockMultiplier",
+    "page": "config.html#common-crystalIncubator-overclockMultiplier",
+    "keywords": "jdte.crystalIncubator.overclockMultiplier"
+  },
+  {
+    "name": "시간 유체 소비 배율",
+    "category": "설정 · COMMON",
+    "key": "fluidCostMultiplier",
+    "page": "config.html#common-crystalIncubator-fluidCostMultiplier",
+    "keywords": "jdte.crystalIncubator.fluidCostMultiplier"
+  },
+  {
+    "name": "8x에서의 AE2 성장 가속기 환산 수량",
+    "category": "설정 · COMMON",
+    "key": "regularGrowthAcceleratorsAt8x",
+    "page": "config.html#common-crystalIncubator-regularGrowthAcceleratorsAt8x",
+    "keywords": "jdte.crystalIncubator.regularGrowthAcceleratorsAt8x"
+  },
+  {
+    "name": "범위 스캔 배치",
+    "category": "설정 · COMMON",
+    "key": "scanBatchSize",
+    "page": "config.html#common-crystalIncubator-scanBatchSize",
+    "keywords": "jdte.crystalIncubator.scanBatchSize"
+  },
+  {
+    "name": "모체암 캐시 갱신 간격",
+    "category": "설정 · COMMON",
+    "key": "cacheRefreshInterval",
+    "page": "config.html#common-crystalIncubator-cacheRefreshInterval",
+    "keywords": "jdte.crystalIncubator.cacheRefreshInterval"
+  },
+  {
+    "name": "틱당 처리 모체암 수",
+    "category": "설정 · COMMON",
+    "key": "motherBatchSize",
+    "page": "config.html#common-crystalIncubator-motherBatchSize",
+    "keywords": "jdte.crystalIncubator.motherBatchSize"
+  },
+  {
+    "name": "틱당 최대 성장 촉진 작업 수",
+    "category": "설정 · COMMON",
+    "key": "growthOperationsPerTick",
+    "page": "config.html#common-crystalIncubator-growthOperationsPerTick",
+    "keywords": "jdte.crystalIncubator.growthOperationsPerTick"
+  },
+  {
+    "name": "틱당 최대 회수 작업 수",
+    "category": "설정 · COMMON",
+    "key": "harvestOperationsPerTick",
+    "page": "config.html#common-crystalIncubator-harvestOperationsPerTick",
+    "keywords": "jdte.crystalIncubator.harvestOperationsPerTick"
+  },
+  {
+    "name": "Just Dyna Things 모체암 블록당 성장 촉진 시도 횟수",
+    "category": "설정 · COMMON",
+    "key": "dynaGrowthAttempts",
+    "page": "config.html#common-crystalIncubator-dynaGrowthAttempts",
+    "keywords": "jdte.crystalIncubator.dynaGrowthAttempts"
+  },
+  {
+    "name": "온실",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-greenhouse",
+    "keywords": "jdte.greenhouse"
+  },
+  {
+    "name": "레시피 생성 활성화",
+    "category": "설정 · COMMON",
+    "key": "recipeGenerationEnabled",
+    "page": "config.html#common-greenhouse-recipeGenerationEnabled",
+    "keywords": "jdte.greenhouse.recipeGenerationEnabled"
+  },
+  {
+    "name": "유체 용량",
+    "category": "설정 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-greenhouse-fluidCapacity",
+    "keywords": "jdte.greenhouse.fluidCapacity"
+  },
+  {
+    "name": "에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-greenhouse-energyCapacity",
+    "keywords": "jdte.greenhouse.energyCapacity"
+  },
+  {
+    "name": "1배 속도 성장 작업량",
+    "category": "설정 · COMMON",
+    "key": "baseMultiplier",
+    "page": "config.html#common-greenhouse-baseMultiplier",
+    "keywords": "jdte.greenhouse.baseMultiplier"
+  },
+  {
+    "name": "기본 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-greenhouse-defaultSpeedMultiplier",
+    "keywords": "jdte.greenhouse.defaultSpeedMultiplier"
+  },
+  {
+    "name": "최대 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-greenhouse-maxSpeedMultiplier",
+    "keywords": "jdte.greenhouse.maxSpeedMultiplier"
+  },
+  {
+    "name": "오버클럭 최대 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "overclockMaxSpeedMultiplier",
+    "page": "config.html#common-greenhouse-overclockMaxSpeedMultiplier",
+    "keywords": "jdte.greenhouse.overclockMaxSpeedMultiplier"
+  },
+  {
+    "name": "레시피 유체 소비 제수",
+    "category": "설정 · COMMON",
+    "key": "fluidCostDivisor",
+    "page": "config.html#common-greenhouse-fluidCostDivisor",
+    "keywords": "jdte.greenhouse.fluidCostDivisor"
+  },
+  {
+    "name": "일괄 정산 간격",
+    "category": "설정 · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-greenhouse-settlementInterval",
+    "keywords": "jdte.greenhouse.settlementInterval"
+  },
+  {
+    "name": "수확당 기본 성장 작업량",
+    "category": "설정 · COMMON",
+    "key": "defaultGrowthWork",
+    "page": "config.html#common-greenhouse-defaultGrowthWork",
+    "keywords": "jdte.greenhouse.defaultGrowthWork"
+  },
+  {
+    "name": "수확당 에너지 소비",
+    "category": "설정 · COMMON",
+    "key": "energyPerHarvestV2",
+    "page": "config.html#common-greenhouse-energyPerHarvestV2",
+    "keywords": "jdte.greenhouse.energyPerHarvestV2"
+  },
+  {
+    "name": "Mystical Agriculture 기본 유체 비용",
+    "category": "설정 · COMMON",
+    "key": "mysticalBaseFluidCost",
+    "page": "config.html#common-greenhouse-mysticalBaseFluidCost",
+    "keywords": "jdte.greenhouse.mysticalBaseFluidCost"
+  },
+  {
+    "name": "Mystical Agriculture 티어별 성장 작업량 증가율(%)",
+    "category": "설정 · COMMON",
+    "key": "mysticalTierGrowthPercent",
+    "page": "config.html#common-greenhouse-mysticalTierGrowthPercent",
+    "keywords": "jdte.greenhouse.mysticalTierGrowthPercent"
+  },
+  {
+    "name": "일반 작물 유체 비용",
+    "category": "설정 · COMMON",
+    "key": "genericFluidCost",
+    "page": "config.html#common-greenhouse-genericFluidCost",
+    "keywords": "jdte.greenhouse.genericFluidCost"
+  },
+  {
+    "name": "정산당 최대 수확 횟수",
+    "category": "설정 · COMMON",
+    "key": "maxHarvestsPerSettlementV2",
+    "page": "config.html#common-greenhouse-maxHarvestsPerSettlementV2",
+    "keywords": "jdte.greenhouse.maxHarvestsPerSettlementV2"
+  },
+  {
+    "name": "씨앗 슬롯당 최대 미정산 작업량",
+    "category": "설정 · COMMON",
+    "key": "maxPendingWork",
+    "page": "config.html#common-greenhouse-maxPendingWork",
+    "keywords": "jdte.greenhouse.maxPendingWork"
+  },
+  {
+    "name": "인접 컨테이너별 틱당 자동 출력 아이템 상한",
+    "category": "설정 · COMMON",
+    "key": "eventOutputItemBudget",
+    "page": "config.html#common-greenhouse-eventOutputItemBudget",
+    "keywords": "jdte.greenhouse.eventOutputItemBudget"
+  },
+  {
+    "name": "인접 컨테이너별 틱당 자동 출력 아이템 종류 상한",
+    "category": "설정 · COMMON",
+    "key": "eventOutputTypeBudget",
+    "page": "config.html#common-greenhouse-eventOutputTypeBudget",
+    "keywords": "jdte.greenhouse.eventOutputTypeBudget"
+  },
+  {
+    "name": "틱당 동적 수확 제공자 호출 상한",
+    "category": "설정 · COMMON",
+    "key": "dynamicHarvestCallsPerTick",
+    "page": "config.html#common-greenhouse-dynamicHarvestCallsPerTick",
+    "keywords": "jdte.greenhouse.dynamicHarvestCallsPerTick"
+  },
+  {
+    "name": "생명 합성조",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-lifeSynthesisVat",
+    "keywords": "jdte.lifeSynthesisVat"
+  },
+  {
+    "name": "에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-lifeSynthesisVat-energyCapacity",
+    "keywords": "jdte.lifeSynthesisVat.energyCapacity"
+  },
+  {
+    "name": "유체 탱크 용량",
+    "category": "설정 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-lifeSynthesisVat-fluidCapacity",
+    "keywords": "jdte.lifeSynthesisVat.fluidCapacity"
+  },
+  {
+    "name": "기본 배양 작업 속도",
+    "category": "설정 · COMMON",
+    "key": "baseWorkRate",
+    "page": "config.html#common-lifeSynthesisVat-baseWorkRate",
+    "keywords": "jdte.lifeSynthesisVat.baseWorkRate"
+  },
+  {
+    "name": "기본 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-lifeSynthesisVat-defaultSpeedMultiplier",
+    "keywords": "jdte.lifeSynthesisVat.defaultSpeedMultiplier"
+  },
+  {
+    "name": "최대 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-lifeSynthesisVat-maxSpeedMultiplier",
+    "keywords": "jdte.lifeSynthesisVat.maxSpeedMultiplier"
+  },
+  {
+    "name": "오버클럭 최대 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "overclockMaxSpeedMultiplier",
+    "page": "config.html#common-lifeSynthesisVat-overclockMaxSpeedMultiplier",
+    "keywords": "jdte.lifeSynthesisVat.overclockMaxSpeedMultiplier"
+  },
+  {
+    "name": "일괄 정산 간격",
+    "category": "설정 · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-lifeSynthesisVat-settlementInterval",
+    "keywords": "jdte.lifeSynthesisVat.settlementInterval"
+  },
+  {
+    "name": "가속된 배치당 시간 유체 소비량",
+    "category": "설정 · COMMON",
+    "key": "timeFluidPerBatch",
+    "page": "config.html#common-lifeSynthesisVat-timeFluidPerBatch",
+    "keywords": "jdte.lifeSynthesisVat.timeFluidPerBatch"
+  },
+  {
+    "name": "증류 대기 중인 생명 유체 상한",
+    "category": "설정 · COMMON",
+    "key": "pendingLifeFluidCap",
+    "page": "config.html#common-lifeSynthesisVat-pendingLifeFluidCap",
+    "keywords": "jdte.lifeSynthesisVat.pendingLifeFluidCap"
+  },
+  {
+    "name": "정산당 최대 배치 수",
+    "category": "설정 · COMMON",
+    "key": "maxBatchesPerSettlement",
+    "page": "config.html#common-lifeSynthesisVat-maxBatchesPerSettlement",
+    "keywords": "jdte.lifeSynthesisVat.maxBatchesPerSettlement"
+  },
+  {
+    "name": "바이오 공장",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-bioFactory",
+    "keywords": "jdte.bioFactory"
+  },
+  {
+    "name": "레시피 생성 활성화",
+    "category": "설정 · COMMON",
+    "key": "recipeGenerationEnabled",
+    "page": "config.html#common-bioFactory-recipeGenerationEnabled",
+    "keywords": "jdte.bioFactory.recipeGenerationEnabled"
+  },
+  {
+    "name": "유체 탱크 용량",
+    "category": "설정 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-bioFactory-fluidCapacity",
+    "keywords": "jdte.bioFactory.fluidCapacity"
+  },
+  {
+    "name": "에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-bioFactory-energyCapacity",
+    "keywords": "jdte.bioFactory.energyCapacity"
+  },
+  {
+    "name": "기본 회당 에너지 소비",
+    "category": "설정 · COMMON",
+    "key": "energyPerCycle",
+    "page": "config.html#common-bioFactory-energyPerCycle",
+    "keywords": "jdte.bioFactory.energyPerCycle"
+  },
+  {
+    "name": "기본 생산 주기",
+    "category": "설정 · COMMON",
+    "key": "baseProcessTicks",
+    "page": "config.html#common-bioFactory-baseProcessTicks",
+    "keywords": "jdte.bioFactory.baseProcessTicks"
+  },
+  {
+    "name": "일괄 정산 간격",
+    "category": "설정 · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-bioFactory-settlementInterval",
+    "keywords": "jdte.bioFactory.settlementInterval"
+  },
+  {
+    "name": "가속 주기당 시간 유체 소비",
+    "category": "설정 · COMMON",
+    "key": "timeFluidPerCycle",
+    "page": "config.html#common-bioFactory-timeFluidPerCycle",
+    "keywords": "jdte.bioFactory.timeFluidPerCycle"
+  },
+  {
+    "name": "최대 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-bioFactory-maxSpeedMultiplier",
+    "keywords": "jdte.bioFactory.maxSpeedMultiplier"
+  },
+  {
+    "name": "기본 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-bioFactory-defaultSpeedMultiplier",
+    "keywords": "jdte.bioFactory.defaultSpeedMultiplier"
+  },
+  {
+    "name": "오버클럭 최대 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "overclockMaxSpeedMultiplier",
+    "page": "config.html#common-bioFactory-overclockMaxSpeedMultiplier",
+    "keywords": "jdte.bioFactory.overclockMaxSpeedMultiplier"
+  },
+  {
+    "name": "증산 주기당 생명 유체 소비",
+    "category": "설정 · COMMON",
+    "key": "lifeFluidPerCycle",
+    "page": "config.html#common-bioFactory-lifeFluidPerCycle",
+    "keywords": "jdte.bioFactory.lifeFluidPerCycle"
+  },
+  {
+    "name": "생명 유체 생산량 배율",
+    "category": "설정 · COMMON",
+    "key": "lifeYieldMultiplier",
+    "page": "config.html#common-bioFactory-lifeYieldMultiplier",
+    "keywords": "jdte.bioFactory.lifeYieldMultiplier"
+  },
+  {
+    "name": "Productive Bees 최소 개화 유체(소비되지 않음)",
+    "category": "설정 · COMMON",
+    "key": "processFluidPerCycle",
+    "page": "config.html#common-bioFactory-processFluidPerCycle",
+    "keywords": "jdte.bioFactory.processFluidPerCycle"
+  },
+  {
+    "name": "외부 레시피 시간 유체 소비 배율",
+    "category": "설정 · COMMON",
+    "key": "externalTimeFluidCostMultiplier",
+    "page": "config.html#common-bioFactory-externalTimeFluidCostMultiplier",
+    "keywords": "jdte.bioFactory.externalTimeFluidCostMultiplier"
+  },
+  {
+    "name": "외부 레시피 생명 유체 소비 배율",
+    "category": "설정 · COMMON",
+    "key": "externalLifeFluidCostMultiplier",
+    "page": "config.html#common-bioFactory-externalLifeFluidCostMultiplier",
+    "keywords": "jdte.bioFactory.externalLifeFluidCostMultiplier"
+  },
+  {
+    "name": "생명 번식기",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-lifeBreeder",
+    "keywords": "jdte.lifeBreeder"
+  },
+  {
+    "name": "에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-lifeBreeder-energyCapacity",
+    "keywords": "jdte.lifeBreeder.energyCapacity"
+  },
+  {
+    "name": "생명 유체 용량",
+    "category": "설정 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-lifeBreeder-fluidCapacity",
+    "keywords": "jdte.lifeBreeder.fluidCapacity"
+  },
+  {
+    "name": "번식당 에너지 소비",
+    "category": "설정 · COMMON",
+    "key": "breedEnergyCost",
+    "page": "config.html#common-lifeBreeder-breedEnergyCost",
+    "keywords": "jdte.lifeBreeder.breedEnergyCost"
+  },
+  {
+    "name": "번식당 생명 유체 소비",
+    "category": "설정 · COMMON",
+    "key": "breedFluidCost",
+    "page": "config.html#common-lifeBreeder-breedFluidCost",
+    "keywords": "jdte.lifeBreeder.breedFluidCost"
+  },
+  {
+    "name": "생물 틱당 에너지 소비",
+    "category": "설정 · COMMON",
+    "key": "energyPerGrowthTick",
+    "page": "config.html#common-lifeBreeder-energyPerGrowthTick",
+    "keywords": "jdte.lifeBreeder.energyPerGrowthTick"
+  },
+  {
+    "name": "mB당 가속되는 생물 틱 수",
+    "category": "설정 · COMMON",
+    "key": "growthTicksPerMb",
+    "page": "config.html#common-lifeBreeder-growthTicksPerMb",
+    "keywords": "jdte.lifeBreeder.growthTicksPerMb"
+  },
+  {
+    "name": "생명 유체 소비 배율",
+    "category": "설정 · COMMON",
+    "key": "fluidCostMultiplierV3",
+    "page": "config.html#common-lifeBreeder-fluidCostMultiplierV3",
+    "keywords": "jdte.lifeBreeder.fluidCostMultiplierV3"
+  },
+  {
+    "name": "번식 비용 환산 시간",
+    "category": "설정 · COMMON",
+    "key": "breedingCooldownTicks",
+    "page": "config.html#common-lifeBreeder-breedingCooldownTicks",
+    "keywords": "jdte.lifeBreeder.breedingCooldownTicks"
+  },
+  {
+    "name": "처리 간격",
+    "category": "설정 · COMMON",
+    "key": "processingInterval",
+    "page": "config.html#common-lifeBreeder-processingInterval",
+    "keywords": "jdte.lifeBreeder.processingInterval"
+  },
+  {
+    "name": "회당 최대 검사 엔티티 수",
+    "category": "설정 · COMMON",
+    "key": "maxEntitiesInspected",
+    "page": "config.html#common-lifeBreeder-maxEntitiesInspected",
+    "keywords": "jdte.lifeBreeder.maxEntitiesInspected"
+  },
+  {
+    "name": "회당 최대 번식 쌍 수",
+    "category": "설정 · COMMON",
+    "key": "maxPairsPerCycle",
+    "page": "config.html#common-lifeBreeder-maxPairsPerCycle",
+    "keywords": "jdte.lifeBreeder.maxPairsPerCycle"
+  },
+  {
+    "name": "회당 최대 성장 가속 개체 수",
+    "category": "설정 · COMMON",
+    "key": "maxAnimalsGrownPerCycle",
+    "page": "config.html#common-lifeBreeder-maxAnimalsGrownPerCycle",
+    "keywords": "jdte.lifeBreeder.maxAnimalsGrownPerCycle"
+  },
+  {
+    "name": "종류별 최대 개체 수",
+    "category": "설정 · COMMON",
+    "key": "maxAnimalsPerType",
+    "page": "config.html#common-lifeBreeder-maxAnimalsPerType",
+    "keywords": "jdte.lifeBreeder.maxAnimalsPerType"
+  },
+  {
+    "name": "회당 최대 회수 드롭 아이템 수",
+    "category": "설정 · COMMON",
+    "key": "maxDropsCollectedPerCycle",
+    "page": "config.html#common-lifeBreeder-maxDropsCollectedPerCycle",
+    "keywords": "jdte.lifeBreeder.maxDropsCollectedPerCycle"
+  },
+  {
+    "name": "기본 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-lifeBreeder-defaultSpeedMultiplier",
+    "keywords": "jdte.lifeBreeder.defaultSpeedMultiplier"
+  },
+  {
+    "name": "최대 속도 배율",
+    "category": "설정 · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-lifeBreeder-maxSpeedMultiplier",
+    "keywords": "jdte.lifeBreeder.maxSpeedMultiplier"
+  },
+  {
+    "name": "점액 생성기 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-gelGenerator",
+    "keywords": "jdte.gelGenerator"
+  },
+  {
+    "name": "입력 슬롯",
+    "category": "설정 · COMMON",
+    "key": "gelGeneratorInputSlots",
+    "page": "config.html#common-gelGenerator-gelGeneratorInputSlots",
+    "keywords": "jdte.gelGenerator.gelGeneratorInputSlots"
+  },
+  {
+    "name": "출력 슬롯",
+    "category": "설정 · COMMON",
+    "key": "gelGeneratorOutputSlots",
+    "page": "config.html#common-gelGenerator-gelGeneratorOutputSlots",
+    "keywords": "jdte.gelGenerator.gelGeneratorOutputSlots"
+  },
+  {
+    "name": "유체 용량",
+    "category": "설정 · COMMON",
+    "key": "gelGeneratorFluidCapacity",
+    "page": "config.html#common-gelGenerator-gelGeneratorFluidCapacity",
+    "keywords": "jdte.gelGenerator.gelGeneratorFluidCapacity"
+  },
+  {
+    "name": "에너지 용량",
+    "category": "설정 · COMMON",
+    "key": "gelGeneratorEnergyCapacity",
+    "page": "config.html#common-gelGenerator-gelGeneratorEnergyCapacity",
+    "keywords": "jdte.gelGenerator.gelGeneratorEnergyCapacity"
+  },
+  {
+    "name": "유체 변환량",
+    "category": "설정 · COMMON",
+    "key": "gelGeneratorFluidConversionAmount",
+    "page": "config.html#common-gelGenerator-gelGeneratorFluidConversionAmount",
+    "keywords": "jdte.gelGenerator.gelGeneratorFluidConversionAmount"
+  },
+  {
+    "name": "아이템당 연료 사용 횟수",
+    "category": "설정 · COMMON",
+    "key": "gelGeneratorFuelUsesPerItem",
+    "page": "config.html#common-gelGenerator-gelGeneratorFuelUsesPerItem",
+    "keywords": "jdte.gelGenerator.gelGeneratorFuelUsesPerItem"
+  },
+  {
+    "name": "에너지 소비",
+    "category": "설정 · COMMON",
+    "key": "gelGeneratorEnergyCost",
+    "page": "config.html#common-gelGenerator-gelGeneratorEnergyCost",
+    "keywords": "jdte.gelGenerator.gelGeneratorEnergyCost"
+  },
+  {
+    "name": "발전기 업그레이드 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-generatorUpgrade",
+    "keywords": "jdte.generatorUpgrade"
+  },
+  {
+    "name": "에너지 배율",
+    "category": "설정 · COMMON",
+    "key": "generatorUpgradeEnergyMultiplier",
+    "page": "config.html#common-generatorUpgrade-generatorUpgradeEnergyMultiplier",
+    "keywords": "jdte.generatorUpgrade.generatorUpgradeEnergyMultiplier"
+  },
+  {
+    "name": "유체 소비량",
+    "category": "설정 · COMMON",
+    "key": "generatorUpgradeFluidCost",
+    "page": "config.html#common-generatorUpgrade-generatorUpgradeFluidCost",
+    "keywords": "jdte.generatorUpgrade.generatorUpgradeFluidCost"
+  },
+  {
+    "name": "업그레이드 아이템 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-upgradeItems",
+    "keywords": "jdte.upgradeItems"
+  },
+  {
+    "name": "최대 날카로움 업그레이드 수",
+    "category": "설정 · COMMON",
+    "key": "maxSharpnessUpgrades",
+    "page": "config.html#common-upgradeItems-maxSharpnessUpgrades",
+    "keywords": "jdte.upgradeItems.maxSharpnessUpgrades"
+  },
+  {
+    "name": "업그레이드당 피해량",
+    "category": "설정 · COMMON",
+    "key": "sharpnessDamagePerUpgrade",
+    "page": "config.html#common-upgradeItems-sharpnessDamagePerUpgrade",
+    "keywords": "jdte.upgradeItems.sharpnessDamagePerUpgrade"
+  },
+  {
+    "name": "최대 약탈 업그레이드 수",
+    "category": "설정 · COMMON",
+    "key": "maxLootingUpgrades",
+    "page": "config.html#common-upgradeItems-maxLootingUpgrades",
+    "keywords": "jdte.upgradeItems.maxLootingUpgrades"
+  },
+  {
+    "name": "고급 에너지 전송기 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-advancedEnergyTransmitter",
+    "keywords": "jdte.advancedEnergyTransmitter"
+  },
+  {
+    "name": "에너지 용량(FE)",
+    "category": "설정 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-advancedEnergyTransmitter-energyCapacity",
+    "keywords": "jdte.advancedEnergyTransmitter.energyCapacity"
+  },
+  {
+    "name": "기본 작동 간격",
+    "category": "설정 · COMMON",
+    "key": "baseTickDelay",
+    "page": "config.html#common-advancedEnergyTransmitter-baseTickDelay",
+    "keywords": "jdte.advancedEnergyTransmitter.baseTickDelay"
+  },
+  {
+    "name": "대상 캐시 갱신 간격",
+    "category": "설정 · COMMON",
+    "key": "targetRefreshInterval",
+    "page": "config.html#common-advancedEnergyTransmitter-targetRefreshInterval",
+    "keywords": "jdte.advancedEnergyTransmitter.targetRefreshInterval"
+  },
+  {
+    "name": "틱당 스캔 블록 수",
+    "category": "설정 · COMMON",
+    "key": "scanBlocksPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-scanBlocksPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.scanBlocksPerTick"
+  },
+  {
+    "name": "작업당 최대 시도 대상 수",
+    "category": "설정 · COMMON",
+    "key": "maxTargetsPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-maxTargetsPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.maxTargetsPerTick"
+  },
+  {
+    "name": "대상당 전송 상한(FE)",
+    "category": "설정 · COMMON",
+    "key": "maxTransferPerTarget",
+    "page": "config.html#common-advancedEnergyTransmitter-maxTransferPerTarget",
+    "keywords": "jdte.advancedEnergyTransmitter.maxTransferPerTarget"
+  },
+  {
+    "name": "작업당 총 전송 예산(FE)",
+    "category": "설정 · COMMON",
+    "key": "transferBudgetPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-transferBudgetPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.transferBudgetPerTick"
+  },
+  {
+    "name": "오버클럭 전송 배율",
+    "category": "설정 · COMMON",
+    "key": "overclockTransferMultiplier",
+    "page": "config.html#common-advancedEnergyTransmitter-overclockTransferMultiplier",
+    "keywords": "jdte.advancedEnergyTransmitter.overclockTransferMultiplier"
+  },
+  {
+    "name": "작업당 ME 전력 추출 상한(FE)",
+    "category": "설정 · COMMON",
+    "key": "meExtractionLimitPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-meExtractionLimitPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.meExtractionLimitPerTick"
+  },
+  {
+    "name": "다른 고급 에너지 전송기 제외",
+    "category": "설정 · COMMON",
+    "key": "excludeTransmitters",
+    "page": "config.html#common-advancedEnergyTransmitter-excludeTransmitters",
+    "keywords": "jdte.advancedEnergyTransmitter.excludeTransmitters"
+  },
+  {
+    "name": "기본적으로 파티클 표시",
+    "category": "설정 · COMMON",
+    "key": "showParticlesByDefault",
+    "page": "config.html#common-advancedEnergyTransmitter-showParticlesByDefault",
+    "keywords": "jdte.advancedEnergyTransmitter.showParticlesByDefault"
+  },
+  {
+    "name": "작업당 최대 파티클 대상 수",
+    "category": "설정 · COMMON",
+    "key": "maxParticleTargetsPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-maxParticleTargetsPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.maxParticleTargetsPerTick"
+  },
+  {
+    "name": "작업당 최대 플레이어 장비 수",
+    "category": "설정 · COMMON",
+    "key": "playerChargeMaxItemsPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-playerChargeMaxItemsPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.playerChargeMaxItemsPerTick"
+  },
+  {
+    "name": "장비당 최대 충전 호출 수",
+    "category": "설정 · COMMON",
+    "key": "playerChargeMaxCallsPerItem",
+    "page": "config.html#common-advancedEnergyTransmitter-playerChargeMaxCallsPerItem",
+    "keywords": "jdte.advancedEnergyTransmitter.playerChargeMaxCallsPerItem"
+  },
+  {
+    "name": "주입기 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-infusion",
+    "keywords": "jdte.infusion"
+  },
+  {
+    "name": "생성 알 모드 블랙리스트",
+    "category": "설정 · COMMON",
+    "key": "spawnEggModBlacklist",
+    "page": "config.html#common-infusion-spawnEggModBlacklist",
+    "keywords": "jdte.infusion.spawnEggModBlacklist"
+  },
+  {
+    "name": "등급별 태양광 패널 설정",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-solarPanel",
+    "keywords": "jdte.solarPanel"
+  },
+  {
+    "name": "집광형 태양광 패널의 발전량",
+    "category": "설정 · COMMON",
+    "key": "concentratedGeneration",
+    "page": "config.html#common-solarPanel-concentratedGeneration",
+    "keywords": "jdte.solarPanel.concentratedGeneration"
+  },
+  {
+    "name": "집광형 태양광 패널의 용량",
+    "category": "설정 · COMMON",
+    "key": "concentratedCapacity",
+    "page": "config.html#common-solarPanel-concentratedCapacity",
+    "keywords": "jdte.solarPanel.concentratedCapacity"
+  },
+  {
+    "name": "특이점 태양광 패널의 발전량",
+    "category": "설정 · COMMON",
+    "key": "singularityGeneration",
+    "page": "config.html#common-solarPanel-singularityGeneration",
+    "keywords": "jdte.solarPanel.singularityGeneration"
+  },
+  {
+    "name": "특이점 태양광 패널의 용량",
+    "category": "설정 · COMMON",
+    "key": "singularityCapacity",
+    "page": "config.html#common-solarPanel-singularityCapacity",
+    "keywords": "jdte.solarPanel.singularityCapacity"
+  },
+  {
+    "name": "항성 융합 태양광 패널의 발전량",
+    "category": "설정 · COMMON",
+    "key": "stellarFusionGeneration",
+    "page": "config.html#common-solarPanel-stellarFusionGeneration",
+    "keywords": "jdte.solarPanel.stellarFusionGeneration"
+  },
+  {
+    "name": "항성 융합 태양광 패널의 용량",
+    "category": "설정 · COMMON",
+    "key": "stellarFusionCapacity",
+    "page": "config.html#common-solarPanel-stellarFusionCapacity",
+    "keywords": "jdte.solarPanel.stellarFusionCapacity"
+  },
+  {
+    "name": "차원 붕괴 태양광 패널의 발전량",
+    "category": "설정 · COMMON",
+    "key": "dimensionalCollapseGeneration",
+    "page": "config.html#common-solarPanel-dimensionalCollapseGeneration",
+    "keywords": "jdte.solarPanel.dimensionalCollapseGeneration"
+  },
+  {
+    "name": "차원 붕괴 태양광 패널의 용량",
+    "category": "설정 · COMMON",
+    "key": "dimensionalCollapseCapacity",
+    "page": "config.html#common-solarPanel-dimensionalCollapseCapacity",
+    "keywords": "jdte.solarPanel.dimensionalCollapseCapacity"
+  },
+  {
+    "name": "콘텐츠 사용 가능 여부",
+    "category": "설정 · COMMON",
+    "page": "config.html#common-content",
+    "keywords": "jdte.content"
+  },
+  {
+    "name": "비활성화할 블록",
+    "category": "설정 · COMMON",
+    "key": "disabledBlocks",
+    "page": "config.html#common-content-disabledBlocks",
+    "keywords": "jdte.content.disabledBlocks"
+  },
+  {
+    "name": "비활성화할 레시피",
+    "category": "설정 · COMMON",
+    "key": "disabledRecipes",
+    "page": "config.html#common-content-disabledRecipes",
+    "keywords": "jdte.content.disabledRecipes"
+  },
+  {
+    "name": "시간 가속기 활성화",
+    "category": "설정 · COMMON",
+    "key": "timeAcceleratorEnabled",
+    "page": "config.html#common-content-timeAcceleratorEnabled",
+    "keywords": "jdte.content.timeAcceleratorEnabled"
+  },
+  {
+    "name": "시간 정지기 활성화",
+    "category": "설정 · COMMON",
+    "key": "timeFreezerEnabled",
+    "page": "config.html#common-content-timeFreezerEnabled",
+    "keywords": "jdte.content.timeFreezerEnabled"
+  },
+  {
+    "name": "인형 표시",
+    "category": "설정 · COMMON",
+    "key": "showFumoDolls",
+    "page": "config.html#common-content-showFumoDolls",
+    "keywords": "jdte.content.showFumoDolls"
+  },
+  {
+    "name": "서버 시간 가속기 설정",
+    "category": "설정 · SERVER",
+    "page": "config.html#server-timeAccelerator",
+    "keywords": "jdte.timeAccelerator"
+  },
+  {
+    "name": "한 번의 스케줄링으로 모든 기계 처리",
+    "category": "설정 · SERVER",
+    "key": "timeAcceleratorAccelerateAllMachines",
+    "page": "config.html#server-timeAccelerator-timeAcceleratorAccelerateAllMachines",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerateAllMachines"
+  },
+  {
+    "name": "가속 지속 시간(초)",
+    "category": "설정 · SERVER",
+    "key": "timeAcceleratorAccelerationDurationSeconds",
+    "page": "config.html#server-timeAccelerator-timeAcceleratorAccelerationDurationSeconds",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerationDurationSeconds"
+  },
+  {
+    "name": "로컬 싱글플레이 시간 가속기 기본값",
+    "category": "설정 · CLIENT",
+    "page": "config.html#local-timeAccelerator",
+    "keywords": "jdte.timeAccelerator"
+  },
+  {
+    "name": "한 번의 스케줄링으로 모든 기계 처리(싱글플레이 기본값)",
+    "category": "설정 · CLIENT",
+    "key": "timeAcceleratorAccelerateAllMachines",
+    "page": "config.html#local-timeAccelerator-timeAcceleratorAccelerateAllMachines",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerateAllMachines"
+  },
+  {
+    "name": "가속 지속 시간(싱글플레이 기본값)",
+    "category": "설정 · CLIENT",
+    "key": "timeAcceleratorAccelerationDurationSeconds",
+    "page": "config.html#local-timeAccelerator-timeAcceleratorAccelerationDurationSeconds",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerationDurationSeconds"
+  },
+  {
+    "name": "다기능 시간 도구 입력 설정",
+    "category": "설정 · CLIENT",
+    "page": "config.html#local-timeMultitool",
+    "keywords": "jdte.timeMultitool"
+  },
+  {
+    "name": "연속 채굴 길게 누르기 지연(밀리초)",
+    "category": "설정 · CLIENT",
+    "key": "continuousMiningHoldDelayMillis",
+    "page": "config.html#local-timeMultitool-continuousMiningHoldDelayMillis",
+    "keywords": "jdte.timeMultitool.continuousMiningHoldDelayMillis"
+  },
+  {
+    "name": "클론 설정",
+    "category": "설정 · SERVER",
+    "page": "config.html#server-clones",
+    "keywords": "jdte.clones"
+  },
+  {
+    "name": "플레이어당 총 클론 수 상한",
+    "category": "설정 · SERVER",
+    "key": "maxClones",
+    "page": "config.html#server-clones-maxClones",
+    "keywords": "jdte.clones.maxClones"
+  },
+  {
+    "name": "플레이어당 배치 상한",
+    "category": "설정 · SERVER",
+    "key": "maxDeployed",
+    "page": "config.html#server-clones-maxDeployed",
+    "keywords": "jdte.clones.maxDeployed"
+  },
+  {
+    "name": "틱당 클론 동작 예산",
+    "category": "설정 · SERVER",
+    "key": "actionsPerTick",
+    "page": "config.html#server-clones-actionsPerTick",
+    "keywords": "jdte.clones.actionsPerTick"
+  },
+  {
+    "name": "생명 유체 소비(mB/초)",
+    "category": "설정 · SERVER",
+    "key": "lifePerSecond",
+    "page": "config.html#server-clones-lifePerSecond",
+    "keywords": "jdte.clones.lifePerSecond"
+  },
+  {
+    "name": "생명 유지 에너지 소비(FE/초)",
+    "category": "설정 · SERVER",
+    "key": "energyPerSecond",
+    "page": "config.html#server-clones-energyPerSecond",
+    "keywords": "jdte.clones.energyPerSecond"
+  },
+  {
+    "name": "공급 중단 시 회수 대기 시간(초)",
+    "category": "설정 · SERVER",
+    "key": "recallSeconds",
+    "page": "config.html#server-clones-recallSeconds",
+    "keywords": "jdte.clones.recallSeconds"
+  }
+]

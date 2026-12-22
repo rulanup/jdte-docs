@@ -4,14 +4,14 @@ import path from 'node:path';
 import { once } from 'node:events';
 import { server, mime } from '../serve.mjs';
 import { readSite } from '../lib/site.mjs';
-import { renderSite } from '../lib/layout.mjs';
+import { multilingual } from '../lib/locales.mjs';
 
 test('按 Pages 子路径实测页面、资源类型与深层 404',async t=>{
   const app=server().listen(0,'127.0.0.1');
   await once(app,'listening');
   t.after(()=>app.close());
   const s=readSite(), origin='http://127.0.0.1:'+app.address().port;
-  const output=renderSite(s);
+  const output=multilingual(s,()=>{});
   const missing=await fetch(origin+s.base+'a/b/c.html');
   assert.equal(missing.status,404);
   assert.equal((await missing.text()).replaceAll('\r\n','\n'),output.get('404.html'));

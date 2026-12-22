@@ -1,0 +1,4551 @@
+[
+  {
+    "id": "capacity_upgrade",
+    "name": "容量アップグレード",
+    "category": "アップグレードカード",
+    "summary": "マシンにより多くのFEと流体を貯蔵できるようにし、一部の生産マシンでは出力スロットも解放します。",
+    "page": "upgrades/capacity-upgrade.html#capacity_upgrade",
+    "icon": "assets/icons/capacity_upgrade.png",
+    "alias": "Capacity Upgrade"
+  },
+  {
+    "id": "ultimate_capacity_upgrade",
+    "name": "アルティメット容量アップグレード",
+    "category": "アップグレードカード",
+    "summary": "貯蔵量を大幅に引き上げ、対応する機器の出力スロットをすべて一度に解放します。",
+    "page": "upgrades/ultimate-capacity-upgrade.html#ultimate_capacity_upgrade",
+    "icon": "assets/icons/ultimate_capacity_upgrade.png",
+    "alias": "Ultimate Capacity Upgrade"
+  },
+  {
+    "id": "overclock_upgrade",
+    "name": "オーバークロックアップグレード",
+    "category": "アップグレードカード",
+    "summary": "通常の機械の動作間隔を 1 ティックに短縮し、毎ティック二回実行します。",
+    "page": "upgrades/overclock-upgrade.html#overclock_upgrade",
+    "icon": "assets/icons/overclock_upgrade.png",
+    "alias": "Overclock Upgrade"
+  },
+  {
+    "id": "ultimate_overclock_upgrade",
+    "name": "アルティメットオーバークロックアップグレード",
+    "category": "アップグレードカード",
+    "summary": "消費電力を高める代わりにティックあたり10回の動作を実現し、時流の杖の強化にも使えます。",
+    "page": "upgrades/ultimate-overclock-upgrade.html#ultimate_overclock_upgrade",
+    "icon": "assets/icons/ultimate_overclock_upgrade.png",
+    "alias": "Ultimate Overclock Upgrade"
+  },
+  {
+    "id": "underclock_upgrade",
+    "name": "アンダークロックアップグレード",
+    "category": "アップグレードカード",
+    "summary": "低負荷の装置を40ティックごとに動作させ、一度の動作で消費するエネルギーを抑えます。",
+    "page": "upgrades/underclock-upgrade.html#underclock_upgrade",
+    "icon": "assets/icons/underclock_upgrade.png",
+    "alias": "Underclock Upgrade"
+  },
+  {
+    "id": "fluid_upgrade",
+    "name": "流体アップグレード",
+    "category": "アップグレードカード",
+    "summary": "一枚ごとにマシンの流体容量を倍にします。液体を継続的に供給する必要がある生産ラインに適しています。",
+    "page": "upgrades/fluid-upgrade.html#fluid_upgrade",
+    "icon": "assets/icons/fluid_upgrade.png",
+    "alias": "Fluid Upgrade"
+  },
+  {
+    "id": "fluid_storage_upgrade",
+    "name": "流体貯蔵アップグレード",
+    "category": "アップグレードカード",
+    "summary": "クリック機に内部タンクを追加し、スロット内の流体容器へ自動で補給します。",
+    "page": "upgrades/fluid-storage-upgrade.html#fluid_storage_upgrade",
+    "icon": "assets/icons/fluid_storage_upgrade.png",
+    "alias": "Fluid Storage Upgrade"
+  },
+  {
+    "id": "generator_upgrade",
+    "name": "発電機アップグレード",
+    "category": "アップグレードカード",
+    "summary": "燃料を二倍消費して、三倍の発電量を得ます。",
+    "page": "upgrades/generator-upgrade.html#generator_upgrade",
+    "icon": "assets/icons/generator_upgrade.png",
+    "alias": "Generator Upgrade"
+  },
+  {
+    "id": "range_upgrade",
+    "name": "範囲アップグレード",
+    "category": "アップグレードカード",
+    "summary": "範囲を指定できる機械の作用範囲を広げます。",
+    "page": "upgrades/range-upgrade.html#range_upgrade",
+    "icon": "assets/icons/range_upgrade.png",
+    "alias": "Range Upgrade"
+  },
+  {
+    "id": "filter_upgrade",
+    "name": "フィルターアップグレード",
+    "category": "アップグレードカード",
+    "summary": "一枚につきフィルタースロットが9個増え、より長いフィルターリストを設定できます。",
+    "page": "upgrades/filter-upgrade.html#filter_upgrade",
+    "icon": "assets/icons/filter_upgrade.png",
+    "alias": "Filter Upgrade"
+  },
+  {
+    "id": "creative_upgrade",
+    "name": "クリエイティブアップグレード",
+    "category": "アップグレードカード",
+    "summary": "対応するデバイスのエネルギー消費を免除し、オーバークロック効果も付与します。",
+    "page": "upgrades/creative-upgrade.html#creative_upgrade",
+    "icon": "assets/icons/creative_upgrade.png",
+    "alias": "Creative Upgrade"
+  },
+  {
+    "id": "fortune_upgrade",
+    "name": "幸運アップグレード",
+    "category": "アップグレードカード",
+    "summary": "ゲルの産出量やクリスタル収穫時の幸運レベルを高めます。",
+    "page": "upgrades/fortune-upgrade.html#fortune_upgrade",
+    "icon": "assets/icons/fortune_upgrade.png",
+    "alias": "Fortune Upgrade"
+  },
+  {
+    "id": "precision_upgrade",
+    "name": "精密アップグレード",
+    "category": "アップグレードカード",
+    "summary": "クリスタル育成機がシルクタッチでクリスタルを収穫できるようにします。",
+    "page": "upgrades/precision-upgrade.html#precision_upgrade",
+    "icon": "assets/icons/precision_upgrade.png",
+    "alias": "Precision Upgrade"
+  },
+  {
+    "id": "ae_acceleration_upgrade",
+    "name": "AE加速アップグレード",
+    "category": "アップグレードカード",
+    "summary": "時間加速器で AE2 デバイスを加速します。アドオンを導入するとネットワーク全体を加速できます。",
+    "page": "upgrades/ae-acceleration-upgrade.html#ae_acceleration_upgrade",
+    "icon": "assets/icons/ae_acceleration_upgrade.png",
+    "alias": "AE Acceleration Upgrade"
+  },
+  {
+    "id": "ae_crafting_read_upgrade",
+    "name": "AEクラフト読み取りアップグレード",
+    "category": "アップグレードカード",
+    "summary": "バインド先ネットワークのクラフトジョブを読み取り、ジョブがあるときだけ機械を稼働します。",
+    "page": "upgrades/ae-crafting-read-upgrade.html#ae_crafting_read_upgrade",
+    "icon": "assets/icons/ae_crafting_read_upgrade.png",
+    "alias": "AE Crafting Read Upgrade"
+  },
+  {
+    "id": "ae_output_upgrade",
+    "name": "AE出力アップグレード",
+    "category": "アップグレードカード",
+    "summary": "マシンの産物を、紐付けられたMEネットワークへ直接送り込みます。",
+    "page": "upgrades/ae-output-upgrade.html#ae_output_upgrade",
+    "icon": "assets/icons/ae_output_upgrade.png",
+    "alias": "AE Output Upgrade"
+  },
+  {
+    "id": "advanced_ae_output_upgrade",
+    "name": "上級AE出力アップグレード",
+    "category": "アップグレードカード",
+    "summary": "アイテムと流体の返送を高速化し、高スループットの生産ラインに適しています。",
+    "page": "upgrades/advanced-ae-output-upgrade.html#advanced_ae_output_upgrade",
+    "icon": "assets/icons/advanced_ae_output_upgrade.png",
+    "alias": "Advanced AE Output Upgrade"
+  },
+  {
+    "id": "ae_extraction_upgrade",
+    "name": "AE抽出アップグレード",
+    "category": "アップグレードカード",
+    "summary": "バインドしたMEネットワークから、携帯機器の流体やエネルギーを補給します。",
+    "page": "upgrades/ae-extraction-upgrade.html#ae_extraction_upgrade",
+    "icon": "assets/icons/ae_extraction_upgrade.png",
+    "alias": "AE Extraction Upgrade"
+  },
+  {
+    "id": "entity_acceleration_upgrade",
+    "name": "エンティティ加速アップグレード",
+    "category": "アップグレードカード",
+    "summary": "鍛冶によって時流ツールでエンティティを加速できるようになります。",
+    "page": "upgrades/entity-acceleration-upgrade.html#entity_acceleration_upgrade",
+    "icon": "assets/icons/entity_acceleration_upgrade.png",
+    "alias": "Entity Acceleration Upgrade"
+  },
+  {
+    "id": "essence_conversion_upgrade",
+    "name": "エッセンス変換アップグレード",
+    "category": "アップグレードカード",
+    "summary": "温室で収穫したエッセンスを、クラフトパターンに従って目的のアイテムへ変換します。",
+    "page": "upgrades/essence-conversion-upgrade.html#essence_conversion_upgrade",
+    "icon": "assets/icons/essence_conversion_upgrade.png",
+    "alias": "Essence Conversion Upgrade"
+  },
+  {
+    "id": "seed_conversion_upgrade",
+    "name": "種子変換アップグレード",
+    "category": "アップグレードカード",
+    "summary": "温室で余った種子をエッセンスに変換します。",
+    "page": "upgrades/seed-conversion-upgrade.html#seed_conversion_upgrade",
+    "icon": "assets/icons/seed_conversion_upgrade.png",
+    "alias": "Seed-to-Essence Upgrade"
+  },
+  {
+    "id": "looting_upgrade",
+    "name": "ドロップ増加アップグレード",
+    "category": "アップグレードカード",
+    "summary": "生物粉砕機や戦利品製造機の追加ドロップを増やします。",
+    "page": "upgrades/looting-upgrade.html#looting_upgrade",
+    "icon": "assets/icons/looting_upgrade.png",
+    "alias": "Looting Upgrade"
+  },
+  {
+    "id": "sharpness_upgrade",
+    "name": "ダメージ増加アップグレード",
+    "category": "アップグレードカード",
+    "summary": "生物粉砕機が一回の攻撃で与えるダメージを高めます。",
+    "page": "upgrades/sharpness-upgrade.html#sharpness_upgrade",
+    "icon": "assets/icons/sharpness_upgrade.png",
+    "alias": "Sharpness Upgrade"
+  },
+  {
+    "id": "energy_brewing_upgrade",
+    "name": "エネルギー醸造アップグレード",
+    "category": "アップグレードカード",
+    "summary": "ブレイズパウダーの代わりにFEで発展型ポーション醸造機をチャージします。",
+    "page": "upgrades/energy-brewing-upgrade.html#energy_brewing_upgrade",
+    "icon": "assets/icons/energy_brewing_upgrade.png",
+    "alias": "Energy Brewing Upgrade"
+  },
+  {
+    "id": "energy_overload_upgrade",
+    "name": "エネルギー過負荷アップグレード",
+    "category": "アップグレードカード",
+    "summary": "エネルギー送信機の一度の転送制限とティックごとの転送制限を解除します。",
+    "page": "upgrades/energy-overload-upgrade.html#energy_overload_upgrade",
+    "icon": "assets/icons/energy_overload_upgrade.png",
+    "alias": "Energy Overload Upgrade"
+  },
+  {
+    "id": "upgrade_storage",
+    "name": "アップグレードストレージ",
+    "category": "アップグレードカード",
+    "summary": "手に持って右クリックすると20スロットのアップグレードストレージが開き、各スロットにはアップグレードカードを最大64枚まで収納できます。",
+    "page": "upgrades/upgrade-storage.html#upgrade_storage",
+    "icon": "assets/icons/upgrade_storage.png",
+    "alias": "Upgrade Storage"
+  },
+  {
+    "id": "advanced_upgrade_storage",
+    "name": "上級アップグレードストレージ",
+    "category": "アップグレードカード",
+    "summary": "36個のスロットにアップグレードを収納でき、機械の画面を開くとサイドバーから直接装着できます。",
+    "page": "upgrades/upgrade-storage.html#advanced_upgrade_storage",
+    "icon": "assets/icons/advanced_upgrade_storage.png",
+    "alias": "Advanced Upgrade Storage"
+  },
+  {
+    "id": "thunderstorm_upgrade",
+    "name": "雷雨アップグレード",
+    "category": "アップグレードカード",
+    "summary": "帯電避雷針を晴天時や他のディメンションでも動作させます。",
+    "page": "upgrades/thunderstorm-upgrade.html#thunderstorm_upgrade",
+    "icon": "assets/icons/thunderstorm_upgrade.png",
+    "alias": "Thunderstorm Upgrade"
+  },
+  {
+    "id": "mixing_upgrade",
+    "name": "混合並列アップグレード",
+    "category": "アップグレードカード",
+    "summary": "流体混合機が一度に最大 8 バッチのレシピを処理できるようにします。",
+    "page": "upgrades/mixing-upgrade.html#mixing_upgrade",
+    "icon": "assets/icons/mixing_upgrade.png",
+    "alias": "Mixing Parallel Upgrade"
+  },
+  {
+    "id": "ultimate_mixing_parallel_upgrade",
+    "name": "アルティメット混合並列アップグレード",
+    "category": "アップグレードカード",
+    "summary": "入力、蓄えられたエネルギー、出力先の空き容量に応じて、実際の並列バッチ数を決めます。",
+    "page": "upgrades/ultimate-mixing-parallel-upgrade.html#ultimate_mixing_parallel_upgrade",
+    "icon": "assets/icons/ultimate_mixing_parallel_upgrade.png",
+    "alias": "Ultimate Mixing Parallel Upgrade"
+  },
+  {
+    "id": "advanced_essence_conversion_upgrade",
+    "name": "上級エッセンス変換アップグレード",
+    "category": "アップグレードカード",
+    "summary": "一枚のエッセンス変換カードに、最大 3 個のクラフトパターンをバインドします。",
+    "page": "upgrades/advanced-essence-conversion-upgrade.html#advanced_essence_conversion_upgrade",
+    "icon": "assets/icons/advanced_essence_conversion_upgrade.png",
+    "alias": "Advanced Essence Conversion Upgrade"
+  },
+  {
+    "id": "ultimate_essence_conversion_upgrade",
+    "name": "アルティメットエッセンス変換アップグレード",
+    "category": "アップグレードカード",
+    "summary": "一枚のカードで大量のパターンを管理し、鍛造前のバインドを保持します。",
+    "page": "upgrades/ultimate-essence-conversion-upgrade.html#ultimate_essence_conversion_upgrade",
+    "icon": "assets/icons/ultimate_essence_conversion_upgrade.png",
+    "alias": "Ultimate Essence Conversion Upgrade"
+  },
+  {
+    "id": "basic_time_accelerator",
+    "name": "基本型時間加速器",
+    "category": "時間マシン",
+    "summary": "時流の液体のみを消費し、デフォルトでは16倍、オーバークロック時は32倍に加速します。",
+    "page": "time/time-accelerator.html#basic_time_accelerator",
+    "icon": "assets/icons/basic_time_accelerator.png",
+    "alias": "Basic Time Accelerator"
+  },
+  {
+    "id": "advanced_time_accelerator",
+    "name": "発展型時間加速器",
+    "category": "時間マシン",
+    "summary": "FE と時流の液体を使って64倍に加速し、オーバークロック時は128倍になります。",
+    "page": "time/time-accelerator.html#advanced_time_accelerator",
+    "icon": "assets/icons/advanced_time_accelerator.png",
+    "alias": "Advanced Time Accelerator"
+  },
+  {
+    "id": "extended_time_accelerator",
+    "name": "拡張型時間加速器",
+    "category": "拡張型マシン",
+    "summary": "8個のアップグレードスロットを備え、オーバークロック時は最大1024倍に達します。",
+    "page": "time/time-accelerator.html#extended_time_accelerator",
+    "icon": "assets/icons/extended_time_accelerator.png",
+    "alias": "Extended Time Accelerator"
+  },
+  {
+    "id": "advanced_entity_accelerator",
+    "name": "発展型エンティティ加速器",
+    "category": "時間マシン",
+    "summary": "選択した区域内で生物の更新を速め、スポーンエッグで対象を絞り込みます。",
+    "page": "time/entity-accelerator.html#advanced_entity_accelerator",
+    "icon": "assets/icons/advanced_entity_accelerator.png",
+    "alias": "Advanced Entity Accelerator"
+  },
+  {
+    "id": "extended_entity_accelerator",
+    "name": "拡張型エンティティ加速器",
+    "category": "拡張型マシン",
+    "summary": "選択した区域内で生物の更新を速め、スポーンエッグで対象を絞り込みます。",
+    "page": "time/entity-accelerator.html#extended_entity_accelerator",
+    "icon": "assets/icons/extended_entity_accelerator.png",
+    "alias": "Extended Entity Accelerator"
+  },
+  {
+    "id": "time_freezer",
+    "name": "時間凍結器",
+    "category": "時間マシン",
+    "summary": "現在の次元の昼夜の時間と天候を個別に固定します。",
+    "page": "time/time-freezer.html#time_freezer",
+    "icon": "assets/icons/time_freezer.png",
+    "alias": "Time Freezer"
+  },
+  {
+    "id": "extended_time_freezer",
+    "name": "拡張型時間凍結器",
+    "category": "拡張型マシン",
+    "summary": "現在の次元の昼夜の時間と天候を個別に固定します。",
+    "page": "time/time-freezer.html#extended_time_freezer",
+    "icon": "assets/icons/extended_time_freezer.png",
+    "alias": "Extended Time Freezer"
+  },
+  {
+    "id": "concentrated_solar_panel",
+    "name": "集光ソーラーパネル",
+    "category": "時間マシン",
+    "summary": "光量に応じて発電し、一時的に使い切れないFEを内蔵バッファーに蓄えます。",
+    "page": "time/solar-panels.html#concentrated_solar_panel",
+    "icon": "assets/icons/concentrated_solar_panel.png",
+    "alias": "Concentrated Solar Panel"
+  },
+  {
+    "id": "singularity_solar_panel",
+    "name": "特異点ソーラーパネル",
+    "category": "時間マシン",
+    "summary": "光量に応じて発電し、一時的に使い切れないFEを内蔵バッファーに蓄えます。",
+    "page": "time/solar-panels.html#singularity_solar_panel",
+    "icon": "assets/icons/singularity_solar_panel.png",
+    "alias": "Singularity Solar Panel"
+  },
+  {
+    "id": "stellar_fusion_solar_panel",
+    "name": "恒星核融合ソーラーパネル",
+    "category": "時間マシン",
+    "summary": "光量に応じて発電し、一時的に使い切れないFEを内蔵バッファーに蓄えます。",
+    "page": "time/solar-panels.html#stellar_fusion_solar_panel",
+    "icon": "assets/icons/stellar_fusion_solar_panel.png",
+    "alias": "Stellar Fusion Solar Panel"
+  },
+  {
+    "id": "dimensional_collapse_solar_panel",
+    "name": "次元崩壊ソーラーパネル",
+    "category": "時間マシン",
+    "summary": "光量に応じて発電し、一時的に使い切れないFEを内蔵バッファーに蓄えます。",
+    "page": "time/solar-panels.html#dimensional_collapse_solar_panel",
+    "icon": "assets/icons/dimensional_collapse_solar_panel.png",
+    "alias": "Dimensional Collapse Solar Panel"
+  },
+  {
+    "id": "creative_solar_panel",
+    "name": "クリエイティブソーラーパネル",
+    "category": "時間マシン",
+    "summary": "光量に応じて発電し、一時的に使い切れないFEを内蔵バッファーに蓄えます。",
+    "page": "time/solar-panels.html#creative_solar_panel",
+    "icon": "assets/icons/creative_solar_panel.png",
+    "alias": "Creative Solar Panel"
+  },
+  {
+    "id": "advanced_bio_crusher",
+    "name": "発展型生物粉砕機",
+    "category": "自動化マシン",
+    "summary": "FakePlayer の攻撃で戦利品を集め、経験値を経験値流体に変換します。",
+    "page": "machines/bio-crusher.html#advanced_bio_crusher",
+    "icon": "assets/icons/advanced_bio_crusher.png",
+    "alias": "Advanced Bio Crusher"
+  },
+  {
+    "id": "extended_bio_crusher",
+    "name": "拡張型生物粉砕機",
+    "category": "拡張型マシン",
+    "summary": "FakePlayer の攻撃で戦利品を集め、経験値を経験値流体に変換します。",
+    "page": "machines/bio-crusher.html#extended_bio_crusher",
+    "icon": "assets/icons/extended_bio_crusher.png",
+    "alias": "Extended Bio Crusher"
+  },
+  {
+    "id": "advanced_bio_extractor",
+    "name": "発展型生物抽出機",
+    "category": "自動化マシン",
+    "summary": "生きた生物から牛乳、羊毛、卵などの資源を採取します。",
+    "page": "machines/bio-extractor.html#advanced_bio_extractor",
+    "icon": "assets/icons/advanced_bio_extractor.png",
+    "alias": "Advanced Bio Extractor"
+  },
+  {
+    "id": "extended_bio_extractor",
+    "name": "拡張型生物抽出機",
+    "category": "拡張型マシン",
+    "summary": "生きた生物から牛乳、羊毛、卵などの資源を採取します。",
+    "page": "machines/bio-extractor.html#extended_bio_extractor",
+    "icon": "assets/icons/extended_bio_extractor.png",
+    "alias": "Extended Bio Extractor"
+  },
+  {
+    "id": "advanced_gel_generator",
+    "name": "発展型ゲル生成機",
+    "category": "自動化マシン",
+    "summary": "投入したアイテムに応じてゲルの産物を生成し、幸運アップグレードに対応します。",
+    "page": "machines/gel-generator.html#advanced_gel_generator",
+    "icon": "assets/icons/advanced_gel_generator.png",
+    "alias": "Advanced Gel Generator"
+  },
+  {
+    "id": "extended_gel_generator",
+    "name": "拡張型ゲル生成機",
+    "category": "拡張型マシン",
+    "summary": "投入したアイテムに応じてゲルの産物を生成し、幸運アップグレードに対応します。",
+    "page": "machines/gel-generator.html#extended_gel_generator",
+    "icon": "assets/icons/extended_gel_generator.png",
+    "alias": "Extended Gel Generator"
+  },
+  {
+    "id": "basic_glue_activator",
+    "name": "基本型粘着活性機",
+    "category": "自動化マシン",
+    "summary": "範囲内で休眠しているJDTおよびJDTEのゲルへ自動で餌を与えます。",
+    "page": "machines/glue-activator.html#basic_glue_activator",
+    "icon": "assets/icons/basic_glue_activator.png",
+    "alias": "Basic Glue Activator"
+  },
+  {
+    "id": "advanced_glue_activator",
+    "name": "発展型粘着活性機",
+    "category": "自動化マシン",
+    "summary": "範囲内で休眠しているJDTおよびJDTEのゲルへ自動で餌を与えます。",
+    "page": "machines/glue-activator.html#advanced_glue_activator",
+    "icon": "assets/icons/advanced_glue_activator.png",
+    "alias": "Advanced Glue Activator"
+  },
+  {
+    "id": "extended_glue_activator",
+    "name": "拡張型粘着活性機",
+    "category": "拡張型マシン",
+    "summary": "範囲内で休眠しているJDTおよびJDTEのゲルへ自動で餌を与えます。",
+    "page": "machines/glue-activator.html#extended_glue_activator",
+    "icon": "assets/icons/extended_glue_activator.png",
+    "alias": "Extended Glue Activator"
+  },
+  {
+    "id": "basic_fluid_stabilizer",
+    "name": "基本型流体安定器",
+    "category": "自動化マシン",
+    "summary": "触媒を使ってワールド内の流体源ブロックを変換します。",
+    "page": "machines/fluid-stabilizer.html#basic_fluid_stabilizer",
+    "icon": "assets/icons/basic_fluid_stabilizer.png",
+    "alias": "Basic Fluid Stabilizer"
+  },
+  {
+    "id": "advanced_fluid_stabilizer",
+    "name": "発展型流体安定器",
+    "category": "自動化マシン",
+    "summary": "触媒を使ってワールド内の流体源ブロックを変換します。",
+    "page": "machines/fluid-stabilizer.html#advanced_fluid_stabilizer",
+    "icon": "assets/icons/advanced_fluid_stabilizer.png",
+    "alias": "Advanced Fluid Stabilizer"
+  },
+  {
+    "id": "extended_fluid_stabilizer",
+    "name": "拡張型流体安定器",
+    "category": "拡張型マシン",
+    "summary": "触媒を使ってワールド内の流体源ブロックを変換します。",
+    "page": "machines/fluid-stabilizer.html#extended_fluid_stabilizer",
+    "icon": "assets/icons/extended_fluid_stabilizer.png",
+    "alias": "Extended Fluid Stabilizer"
+  },
+  {
+    "id": "advanced_fluid_mixer",
+    "name": "発展型流体混合機",
+    "category": "自動化マシン",
+    "summary": "機械内で流体を混合し、水と触媒を使って時流の液体を生産できます。",
+    "page": "machines/fluid-mixer.html#advanced_fluid_mixer",
+    "icon": "assets/icons/advanced_fluid_mixer.png",
+    "alias": "Advanced Fluid Mixer"
+  },
+  {
+    "id": "extended_fluid_mixer",
+    "name": "拡張型流体混合機",
+    "category": "拡張型マシン",
+    "summary": "機械内で流体を混合し、水と触媒を使って時流の液体を生産できます。",
+    "page": "machines/fluid-mixer.html#extended_fluid_mixer",
+    "icon": "assets/icons/extended_fluid_mixer.png",
+    "alias": "Extended Fluid Mixer"
+  },
+  {
+    "id": "advanced_infusion_machine",
+    "name": "発展型注入機",
+    "category": "自動化マシン",
+    "summary": "アイテムに流体を注入して、生命のリンゴやスポーンエッグを作成します。",
+    "page": "machines/infusion-machine.html#advanced_infusion_machine",
+    "icon": "assets/icons/advanced_infusion_machine.png",
+    "alias": "Advanced Infusion Machine"
+  },
+  {
+    "id": "extended_infusion_machine",
+    "name": "拡張型注入機",
+    "category": "拡張型マシン",
+    "summary": "アイテムに流体を注入して、生命のリンゴやスポーンエッグを作成します。",
+    "page": "machines/infusion-machine.html#extended_infusion_machine",
+    "icon": "assets/icons/extended_infusion_machine.png",
+    "alias": "Extended Infusion Machine"
+  },
+  {
+    "id": "advanced_potion_brewer",
+    "name": "発展型ポーション醸造機",
+    "category": "自動化マシン",
+    "summary": "醸造材料を順番に追加し、多段階のポーション醸造を自動で完了します。",
+    "page": "machines/potion-brewer.html#advanced_potion_brewer",
+    "icon": "assets/icons/advanced_potion_brewer.png",
+    "alias": "Advanced Potion Brewer"
+  },
+  {
+    "id": "loot_fabricator",
+    "name": "戦利品製造機",
+    "category": "自動化マシン",
+    "summary": "再利用可能なスポーンエッグのテンプレートで、対応する生物のドロップアイテムを生産します。",
+    "page": "machines/loot-fabricator.html#loot_fabricator",
+    "icon": "assets/icons/loot_fabricator.png",
+    "alias": "Loot Fabricator"
+  },
+  {
+    "id": "advanced_life_extractor",
+    "name": "発展型生命抽出機",
+    "category": "自動化マシン",
+    "summary": "対象の残り体力に応じて生命流体を抽出し、戦利品は生成しません。",
+    "page": "machines/life-extractor.html#advanced_life_extractor",
+    "icon": "assets/icons/advanced_life_extractor.png",
+    "alias": "Advanced Life Extractor"
+  },
+  {
+    "id": "extended_life_extractor",
+    "name": "拡張型生命抽出機",
+    "category": "拡張型マシン",
+    "summary": "対象の残り体力に応じて生命流体を抽出し、戦利品は生成しません。",
+    "page": "machines/life-extractor.html#extended_life_extractor",
+    "icon": "assets/icons/extended_life_extractor.png",
+    "alias": "Extended Life Extractor"
+  },
+  {
+    "id": "life_breeder",
+    "name": "生命繁殖機",
+    "category": "自動化マシン",
+    "summary": "動物への自動給餌、繁殖、成長促進を行い、周囲の産物を回収します。",
+    "page": "machines/life-breeder.html#life_breeder",
+    "icon": "assets/icons/life_breeder.png",
+    "alias": "Life Breeder"
+  },
+  {
+    "id": "life_synthesis_vat",
+    "name": "生命合成槽",
+    "category": "自動化マシン",
+    "summary": "培養材料をまとめて処理し、生命流体を継続的に生産します。",
+    "page": "machines/life-synthesis-vat.html#life_synthesis_vat",
+    "icon": "assets/icons/life_synthesis_vat.png",
+    "alias": "Life Synthesis Vat"
+  },
+  {
+    "id": "greenhouse",
+    "name": "温室",
+    "category": "自動化マシン",
+    "summary": "再利用可能な作物・花・苗木をテンプレートとして入れると、産物を自動で生産します。",
+    "page": "machines/greenhouse.html#greenhouse",
+    "icon": "assets/icons/greenhouse.png",
+    "alias": "Greenhouse"
+  },
+  {
+    "id": "large_greenhouse",
+    "name": "大型温室",
+    "category": "自動化マシン",
+    "summary": "12個のテンプレートスロットで並行栽培し、すべての作物が一つの出力インベントリを共有します。",
+    "page": "machines/large-greenhouse.html#large_greenhouse",
+    "icon": "assets/icons/large_greenhouse.png",
+    "alias": "Large Greenhouse"
+  },
+  {
+    "id": "mineral_extractor",
+    "name": "鉱物抽出機",
+    "category": "自動化マシン",
+    "summary": "鉱物調査記録に記録されたバイオームに基づいて鉱石を生成します。基本生産にはFEだけが必要です。",
+    "page": "machines/mineral-extractor.html#mineral_extractor",
+    "icon": "assets/icons/mineral_extractor.png",
+    "alias": "Mineral Extractor"
+  },
+  {
+    "id": "large_mineral_extractor",
+    "name": "大型鉱物抽出機",
+    "category": "自動化マシン",
+    "summary": "四つの鉱物調査記録を統合し、一つの構造物で集中的に鉱物を抽出します。",
+    "page": "machines/large-mineral-extractor.html#large_mineral_extractor",
+    "icon": "assets/icons/large_mineral_extractor.png",
+    "alias": "Large Mineral Extractor"
+  },
+  {
+    "id": "bio_factory",
+    "name": "バイオ工場",
+    "category": "自動化マシン",
+    "summary": "動物や蜂のサンプルからアイテムと流体を生産します。世界で飼育する必要はありません。",
+    "page": "machines/bio-factory.html#bio_factory",
+    "icon": "assets/icons/bio_factory.png",
+    "alias": "Bio Factory"
+  },
+  {
+    "id": "crystal_incubator",
+    "name": "クリスタル育成機",
+    "category": "自動化マシン",
+    "summary": "結晶の芽の成長を速め、成熟した結晶クラスターを自動収穫します。",
+    "page": "machines/crystal-incubator.html#crystal_incubator",
+    "icon": "assets/icons/crystal_incubator.png",
+    "alias": "Crystal Incubator"
+  },
+  {
+    "id": "charged_lightning_rod",
+    "name": "帯電避雷針",
+    "category": "自動化マシン",
+    "summary": "FEを消費して実際の落雷を発生させ、雷の映像とサウンドを個別にオン・オフできます。",
+    "page": "machines/charged-lightning-rod.html#charged_lightning_rod",
+    "icon": "assets/icons/charged_lightning_rod.png",
+    "alias": "Charged Lightning Rod"
+  },
+  {
+    "id": "extended_clicker",
+    "name": "拡張型クリック機",
+    "category": "拡張型マシン",
+    "summary": "手に持ったアイテムの使用をシミュレートし、流体貯蔵アップグレードの装着に対応しています。",
+    "page": "extended/extended-machines.html#extended_clicker",
+    "icon": "assets/icons/extended_clicker.png",
+    "alias": "Extended Clicker T2"
+  },
+  {
+    "id": "extended_generator",
+    "name": "拡張型固体燃料発電機",
+    "category": "拡張型マシン",
+    "summary": "固体燃料を使って発電し、発電機アップグレードに対応しています。",
+    "page": "extended/extended-machines.html#extended_generator",
+    "icon": "assets/icons/extended_generator.png",
+    "alias": "Extended Coal Generator"
+  },
+  {
+    "id": "extended_experience_holder",
+    "name": "拡張型経験値貯蓄機",
+    "category": "拡張型マシン",
+    "summary": "近くの経験値を収集し、所有者と対象レベルの設定に従ってプレイヤーへ経験値を還元します。",
+    "page": "extended/extended-machines.html#extended_experience_holder",
+    "icon": "assets/icons/extended_experience_holder.png",
+    "alias": "Extended Experience Holder"
+  },
+  {
+    "id": "extended_fluid_generator",
+    "name": "拡張型液体燃料発電機",
+    "category": "拡張型マシン",
+    "summary": "液体燃料を消費して発電し、8個のアップグレードスロットを備えています。",
+    "page": "extended/extended-machines.html#extended_fluid_generator",
+    "icon": "assets/icons/extended_fluid_generator.png",
+    "alias": "Extended Fluid Generator"
+  },
+  {
+    "id": "extended_block_breaker",
+    "name": "拡張型ブロック破壊機",
+    "category": "拡張型マシン",
+    "summary": "選択範囲内の対象ブロックを自動で破壊します。",
+    "page": "extended/extended-machines.html#extended_block_breaker",
+    "icon": "assets/icons/extended_block_breaker.png",
+    "alias": "Extended Block Breaker T2"
+  },
+  {
+    "id": "extended_block_placer",
+    "name": "拡張型ブロック設置機",
+    "category": "拡張型マシン",
+    "summary": "選択範囲内に、入力スロットのブロックを設置します。",
+    "page": "extended/extended-machines.html#extended_block_placer",
+    "icon": "assets/icons/extended_block_placer.png",
+    "alias": "Extended Block Placer T2"
+  },
+  {
+    "id": "extended_block_swapper",
+    "name": "拡張型交換機",
+    "category": "拡張型マシン",
+    "summary": "選択範囲内の対象ブロックを指定したブロックに置き換えます。",
+    "page": "extended/extended-machines.html#extended_block_swapper",
+    "icon": "assets/icons/extended_block_swapper.png",
+    "alias": "Extended Block Swapper T2"
+  },
+  {
+    "id": "extended_dropper",
+    "name": "拡張型ドロッパー",
+    "category": "拡張型マシン",
+    "summary": "設定した条件に従って、アイテムをワールドへ投げ出します。",
+    "page": "extended/extended-machines.html#extended_dropper",
+    "icon": "assets/icons/extended_dropper.png",
+    "alias": "Extended Dropper T2"
+  },
+  {
+    "id": "extended_sensor",
+    "name": "拡張型センサー",
+    "category": "拡張型マシン",
+    "summary": "選択範囲内の対象を検出し、レッドストーン機器と連動します。",
+    "page": "extended/extended-machines.html#extended_sensor",
+    "icon": "assets/icons/extended_sensor.png",
+    "alias": "Extended Sensor T2"
+  },
+  {
+    "id": "extended_fluid_collector",
+    "name": "拡張型液体収集機",
+    "category": "拡張型マシン",
+    "summary": "選択範囲内から流体源ブロックを収集します。",
+    "page": "extended/extended-machines.html#extended_fluid_collector",
+    "icon": "assets/icons/extended_fluid_collector.png",
+    "alias": "Extended Fluid Collector T2"
+  },
+  {
+    "id": "extended_fluid_placer",
+    "name": "拡張型液体配置機",
+    "category": "拡張型マシン",
+    "summary": "タンク内の流体をワールドに設置します。",
+    "page": "extended/extended-machines.html#extended_fluid_placer",
+    "icon": "assets/icons/extended_fluid_placer.png",
+    "alias": "Extended Fluid Placer T2"
+  },
+  {
+    "id": "extended_upgrade",
+    "name": "拡張アップグレード",
+    "category": "拡張型マシン",
+    "summary": "アップグレードカードを手に持ち、対応するマシンを右クリックすると、その場で拡張版に変換されます。",
+    "page": "extended/extended-upgrade.html#extended_upgrade",
+    "icon": "assets/icons/extended_upgrade.png",
+    "alias": "Extended Upgrade"
+  },
+  {
+    "id": "basic_item_sender",
+    "name": "基本型アイテム送信機",
+    "category": "物流とエネルギー",
+    "summary": "作用範囲内の対象コンテナへアイテムを届けます。",
+    "page": "logistics/item-sender.html#basic_item_sender",
+    "icon": "assets/icons/basic_item_sender.png",
+    "alias": "Basic Item Sender"
+  },
+  {
+    "id": "advanced_item_sender",
+    "name": "発展型アイテム送信機",
+    "category": "物流とエネルギー",
+    "summary": "作用範囲内の対象コンテナへアイテムを届けます。",
+    "page": "logistics/item-sender.html#advanced_item_sender",
+    "icon": "assets/icons/advanced_item_sender.png",
+    "alias": "Advanced Item Sender"
+  },
+  {
+    "id": "extended_item_sender",
+    "name": "拡張型アイテム送信機",
+    "category": "拡張型マシン",
+    "summary": "作用範囲内の対象コンテナへアイテムを届けます。",
+    "page": "logistics/item-sender.html#extended_item_sender",
+    "icon": "assets/icons/extended_item_sender.png",
+    "alias": "Extended Item Sender"
+  },
+  {
+    "id": "basic_item_receiver",
+    "name": "基本型アイテム受信機",
+    "category": "物流とエネルギー",
+    "summary": "作用範囲内の対象コンテナからアイテムを取り込みます。",
+    "page": "logistics/item-receiver.html#basic_item_receiver",
+    "icon": "assets/icons/basic_item_receiver.png",
+    "alias": "Basic Item Receiver"
+  },
+  {
+    "id": "advanced_item_receiver",
+    "name": "発展型アイテム受信機",
+    "category": "物流とエネルギー",
+    "summary": "作用範囲内の対象コンテナからアイテムを取り込みます。",
+    "page": "logistics/item-receiver.html#advanced_item_receiver",
+    "icon": "assets/icons/advanced_item_receiver.png",
+    "alias": "Advanced Item Receiver"
+  },
+  {
+    "id": "extended_item_receiver",
+    "name": "拡張型アイテム受信機",
+    "category": "拡張型マシン",
+    "summary": "作用範囲内の対象コンテナからアイテムを取り込みます。",
+    "page": "logistics/item-receiver.html#extended_item_receiver",
+    "icon": "assets/icons/extended_item_receiver.png",
+    "alias": "Extended Item Receiver"
+  },
+  {
+    "id": "basic_fluid_sender",
+    "name": "基本型流体送信機",
+    "category": "物流とエネルギー",
+    "summary": "近くのコンテナへ流体を送り、流体の集中供給に適しています。",
+    "page": "logistics/fluid-sender.html#basic_fluid_sender",
+    "icon": "assets/icons/basic_fluid_sender.png",
+    "alias": "Basic Fluid Sender"
+  },
+  {
+    "id": "advanced_fluid_sender",
+    "name": "発展型流体送信機",
+    "category": "物流とエネルギー",
+    "summary": "近くのコンテナへ流体を送り、流体の集中供給に適しています。",
+    "page": "logistics/fluid-sender.html#advanced_fluid_sender",
+    "icon": "assets/icons/advanced_fluid_sender.png",
+    "alias": "Advanced Fluid Sender"
+  },
+  {
+    "id": "extended_fluid_sender",
+    "name": "拡張型流体送信機",
+    "category": "拡張型マシン",
+    "summary": "近くのコンテナへ流体を送り、流体の集中供給に適しています。",
+    "page": "logistics/fluid-sender.html#extended_fluid_sender",
+    "icon": "assets/icons/extended_fluid_sender.png",
+    "alias": "Extended Fluid Sender"
+  },
+  {
+    "id": "basic_fluid_receiver",
+    "name": "基本型流体受信機",
+    "category": "物流とエネルギー",
+    "summary": "近くのコンテナから流体を汲み出し、マシンのタンクへ集めます。",
+    "page": "logistics/fluid-receiver.html#basic_fluid_receiver",
+    "icon": "assets/icons/basic_fluid_receiver.png",
+    "alias": "Basic Fluid Receiver"
+  },
+  {
+    "id": "advanced_fluid_receiver",
+    "name": "発展型流体受信機",
+    "category": "物流とエネルギー",
+    "summary": "近くのコンテナから流体を汲み出し、マシンのタンクへ集めます。",
+    "page": "logistics/fluid-receiver.html#advanced_fluid_receiver",
+    "icon": "assets/icons/advanced_fluid_receiver.png",
+    "alias": "Advanced Fluid Receiver"
+  },
+  {
+    "id": "extended_fluid_receiver",
+    "name": "拡張型流体受信機",
+    "category": "拡張型マシン",
+    "summary": "近くのコンテナから流体を汲み出し、マシンのタンクへ集めます。",
+    "page": "logistics/fluid-receiver.html#extended_fluid_receiver",
+    "icon": "assets/icons/extended_fluid_receiver.png",
+    "alias": "Extended Fluid Receiver"
+  },
+  {
+    "id": "advanced_item_collector",
+    "name": "発展型アイテム収集機",
+    "category": "物流とエネルギー",
+    "summary": "近くのドロップアイテムを収集し、アイテムをMEネットワークへ直接送り込むこともできます。",
+    "page": "logistics/item-collector.html#advanced_item_collector",
+    "icon": "assets/icons/advanced_item_collector.png",
+    "alias": "Advanced Item Collector"
+  },
+  {
+    "id": "advanced_energy_transmitter",
+    "name": "発展型エネルギー送信機",
+    "category": "物流とエネルギー",
+    "summary": "選択範囲内の機器へ FE を分配し、次元を越えてプレイヤーの装備を充電することもできます。",
+    "page": "logistics/energy-transmitter.html#advanced_energy_transmitter",
+    "icon": "assets/icons/advanced_energy_transmitter.png",
+    "alias": "Advanced Energy Transmitter"
+  },
+  {
+    "id": "factory_packer",
+    "name": "工場梱包機",
+    "category": "物流とエネルギー",
+    "summary": "工場の区域を選択してパッケージにまとめ、機械のデータごと移設できます。",
+    "page": "logistics/factory-packer.html#factory_packer",
+    "icon": "assets/icons/factory_packer.png",
+    "alias": "Factory Packer"
+  },
+  {
+    "id": "entity_suppressor",
+    "name": "エンティティ抑制器",
+    "category": "物流とエネルギー",
+    "summary": "区域内のエンティティの更新、スポーン、レンダリングを制御します。",
+    "page": "logistics/entity-suppressor.html#entity_suppressor",
+    "icon": "assets/icons/entity_suppressor.png",
+    "alias": "Entity Suppressor"
+  },
+  {
+    "id": "range_blocker",
+    "name": "範囲遮断器",
+    "category": "物流とエネルギー",
+    "summary": "エンティティが境界を越えるのを制限し、マグネットによる吸引や局所的なサウンドを遮断します。",
+    "page": "logistics/range-blocker.html#range_blocker",
+    "icon": "assets/icons/range_blocker.png",
+    "alias": "Range Blocker"
+  },
+  {
+    "id": "creative_energy_cell",
+    "name": "クリエイティブエネルギーセル",
+    "category": "物流とエネルギー",
+    "summary": "六面で隣接する機器に無限のFEを供給します。ダスクタイドゲルまたは遺跡の隠しチェストから入手できます。",
+    "page": "logistics/creative-energy-cell.html#creative_energy_cell",
+    "icon": "assets/icons/creative_energy_cell.png",
+    "alias": "Creative Energy Cell"
+  },
+  {
+    "id": "eclipsealloy_wrench",
+    "name": "エクリプス合金のレンチ",
+    "category": "ツールと材料",
+    "summary": "機械の回転や取り外し、範囲の選択、機械設定の一括調整ができます。",
+    "page": "items/eclipsealloy-wrench.html#eclipsealloy_wrench",
+    "icon": "assets/icons/eclipsealloy_wrench.png",
+    "alias": "Eclipse Alloy Wrench"
+  },
+  {
+    "id": "advanced_machine_settings_copier",
+    "name": "発展型機械設定コピー機",
+    "category": "ツールと材料",
+    "summary": "機械の設定をコピーし、コピー先の機械に合わせて不足するアップグレードカードを補い、余分なカードを返却します。",
+    "page": "items/eclipsealloy-wrench.html#advanced_machine_settings_copier",
+    "icon": "assets/icons/advanced_machine_settings_copier.png",
+    "alias": "Advanced Machine Settings Copier"
+  },
+  {
+    "id": "ultimate_time_wand",
+    "name": "アルティメット時流の杖",
+    "category": "ツールと材料",
+    "summary": "単一の対象を手動で加速し、アップグレードカードで倍率の上限を引き上げられます。",
+    "page": "items/ultimate-time-wand.html#ultimate_time_wand",
+    "icon": "assets/icons/ultimate_time_wand.png",
+    "alias": "Ultimate Time Wand"
+  },
+  {
+    "id": "time_multitool",
+    "name": "多機能時流ツール",
+    "category": "ツールと材料",
+    "summary": "一つのツールで採掘、伐採、シャベル作業、耕作をこなし、ブロックごとに時流の液体を消費します。",
+    "page": "items/time-multitool.html#time_multitool",
+    "icon": "assets/icons/time_multitool.png",
+    "alias": "Time Multitool"
+  },
+  {
+    "id": "ultimate_portal_gun",
+    "name": "アルティメットポータルガン",
+    "category": "ツールと材料",
+    "summary": "複数の転送ポイントを保存し、座標を編集して次元間を移動できます。",
+    "page": "items/ultimate-portal-gun.html#ultimate_portal_gun",
+    "icon": "assets/icons/ultimate_portal_gun.png",
+    "alias": "Ultimate Portal Gun"
+  },
+  {
+    "id": "big_fluid_tank",
+    "name": "大型流体タンク",
+    "category": "ツールと材料",
+    "summary": "流体を携帯して保管し、自動補給する対象の装備を選択できます。",
+    "page": "items/big-fluid-tank.html#big_fluid_tank",
+    "icon": "assets/icons/big_fluid_tank.png",
+    "alias": "Big Fluid Tank"
+  },
+  {
+    "id": "large_fuel_canister",
+    "name": "大型燃料用容器",
+    "category": "ツールと材料",
+    "summary": "より多くの燃料を持ち歩け、携帯用発電機と組み合わせて使えます。",
+    "page": "items/large-fuel-canister.html#large_fuel_canister",
+    "icon": "assets/icons/large_fuel_canister.png",
+    "alias": "Large Fuel Canister"
+  },
+  {
+    "id": "large_pocket_generator",
+    "name": "大型携帯用発電機",
+    "category": "ツールと材料",
+    "summary": "携帯できる燃料で発電し、蓄電容量は基本版の四倍です。",
+    "page": "items/large-pocket-generator.html#large_pocket_generator",
+    "icon": "assets/icons/large_pocket_generator.png",
+    "alias": "Large Pocket Generator"
+  },
+  {
+    "id": "large_potion_canister",
+    "name": "大型ポーション用容器",
+    "category": "ツールと材料",
+    "summary": "一つの容器で最大4,000 mBのポーションを持ち運べます。",
+    "page": "items/large-potion-canister.html#large_potion_canister",
+    "icon": "assets/icons/large_potion_canister.png",
+    "alias": "Large Potion Canister"
+  },
+  {
+    "id": "mineral_survey",
+    "name": "鉱物調査記録",
+    "category": "ツールと材料",
+    "summary": "現在のバイオームの鉱物構成を記録し、抽出機の生産の根拠とします。",
+    "page": "items/mineral-survey.html#mineral_survey",
+    "icon": "assets/icons/mineral_survey.png",
+    "alias": "Mineral Survey"
+  },
+  {
+    "id": "crafting_pattern",
+    "name": "クラフトパターン",
+    "category": "ツールと材料",
+    "summary": "九マスにレシピを記録し、金床でエッセンス変換アップグレードに紐付けます。",
+    "page": "items/crafting-pattern.html#crafting_pattern",
+    "icon": "assets/icons/crafting_pattern.png",
+    "alias": "Crafting Pattern"
+  },
+  {
+    "id": "time_fluid_catalyst",
+    "name": "時流の液体触媒",
+    "category": "ツールと材料",
+    "summary": "流体安定器や流体混合機で、水を時流の液体に変換します。",
+    "page": "items/time-fluid-catalyst.html#time_fluid_catalyst",
+    "icon": "assets/icons/time_fluid_catalyst.png",
+    "alias": "Time Fluid Catalyst"
+  },
+  {
+    "id": "life_apple",
+    "name": "生命のリンゴ",
+    "category": "ツールと材料",
+    "summary": "リンゴから注入して作られ、食べると体力と防御のステータスを永続的に強化します。",
+    "page": "items/life-apple.html#life_apple",
+    "icon": "assets/icons/life_apple.png",
+    "alias": "Life Apple"
+  },
+  {
+    "id": "life_fluid_bucket",
+    "name": "生命流体入りバケツ",
+    "category": "ツールと材料",
+    "summary": "生命流体を運び、注入機、生命ゲル、クローン培養チャンバーへ供給します。",
+    "page": "items/life-fluid-bucket.html#life_fluid_bucket",
+    "icon": "assets/icons/life_fluid_bucket.png",
+    "alias": "Life Fluid Bucket"
+  },
+  {
+    "id": "wither_essence",
+    "name": "ウィザーエッセンス",
+    "category": "ツールと材料",
+    "summary": "生物粉砕機でBOSSエッセンスを入手し、特殊なスポーンエッグの材料にします。",
+    "page": "items/boss-essences.html#wither_essence",
+    "icon": "assets/icons/wither_essence.png",
+    "alias": "Wither Essence"
+  },
+  {
+    "id": "ender_dragon_essence",
+    "name": "エンダードラゴンエッセンス",
+    "category": "ツールと材料",
+    "summary": "生物粉砕機でBOSSエッセンスを入手し、特殊なスポーンエッグの材料にします。",
+    "page": "items/boss-essences.html#ender_dragon_essence",
+    "icon": "assets/icons/ender_dragon_essence.png",
+    "alias": "Ender Dragon Essence"
+  },
+  {
+    "id": "elder_guardian_essence",
+    "name": "エルダーガーディアンエッセンス",
+    "category": "ツールと材料",
+    "summary": "生物粉砕機でBOSSエッセンスを入手し、特殊なスポーンエッグの材料にします。",
+    "page": "items/boss-essences.html#elder_guardian_essence",
+    "icon": "assets/icons/elder_guardian_essence.png",
+    "alias": "Elder Guardian Essence"
+  },
+  {
+    "id": "wither_spawn_egg",
+    "name": "ウィザーのスポーンエッグ",
+    "category": "ツールと材料",
+    "summary": "エッセンスを注入してスポーンエッグを作り、戦利品製造機で繰り返し使用できるようにします。",
+    "page": "items/spawn-eggs.html#wither_spawn_egg",
+    "icon": "assets/icons/wither_spawn_egg.png",
+    "alias": "Wither Spawn Egg"
+  },
+  {
+    "id": "ender_dragon_spawn_egg",
+    "name": "エンダードラゴンのスポーンエッグ",
+    "category": "ツールと材料",
+    "summary": "エッセンスを注入してスポーンエッグを作り、戦利品製造機で繰り返し使用できるようにします。",
+    "page": "items/spawn-eggs.html#ender_dragon_spawn_egg",
+    "icon": "assets/icons/ender_dragon_spawn_egg.png",
+    "alias": "Ender Dragon Spawn Egg"
+  },
+  {
+    "id": "repair_talisman",
+    "name": "修復のタリスマン",
+    "category": "ツールと材料",
+    "summary": "インベントリ内の蓄電アイテムからエネルギーを取り出し、損傷した装備を定期的に修復します。",
+    "page": "items/repair-talisman.html#repair_talisman",
+    "icon": "assets/icons/repair_talisman.png",
+    "alias": "Repair Talisman"
+  },
+  {
+    "id": "factory_package",
+    "name": "工場パッケージ",
+    "category": "ツールと材料",
+    "summary": "梱包済みの工場を保存し、プレビューして回転させたうえで新しい場所に設置できます。",
+    "page": "items/factory-package.html#factory_package",
+    "icon": "assets/icons/factory_package.png",
+    "alias": "Factory Package"
+  },
+  {
+    "id": "xingye_fumo",
+    "name": "シンイエのぬいぐるみ",
+    "category": "ツールと材料",
+    "summary": "装飾用のぬいぐるみ",
+    "page": "items.html#xingye_fumo",
+    "icon": "assets/icons/xingye_fumo.png",
+    "alias": "Xingye Fumo"
+  },
+  {
+    "id": "cainiaoyo_fumo",
+    "name": "ユンユーワンのぬいぐるみ",
+    "category": "ツールと材料",
+    "summary": "装飾用のぬいぐるみ",
+    "page": "items.html#cainiaoyo_fumo",
+    "icon": "assets/icons/cainiaoyo_fumo.png",
+    "alias": "Yunyouwan Fumo"
+  },
+  {
+    "id": "maiqilin_fumo",
+    "name": "マイチーリンのぬいぐるみ",
+    "category": "ツールと材料",
+    "summary": "装飾用のぬいぐるみ",
+    "page": "items.html#maiqilin_fumo",
+    "icon": "assets/icons/maiqilin_fumo.png",
+    "alias": "Maiqilin Fumo"
+  },
+  {
+    "id": "engineering_journal",
+    "name": "ゲル工学の手記",
+    "category": "ツールと材料",
+    "summary": "手記を携帯して、アイテムのレシピやデモ、実践レッスンを確認できます。",
+    "page": "items/guide.html#engineering_journal",
+    "icon": "assets/icons/engineering_journal.png",
+    "alias": "Goo Field Notes"
+  },
+  {
+    "id": "rockmarrow_goo",
+    "name": "ロックマロウゲル",
+    "category": "ゲル工学",
+    "summary": "JDTの材料ブロックで新しい合金を生産したり、鉱石を育てて繰り返し収穫できる母岩にしたりできます。",
+    "page": "goo/rockmarrow-goo.html#rockmarrow_goo",
+    "icon": "assets/icons/rockmarrow_goo.png",
+    "alias": "Rockmarrow Goo"
+  },
+  {
+    "id": "embercalyx_goo",
+    "name": "エンバーカリックスゲル",
+    "category": "ゲル工学",
+    "summary": "JDTの材料ブロックで新しい合金を生産したり、鉱石を育てて繰り返し収穫できる母岩にしたりできます。",
+    "page": "goo/rockmarrow-goo.html#embercalyx_goo",
+    "icon": "assets/icons/embercalyx_goo.png",
+    "alias": "Embercalyx Goo"
+  },
+  {
+    "id": "starpendant_goo",
+    "name": "スターペンダントゲル",
+    "category": "ゲル工学",
+    "summary": "JDTの材料ブロックで新しい合金を生産したり、鉱石を育てて繰り返し収穫できる母岩にしたりできます。",
+    "page": "goo/rockmarrow-goo.html#starpendant_goo",
+    "icon": "assets/icons/starpendant_goo.png",
+    "alias": "Starpendant Goo"
+  },
+  {
+    "id": "dusktide_goo",
+    "name": "ダスクタイドゲル",
+    "category": "ゲル工学",
+    "summary": "JDTの材料ブロックで新しい合金を生産したり、鉱石を育てて繰り返し収穫できる母岩にしたりできます。",
+    "page": "goo/rockmarrow-goo.html#dusktide_goo",
+    "icon": "assets/icons/dusktide_goo.png",
+    "alias": "Dusktide Goo"
+  },
+  {
+    "id": "mineral_mother_rock",
+    "name": "鉱物母岩",
+    "category": "ゲル工学",
+    "summary": "JDTの材料ブロックで新しい合金を生産したり、鉱石を育てて繰り返し収穫できる母岩にしたりできます。",
+    "page": "goo/rockmarrow-goo.html#mineral_mother_rock",
+    "icon": "assets/icons/mineral_mother_rock.png",
+    "alias": "Mineral Mother Rock"
+  },
+  {
+    "id": "raw_rockvein_iron_cluster",
+    "name": "ロックヴェイン鉄の原石の塊",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#raw_rockvein_iron_cluster",
+    "icon": "assets/icons/raw_rockvein_iron_cluster.png",
+    "alias": "Raw Rockvein Iron Cluster"
+  },
+  {
+    "id": "raw_rockvein_iron",
+    "name": "ロックヴェイン鉄の原石",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#raw_rockvein_iron",
+    "icon": "assets/icons/raw_rockvein_iron.png",
+    "alias": "Raw Rockvein Iron"
+  },
+  {
+    "id": "rockvein_iron_ingot",
+    "name": "ロックヴェイン鉄インゴット",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#rockvein_iron_ingot",
+    "icon": "assets/icons/rockvein_iron_ingot.png",
+    "alias": "Rockvein Iron Ingot"
+  },
+  {
+    "id": "rockvein_iron_block",
+    "name": "ロックヴェイン鉄ブロック",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#rockvein_iron_block",
+    "icon": "assets/icons/rockvein_iron_block.png",
+    "alias": "Block of Rockvein Iron"
+  },
+  {
+    "id": "raw_ashbloom_gold_cluster",
+    "name": "アッシュブルームゴールドの原石の塊",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#raw_ashbloom_gold_cluster",
+    "icon": "assets/icons/raw_ashbloom_gold_cluster.png",
+    "alias": "Raw Ashbloom Gold Cluster"
+  },
+  {
+    "id": "raw_ashbloom_gold",
+    "name": "アッシュブルームゴールドの原石",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#raw_ashbloom_gold",
+    "icon": "assets/icons/raw_ashbloom_gold.png",
+    "alias": "Raw Ashbloom Gold"
+  },
+  {
+    "id": "ashbloom_gold_ingot",
+    "name": "アッシュブルームゴールドインゴット",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#ashbloom_gold_ingot",
+    "icon": "assets/icons/ashbloom_gold_ingot.png",
+    "alias": "Ashbloom Gold Ingot"
+  },
+  {
+    "id": "ashbloom_gold_block",
+    "name": "アッシュブルームゴールドブロック",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#ashbloom_gold_block",
+    "icon": "assets/icons/ashbloom_gold_block.png",
+    "alias": "Block of Ashbloom Gold"
+  },
+  {
+    "id": "raw_starprism_cluster",
+    "name": "スタープリズムの原石の塊",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#raw_starprism_cluster",
+    "icon": "assets/icons/raw_starprism_cluster.png",
+    "alias": "Raw Starprism Cluster"
+  },
+  {
+    "id": "raw_starprism",
+    "name": "スタープリズムの原石",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#raw_starprism",
+    "icon": "assets/icons/raw_starprism.png",
+    "alias": "Raw Starprism"
+  },
+  {
+    "id": "starprism_ingot",
+    "name": "スタープリズムインゴット",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#starprism_ingot",
+    "icon": "assets/icons/starprism_ingot.png",
+    "alias": "Starprism Ingot"
+  },
+  {
+    "id": "starprism_block",
+    "name": "スタープリズムブロック",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#starprism_block",
+    "icon": "assets/icons/starprism_block.png",
+    "alias": "Block of Starprism"
+  },
+  {
+    "id": "raw_tide_etched_alloy_cluster",
+    "name": "タイドエッチド合金の原石の塊",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#raw_tide_etched_alloy_cluster",
+    "icon": "assets/icons/raw_tide_etched_alloy_cluster.png",
+    "alias": "Raw Tide-Etched Alloy Cluster"
+  },
+  {
+    "id": "raw_tide_etched_alloy",
+    "name": "タイドエッチド合金の原石",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#raw_tide_etched_alloy",
+    "icon": "assets/icons/raw_tide_etched_alloy.png",
+    "alias": "Raw Tide-Etched Alloy"
+  },
+  {
+    "id": "tide_etched_alloy_ingot",
+    "name": "タイドエッチド合金インゴット",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#tide_etched_alloy_ingot",
+    "icon": "assets/icons/tide_etched_alloy_ingot.png",
+    "alias": "Tide-Etched Alloy Ingot"
+  },
+  {
+    "id": "tide_etched_alloy_block",
+    "name": "タイドエッチド合金ブロック",
+    "category": "ゲル工学",
+    "summary": "粗い原石の塊から合金インゴットまで、作成する機器に合わせて素材を選びます。",
+    "page": "goo/alloys.html#tide_etched_alloy_block",
+    "icon": "assets/icons/tide_etched_alloy_block.png",
+    "alias": "Block of Tide-Etched Alloy"
+  },
+  {
+    "id": "rockmarrow_soil",
+    "name": "ロックマロウゲル土壌",
+    "category": "ゲル工学",
+    "summary": "水やり不要で踏み荒らしにも強く、つながった畑全体で一つのコンテナを共有できます。",
+    "page": "goo/soil.html#rockmarrow_soil",
+    "icon": "assets/icons/rockmarrow_soil.png",
+    "alias": "Rockmarrow Soil"
+  },
+  {
+    "id": "embercalyx_soil",
+    "name": "エンバーカリックスゲル土壌",
+    "category": "ゲル工学",
+    "summary": "水やり不要で踏み荒らしにも強く、つながった畑全体で一つのコンテナを共有できます。",
+    "page": "goo/soil.html#embercalyx_soil",
+    "icon": "assets/icons/embercalyx_soil.png",
+    "alias": "Embercalyx Soil"
+  },
+  {
+    "id": "starpendant_soil",
+    "name": "スターペンダントゲル土壌",
+    "category": "ゲル工学",
+    "summary": "水やり不要で踏み荒らしにも強く、つながった畑全体で一つのコンテナを共有できます。",
+    "page": "goo/soil.html#starpendant_soil",
+    "icon": "assets/icons/starpendant_soil.png",
+    "alias": "Starpendant Soil"
+  },
+  {
+    "id": "dusktide_soil",
+    "name": "ダスクタイドゲル土壌",
+    "category": "ゲル工学",
+    "summary": "水やり不要で踏み荒らしにも強く、つながった畑全体で一つのコンテナを共有できます。",
+    "page": "goo/soil.html#dusktide_soil",
+    "icon": "assets/icons/dusktide_soil.png",
+    "alias": "Dusktide Soil"
+  },
+  {
+    "id": "flintvein_coal",
+    "name": "フリントヴェインコール",
+    "category": "ゲル工学",
+    "summary": "四段階の鉱化ゲルを使って、高発熱量の固体燃料を作ります。",
+    "page": "goo/catalyzed-coal.html#flintvein_coal",
+    "icon": "assets/icons/flintvein_coal.png",
+    "alias": "Flintvein Coal"
+  },
+  {
+    "id": "raw_flintvein_coal_cluster",
+    "name": "フリントヴェインコールの原石の塊",
+    "category": "ゲル工学",
+    "summary": "四段階の鉱化ゲルを使って、高発熱量の固体燃料を作ります。",
+    "page": "goo/catalyzed-coal.html#raw_flintvein_coal_cluster",
+    "icon": "assets/icons/raw_flintvein_coal_cluster.png",
+    "alias": "Raw Flintvein Coal"
+  },
+  {
+    "id": "flintvein_coal_block",
+    "name": "フリントヴェインコールブロック",
+    "category": "ゲル工学",
+    "summary": "四段階の鉱化ゲルを使って、高発熱量の固体燃料を作ります。",
+    "page": "goo/catalyzed-coal.html#flintvein_coal_block",
+    "icon": "assets/icons/flintvein_coal_block.png",
+    "alias": "Flintvein Coal Block"
+  },
+  {
+    "id": "scarlet_ember",
+    "name": "スカーレットエンバー",
+    "category": "ゲル工学",
+    "summary": "四段階の鉱化ゲルを使って、高発熱量の固体燃料を作ります。",
+    "page": "goo/catalyzed-coal.html#scarlet_ember",
+    "icon": "assets/icons/scarlet_ember.png",
+    "alias": "Scarlet Ember"
+  },
+  {
+    "id": "raw_scarlet_ember_cluster",
+    "name": "スカーレットエンバーの原石の塊",
+    "category": "ゲル工学",
+    "summary": "四段階の鉱化ゲルを使って、高発熱量の固体燃料を作ります。",
+    "page": "goo/catalyzed-coal.html#raw_scarlet_ember_cluster",
+    "icon": "assets/icons/raw_scarlet_ember_cluster.png",
+    "alias": "Raw Scarlet Ember"
+  },
+  {
+    "id": "scarlet_ember_block",
+    "name": "スカーレットエンバーブロック",
+    "category": "ゲル工学",
+    "summary": "四段階の鉱化ゲルを使って、高発熱量の固体燃料を作ります。",
+    "page": "goo/catalyzed-coal.html#scarlet_ember_block",
+    "icon": "assets/icons/scarlet_ember_block.png",
+    "alias": "Scarlet Ember Block"
+  },
+  {
+    "id": "starcrown_coal",
+    "name": "スタークラウンコール",
+    "category": "ゲル工学",
+    "summary": "四段階の鉱化ゲルを使って、高発熱量の固体燃料を作ります。",
+    "page": "goo/catalyzed-coal.html#starcrown_coal",
+    "icon": "assets/icons/starcrown_coal.png",
+    "alias": "Starcrown Coal"
+  },
+  {
+    "id": "raw_starcrown_coal_cluster",
+    "name": "スタークラウンコールの原石の塊",
+    "category": "ゲル工学",
+    "summary": "四段階の鉱化ゲルを使って、高発熱量の固体燃料を作ります。",
+    "page": "goo/catalyzed-coal.html#raw_starcrown_coal_cluster",
+    "icon": "assets/icons/raw_starcrown_coal_cluster.png",
+    "alias": "Raw Starcrown Coal"
+  },
+  {
+    "id": "starcrown_coal_block",
+    "name": "スタークラウンコールブロック",
+    "category": "ゲル工学",
+    "summary": "四段階の鉱化ゲルを使って、高発熱量の固体燃料を作ります。",
+    "page": "goo/catalyzed-coal.html#starcrown_coal_block",
+    "icon": "assets/icons/starcrown_coal_block.png",
+    "alias": "Starcrown Coal Block"
+  },
+  {
+    "id": "dusk_eclipse_ember",
+    "name": "ダスクエクリプスエンバー",
+    "category": "ゲル工学",
+    "summary": "四段階の鉱化ゲルを使って、高発熱量の固体燃料を作ります。",
+    "page": "goo/catalyzed-coal.html#dusk_eclipse_ember",
+    "icon": "assets/icons/dusk_eclipse_ember.png",
+    "alias": "Dusk Eclipse Ember"
+  },
+  {
+    "id": "raw_dusk_eclipse_ember_cluster",
+    "name": "ダスクエクリプスエンバーの原石の塊",
+    "category": "ゲル工学",
+    "summary": "四段階の鉱化ゲルを使って、高発熱量の固体燃料を作ります。",
+    "page": "goo/catalyzed-coal.html#raw_dusk_eclipse_ember_cluster",
+    "icon": "assets/icons/raw_dusk_eclipse_ember_cluster.png",
+    "alias": "Raw Dusk Eclipse Ember"
+  },
+  {
+    "id": "dusk_eclipse_ember_block",
+    "name": "ダスクエクリプスエンバーブロック",
+    "category": "ゲル工学",
+    "summary": "四段階の鉱化ゲルを使って、高発熱量の固体燃料を作ります。",
+    "page": "goo/catalyzed-coal.html#dusk_eclipse_ember_block",
+    "icon": "assets/icons/dusk_eclipse_ember_block.png",
+    "alias": "Dusk Eclipse Ember Block"
+  },
+  {
+    "id": "dusk_eclipse_fuel_bucket",
+    "name": "ダスクエクリプス燃料入りバケツ",
+    "category": "ゲル工学",
+    "summary": "未精製燃料と、発電に直接使用できる精製燃料をそれぞれ運搬します。",
+    "page": "goo/fuel.html#dusk_eclipse_fuel_bucket",
+    "icon": "assets/icons/dusk_eclipse_fuel_bucket.png",
+    "alias": "Dusk Eclipse Fuel Bucket"
+  },
+  {
+    "id": "flintvein_fuel_bucket",
+    "name": "フリントヴェイン燃料入りバケツ",
+    "category": "ゲル工学",
+    "summary": "未精製燃料と、発電に直接使用できる精製燃料をそれぞれ運搬します。",
+    "page": "goo/fuel.html#flintvein_fuel_bucket",
+    "icon": "assets/icons/flintvein_fuel_bucket.png",
+    "alias": "Flintvein Fuel Bucket"
+  },
+  {
+    "id": "scarlet_fuel_bucket",
+    "name": "スカーレット燃料入りバケツ",
+    "category": "ゲル工学",
+    "summary": "未精製燃料と、発電に直接使用できる精製燃料をそれぞれ運搬します。",
+    "page": "goo/fuel.html#scarlet_fuel_bucket",
+    "icon": "assets/icons/scarlet_fuel_bucket.png",
+    "alias": "Scarlet Fuel Bucket"
+  },
+  {
+    "id": "starcrown_fuel_bucket",
+    "name": "スタークラウン燃料入りバケツ",
+    "category": "ゲル工学",
+    "summary": "未精製燃料と、発電に直接使用できる精製燃料をそれぞれ運搬します。",
+    "page": "goo/fuel.html#starcrown_fuel_bucket",
+    "icon": "assets/icons/starcrown_fuel_bucket.png",
+    "alias": "Starcrown Fuel Bucket"
+  },
+  {
+    "id": "unrefined_dusk_eclipse_fuel_bucket",
+    "name": "未精製ダスクエクリプス燃料入りバケツ",
+    "category": "ゲル工学",
+    "summary": "未精製燃料と、発電に直接使用できる精製燃料をそれぞれ運搬します。",
+    "page": "goo/fuel.html#unrefined_dusk_eclipse_fuel_bucket",
+    "icon": "assets/icons/unrefined_dusk_eclipse_fuel_bucket.png",
+    "alias": "Unrefined Dusk Eclipse Fuel Bucket"
+  },
+  {
+    "id": "unrefined_flintvein_fuel_bucket",
+    "name": "未精製フリントヴェイン燃料入りバケツ",
+    "category": "ゲル工学",
+    "summary": "未精製燃料と、発電に直接使用できる精製燃料をそれぞれ運搬します。",
+    "page": "goo/fuel.html#unrefined_flintvein_fuel_bucket",
+    "icon": "assets/icons/unrefined_flintvein_fuel_bucket.png",
+    "alias": "Unrefined Flintvein Fuel Bucket"
+  },
+  {
+    "id": "unrefined_scarlet_fuel_bucket",
+    "name": "未精製スカーレット燃料入りバケツ",
+    "category": "ゲル工学",
+    "summary": "未精製燃料と、発電に直接使用できる精製燃料をそれぞれ運搬します。",
+    "page": "goo/fuel.html#unrefined_scarlet_fuel_bucket",
+    "icon": "assets/icons/unrefined_scarlet_fuel_bucket.png",
+    "alias": "Unrefined Scarlet Fuel Bucket"
+  },
+  {
+    "id": "unrefined_starcrown_fuel_bucket",
+    "name": "未精製スタークラウン燃料入りバケツ",
+    "category": "ゲル工学",
+    "summary": "未精製燃料と、発電に直接使用できる精製燃料をそれぞれ運搬します。",
+    "page": "goo/fuel.html#unrefined_starcrown_fuel_bucket",
+    "icon": "assets/icons/unrefined_starcrown_fuel_bucket.png",
+    "alias": "Unrefined Starcrown Fuel Bucket"
+  },
+  {
+    "id": "bio_mother_rock",
+    "name": "生物母岩",
+    "category": "ゲル工学",
+    "summary": "生命流体で生物を変換し、成熟したポッドから戦利品を繰り返し収穫します。",
+    "page": "goo/bio-mother-rock.html#bio_mother_rock",
+    "icon": "assets/icons/bio_mother_rock.png",
+    "alias": "Bio Mother Rock"
+  },
+  {
+    "id": "life_goo",
+    "name": "生命ゲル",
+    "category": "ゲル工学",
+    "summary": "生命流体で生物を変換し、成熟したポッドから戦利品を繰り返し収穫します。",
+    "page": "goo/bio-mother-rock.html#life_goo",
+    "icon": "assets/icons/life_goo.png",
+    "alias": "Life Goo"
+  },
+  {
+    "id": "block_sampler",
+    "name": "ブロックサンプラー",
+    "category": "ゲル工学",
+    "summary": "既存のブロックにサンプルのテクスチャを適用し、元の形状と機能を保ちます。",
+    "page": "goo/pattern-goo.html#block_sampler",
+    "icon": "assets/icons/block_sampler.png",
+    "alias": "Block Sampler"
+  },
+  {
+    "id": "pattern_goo",
+    "name": "紋鋳ゲル",
+    "category": "ゲル工学",
+    "summary": "既存のブロックにサンプルのテクスチャを適用し、元の形状と機能を保ちます。",
+    "page": "goo/pattern-goo.html#pattern_goo",
+    "icon": "assets/icons/pattern_goo.png",
+    "alias": "Pattern Goo"
+  },
+  {
+    "id": "pattern_restore_goo",
+    "name": "紋鋳復元ゲル",
+    "category": "ゲル工学",
+    "summary": "既存のブロックにサンプルのテクスチャを適用し、元の形状と機能を保ちます。",
+    "page": "goo/pattern-goo.html#pattern_restore_goo",
+    "icon": "assets/icons/pattern_restore_goo.png",
+    "alias": "Pattern Restore Goo"
+  },
+  {
+    "id": "sampled_stairs",
+    "name": "紋鋳階段",
+    "category": "ゲル工学",
+    "summary": "既存のブロックにサンプルのテクスチャを適用し、元の形状と機能を保ちます。",
+    "page": "goo/pattern-goo.html#sampled_stairs",
+    "icon": "assets/icons/sampled_stairs.png",
+    "alias": "Patterned Stairs"
+  },
+  {
+    "id": "morph_goo",
+    "name": "形態ゲル",
+    "category": "ゲル工学",
+    "summary": "形態ゲルで連動ドアと、モブがそのまま通行できるタイドゲートを作ります。",
+    "page": "goo/morph-goo.html#morph_goo",
+    "icon": "assets/icons/morph_goo.png",
+    "alias": "Morph Goo"
+  },
+  {
+    "id": "phase_block",
+    "name": "フェーズブロック",
+    "category": "ゲル工学",
+    "summary": "形態ゲルで連動ドアと、モブがそのまま通行できるタイドゲートを作ります。",
+    "page": "goo/morph-goo.html#phase_block",
+    "icon": "assets/icons/phase_block.png",
+    "alias": "Phase Block"
+  },
+  {
+    "id": "tide_gate",
+    "name": "タイドゲート",
+    "category": "ゲル工学",
+    "summary": "形態ゲルで連動ドアと、モブがそのまま通行できるタイドゲートを作ります。",
+    "page": "goo/morph-goo.html#tide_gate",
+    "icon": "assets/icons/tide_gate.png",
+    "alias": "Tide Gate"
+  },
+  {
+    "id": "terrain_goo",
+    "name": "地形ゲル",
+    "category": "ゲル工学",
+    "summary": "バイオームのサンプルを記録し、対象チャンクのバイオームと一部の天然の地表を変化させます。",
+    "page": "goo/terrain-goo.html#terrain_goo",
+    "icon": "assets/icons/terrain_goo.png",
+    "alias": "Terrain Goo"
+  },
+  {
+    "id": "glow_goo",
+    "name": "発光ゲル",
+    "category": "ゲル工学",
+    "summary": "同種のブロックをまとめて光らせたり、ブラシで照明範囲を指定したりできます。",
+    "page": "goo/glow-goo.html#glow_goo",
+    "icon": "assets/icons/glow_goo.png",
+    "alias": "Glow Goo"
+  },
+  {
+    "id": "glow_goo_brush",
+    "name": "発光ゲルブラシ",
+    "category": "ゲル工学",
+    "summary": "同種のブロックをまとめて光らせたり、ブラシで照明範囲を指定したりできます。",
+    "page": "goo/glow-goo.html#glow_goo_brush",
+    "icon": "assets/icons/glow_goo_brush.png",
+    "alias": "Glow Goo Brush"
+  },
+  {
+    "id": "warm_light_torch",
+    "name": "暖光の松明",
+    "category": "ゲル工学",
+    "summary": "水平・垂直の照明範囲を設定し、レッドストーンで点灯・消灯を制御します。",
+    "page": "goo/warm-light-torch.html#warm_light_torch",
+    "icon": "assets/icons/warm_light_torch.png",
+    "alias": "Warm Light Torch"
+  },
+  {
+    "id": "blazebloom_goo_fluid_bucket",
+    "name": "ブレイズブルームゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#blazebloom_goo_fluid_bucket",
+    "icon": "assets/icons/blazebloom_goo_fluid_bucket.png",
+    "alias": "Blazebloom Goo Fluid Bucket"
+  },
+  {
+    "id": "dusktide_goo_fluid_bucket",
+    "name": "ダスクタイドゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#dusktide_goo_fluid_bucket",
+    "icon": "assets/icons/dusktide_goo_fluid_bucket.png",
+    "alias": "Dusktide Goo Fluid Bucket"
+  },
+  {
+    "id": "embercalyx_goo_fluid_bucket",
+    "name": "エンバーカリックスゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#embercalyx_goo_fluid_bucket",
+    "icon": "assets/icons/embercalyx_goo_fluid_bucket.png",
+    "alias": "Embercalyx Goo Fluid Bucket"
+  },
+  {
+    "id": "glow_goo_fluid_bucket",
+    "name": "発光ゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#glow_goo_fluid_bucket",
+    "icon": "assets/icons/glow_goo_fluid_bucket.png",
+    "alias": "Glow Goo Fluid Bucket"
+  },
+  {
+    "id": "life_goo_fluid_bucket",
+    "name": "生命ゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#life_goo_fluid_bucket",
+    "icon": "assets/icons/life_goo_fluid_bucket.png",
+    "alias": "Life Goo Fluid Bucket"
+  },
+  {
+    "id": "morph_goo_fluid_bucket",
+    "name": "形態ゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#morph_goo_fluid_bucket",
+    "icon": "assets/icons/morph_goo_fluid_bucket.png",
+    "alias": "Morph Goo Fluid Bucket"
+  },
+  {
+    "id": "parasitic_goo_fluid_bucket",
+    "name": "寄生ゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#parasitic_goo_fluid_bucket",
+    "icon": "assets/icons/parasitic_goo_fluid_bucket.png",
+    "alias": "Parasitic Goo Fluid Bucket"
+  },
+  {
+    "id": "pattern_goo_fluid_bucket",
+    "name": "紋鋳ゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#pattern_goo_fluid_bucket",
+    "icon": "assets/icons/pattern_goo_fluid_bucket.png",
+    "alias": "Pattern Goo Fluid Bucket"
+  },
+  {
+    "id": "pattern_restore_goo_fluid_bucket",
+    "name": "紋鋳復元ゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#pattern_restore_goo_fluid_bucket",
+    "icon": "assets/icons/pattern_restore_goo_fluid_bucket.png",
+    "alias": "Pattern Restore Goo Fluid Bucket"
+  },
+  {
+    "id": "primogel_goo_fluid_bucket",
+    "name": "プリモジェル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#primogel_goo_fluid_bucket",
+    "icon": "assets/icons/primogel_goo_fluid_bucket.png",
+    "alias": "Primogel Goo Fluid Bucket"
+  },
+  {
+    "id": "rockmarrow_goo_fluid_bucket",
+    "name": "ロックマロウゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#rockmarrow_goo_fluid_bucket",
+    "icon": "assets/icons/rockmarrow_goo_fluid_bucket.png",
+    "alias": "Rockmarrow Goo Fluid Bucket"
+  },
+  {
+    "id": "shadowpulse_goo_fluid_bucket",
+    "name": "シャドウパルスゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#shadowpulse_goo_fluid_bucket",
+    "icon": "assets/icons/shadowpulse_goo_fluid_bucket.png",
+    "alias": "Shadowpulse Goo Fluid Bucket"
+  },
+  {
+    "id": "starpendant_goo_fluid_bucket",
+    "name": "スターペンダントゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#starpendant_goo_fluid_bucket",
+    "icon": "assets/icons/starpendant_goo_fluid_bucket.png",
+    "alias": "Starpendant Goo Fluid Bucket"
+  },
+  {
+    "id": "terrain_goo_fluid_bucket",
+    "name": "地形ゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#terrain_goo_fluid_bucket",
+    "icon": "assets/icons/terrain_goo_fluid_bucket.png",
+    "alias": "Terrain Goo Fluid Bucket"
+  },
+  {
+    "id": "voidshimmer_goo_fluid_bucket",
+    "name": "ボイドシマーゲル流体入りバケツ",
+    "category": "ゲル工学",
+    "summary": "残り時間やサンプルを保持したゲル流体を回収し、輸送して再設置します。",
+    "page": "goo/fluids.html#voidshimmer_goo_fluid_bucket",
+    "icon": "assets/icons/voidshimmer_goo_fluid_bucket.png",
+    "alias": "VoidShimmer Goo Fluid Bucket"
+  },
+  {
+    "id": "parasitic_goo",
+    "name": "寄生ゲル",
+    "category": "ゲル工学",
+    "summary": "接続された同種のマシンを高速化し、ゲルブラシで物流ルートを敷設します。",
+    "page": "goo/parasitic-goo.html#parasitic_goo",
+    "icon": "assets/icons/parasitic_goo.png",
+    "alias": "Parasitic Goo"
+  },
+  {
+    "id": "goo_brush",
+    "name": "寄生ゲルブラシ",
+    "category": "ゲル工学",
+    "summary": "接続された同種のマシンを高速化し、ゲルブラシで物流ルートを敷設します。",
+    "page": "goo/parasitic-goo.html#goo_brush",
+    "icon": "assets/icons/goo_brush.png",
+    "alias": "Parasitic Goo Brush"
+  },
+  {
+    "id": "goo_controller",
+    "name": "ゲルネットワークコントローラー",
+    "category": "ゲル工学",
+    "summary": "ゲルネットワークコントローラーをコーティングネットワークに接続します。ノードエディターでチャネルを選び、送信元から宛先へ線をドラッグしてから、その接続線をクリックしてフィルターを設定します。",
+    "page": "goo/network.html#goo_controller",
+    "icon": "assets/icons/goo_controller.png",
+    "alias": "Goo Network Controller"
+  },
+  {
+    "id": "goo_terminal",
+    "name": "携帯ゲルターミナル",
+    "category": "ゲル工学",
+    "summary": "先にゲルネットワークコントローラーをバインドします。携帯ゲルターミナルに記録された次元と座標を確認してから、ターミナルから目的のネットワークを開きます。",
+    "page": "goo/network.html#goo_terminal",
+    "icon": "assets/icons/goo_terminal.png",
+    "alias": "Goo Terminal"
+  },
+  {
+    "id": "player_clone_module",
+    "name": "クローンモジュール",
+    "category": "ツールと材料",
+    "summary": "身体を切り替え、クローンを育成し、メモリーチップで動作を再生して、クローンに収穫や拾得を任せられます。",
+    "page": "items/player-clone-module.html#player_clone_module",
+    "icon": "assets/icons/player_clone_module.png",
+    "alias": "Clone Module"
+  },
+  {
+    "id": "clone_chamber",
+    "name": "クローン培養チャンバー",
+    "category": "ツールと材料",
+    "summary": "クローン培養チャンバーに生命流体を注入し、サンプリング済みの意識コアでチャンバーを右クリックします。通常の培養では、さらにアッシュブルームゴールドインゴットを4個所持している必要があります。",
+    "page": "items/player-clone-module.html#clone_chamber",
+    "icon": "assets/icons/clone_chamber.png",
+    "alias": "Clone Chamber"
+  },
+  {
+    "id": "consciousness_core",
+    "name": "意識コア",
+    "category": "ツールと材料",
+    "summary": "身体を切り替え、クローンを育成し、メモリーチップで動作を再生して、クローンに収穫や拾得を任せられます。",
+    "page": "items/player-clone-module.html#consciousness_core",
+    "icon": "assets/icons/consciousness_core.png",
+    "alias": "Consciousness Core"
+  },
+  {
+    "id": "advanced_consciousness_core",
+    "name": "上級意識コア",
+    "category": "ツールと材料",
+    "summary": "身体を切り替え、クローンを育成し、メモリーチップで動作を再生して、クローンに収穫や拾得を任せられます。",
+    "page": "items/player-clone-module.html#advanced_consciousness_core",
+    "icon": "assets/icons/advanced_consciousness_core.png",
+    "alias": "Advanced Consciousness Core"
+  },
+  {
+    "id": "clone_life_support",
+    "name": "クローン生命維持ステーション",
+    "category": "ツールと材料",
+    "summary": "ターミナルで身体を選び、クローンモジュールでクローン生命維持ステーションを右クリックして紐付けます。FE と生命流体を供給してから配置し、配置後はレッドストーン信号で一時停止できます。",
+    "page": "items/player-clone-module.html#clone_life_support",
+    "icon": "assets/icons/clone_life_support.png",
+    "alias": "Clone Life Support Station"
+  },
+  {
+    "id": "memory_chip",
+    "name": "メモリーチップ",
+    "category": "ツールと材料",
+    "summary": "コピー元の身体を選択し、メモリーチップを右クリックして記録済みの動作を書き込みます。スニーク右クリックでループ間隔を選んだら、メモリーチップを対象の身体に渡してループを開始します。",
+    "page": "items/player-clone-module.html#memory_chip",
+    "icon": "assets/icons/memory_chip.png",
+    "alias": "Memory Chip"
+  },
+  {
+    "id": "life_support_module",
+    "name": "クローン生命維持モジュール",
+    "category": "ツールと材料",
+    "summary": "身体を切り替え、クローンを育成し、メモリーチップで動作を再生して、クローンに収穫や拾得を任せられます。",
+    "page": "items/player-clone-module.html#life_support_module",
+    "icon": "assets/icons/life_support_module.png",
+    "alias": "Clone Life Support Module"
+  },
+  {
+    "id": "harvest_module",
+    "name": "クローン収穫モジュール",
+    "category": "ツールと材料",
+    "summary": "身体を切り替え、クローンを育成し、メモリーチップで動作を再生して、クローンに収穫や拾得を任せられます。",
+    "page": "items/player-clone-module.html#harvest_module",
+    "icon": "assets/icons/harvest_module.png",
+    "alias": "Clone Harvest Module"
+  },
+  {
+    "id": "recovery_module",
+    "name": "クローン回収モジュール",
+    "category": "ツールと材料",
+    "summary": "身体を切り替え、クローンを育成し、メモリーチップで動作を再生して、クローンに収穫や拾得を任せられます。",
+    "page": "items/player-clone-module.html#recovery_module",
+    "icon": "assets/icons/recovery_module.png",
+    "alias": "Clone Recovery Module"
+  },
+  {
+    "id": "life_fluid_source",
+    "name": "生命流体",
+    "category": "流体",
+    "summary": "モブや作物から生命流体を生産し、注入機、クローン設備、生命ゲルに供給します。",
+    "page": "fluids/life.html#life_fluid_source",
+    "icon": "assets/icons/life_fluid_source.png",
+    "keywords": "life_fluid_flowing life_fluid_block",
+    "alias": "Life Fluid"
+  },
+  {
+    "id": "rockmarrow_goo_fluid_source",
+    "name": "ロックマロウゲル流体",
+    "category": "流体",
+    "summary": "一本の溝で、溝に沿って並ぶ鉱石、材料ブロック、燃料を同時に触媒します。",
+    "page": "fluids/goo.html#rockmarrow_goo_fluid_source",
+    "icon": "assets/icons/rockmarrow_goo_fluid_source.png",
+    "keywords": "rockmarrow_goo_fluid_flowing rockmarrow_goo_fluid_block",
+    "alias": "Rockmarrow Goo Fluid"
+  },
+  {
+    "id": "embercalyx_goo_fluid_source",
+    "name": "エンバーカリックスゲル流体",
+    "category": "流体",
+    "summary": "一本の溝で、溝に沿って並ぶ鉱石、材料ブロック、燃料を同時に触媒します。",
+    "page": "fluids/goo.html#embercalyx_goo_fluid_source",
+    "icon": "assets/icons/embercalyx_goo_fluid_source.png",
+    "keywords": "embercalyx_goo_fluid_flowing embercalyx_goo_fluid_block",
+    "alias": "Embercalyx Goo Fluid"
+  },
+  {
+    "id": "starpendant_goo_fluid_source",
+    "name": "スターペンダントゲル流体",
+    "category": "流体",
+    "summary": "一本の溝で、溝に沿って並ぶ鉱石、材料ブロック、燃料を同時に触媒します。",
+    "page": "fluids/goo.html#starpendant_goo_fluid_source",
+    "icon": "assets/icons/starpendant_goo_fluid_source.png",
+    "keywords": "starpendant_goo_fluid_flowing starpendant_goo_fluid_block",
+    "alias": "Starpendant Goo Fluid"
+  },
+  {
+    "id": "dusktide_goo_fluid_source",
+    "name": "ダスクタイドゲル流体",
+    "category": "流体",
+    "summary": "一本の溝で、溝に沿って並ぶ鉱石、材料ブロック、燃料を同時に触媒します。",
+    "page": "fluids/goo.html#dusktide_goo_fluid_source",
+    "icon": "assets/icons/dusktide_goo_fluid_source.png",
+    "keywords": "dusktide_goo_fluid_flowing dusktide_goo_fluid_block",
+    "alias": "Dusktide Goo Fluid"
+  },
+  {
+    "id": "primogel_goo_fluid_source",
+    "name": "プリモジェル流体",
+    "category": "流体",
+    "summary": "一本の溝で、溝に沿って並ぶ鉱石、材料ブロック、燃料を同時に触媒します。",
+    "page": "fluids/goo.html#primogel_goo_fluid_source",
+    "icon": "assets/icons/primogel_goo_fluid_source.png",
+    "keywords": "primogel_goo_fluid_flowing primogel_goo_fluid_block",
+    "alias": "Primogel Goo Fluid"
+  },
+  {
+    "id": "blazebloom_goo_fluid_source",
+    "name": "ブレイズブルームゲル流体",
+    "category": "流体",
+    "summary": "一本の溝で、溝に沿って並ぶ鉱石、材料ブロック、燃料を同時に触媒します。",
+    "page": "fluids/goo.html#blazebloom_goo_fluid_source",
+    "icon": "assets/icons/blazebloom_goo_fluid_source.png",
+    "keywords": "blazebloom_goo_fluid_flowing blazebloom_goo_fluid_block",
+    "alias": "Blazebloom Goo Fluid"
+  },
+  {
+    "id": "voidshimmer_goo_fluid_source",
+    "name": "ボイドシマーゲル流体",
+    "category": "流体",
+    "summary": "一本の溝で、溝に沿って並ぶ鉱石、材料ブロック、燃料を同時に触媒します。",
+    "page": "fluids/goo.html#voidshimmer_goo_fluid_source",
+    "icon": "assets/icons/voidshimmer_goo_fluid_source.png",
+    "keywords": "voidshimmer_goo_fluid_flowing voidshimmer_goo_fluid_block",
+    "alias": "VoidShimmer Goo Fluid"
+  },
+  {
+    "id": "shadowpulse_goo_fluid_source",
+    "name": "シャドウパルスゲル流体",
+    "category": "流体",
+    "summary": "一本の溝で、溝に沿って並ぶ鉱石、材料ブロック、燃料を同時に触媒します。",
+    "page": "fluids/goo.html#shadowpulse_goo_fluid_source",
+    "icon": "assets/icons/shadowpulse_goo_fluid_source.png",
+    "keywords": "shadowpulse_goo_fluid_flowing shadowpulse_goo_fluid_block",
+    "alias": "Shadowpulse Goo Fluid"
+  },
+  {
+    "id": "life_goo_fluid_source",
+    "name": "生命ゲル流体",
+    "category": "流体",
+    "summary": "液体の流れで生物を変容させ、機械を加速し、バイオームを変えたり、建築のテクスチャや照明を変えたりできます。",
+    "page": "fluids/special.html#life_goo_fluid_source",
+    "icon": "assets/icons/life_goo_fluid_source.png",
+    "keywords": "life_goo_fluid_flowing life_goo_fluid_block",
+    "alias": "Life Goo Fluid"
+  },
+  {
+    "id": "parasitic_goo_fluid_source",
+    "name": "寄生ゲル流体",
+    "category": "流体",
+    "summary": "液体の流れで生物を変容させ、機械を加速し、バイオームを変えたり、建築のテクスチャや照明を変えたりできます。",
+    "page": "fluids/special.html#parasitic_goo_fluid_source",
+    "icon": "assets/icons/parasitic_goo_fluid_source.png",
+    "keywords": "parasitic_goo_fluid_flowing parasitic_goo_fluid_block",
+    "alias": "Parasitic Goo Fluid"
+  },
+  {
+    "id": "terrain_goo_fluid_source",
+    "name": "地形ゲル流体",
+    "category": "流体",
+    "summary": "液体の流れで生物を変容させ、機械を加速し、バイオームを変えたり、建築のテクスチャや照明を変えたりできます。",
+    "page": "fluids/special.html#terrain_goo_fluid_source",
+    "icon": "assets/icons/terrain_goo_fluid_source.png",
+    "keywords": "terrain_goo_fluid_flowing terrain_goo_fluid_block",
+    "alias": "Terrain Goo Fluid"
+  },
+  {
+    "id": "pattern_goo_fluid_source",
+    "name": "紋鋳ゲル流体",
+    "category": "流体",
+    "summary": "液体の流れで生物を変容させ、機械を加速し、バイオームを変えたり、建築のテクスチャや照明を変えたりできます。",
+    "page": "fluids/special.html#pattern_goo_fluid_source",
+    "icon": "assets/icons/pattern_goo_fluid_source.png",
+    "keywords": "pattern_goo_fluid_flowing pattern_goo_fluid_block",
+    "alias": "Pattern Goo Fluid"
+  },
+  {
+    "id": "pattern_restore_goo_fluid_source",
+    "name": "紋鋳復元ゲル流体",
+    "category": "流体",
+    "summary": "液体の流れで生物を変容させ、機械を加速し、バイオームを変えたり、建築のテクスチャや照明を変えたりできます。",
+    "page": "fluids/special.html#pattern_restore_goo_fluid_source",
+    "icon": "assets/icons/pattern_restore_goo_fluid_source.png",
+    "keywords": "pattern_restore_goo_fluid_flowing pattern_restore_goo_fluid_block",
+    "alias": "Pattern Restore Goo Fluid"
+  },
+  {
+    "id": "glow_goo_fluid_source",
+    "name": "発光ゲル流体",
+    "category": "流体",
+    "summary": "液体の流れで生物を変容させ、機械を加速し、バイオームを変えたり、建築のテクスチャや照明を変えたりできます。",
+    "page": "fluids/special.html#glow_goo_fluid_source",
+    "icon": "assets/icons/glow_goo_fluid_source.png",
+    "keywords": "glow_goo_fluid_flowing glow_goo_fluid_block",
+    "alias": "Glow Goo Fluid"
+  },
+  {
+    "id": "morph_goo_fluid_source",
+    "name": "形態ゲル流体",
+    "category": "流体",
+    "summary": "液体の流れで生物を変容させ、機械を加速し、バイオームを変えたり、建築のテクスチャや照明を変えたりできます。",
+    "page": "fluids/special.html#morph_goo_fluid_source",
+    "icon": "assets/icons/morph_goo_fluid_source.png",
+    "keywords": "morph_goo_fluid_flowing morph_goo_fluid_block",
+    "alias": "Morph Goo Fluid"
+  },
+  {
+    "id": "unrefined_flintvein_fuel_source",
+    "name": "未精製フリントヴェイン燃料",
+    "category": "流体",
+    "summary": "触媒化された石炭から未精製燃料を作り、同じティアのゲルで精製して、液体燃料発電機へ供給します。",
+    "page": "fluids/fuel.html#unrefined_flintvein_fuel_source",
+    "icon": "assets/icons/unrefined_flintvein_fuel_source.png",
+    "keywords": "unrefined_flintvein_fuel_flowing unrefined_flintvein_fuel_block",
+    "alias": "Unrefined Flintvein Fuel"
+  },
+  {
+    "id": "flintvein_fuel_source",
+    "name": "フリントヴェイン燃料",
+    "category": "流体",
+    "summary": "触媒化された石炭から未精製燃料を作り、同じティアのゲルで精製して、液体燃料発電機へ供給します。",
+    "page": "fluids/fuel.html#flintvein_fuel_source",
+    "icon": "assets/icons/flintvein_fuel_source.png",
+    "keywords": "flintvein_fuel_flowing flintvein_fuel_block",
+    "alias": "Flintvein Fuel"
+  },
+  {
+    "id": "unrefined_scarlet_fuel_source",
+    "name": "未精製スカーレット燃料",
+    "category": "流体",
+    "summary": "触媒化された石炭から未精製燃料を作り、同じティアのゲルで精製して、液体燃料発電機へ供給します。",
+    "page": "fluids/fuel.html#unrefined_scarlet_fuel_source",
+    "icon": "assets/icons/unrefined_scarlet_fuel_source.png",
+    "keywords": "unrefined_scarlet_fuel_flowing unrefined_scarlet_fuel_block",
+    "alias": "Unrefined Scarlet Fuel"
+  },
+  {
+    "id": "scarlet_fuel_source",
+    "name": "スカーレット燃料",
+    "category": "流体",
+    "summary": "触媒化された石炭から未精製燃料を作り、同じティアのゲルで精製して、液体燃料発電機へ供給します。",
+    "page": "fluids/fuel.html#scarlet_fuel_source",
+    "icon": "assets/icons/scarlet_fuel_source.png",
+    "keywords": "scarlet_fuel_flowing scarlet_fuel_block",
+    "alias": "Scarlet Fuel"
+  },
+  {
+    "id": "unrefined_starcrown_fuel_source",
+    "name": "未精製スタークラウン燃料",
+    "category": "流体",
+    "summary": "触媒化された石炭から未精製燃料を作り、同じティアのゲルで精製して、液体燃料発電機へ供給します。",
+    "page": "fluids/fuel.html#unrefined_starcrown_fuel_source",
+    "icon": "assets/icons/unrefined_starcrown_fuel_source.png",
+    "keywords": "unrefined_starcrown_fuel_flowing unrefined_starcrown_fuel_block",
+    "alias": "Unrefined Starcrown Fuel"
+  },
+  {
+    "id": "starcrown_fuel_source",
+    "name": "スタークラウン燃料",
+    "category": "流体",
+    "summary": "触媒化された石炭から未精製燃料を作り、同じティアのゲルで精製して、液体燃料発電機へ供給します。",
+    "page": "fluids/fuel.html#starcrown_fuel_source",
+    "icon": "assets/icons/starcrown_fuel_source.png",
+    "keywords": "starcrown_fuel_flowing starcrown_fuel_block",
+    "alias": "Starcrown Fuel"
+  },
+  {
+    "id": "unrefined_dusk_eclipse_fuel_source",
+    "name": "未精製ダスクエクリプス燃料",
+    "category": "流体",
+    "summary": "触媒化された石炭から未精製燃料を作り、同じティアのゲルで精製して、液体燃料発電機へ供給します。",
+    "page": "fluids/fuel.html#unrefined_dusk_eclipse_fuel_source",
+    "icon": "assets/icons/unrefined_dusk_eclipse_fuel_source.png",
+    "keywords": "unrefined_dusk_eclipse_fuel_flowing unrefined_dusk_eclipse_fuel_block",
+    "alias": "Unrefined Dusk Eclipse Fuel"
+  },
+  {
+    "id": "dusk_eclipse_fuel_source",
+    "name": "ダスクエクリプス燃料",
+    "category": "流体",
+    "summary": "触媒化された石炭から未精製燃料を作り、同じティアのゲルで精製して、液体燃料発電機へ供給します。",
+    "page": "fluids/fuel.html#dusk_eclipse_fuel_source",
+    "icon": "assets/icons/dusk_eclipse_fuel_source.png",
+    "keywords": "dusk_eclipse_fuel_flowing dusk_eclipse_fuel_block",
+    "alias": "Dusk Eclipse Fuel"
+  },
+  {
+    "name": "ホーム",
+    "page": "index.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "入門ガイド",
+    "page": "docs.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "ゲル工学の遺跡",
+    "page": "ruins.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "KubeJSレシピ",
+    "page": "kubejs.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "ゲル工学",
+    "page": "goo.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "流体",
+    "page": "fluids.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "アップグレードカード",
+    "page": "upgrades.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "時間マシン",
+    "page": "time.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "自動化マシン",
+    "page": "machines.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "拡張型マシン",
+    "page": "extended.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "物流とエネルギー",
+    "page": "logistics.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "ツールと材料",
+    "page": "items.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "設定リファレンス",
+    "page": "config.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "更新履歴",
+    "page": "changelog.html",
+    "category": "ドキュメント"
+  },
+  {
+    "name": "時間加速器",
+    "page": "time/time-accelerator.html",
+    "category": "時間マシン",
+    "icon": "assets/icons/basic_time_accelerator.png"
+  },
+  {
+    "name": "エンティティ加速器",
+    "page": "time/entity-accelerator.html",
+    "category": "時間マシン",
+    "icon": "assets/icons/advanced_entity_accelerator.png"
+  },
+  {
+    "name": "ティア別ソーラーパネル",
+    "page": "time/solar-panels.html",
+    "category": "時間マシン",
+    "icon": "assets/icons/concentrated_solar_panel.png"
+  },
+  {
+    "name": "生物粉砕機",
+    "page": "machines/bio-crusher.html",
+    "category": "自動化マシン",
+    "icon": "assets/icons/advanced_bio_crusher.png"
+  },
+  {
+    "name": "生物抽出機",
+    "page": "machines/bio-extractor.html",
+    "category": "自動化マシン",
+    "icon": "assets/icons/advanced_bio_extractor.png"
+  },
+  {
+    "name": "ゲル生成機",
+    "page": "machines/gel-generator.html",
+    "category": "自動化マシン",
+    "icon": "assets/icons/advanced_gel_generator.png"
+  },
+  {
+    "name": "粘着活性機",
+    "page": "machines/glue-activator.html",
+    "category": "自動化マシン",
+    "icon": "assets/icons/basic_glue_activator.png"
+  },
+  {
+    "name": "流体安定器",
+    "page": "machines/fluid-stabilizer.html",
+    "category": "自動化マシン",
+    "icon": "assets/icons/basic_fluid_stabilizer.png"
+  },
+  {
+    "name": "流体混合機",
+    "page": "machines/fluid-mixer.html",
+    "category": "自動化マシン",
+    "icon": "assets/icons/advanced_fluid_mixer.png"
+  },
+  {
+    "name": "注入機",
+    "page": "machines/infusion-machine.html",
+    "category": "自動化マシン",
+    "icon": "assets/icons/advanced_infusion_machine.png"
+  },
+  {
+    "name": "生命抽出機",
+    "page": "machines/life-extractor.html",
+    "category": "自動化マシン",
+    "icon": "assets/icons/advanced_life_extractor.png"
+  },
+  {
+    "name": "拡張マシン",
+    "page": "extended/extended-machines.html",
+    "category": "拡張型マシン",
+    "icon": "assets/icons/extended_clicker.png"
+  },
+  {
+    "name": "アイテム送信機",
+    "page": "logistics/item-sender.html",
+    "category": "物流とエネルギー",
+    "icon": "assets/icons/basic_item_sender.png"
+  },
+  {
+    "name": "アイテム受信機",
+    "page": "logistics/item-receiver.html",
+    "category": "物流とエネルギー",
+    "icon": "assets/icons/basic_item_receiver.png"
+  },
+  {
+    "name": "流体送信機",
+    "page": "logistics/fluid-sender.html",
+    "category": "物流とエネルギー",
+    "icon": "assets/icons/basic_fluid_sender.png"
+  },
+  {
+    "name": "流体受信機",
+    "page": "logistics/fluid-receiver.html",
+    "category": "物流とエネルギー",
+    "icon": "assets/icons/basic_fluid_receiver.png"
+  },
+  {
+    "name": "BOSSエッセンス",
+    "page": "items/boss-essences.html",
+    "category": "ツールと材料",
+    "icon": "assets/icons/wither_essence.png"
+  },
+  {
+    "name": "スポーンエッグ",
+    "page": "items/spawn-eggs.html",
+    "category": "ツールと材料",
+    "icon": "assets/icons/wither_spawn_egg.png"
+  },
+  {
+    "name": "ロックマロウゲルと鉱物母岩",
+    "page": "goo/rockmarrow-goo.html",
+    "category": "ゲル工学",
+    "icon": "assets/icons/rockmarrow_goo.png"
+  },
+  {
+    "name": "合金の原石の塊と製錬",
+    "page": "goo/alloys.html",
+    "category": "ゲル工学",
+    "icon": "assets/icons/raw_rockvein_iron_cluster.png"
+  },
+  {
+    "name": "ゲル土壌と自動収穫",
+    "page": "goo/soil.html",
+    "category": "ゲル工学",
+    "icon": "assets/icons/rockmarrow_soil.png"
+  },
+  {
+    "name": "触媒石炭",
+    "page": "goo/catalyzed-coal.html",
+    "category": "ゲル工学",
+    "icon": "assets/icons/flintvein_coal.png"
+  },
+  {
+    "name": "燃料入りバケツ",
+    "page": "goo/fuel.html",
+    "category": "ゲル工学",
+    "icon": "assets/icons/dusk_eclipse_fuel_bucket.png"
+  },
+  {
+    "name": "生命ゲルと生物母岩",
+    "page": "goo/bio-mother-rock.html",
+    "category": "ゲル工学",
+    "icon": "assets/icons/bio_mother_rock.png"
+  },
+  {
+    "name": "紋鋳ゲルとテクスチャの復元",
+    "page": "goo/pattern-goo.html",
+    "category": "ゲル工学",
+    "icon": "assets/icons/block_sampler.png"
+  },
+  {
+    "name": "形態ゲル、フェーズブロック、タイドゲート",
+    "page": "goo/morph-goo.html",
+    "category": "ゲル工学",
+    "icon": "assets/icons/morph_goo.png"
+  },
+  {
+    "name": "発光ゲルと塗布",
+    "page": "goo/glow-goo.html",
+    "category": "ゲル工学",
+    "icon": "assets/icons/glow_goo.png"
+  },
+  {
+    "name": "ゲル流体入りバケツ",
+    "page": "goo/fluids.html",
+    "category": "ゲル工学",
+    "icon": "assets/icons/blazebloom_goo_fluid_bucket.png"
+  },
+  {
+    "name": "寄生ゲル",
+    "page": "goo/parasitic-goo.html",
+    "category": "ゲル工学",
+    "icon": "assets/icons/parasitic_goo.png"
+  },
+  {
+    "name": "ゲルネットワークコントローラーと携帯ゲルターミナル",
+    "page": "goo/network.html",
+    "category": "ゲル工学",
+    "icon": "assets/icons/goo_controller.png"
+  },
+  {
+    "name": "クローンモジュールとクローン",
+    "page": "items/player-clone-module.html",
+    "category": "ツールと材料",
+    "icon": "assets/icons/player_clone_module.png"
+  },
+  {
+    "name": "鉱化とJDTゲル流体",
+    "page": "fluids/goo.html",
+    "category": "流体",
+    "icon": "assets/icons/rockmarrow_goo_fluid_source.png"
+  },
+  {
+    "name": "機能性ゲル流体",
+    "page": "fluids/special.html",
+    "category": "流体",
+    "icon": "assets/icons/life_goo_fluid_source.png"
+  },
+  {
+    "name": "未精製燃料と発電用燃料",
+    "page": "fluids/fuel.html",
+    "category": "流体",
+    "icon": "assets/icons/unrefined_flintvein_fuel_source.png"
+  },
+  {
+    "name": "アップグレードシステム設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-upgrades",
+    "keywords": "jdte.upgrades"
+  },
+  {
+    "name": "アップグレードごとのフィルタースロット数",
+    "category": "設定 · COMMON",
+    "key": "filterSlotsPerUpgrade",
+    "page": "config.html#common-upgrades-filterSlotsPerUpgrade",
+    "keywords": "jdte.upgrades.filterSlotsPerUpgrade"
+  },
+  {
+    "name": "アンダークロックエネルギー倍率",
+    "category": "設定 · COMMON",
+    "key": "underclockEnergyMultiplier",
+    "page": "config.html#common-upgrades-underclockEnergyMultiplier",
+    "keywords": "jdte.upgrades.underclockEnergyMultiplier"
+  },
+  {
+    "name": "オーバークロックエネルギー倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockEnergyMultiplier",
+    "page": "config.html#common-upgrades-overclockEnergyMultiplier",
+    "keywords": "jdte.upgrades.overclockEnergyMultiplier"
+  },
+  {
+    "name": "アンダークロック時ティック速度",
+    "category": "設定 · COMMON",
+    "key": "underclockTickSpeed",
+    "page": "config.html#common-upgrades-underclockTickSpeed",
+    "keywords": "jdte.upgrades.underclockTickSpeed"
+  },
+  {
+    "name": "オーバークロック時ティック速度",
+    "category": "設定 · COMMON",
+    "key": "overclockTickSpeed",
+    "page": "config.html#common-upgrades-overclockTickSpeed",
+    "keywords": "jdte.upgrades.overclockTickSpeed"
+  },
+  {
+    "name": "基本範囲半径",
+    "category": "設定 · COMMON",
+    "key": "baseAreaRadius",
+    "page": "config.html#common-upgrades-baseAreaRadius",
+    "keywords": "jdte.upgrades.baseAreaRadius"
+  },
+  {
+    "name": "基本範囲オフセット",
+    "category": "設定 · COMMON",
+    "key": "baseAreaOffset",
+    "page": "config.html#common-upgrades-baseAreaOffset",
+    "keywords": "jdte.upgrades.baseAreaOffset"
+  },
+  {
+    "name": "時間加速器設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-timeAccelerator",
+    "keywords": "jdte.timeAccelerator"
+  },
+  {
+    "name": "基本流体容量",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorBaseFluidCapacity",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorBaseFluidCapacity",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorBaseFluidCapacity"
+  },
+  {
+    "name": "流体消費倍率",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorFluidCostMultiplier",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorFluidCostMultiplier",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorFluidCostMultiplier"
+  },
+  {
+    "name": "基本型のデフォルト倍率",
+    "category": "設定 · COMMON",
+    "key": "basicTimeAcceleratorDefaultMultiplier",
+    "page": "config.html#common-timeAccelerator-basicTimeAcceleratorDefaultMultiplier",
+    "keywords": "jdte.timeAccelerator.basicTimeAcceleratorDefaultMultiplier"
+  },
+  {
+    "name": "基本型のオーバークロック倍率",
+    "category": "設定 · COMMON",
+    "key": "basicTimeAcceleratorOverclockMultiplier",
+    "page": "config.html#common-timeAccelerator-basicTimeAcceleratorOverclockMultiplier",
+    "keywords": "jdte.timeAccelerator.basicTimeAcceleratorOverclockMultiplier"
+  },
+  {
+    "name": "発展型のエネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "advancedTimeAcceleratorEnergyCapacity",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorEnergyCapacity",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorEnergyCapacity"
+  },
+  {
+    "name": "発展型の最大倍率",
+    "category": "設定 · COMMON",
+    "key": "advancedTimeAcceleratorMaxMultiplier",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorMaxMultiplier",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorMaxMultiplier"
+  },
+  {
+    "name": "発展型のオーバークロック倍率",
+    "category": "設定 · COMMON",
+    "key": "advancedTimeAcceleratorOverclockMultiplier",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorOverclockMultiplier",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorOverclockMultiplier"
+  },
+  {
+    "name": "発展型のデフォルト倍率",
+    "category": "設定 · COMMON",
+    "key": "advancedTimeAcceleratorDefaultMultiplier",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorDefaultMultiplier",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorDefaultMultiplier"
+  },
+  {
+    "name": "拡張型の最大倍率",
+    "category": "設定 · COMMON",
+    "key": "extendedTimeAcceleratorMaxMultiplier",
+    "page": "config.html#common-timeAccelerator-extendedTimeAcceleratorMaxMultiplier",
+    "keywords": "jdte.timeAccelerator.extendedTimeAcceleratorMaxMultiplier"
+  },
+  {
+    "name": "拡張型のオーバークロック倍率",
+    "category": "設定 · COMMON",
+    "key": "extendedTimeAcceleratorOverclockMultiplier",
+    "page": "config.html#common-timeAccelerator-extendedTimeAcceleratorOverclockMultiplier",
+    "keywords": "jdte.timeAccelerator.extendedTimeAcceleratorOverclockMultiplier"
+  },
+  {
+    "name": "ティックあたりの最大実行数",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorMaxExecutionsPerTick",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMaxExecutionsPerTick",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMaxExecutionsPerTick"
+  },
+  {
+    "name": "ティックあたりの最大スキャン数",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorMaxScannedBlocksPerTick",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMaxScannedBlocksPerTick",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMaxScannedBlocksPerTick"
+  },
+  {
+    "name": "実行待ちティックの上限",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorMaxPendingTicks",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMaxPendingTicks",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMaxPendingTicks"
+  },
+  {
+    "name": "実行バッチ",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorExecutionBatchSize",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorExecutionBatchSize",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorExecutionBatchSize"
+  },
+  {
+    "name": "ランダムティック対象の更新間隔",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorRandomRefreshInterval",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorRandomRefreshInterval",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorRandomRefreshInterval"
+  },
+  {
+    "name": "マシン対象の更新間隔",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorMachineRefreshInterval",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMachineRefreshInterval",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMachineRefreshInterval"
+  },
+  {
+    "name": "AE2 加速",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorAE2Enabled",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorAE2Enabled",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAE2Enabled"
+  },
+  {
+    "name": "時間加速器の視覚エフェクト",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorEffectsEnabled",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorEffectsEnabled",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorEffectsEnabled"
+  },
+  {
+    "name": "アルティメット時流の杖の時流の液体容量",
+    "category": "設定 · COMMON",
+    "key": "ultimateTimeWandFluidCapacity",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandFluidCapacity",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandFluidCapacity"
+  },
+  {
+    "name": "アルティメット時流の杖のエネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "ultimateTimeWandEnergyCapacity",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandEnergyCapacity",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandEnergyCapacity"
+  },
+  {
+    "name": "アルティメット時流の杖の持続時間",
+    "category": "設定 · COMMON",
+    "key": "ultimateTimeWandDuration",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandDuration",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandDuration"
+  },
+  {
+    "name": "アルティメット時流の杖の時流の液体消費倍率",
+    "category": "設定 · COMMON",
+    "key": "ultimateTimeWandBaseCostMultiplier",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandBaseCostMultiplier",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandBaseCostMultiplier"
+  },
+  {
+    "name": "アルティメット時流の杖のエネルギー消費倍率",
+    "category": "設定 · COMMON",
+    "key": "ultimateTimeWandEnergyCostMultiplier",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandEnergyCostMultiplier",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandEnergyCostMultiplier"
+  },
+  {
+    "name": "アルティメット時流の杖の流体消費の端数を保持",
+    "category": "設定 · COMMON",
+    "key": "ultimateTimeWandFractionalFluidSettlement",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandFractionalFluidSettlement",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandFractionalFluidSettlement"
+  },
+  {
+    "name": "エンティティ加速器",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-entityAccelerator",
+    "keywords": "jdte.entityAccelerator"
+  },
+  {
+    "name": "発展型のエネルギー貯蔵上限（FE）",
+    "category": "設定 · COMMON",
+    "key": "advancedEnergyCapacity",
+    "page": "config.html#common-entityAccelerator-advancedEnergyCapacity",
+    "keywords": "jdte.entityAccelerator.advancedEnergyCapacity"
+  },
+  {
+    "name": "拡張型のエネルギー貯蔵上限（FE）",
+    "category": "設定 · COMMON",
+    "key": "extendedEnergyCapacity",
+    "page": "config.html#common-entityAccelerator-extendedEnergyCapacity",
+    "keywords": "jdte.entityAccelerator.extendedEnergyCapacity"
+  },
+  {
+    "name": "基本流体タンク容量（mB）",
+    "category": "設定 · COMMON",
+    "key": "baseFluidCapacity",
+    "page": "config.html#common-entityAccelerator-baseFluidCapacity",
+    "keywords": "jdte.entityAccelerator.baseFluidCapacity"
+  },
+  {
+    "name": "発展型のデフォルト倍率",
+    "category": "設定 · COMMON",
+    "key": "advancedDefaultMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedDefaultMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedDefaultMultiplier"
+  },
+  {
+    "name": "発展型の最大倍率",
+    "category": "設定 · COMMON",
+    "key": "advancedMaxMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedMaxMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedMaxMultiplier"
+  },
+  {
+    "name": "発展型のオーバークロック倍率",
+    "category": "設定 · COMMON",
+    "key": "advancedOverclockMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedOverclockMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedOverclockMultiplier"
+  },
+  {
+    "name": "拡張型の最大倍率",
+    "category": "設定 · COMMON",
+    "key": "extendedMaxMultiplier",
+    "page": "config.html#common-entityAccelerator-extendedMaxMultiplier",
+    "keywords": "jdte.entityAccelerator.extendedMaxMultiplier"
+  },
+  {
+    "name": "拡張型のオーバークロック倍率",
+    "category": "設定 · COMMON",
+    "key": "extendedOverclockMultiplier",
+    "page": "config.html#common-entityAccelerator-extendedOverclockMultiplier",
+    "keywords": "jdte.entityAccelerator.extendedOverclockMultiplier"
+  },
+  {
+    "name": "時流の液体消費倍率",
+    "category": "設定 · COMMON",
+    "key": "fluidCostMultiplier",
+    "page": "config.html#common-entityAccelerator-fluidCostMultiplier",
+    "keywords": "jdte.entityAccelerator.fluidCostMultiplier"
+  },
+  {
+    "name": "発展型の流体消費係数",
+    "category": "設定 · COMMON",
+    "key": "advancedTierFluidCostMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedTierFluidCostMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedTierFluidCostMultiplier"
+  },
+  {
+    "name": "拡張型の流体消費係数",
+    "category": "設定 · COMMON",
+    "key": "extendedTierFluidCostMultiplier",
+    "page": "config.html#common-entityAccelerator-extendedTierFluidCostMultiplier",
+    "keywords": "jdte.entityAccelerator.extendedTierFluidCostMultiplier"
+  },
+  {
+    "name": "発展型のティックごとの最大処理エンティティ数",
+    "category": "設定 · COMMON",
+    "key": "advancedMaxEntitiesPerTick",
+    "page": "config.html#common-entityAccelerator-advancedMaxEntitiesPerTick",
+    "keywords": "jdte.entityAccelerator.advancedMaxEntitiesPerTick"
+  },
+  {
+    "name": "拡張型のティックごとの最大処理エンティティ数",
+    "category": "設定 · COMMON",
+    "key": "extendedMaxEntitiesPerTick",
+    "page": "config.html#common-entityAccelerator-extendedMaxEntitiesPerTick",
+    "keywords": "jdte.entityAccelerator.extendedMaxEntitiesPerTick"
+  },
+  {
+    "name": "時間凍結器設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-timeFreezer",
+    "keywords": "jdte.timeFreezer"
+  },
+  {
+    "name": "時流の液体容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-timeFreezer-fluidCapacity",
+    "keywords": "jdte.timeFreezer.fluidCapacity"
+  },
+  {
+    "name": "ティックごとの時流の液体消費量",
+    "category": "設定 · COMMON",
+    "key": "fluidPerTick",
+    "page": "config.html#common-timeFreezer-fluidPerTick",
+    "keywords": "jdte.timeFreezer.fluidPerTick"
+  },
+  {
+    "name": "エネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-timeFreezer-energyCapacity",
+    "keywords": "jdte.timeFreezer.energyCapacity"
+  },
+  {
+    "name": "ティックごとのエネルギー消費量",
+    "category": "設定 · COMMON",
+    "key": "energyPerTick",
+    "page": "config.html#common-timeFreezer-energyPerTick",
+    "keywords": "jdte.timeFreezer.energyPerTick"
+  },
+  {
+    "name": "アルティメットポータルガン設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-ultimatePortalGun",
+    "keywords": "jdte.ultimatePortalGun"
+  },
+  {
+    "name": "ポータル流体の容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-ultimatePortalGun-fluidCapacity",
+    "keywords": "jdte.ultimatePortalGun.fluidCapacity"
+  },
+  {
+    "name": "エネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-ultimatePortalGun-energyCapacity",
+    "keywords": "jdte.ultimatePortalGun.energyCapacity"
+  },
+  {
+    "name": "テレポートごとの消費エネルギー",
+    "category": "設定 · COMMON",
+    "key": "energyCost",
+    "page": "config.html#common-ultimatePortalGun-energyCost",
+    "keywords": "jdte.ultimatePortalGun.energyCost"
+  },
+  {
+    "name": "テレポート先ディメンションのブラックリスト",
+    "category": "設定 · COMMON",
+    "key": "teleportDimensionBlacklist",
+    "page": "config.html#common-ultimatePortalGun-teleportDimensionBlacklist",
+    "keywords": "jdte.ultimatePortalGun.teleportDimensionBlacklist"
+  },
+  {
+    "name": "生物粉砕機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-bioCrusher",
+    "keywords": "jdte.bioCrusher"
+  },
+  {
+    "name": "流体容量",
+    "category": "設定 · COMMON",
+    "key": "bioCrusherFluidCapacity",
+    "page": "config.html#common-bioCrusher-bioCrusherFluidCapacity",
+    "keywords": "jdte.bioCrusher.bioCrusherFluidCapacity"
+  },
+  {
+    "name": "エネルギー消費",
+    "category": "設定 · COMMON",
+    "key": "bioCrusherEnergyCost",
+    "page": "config.html#common-bioCrusher-bioCrusherEnergyCost",
+    "keywords": "jdte.bioCrusher.bioCrusherEnergyCost"
+  },
+  {
+    "name": "基本半径",
+    "category": "設定 · COMMON",
+    "key": "bioCrusherBaseRadius",
+    "page": "config.html#common-bioCrusher-bioCrusherBaseRadius",
+    "keywords": "jdte.bioCrusher.bioCrusherBaseRadius"
+  },
+  {
+    "name": "経験値ポイントごとの経験値流体量",
+    "category": "設定 · COMMON",
+    "key": "experienceFluidPerPoint",
+    "page": "config.html#common-bioCrusher-experienceFluidPerPoint",
+    "keywords": "jdte.bioCrusher.experienceFluidPerPoint"
+  },
+  {
+    "name": "容量アップグレードのスロット倍率",
+    "category": "設定 · COMMON",
+    "key": "bioCrusherOutputSlotsPerCapacityUpgradeMultiplier",
+    "page": "config.html#common-bioCrusher-bioCrusherOutputSlotsPerCapacityUpgradeMultiplier",
+    "keywords": "jdte.bioCrusher.bioCrusherOutputSlotsPerCapacityUpgradeMultiplier"
+  },
+  {
+    "name": "基本ダメージ",
+    "category": "設定 · COMMON",
+    "key": "bioCrusherBaseDamage",
+    "page": "config.html#common-bioCrusher-bioCrusherBaseDamage",
+    "keywords": "jdte.bioCrusher.bioCrusherBaseDamage"
+  },
+  {
+    "name": "処理時間",
+    "category": "設定 · COMMON",
+    "key": "bioCrusherProcessTime",
+    "page": "config.html#common-bioCrusher-bioCrusherProcessTime",
+    "keywords": "jdte.bioCrusher.bioCrusherProcessTime"
+  },
+  {
+    "name": "ダメージ制限を尊重",
+    "category": "設定 · COMMON",
+    "key": "respectDamageRestrictions",
+    "page": "config.html#common-bioCrusher-respectDamageRestrictions",
+    "keywords": "jdte.bioCrusher.respectDamageRestrictions"
+  },
+  {
+    "name": "カオスガーディアンクリスタルの破壊を許可",
+    "category": "設定 · COMMON",
+    "key": "allowDestroyChaosGuardianCrystals",
+    "page": "config.html#common-bioCrusher-allowDestroyChaosGuardianCrystals",
+    "keywords": "jdte.bioCrusher.allowDestroyChaosGuardianCrystals"
+  },
+  {
+    "name": "カオスガーディアンの即時撃破を許可",
+    "category": "設定 · COMMON",
+    "key": "allowInstantKillChaosGuardian",
+    "page": "config.html#common-bioCrusher-allowInstantKillChaosGuardian",
+    "keywords": "jdte.bioCrusher.allowInstantKillChaosGuardian"
+  },
+  {
+    "name": "ドロップ増加の追加ドロップ確率",
+    "category": "設定 · COMMON",
+    "key": "lootingExtraDropChance",
+    "page": "config.html#common-bioCrusher-lootingExtraDropChance",
+    "keywords": "jdte.bioCrusher.lootingExtraDropChance"
+  },
+  {
+    "name": "発展型のエネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "advancedBioCrusherEnergyCapacity",
+    "page": "config.html#common-bioCrusher-advancedBioCrusherEnergyCapacity",
+    "keywords": "jdte.bioCrusher.advancedBioCrusherEnergyCapacity"
+  },
+  {
+    "name": "拡張型のエネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "extendedBioCrusherEnergyCapacity",
+    "page": "config.html#common-bioCrusher-extendedBioCrusherEnergyCapacity",
+    "keywords": "jdte.bioCrusher.extendedBioCrusherEnergyCapacity"
+  },
+  {
+    "name": "発展型の最大エンティティ数",
+    "category": "設定 · COMMON",
+    "key": "advancedBioCrusherMaxEntities",
+    "page": "config.html#common-bioCrusher-advancedBioCrusherMaxEntities",
+    "keywords": "jdte.bioCrusher.advancedBioCrusherMaxEntities"
+  },
+  {
+    "name": "拡張型の最大エンティティ数",
+    "category": "設定 · COMMON",
+    "key": "extendedBioCrusherMaxEntities",
+    "page": "config.html#common-bioCrusher-extendedBioCrusherMaxEntities",
+    "keywords": "jdte.bioCrusher.extendedBioCrusherMaxEntities"
+  },
+  {
+    "name": "生命抽出器設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-lifeExtractor",
+    "keywords": "jdte.lifeExtractor"
+  },
+  {
+    "name": "現在の体力ポイントごとの生産量",
+    "category": "設定 · COMMON",
+    "key": "fluidPerHealth",
+    "page": "config.html#common-lifeExtractor-fluidPerHealth",
+    "keywords": "jdte.lifeExtractor.fluidPerHealth"
+  },
+  {
+    "name": "高体力域の限界損失",
+    "category": "設定 · COMMON",
+    "key": "highHealthLossPercent",
+    "page": "config.html#common-lifeExtractor-highHealthLossPercent",
+    "keywords": "jdte.lifeExtractor.highHealthLossPercent"
+  },
+  {
+    "name": "戦利品製造機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-lootFabricator",
+    "keywords": "jdte.lootFabricator"
+  },
+  {
+    "name": "レシピ生成を有効化",
+    "category": "設定 · COMMON",
+    "key": "recipeGenerationEnabled",
+    "page": "config.html#common-lootFabricator-recipeGenerationEnabled",
+    "keywords": "jdte.lootFabricator.recipeGenerationEnabled"
+  },
+  {
+    "name": "生命流体消費",
+    "category": "設定 · COMMON",
+    "key": "lifeFluidCostV2",
+    "page": "config.html#common-lootFabricator-lifeFluidCostV2",
+    "keywords": "jdte.lootFabricator.lifeFluidCostV2"
+  },
+  {
+    "name": "時流の液体の基本消費",
+    "category": "設定 · COMMON",
+    "key": "baseTimeFluidCost",
+    "page": "config.html#common-lootFabricator-baseTimeFluidCost",
+    "keywords": "jdte.lootFabricator.baseTimeFluidCost"
+  },
+  {
+    "name": "ドロップ増加による流体消費増加",
+    "category": "設定 · COMMON",
+    "key": "lootingFluidCostIncreasePercent",
+    "page": "config.html#common-lootFabricator-lootingFluidCostIncreasePercent",
+    "keywords": "jdte.lootFabricator.lootingFluidCostIncreasePercent"
+  },
+  {
+    "name": "鉱物抽出機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-mineralExtractor",
+    "keywords": "jdte.mineralExtractor"
+  },
+  {
+    "name": "エネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-mineralExtractor-energyCapacity",
+    "keywords": "jdte.mineralExtractor.energyCapacity"
+  },
+  {
+    "name": "経験値／時流の液体容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-mineralExtractor-fluidCapacity",
+    "keywords": "jdte.mineralExtractor.fluidCapacity"
+  },
+  {
+    "name": "バッチあたりのエネルギー消費",
+    "category": "設定 · COMMON",
+    "key": "energyPerCycle",
+    "page": "config.html#common-mineralExtractor-energyPerCycle",
+    "keywords": "jdte.mineralExtractor.energyPerCycle"
+  },
+  {
+    "name": "バッチあたりの幸運流体消費",
+    "category": "設定 · COMMON",
+    "key": "experienceFluidPerCycle",
+    "page": "config.html#common-mineralExtractor-experienceFluidPerCycle",
+    "keywords": "jdte.mineralExtractor.experienceFluidPerCycle"
+  },
+  {
+    "name": "追加の加速バッチあたりの時流の液体消費",
+    "category": "設定 · COMMON",
+    "key": "timeFluidPerAcceleratedCycle",
+    "page": "config.html#common-mineralExtractor-timeFluidPerAcceleratedCycle",
+    "keywords": "jdte.mineralExtractor.timeFluidPerAcceleratedCycle"
+  },
+  {
+    "name": "幸運による生産量ボーナス",
+    "category": "設定 · COMMON",
+    "key": "fortuneBonusPercent",
+    "page": "config.html#common-mineralExtractor-fortuneBonusPercent",
+    "keywords": "jdte.mineralExtractor.fortuneBonusPercent"
+  },
+  {
+    "name": "基本処理時間",
+    "category": "設定 · COMMON",
+    "key": "processTicks",
+    "page": "config.html#common-mineralExtractor-processTicks",
+    "keywords": "jdte.mineralExtractor.processTicks"
+  },
+  {
+    "name": "精算間隔",
+    "category": "設定 · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-mineralExtractor-settlementInterval",
+    "keywords": "jdte.mineralExtractor.settlementInterval"
+  },
+  {
+    "name": "デフォルト速度倍率",
+    "category": "設定 · COMMON",
+    "key": "defaultMultiplier",
+    "page": "config.html#common-mineralExtractor-defaultMultiplier",
+    "keywords": "jdte.mineralExtractor.defaultMultiplier"
+  },
+  {
+    "name": "通常時の最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "maxMultiplier",
+    "page": "config.html#common-mineralExtractor-maxMultiplier",
+    "keywords": "jdte.mineralExtractor.maxMultiplier"
+  },
+  {
+    "name": "オーバークロック時の最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockMaxMultiplier",
+    "page": "config.html#common-mineralExtractor-overclockMaxMultiplier",
+    "keywords": "jdte.mineralExtractor.overclockMaxMultiplier"
+  },
+  {
+    "name": "一度の精算で処理できる最大バッチ数",
+    "category": "設定 · COMMON",
+    "key": "maxCyclesPerSettlement",
+    "page": "config.html#common-mineralExtractor-maxCyclesPerSettlement",
+    "keywords": "jdte.mineralExtractor.maxCyclesPerSettlement"
+  },
+  {
+    "name": "保留中の作業量の上限",
+    "category": "設定 · COMMON",
+    "key": "maxPendingWork",
+    "page": "config.html#common-mineralExtractor-maxPendingWork",
+    "keywords": "jdte.mineralExtractor.maxPendingWork"
+  },
+  {
+    "name": "送信機/受信機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-senderReceiver",
+    "keywords": "jdte.senderReceiver"
+  },
+  {
+    "name": "ストレージスロット",
+    "category": "設定 · COMMON",
+    "key": "senderStorageSlots",
+    "page": "config.html#common-senderReceiver-senderStorageSlots",
+    "keywords": "jdte.senderReceiver.senderStorageSlots"
+  },
+  {
+    "name": "発展型アイテム送信機のエネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "advancedItemSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-advancedItemSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.advancedItemSenderEnergyCapacity"
+  },
+  {
+    "name": "発展型アイテム送信機のエネルギー消費量",
+    "category": "設定 · COMMON",
+    "key": "advancedItemSenderEnergyCost",
+    "page": "config.html#common-senderReceiver-advancedItemSenderEnergyCost",
+    "keywords": "jdte.senderReceiver.advancedItemSenderEnergyCost"
+  },
+  {
+    "name": "拡張型アイテム送信機のエネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "extendedItemSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-extendedItemSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.extendedItemSenderEnergyCapacity"
+  },
+  {
+    "name": "発展型流体送信機のエネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "advancedFluidSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-advancedFluidSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.advancedFluidSenderEnergyCapacity"
+  },
+  {
+    "name": "発展型流体送信機のエネルギー消費量",
+    "category": "設定 · COMMON",
+    "key": "advancedFluidSenderEnergyCost",
+    "page": "config.html#common-senderReceiver-advancedFluidSenderEnergyCost",
+    "keywords": "jdte.senderReceiver.advancedFluidSenderEnergyCost"
+  },
+  {
+    "name": "拡張型流体送信機のエネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "extendedFluidSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-extendedFluidSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.extendedFluidSenderEnergyCapacity"
+  },
+  {
+    "name": "流体容量",
+    "category": "設定 · COMMON",
+    "key": "fluidSenderFluidCapacity",
+    "page": "config.html#common-senderReceiver-fluidSenderFluidCapacity",
+    "keywords": "jdte.senderReceiver.fluidSenderFluidCapacity"
+  },
+  {
+    "name": "流体送信機の無制限バッチ",
+    "category": "設定 · COMMON",
+    "key": "fluidSenderUnlimitedTransfer",
+    "page": "config.html#common-senderReceiver-fluidSenderUnlimitedTransfer",
+    "keywords": "jdte.senderReceiver.fluidSenderUnlimitedTransfer"
+  },
+  {
+    "name": "自動I/Oのアイテムバッチ",
+    "category": "設定 · COMMON",
+    "key": "autoIoItemTransferRate",
+    "page": "config.html#common-senderReceiver-autoIoItemTransferRate",
+    "keywords": "jdte.senderReceiver.autoIoItemTransferRate"
+  },
+  {
+    "name": "自動I/Oの流体バッチ",
+    "category": "設定 · COMMON",
+    "key": "autoIoFluidTransferRate",
+    "page": "config.html#common-senderReceiver-autoIoFluidTransferRate",
+    "keywords": "jdte.senderReceiver.autoIoFluidTransferRate"
+  },
+  {
+    "name": "アイテム転送バッチ",
+    "category": "設定 · COMMON",
+    "key": "senderReceiverItemTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverItemTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverItemTransferRate"
+  },
+  {
+    "name": "オーバークロック時のアイテムバッチ",
+    "category": "設定 · COMMON",
+    "key": "senderReceiverOverclockItemTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverOverclockItemTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverOverclockItemTransferRate"
+  },
+  {
+    "name": "流体転送バッチ",
+    "category": "設定 · COMMON",
+    "key": "senderReceiverFluidTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverFluidTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverFluidTransferRate"
+  },
+  {
+    "name": "オーバークロック時の流体バッチ",
+    "category": "設定 · COMMON",
+    "key": "senderReceiverOverclockFluidTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverOverclockFluidTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverOverclockFluidTransferRate"
+  },
+  {
+    "name": "アイドル時の再試行初期間隔",
+    "category": "設定 · COMMON",
+    "key": "transferFailureBackoffStart",
+    "page": "config.html#common-senderReceiver-transferFailureBackoffStart",
+    "keywords": "jdte.senderReceiver.transferFailureBackoffStart"
+  },
+  {
+    "name": "アイドル時の再試行最大間隔",
+    "category": "設定 · COMMON",
+    "key": "transferFailureBackoffMax",
+    "page": "config.html#common-senderReceiver-transferFailureBackoffMax",
+    "keywords": "jdte.senderReceiver.transferFailureBackoffMax"
+  },
+  {
+    "name": "発展型アイテム収集機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-advancedItemCollector",
+    "keywords": "jdte.advancedItemCollector"
+  },
+  {
+    "name": "破壊前の超大スタック直接転送",
+    "category": "設定 · COMMON",
+    "key": "preDrainEnabled",
+    "page": "config.html#common-advancedItemCollector-preDrainEnabled",
+    "keywords": "jdte.advancedItemCollector.preDrainEnabled"
+  },
+  {
+    "name": "破壊前直接転送のしきい値",
+    "category": "設定 · COMMON",
+    "key": "preDrainThreshold",
+    "page": "config.html#common-advancedItemCollector-preDrainThreshold",
+    "keywords": "jdte.advancedItemCollector.preDrainThreshold"
+  },
+  {
+    "name": "MEネットワーク直接転送",
+    "category": "設定 · COMMON",
+    "key": "meDirectTransferEnabled",
+    "page": "config.html#common-advancedItemCollector-meDirectTransferEnabled",
+    "keywords": "jdte.advancedItemCollector.meDirectTransferEnabled"
+  },
+  {
+    "name": "既存ドロップの収集",
+    "category": "設定 · COMMON",
+    "key": "existingItemScanEnabled",
+    "page": "config.html#common-advancedItemCollector-existingItemScanEnabled",
+    "keywords": "jdte.advancedItemCollector.existingItemScanEnabled"
+  },
+  {
+    "name": "既存ドロップのスキャン間隔",
+    "category": "設定 · COMMON",
+    "key": "existingItemScanInterval",
+    "page": "config.html#common-advancedItemCollector-existingItemScanInterval",
+    "keywords": "jdte.advancedItemCollector.existingItemScanInterval"
+  },
+  {
+    "name": "既存ドロップのスキャン上限",
+    "category": "設定 · COMMON",
+    "key": "existingItemScanLimit",
+    "page": "config.html#common-advancedItemCollector-existingItemScanLimit",
+    "keywords": "jdte.advancedItemCollector.existingItemScanLimit"
+  },
+  {
+    "name": "エンティティ抑制器",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-entitySuppressor",
+    "keywords": "jdte.entitySuppressor"
+  },
+  {
+    "name": "エネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-entitySuppressor-energyCapacity",
+    "keywords": "jdte.entitySuppressor.energyCapacity"
+  },
+  {
+    "name": "稼働ティックごとの消費エネルギー",
+    "category": "設定 · COMMON",
+    "key": "energyPerTick",
+    "page": "config.html#common-entitySuppressor-energyPerTick",
+    "keywords": "jdte.entitySuppressor.energyPerTick"
+  },
+  {
+    "name": "名前付きエンティティの保護",
+    "category": "設定 · COMMON",
+    "key": "protectNamed",
+    "page": "config.html#common-entitySuppressor-protectNamed",
+    "keywords": "jdte.entitySuppressor.protectNamed"
+  },
+  {
+    "name": "テイム済みエンティティの保護",
+    "category": "設定 · COMMON",
+    "key": "protectTamed",
+    "page": "config.html#common-entitySuppressor-protectTamed",
+    "keywords": "jdte.entitySuppressor.protectTamed"
+  },
+  {
+    "name": "ボスエンティティの保護",
+    "category": "設定 · COMMON",
+    "key": "protectBosses",
+    "page": "config.html#common-entitySuppressor-protectBosses",
+    "keywords": "jdte.entitySuppressor.protectBosses"
+  },
+  {
+    "name": "既存の一致エンティティを削除",
+    "category": "設定 · COMMON",
+    "key": "removeExistingEntities",
+    "page": "config.html#common-entitySuppressor-removeExistingEntities",
+    "keywords": "jdte.entitySuppressor.removeExistingEntities"
+  },
+  {
+    "name": "範囲遮断器",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-rangeBlocker",
+    "keywords": "jdte.rangeBlocker"
+  },
+  {
+    "name": "エネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-rangeBlocker-energyCapacity",
+    "keywords": "jdte.rangeBlocker.energyCapacity"
+  },
+  {
+    "name": "封じ込めモードの稼働ティックごとの消費エネルギー",
+    "category": "設定 · COMMON",
+    "key": "containmentEnergyPerTick",
+    "page": "config.html#common-rangeBlocker-containmentEnergyPerTick",
+    "keywords": "jdte.rangeBlocker.containmentEnergyPerTick"
+  },
+  {
+    "name": "消磁モードの稼働ティックごとの消費エネルギー",
+    "category": "設定 · COMMON",
+    "key": "demagnetizationEnergyPerTick",
+    "page": "config.html#common-rangeBlocker-demagnetizationEnergyPerTick",
+    "keywords": "jdte.rangeBlocker.demagnetizationEnergyPerTick"
+  },
+  {
+    "name": "消音モードのティックごとの消費エネルギー",
+    "category": "設定 · COMMON",
+    "key": "silenceEnergyPerTick",
+    "page": "config.html#common-rangeBlocker-silenceEnergyPerTick",
+    "keywords": "jdte.rangeBlocker.silenceEnergyPerTick"
+  },
+  {
+    "name": "名前付きエンティティの保護",
+    "category": "設定 · COMMON",
+    "key": "protectNamed",
+    "page": "config.html#common-rangeBlocker-protectNamed",
+    "keywords": "jdte.rangeBlocker.protectNamed"
+  },
+  {
+    "name": "テイム済みエンティティの保護",
+    "category": "設定 · COMMON",
+    "key": "protectTamed",
+    "page": "config.html#common-rangeBlocker-protectTamed",
+    "keywords": "jdte.rangeBlocker.protectTamed"
+  },
+  {
+    "name": "ボスエンティティの保護",
+    "category": "設定 · COMMON",
+    "key": "protectBosses",
+    "page": "config.html#common-rangeBlocker-protectBosses",
+    "keywords": "jdte.rangeBlocker.protectBosses"
+  },
+  {
+    "name": "Mekanismの消磁連携",
+    "category": "設定 · COMMON",
+    "key": "mekanismIntegration",
+    "page": "config.html#common-rangeBlocker-mekanismIntegration",
+    "keywords": "jdte.rangeBlocker.mekanismIntegration"
+  },
+  {
+    "name": "非プレイヤー投射物の封じ込め",
+    "category": "設定 · COMMON",
+    "key": "containProjectiles",
+    "page": "config.html#common-rangeBlocker-containProjectiles",
+    "keywords": "jdte.rangeBlocker.containProjectiles"
+  },
+  {
+    "name": "所有者なし投射物の封じ込め",
+    "category": "設定 · COMMON",
+    "key": "containOwnerlessProjectiles",
+    "page": "config.html#common-rangeBlocker-containOwnerlessProjectiles",
+    "keywords": "jdte.rangeBlocker.containOwnerlessProjectiles"
+  },
+  {
+    "name": "投射物の爆発影響範囲を制限",
+    "category": "設定 · COMMON",
+    "key": "containProjectileExplosions",
+    "page": "config.html#common-rangeBlocker-containProjectileExplosions",
+    "keywords": "jdte.rangeBlocker.containProjectileExplosions"
+  },
+  {
+    "name": "修復のタリスマン設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-repairTalisman",
+    "keywords": "jdte.repairTalisman"
+  },
+  {
+    "name": "周期ごとの耐久値修復量",
+    "category": "設定 · COMMON",
+    "key": "amountPerCycle",
+    "page": "config.html#common-repairTalisman-amountPerCycle",
+    "keywords": "jdte.repairTalisman.amountPerCycle"
+  },
+  {
+    "name": "修復周期（ティック）",
+    "category": "設定 · COMMON",
+    "key": "cycleInterval",
+    "page": "config.html#common-repairTalisman-cycleInterval",
+    "keywords": "jdte.repairTalisman.cycleInterval"
+  },
+  {
+    "name": "耐久値一点あたりのFEコスト",
+    "category": "設定 · COMMON",
+    "key": "energyPerDurability",
+    "page": "config.html#common-repairTalisman-energyPerDurability",
+    "keywords": "jdte.repairTalisman.energyPerDurability"
+  },
+  {
+    "name": "AE返送アップグレード設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-aeOutput",
+    "keywords": "jdte.aeOutput"
+  },
+  {
+    "name": "返送間隔（ティック）",
+    "category": "設定 · COMMON",
+    "key": "returnInterval",
+    "page": "config.html#common-aeOutput-returnInterval",
+    "keywords": "jdte.aeOutput.returnInterval"
+  },
+  {
+    "name": "工場梱包機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-factoryPacker",
+    "keywords": "jdte.factoryPacker"
+  },
+  {
+    "name": "エネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-factoryPacker-energyCapacity",
+    "keywords": "jdte.factoryPacker.energyCapacity"
+  },
+  {
+    "name": "基本範囲半径",
+    "category": "設定 · COMMON",
+    "key": "baseRadius",
+    "page": "config.html#common-factoryPacker-baseRadius",
+    "keywords": "jdte.factoryPacker.baseRadius"
+  },
+  {
+    "name": "梱包ブロックごとの消費エネルギー",
+    "category": "設定 · COMMON",
+    "key": "energyPerBlock",
+    "page": "config.html#common-factoryPacker-energyPerBlock",
+    "keywords": "jdte.factoryPacker.energyPerBlock"
+  },
+  {
+    "name": "ティックごとの操作数",
+    "category": "設定 · COMMON",
+    "key": "blocksPerTick",
+    "page": "config.html#common-factoryPacker-blocksPerTick",
+    "keywords": "jdte.factoryPacker.blocksPerTick"
+  },
+  {
+    "name": "ソース領域変化時の再取り込み回数",
+    "category": "設定 · COMMON",
+    "key": "sourceChangeRetries",
+    "page": "config.html#common-factoryPacker-sourceChangeRetries",
+    "keywords": "jdte.factoryPacker.sourceChangeRetries"
+  },
+  {
+    "name": "軸ごとの最大長",
+    "category": "設定 · COMMON",
+    "key": "maxAxis",
+    "page": "config.html#common-factoryPacker-maxAxis",
+    "keywords": "jdte.factoryPacker.maxAxis"
+  },
+  {
+    "name": "最大範囲体積",
+    "category": "設定 · COMMON",
+    "key": "maxVolume",
+    "page": "config.html#common-factoryPacker-maxVolume",
+    "keywords": "jdte.factoryPacker.maxVolume"
+  },
+  {
+    "name": "パッケージの最大圧縮バイト数",
+    "category": "設定 · COMMON",
+    "key": "maxCompressedBytes",
+    "page": "config.html#common-factoryPacker-maxCompressedBytes",
+    "keywords": "jdte.factoryPacker.maxCompressedBytes"
+  },
+  {
+    "name": "パッケージの最大読み込みバイト数",
+    "category": "設定 · COMMON",
+    "key": "maxUncompressedBytes",
+    "page": "config.html#common-factoryPacker-maxUncompressedBytes",
+    "keywords": "jdte.factoryPacker.maxUncompressedBytes"
+  },
+  {
+    "name": "プレビューの最大ブロック数",
+    "category": "設定 · COMMON",
+    "key": "previewMaxBlocks",
+    "page": "config.html#common-factoryPacker-previewMaxBlocks",
+    "keywords": "jdte.factoryPacker.previewMaxBlocks"
+  },
+  {
+    "name": "梱包できるルートエンティティの最大数",
+    "category": "設定 · COMMON",
+    "key": "maxEntities",
+    "page": "config.html#common-factoryPacker-maxEntities",
+    "keywords": "jdte.factoryPacker.maxEntities"
+  },
+  {
+    "name": "梱包エンティティごとの消費エネルギー",
+    "category": "設定 · COMMON",
+    "key": "energyPerEntity",
+    "page": "config.html#common-factoryPacker-energyPerEntity",
+    "keywords": "jdte.factoryPacker.energyPerEntity"
+  },
+  {
+    "name": "エンティティの移動",
+    "category": "設定 · COMMON",
+    "key": "moveEntities",
+    "page": "config.html#common-factoryPacker-moveEntities",
+    "keywords": "jdte.factoryPacker.moveEntities"
+  },
+  {
+    "name": "移動スケジュールのティック数",
+    "category": "設定 · COMMON",
+    "key": "moveScheduledTicks",
+    "page": "config.html#common-factoryPacker-moveScheduledTicks",
+    "keywords": "jdte.factoryPacker.moveScheduledTicks"
+  },
+  {
+    "name": "内部座標リンクの再マッピング",
+    "category": "設定 · COMMON",
+    "key": "remapInternalLinks",
+    "page": "config.html#common-factoryPacker-remapInternalLinks",
+    "keywords": "jdte.factoryPacker.remapInternalLinks"
+  },
+  {
+    "name": "MOD の移動ストラテジーを使用",
+    "category": "設定 · COMMON",
+    "key": "useModMoveStrategies",
+    "page": "config.html#common-factoryPacker-useModMoveStrategies",
+    "keywords": "jdte.factoryPacker.useModMoveStrategies"
+  },
+  {
+    "name": "操作メッセージをチャットへ送信",
+    "category": "設定 · COMMON",
+    "key": "chatNotifications",
+    "page": "config.html#common-factoryPacker-chatNotifications",
+    "keywords": "jdte.factoryPacker.chatNotifications"
+  },
+  {
+    "name": "発展型ポーション醸造機",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-advancedPotionBrewer",
+    "keywords": "jdte.advancedPotionBrewer"
+  },
+  {
+    "name": "MEパターンプロバイダーからの燃料スロット入力を拒否",
+    "category": "設定 · COMMON",
+    "key": "rejectPatternProviderFuelInput",
+    "page": "config.html#common-advancedPotionBrewer-rejectPatternProviderFuelInput",
+    "keywords": "jdte.advancedPotionBrewer.rejectPatternProviderFuelInput"
+  },
+  {
+    "name": "エネルギー燃料コスト（FE/ブレイズパウダーあたり）",
+    "category": "設定 · COMMON",
+    "key": "energyPerBlazePowder",
+    "page": "config.html#common-advancedPotionBrewer-energyPerBlazePowder",
+    "keywords": "jdte.advancedPotionBrewer.energyPerBlazePowder"
+  },
+  {
+    "name": "クリスタル育成機",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-crystalIncubator",
+    "keywords": "jdte.crystalIncubator"
+  },
+  {
+    "name": "時流の液体容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-crystalIncubator-fluidCapacity",
+    "keywords": "jdte.crystalIncubator.fluidCapacity"
+  },
+  {
+    "name": "エネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-crystalIncubator-energyCapacity",
+    "keywords": "jdte.crystalIncubator.energyCapacity"
+  },
+  {
+    "name": "エネルギー消費倍率",
+    "category": "設定 · COMMON",
+    "key": "energyCostMultiplier",
+    "page": "config.html#common-crystalIncubator-energyCostMultiplier",
+    "keywords": "jdte.crystalIncubator.energyCostMultiplier"
+  },
+  {
+    "name": "調整可能な最大育成倍率",
+    "category": "設定 · COMMON",
+    "key": "maxMultiplier",
+    "page": "config.html#common-crystalIncubator-maxMultiplier",
+    "keywords": "jdte.crystalIncubator.maxMultiplier"
+  },
+  {
+    "name": "オーバークロック時の育成倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockMultiplier",
+    "page": "config.html#common-crystalIncubator-overclockMultiplier",
+    "keywords": "jdte.crystalIncubator.overclockMultiplier"
+  },
+  {
+    "name": "時流の液体消費倍率",
+    "category": "設定 · COMMON",
+    "key": "fluidCostMultiplier",
+    "page": "config.html#common-crystalIncubator-fluidCostMultiplier",
+    "keywords": "jdte.crystalIncubator.fluidCostMultiplier"
+  },
+  {
+    "name": "8x時のAE2成長加速器相当数",
+    "category": "設定 · COMMON",
+    "key": "regularGrowthAcceleratorsAt8x",
+    "page": "config.html#common-crystalIncubator-regularGrowthAcceleratorsAt8x",
+    "keywords": "jdte.crystalIncubator.regularGrowthAcceleratorsAt8x"
+  },
+  {
+    "name": "範囲スキャンのバッチサイズ",
+    "category": "設定 · COMMON",
+    "key": "scanBatchSize",
+    "page": "config.html#common-crystalIncubator-scanBatchSize",
+    "keywords": "jdte.crystalIncubator.scanBatchSize"
+  },
+  {
+    "name": "母岩キャッシュの更新間隔",
+    "category": "設定 · COMMON",
+    "key": "cacheRefreshInterval",
+    "page": "config.html#common-crystalIncubator-cacheRefreshInterval",
+    "keywords": "jdte.crystalIncubator.cacheRefreshInterval"
+  },
+  {
+    "name": "ティックごとの母岩処理数",
+    "category": "設定 · COMMON",
+    "key": "motherBatchSize",
+    "page": "config.html#common-crystalIncubator-motherBatchSize",
+    "keywords": "jdte.crystalIncubator.motherBatchSize"
+  },
+  {
+    "name": "ティックごとの最大育成操作数",
+    "category": "設定 · COMMON",
+    "key": "growthOperationsPerTick",
+    "page": "config.html#common-crystalIncubator-growthOperationsPerTick",
+    "keywords": "jdte.crystalIncubator.growthOperationsPerTick"
+  },
+  {
+    "name": "ティックごとの最大回収操作数",
+    "category": "設定 · COMMON",
+    "key": "harvestOperationsPerTick",
+    "page": "config.html#common-crystalIncubator-harvestOperationsPerTick",
+    "keywords": "jdte.crystalIncubator.harvestOperationsPerTick"
+  },
+  {
+    "name": "Just Dyna Thingsの母岩ブロックあたりの育成試行数",
+    "category": "設定 · COMMON",
+    "key": "dynaGrowthAttempts",
+    "page": "config.html#common-crystalIncubator-dynaGrowthAttempts",
+    "keywords": "jdte.crystalIncubator.dynaGrowthAttempts"
+  },
+  {
+    "name": "温室",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-greenhouse",
+    "keywords": "jdte.greenhouse"
+  },
+  {
+    "name": "レシピ生成を有効化",
+    "category": "設定 · COMMON",
+    "key": "recipeGenerationEnabled",
+    "page": "config.html#common-greenhouse-recipeGenerationEnabled",
+    "keywords": "jdte.greenhouse.recipeGenerationEnabled"
+  },
+  {
+    "name": "流体容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-greenhouse-fluidCapacity",
+    "keywords": "jdte.greenhouse.fluidCapacity"
+  },
+  {
+    "name": "エネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-greenhouse-energyCapacity",
+    "keywords": "jdte.greenhouse.energyCapacity"
+  },
+  {
+    "name": "1倍速時の成長作業量",
+    "category": "設定 · COMMON",
+    "key": "baseMultiplier",
+    "page": "config.html#common-greenhouse-baseMultiplier",
+    "keywords": "jdte.greenhouse.baseMultiplier"
+  },
+  {
+    "name": "デフォルト速度倍率",
+    "category": "設定 · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-greenhouse-defaultSpeedMultiplier",
+    "keywords": "jdte.greenhouse.defaultSpeedMultiplier"
+  },
+  {
+    "name": "最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-greenhouse-maxSpeedMultiplier",
+    "keywords": "jdte.greenhouse.maxSpeedMultiplier"
+  },
+  {
+    "name": "オーバークロック時の最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockMaxSpeedMultiplier",
+    "page": "config.html#common-greenhouse-overclockMaxSpeedMultiplier",
+    "keywords": "jdte.greenhouse.overclockMaxSpeedMultiplier"
+  },
+  {
+    "name": "レシピの流体消費量の除数",
+    "category": "設定 · COMMON",
+    "key": "fluidCostDivisor",
+    "page": "config.html#common-greenhouse-fluidCostDivisor",
+    "keywords": "jdte.greenhouse.fluidCostDivisor"
+  },
+  {
+    "name": "バッチ精算間隔",
+    "category": "設定 · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-greenhouse-settlementInterval",
+    "keywords": "jdte.greenhouse.settlementInterval"
+  },
+  {
+    "name": "収穫ごとのデフォルト成長作業量",
+    "category": "設定 · COMMON",
+    "key": "defaultGrowthWork",
+    "page": "config.html#common-greenhouse-defaultGrowthWork",
+    "keywords": "jdte.greenhouse.defaultGrowthWork"
+  },
+  {
+    "name": "収穫ごとのエネルギー消費量",
+    "category": "設定 · COMMON",
+    "key": "energyPerHarvestV2",
+    "page": "config.html#common-greenhouse-energyPerHarvestV2",
+    "keywords": "jdte.greenhouse.energyPerHarvestV2"
+  },
+  {
+    "name": "Mystical Agricultureの基本流体コスト",
+    "category": "設定 · COMMON",
+    "key": "mysticalBaseFluidCost",
+    "page": "config.html#common-greenhouse-mysticalBaseFluidCost",
+    "keywords": "jdte.greenhouse.mysticalBaseFluidCost"
+  },
+  {
+    "name": "Mystical Agricultureのティア別成長作業量増加率",
+    "category": "設定 · COMMON",
+    "key": "mysticalTierGrowthPercent",
+    "page": "config.html#common-greenhouse-mysticalTierGrowthPercent",
+    "keywords": "jdte.greenhouse.mysticalTierGrowthPercent"
+  },
+  {
+    "name": "汎用作物の流体コスト",
+    "category": "設定 · COMMON",
+    "key": "genericFluidCost",
+    "page": "config.html#common-greenhouse-genericFluidCost",
+    "keywords": "jdte.greenhouse.genericFluidCost"
+  },
+  {
+    "name": "一回の精算あたりの最大収穫回数",
+    "category": "設定 · COMMON",
+    "key": "maxHarvestsPerSettlementV2",
+    "page": "config.html#common-greenhouse-maxHarvestsPerSettlementV2",
+    "keywords": "jdte.greenhouse.maxHarvestsPerSettlementV2"
+  },
+  {
+    "name": "種子スロットごとの最大未精算作業量",
+    "category": "設定 · COMMON",
+    "key": "maxPendingWork",
+    "page": "config.html#common-greenhouse-maxPendingWork",
+    "keywords": "jdte.greenhouse.maxPendingWork"
+  },
+  {
+    "name": "隣接コンテナごとの毎ティック自動出力アイテム上限",
+    "category": "設定 · COMMON",
+    "key": "eventOutputItemBudget",
+    "page": "config.html#common-greenhouse-eventOutputItemBudget",
+    "keywords": "jdte.greenhouse.eventOutputItemBudget"
+  },
+  {
+    "name": "隣接コンテナごとの毎ティック自動出力アイテム種類上限",
+    "category": "設定 · COMMON",
+    "key": "eventOutputTypeBudget",
+    "page": "config.html#common-greenhouse-eventOutputTypeBudget",
+    "keywords": "jdte.greenhouse.eventOutputTypeBudget"
+  },
+  {
+    "name": "ティックごとの動的収穫プロバイダー呼び出し上限",
+    "category": "設定 · COMMON",
+    "key": "dynamicHarvestCallsPerTick",
+    "page": "config.html#common-greenhouse-dynamicHarvestCallsPerTick",
+    "keywords": "jdte.greenhouse.dynamicHarvestCallsPerTick"
+  },
+  {
+    "name": "生命合成槽設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-lifeSynthesisVat",
+    "keywords": "jdte.lifeSynthesisVat"
+  },
+  {
+    "name": "エネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-lifeSynthesisVat-energyCapacity",
+    "keywords": "jdte.lifeSynthesisVat.energyCapacity"
+  },
+  {
+    "name": "流体タンク容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-lifeSynthesisVat-fluidCapacity",
+    "keywords": "jdte.lifeSynthesisVat.fluidCapacity"
+  },
+  {
+    "name": "基本培養レート",
+    "category": "設定 · COMMON",
+    "key": "baseWorkRate",
+    "page": "config.html#common-lifeSynthesisVat-baseWorkRate",
+    "keywords": "jdte.lifeSynthesisVat.baseWorkRate"
+  },
+  {
+    "name": "デフォルト速度倍率",
+    "category": "設定 · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-lifeSynthesisVat-defaultSpeedMultiplier",
+    "keywords": "jdte.lifeSynthesisVat.defaultSpeedMultiplier"
+  },
+  {
+    "name": "最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-lifeSynthesisVat-maxSpeedMultiplier",
+    "keywords": "jdte.lifeSynthesisVat.maxSpeedMultiplier"
+  },
+  {
+    "name": "オーバークロック時の最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockMaxSpeedMultiplier",
+    "page": "config.html#common-lifeSynthesisVat-overclockMaxSpeedMultiplier",
+    "keywords": "jdte.lifeSynthesisVat.overclockMaxSpeedMultiplier"
+  },
+  {
+    "name": "バッチ精算間隔",
+    "category": "設定 · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-lifeSynthesisVat-settlementInterval",
+    "keywords": "jdte.lifeSynthesisVat.settlementInterval"
+  },
+  {
+    "name": "加速バッチごとの時流の液体消費量",
+    "category": "設定 · COMMON",
+    "key": "timeFluidPerBatch",
+    "page": "config.html#common-lifeSynthesisVat-timeFluidPerBatch",
+    "keywords": "jdte.lifeSynthesisVat.timeFluidPerBatch"
+  },
+  {
+    "name": "蒸留待ち生命流体の上限",
+    "category": "設定 · COMMON",
+    "key": "pendingLifeFluidCap",
+    "page": "config.html#common-lifeSynthesisVat-pendingLifeFluidCap",
+    "keywords": "jdte.lifeSynthesisVat.pendingLifeFluidCap"
+  },
+  {
+    "name": "一度の精算で処理できる最大バッチ数",
+    "category": "設定 · COMMON",
+    "key": "maxBatchesPerSettlement",
+    "page": "config.html#common-lifeSynthesisVat-maxBatchesPerSettlement",
+    "keywords": "jdte.lifeSynthesisVat.maxBatchesPerSettlement"
+  },
+  {
+    "name": "バイオ工場",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-bioFactory",
+    "keywords": "jdte.bioFactory"
+  },
+  {
+    "name": "レシピ生成を有効化",
+    "category": "設定 · COMMON",
+    "key": "recipeGenerationEnabled",
+    "page": "config.html#common-bioFactory-recipeGenerationEnabled",
+    "keywords": "jdte.bioFactory.recipeGenerationEnabled"
+  },
+  {
+    "name": "流体タンク容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-bioFactory-fluidCapacity",
+    "keywords": "jdte.bioFactory.fluidCapacity"
+  },
+  {
+    "name": "エネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-bioFactory-energyCapacity",
+    "keywords": "jdte.bioFactory.energyCapacity"
+  },
+  {
+    "name": "デフォルトのサイクルあたりエネルギー消費",
+    "category": "設定 · COMMON",
+    "key": "energyPerCycle",
+    "page": "config.html#common-bioFactory-energyPerCycle",
+    "keywords": "jdte.bioFactory.energyPerCycle"
+  },
+  {
+    "name": "デフォルトの生産ティック数",
+    "category": "設定 · COMMON",
+    "key": "baseProcessTicks",
+    "page": "config.html#common-bioFactory-baseProcessTicks",
+    "keywords": "jdte.bioFactory.baseProcessTicks"
+  },
+  {
+    "name": "バッチ精算間隔",
+    "category": "設定 · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-bioFactory-settlementInterval",
+    "keywords": "jdte.bioFactory.settlementInterval"
+  },
+  {
+    "name": "加速サイクルの時流の液体消費",
+    "category": "設定 · COMMON",
+    "key": "timeFluidPerCycle",
+    "page": "config.html#common-bioFactory-timeFluidPerCycle",
+    "keywords": "jdte.bioFactory.timeFluidPerCycle"
+  },
+  {
+    "name": "最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-bioFactory-maxSpeedMultiplier",
+    "keywords": "jdte.bioFactory.maxSpeedMultiplier"
+  },
+  {
+    "name": "デフォルト速度倍率",
+    "category": "設定 · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-bioFactory-defaultSpeedMultiplier",
+    "keywords": "jdte.bioFactory.defaultSpeedMultiplier"
+  },
+  {
+    "name": "オーバークロック時の最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockMaxSpeedMultiplier",
+    "page": "config.html#common-bioFactory-overclockMaxSpeedMultiplier",
+    "keywords": "jdte.bioFactory.overclockMaxSpeedMultiplier"
+  },
+  {
+    "name": "増産サイクルの生命流体消費",
+    "category": "設定 · COMMON",
+    "key": "lifeFluidPerCycle",
+    "page": "config.html#common-bioFactory-lifeFluidPerCycle",
+    "keywords": "jdte.bioFactory.lifeFluidPerCycle"
+  },
+  {
+    "name": "生命流体の収量倍率",
+    "category": "設定 · COMMON",
+    "key": "lifeYieldMultiplier",
+    "page": "config.html#common-bioFactory-lifeYieldMultiplier",
+    "keywords": "jdte.bioFactory.lifeYieldMultiplier"
+  },
+  {
+    "name": "Productive Bees の開花に必要な最小流体（消費なし）",
+    "category": "設定 · COMMON",
+    "key": "processFluidPerCycle",
+    "page": "config.html#common-bioFactory-processFluidPerCycle",
+    "keywords": "jdte.bioFactory.processFluidPerCycle"
+  },
+  {
+    "name": "外部レシピの時流の液体消費倍率",
+    "category": "設定 · COMMON",
+    "key": "externalTimeFluidCostMultiplier",
+    "page": "config.html#common-bioFactory-externalTimeFluidCostMultiplier",
+    "keywords": "jdte.bioFactory.externalTimeFluidCostMultiplier"
+  },
+  {
+    "name": "外部レシピの生命流体消費倍率",
+    "category": "設定 · COMMON",
+    "key": "externalLifeFluidCostMultiplier",
+    "page": "config.html#common-bioFactory-externalLifeFluidCostMultiplier",
+    "keywords": "jdte.bioFactory.externalLifeFluidCostMultiplier"
+  },
+  {
+    "name": "生命繁殖機",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-lifeBreeder",
+    "keywords": "jdte.lifeBreeder"
+  },
+  {
+    "name": "エネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-lifeBreeder-energyCapacity",
+    "keywords": "jdte.lifeBreeder.energyCapacity"
+  },
+  {
+    "name": "生命流体容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-lifeBreeder-fluidCapacity",
+    "keywords": "jdte.lifeBreeder.fluidCapacity"
+  },
+  {
+    "name": "繁殖あたりのエネルギー消費",
+    "category": "設定 · COMMON",
+    "key": "breedEnergyCost",
+    "page": "config.html#common-lifeBreeder-breedEnergyCost",
+    "keywords": "jdte.lifeBreeder.breedEnergyCost"
+  },
+  {
+    "name": "繁殖あたりの生命流体消費",
+    "category": "設定 · COMMON",
+    "key": "breedFluidCost",
+    "page": "config.html#common-lifeBreeder-breedFluidCost",
+    "keywords": "jdte.lifeBreeder.breedFluidCost"
+  },
+  {
+    "name": "生物ティックあたりのエネルギー消費",
+    "category": "設定 · COMMON",
+    "key": "energyPerGrowthTick",
+    "page": "config.html#common-lifeBreeder-energyPerGrowthTick",
+    "keywords": "jdte.lifeBreeder.energyPerGrowthTick"
+  },
+  {
+    "name": "mB あたりの生物ティック数",
+    "category": "設定 · COMMON",
+    "key": "growthTicksPerMb",
+    "page": "config.html#common-lifeBreeder-growthTicksPerMb",
+    "keywords": "jdte.lifeBreeder.growthTicksPerMb"
+  },
+  {
+    "name": "生命流体消費倍率",
+    "category": "設定 · COMMON",
+    "key": "fluidCostMultiplierV3",
+    "page": "config.html#common-lifeBreeder-fluidCostMultiplierV3",
+    "keywords": "jdte.lifeBreeder.fluidCostMultiplierV3"
+  },
+  {
+    "name": "繁殖コスト換算時間",
+    "category": "設定 · COMMON",
+    "key": "breedingCooldownTicks",
+    "page": "config.html#common-lifeBreeder-breedingCooldownTicks",
+    "keywords": "jdte.lifeBreeder.breedingCooldownTicks"
+  },
+  {
+    "name": "処理間隔",
+    "category": "設定 · COMMON",
+    "key": "processingInterval",
+    "page": "config.html#common-lifeBreeder-processingInterval",
+    "keywords": "jdte.lifeBreeder.processingInterval"
+  },
+  {
+    "name": "サイクルあたりの最大検査エンティティ数",
+    "category": "設定 · COMMON",
+    "key": "maxEntitiesInspected",
+    "page": "config.html#common-lifeBreeder-maxEntitiesInspected",
+    "keywords": "jdte.lifeBreeder.maxEntitiesInspected"
+  },
+  {
+    "name": "サイクルあたりの最大繁殖ペア数",
+    "category": "設定 · COMMON",
+    "key": "maxPairsPerCycle",
+    "page": "config.html#common-lifeBreeder-maxPairsPerCycle",
+    "keywords": "jdte.lifeBreeder.maxPairsPerCycle"
+  },
+  {
+    "name": "サイクルあたりの最大成長加速動物数",
+    "category": "設定 · COMMON",
+    "key": "maxAnimalsGrownPerCycle",
+    "page": "config.html#common-lifeBreeder-maxAnimalsGrownPerCycle",
+    "keywords": "jdte.lifeBreeder.maxAnimalsGrownPerCycle"
+  },
+  {
+    "name": "種類ごとの生物数上限",
+    "category": "設定 · COMMON",
+    "key": "maxAnimalsPerType",
+    "page": "config.html#common-lifeBreeder-maxAnimalsPerType",
+    "keywords": "jdte.lifeBreeder.maxAnimalsPerType"
+  },
+  {
+    "name": "サイクルあたりの最大回収ドロップ数",
+    "category": "設定 · COMMON",
+    "key": "maxDropsCollectedPerCycle",
+    "page": "config.html#common-lifeBreeder-maxDropsCollectedPerCycle",
+    "keywords": "jdte.lifeBreeder.maxDropsCollectedPerCycle"
+  },
+  {
+    "name": "デフォルト速度倍率",
+    "category": "設定 · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-lifeBreeder-defaultSpeedMultiplier",
+    "keywords": "jdte.lifeBreeder.defaultSpeedMultiplier"
+  },
+  {
+    "name": "最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-lifeBreeder-maxSpeedMultiplier",
+    "keywords": "jdte.lifeBreeder.maxSpeedMultiplier"
+  },
+  {
+    "name": "ゲル生成機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-gelGenerator",
+    "keywords": "jdte.gelGenerator"
+  },
+  {
+    "name": "入力スロット",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorInputSlots",
+    "page": "config.html#common-gelGenerator-gelGeneratorInputSlots",
+    "keywords": "jdte.gelGenerator.gelGeneratorInputSlots"
+  },
+  {
+    "name": "出力スロット",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorOutputSlots",
+    "page": "config.html#common-gelGenerator-gelGeneratorOutputSlots",
+    "keywords": "jdte.gelGenerator.gelGeneratorOutputSlots"
+  },
+  {
+    "name": "流体容量",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorFluidCapacity",
+    "page": "config.html#common-gelGenerator-gelGeneratorFluidCapacity",
+    "keywords": "jdte.gelGenerator.gelGeneratorFluidCapacity"
+  },
+  {
+    "name": "エネルギー容量",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorEnergyCapacity",
+    "page": "config.html#common-gelGenerator-gelGeneratorEnergyCapacity",
+    "keywords": "jdte.gelGenerator.gelGeneratorEnergyCapacity"
+  },
+  {
+    "name": "流体変換量",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorFluidConversionAmount",
+    "page": "config.html#common-gelGenerator-gelGeneratorFluidConversionAmount",
+    "keywords": "jdte.gelGenerator.gelGeneratorFluidConversionAmount"
+  },
+  {
+    "name": "アイテムあたりの燃料使用回数",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorFuelUsesPerItem",
+    "page": "config.html#common-gelGenerator-gelGeneratorFuelUsesPerItem",
+    "keywords": "jdte.gelGenerator.gelGeneratorFuelUsesPerItem"
+  },
+  {
+    "name": "エネルギー消費",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorEnergyCost",
+    "page": "config.html#common-gelGenerator-gelGeneratorEnergyCost",
+    "keywords": "jdte.gelGenerator.gelGeneratorEnergyCost"
+  },
+  {
+    "name": "発電機アップグレード設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-generatorUpgrade",
+    "keywords": "jdte.generatorUpgrade"
+  },
+  {
+    "name": "エネルギー倍率",
+    "category": "設定 · COMMON",
+    "key": "generatorUpgradeEnergyMultiplier",
+    "page": "config.html#common-generatorUpgrade-generatorUpgradeEnergyMultiplier",
+    "keywords": "jdte.generatorUpgrade.generatorUpgradeEnergyMultiplier"
+  },
+  {
+    "name": "流体消費",
+    "category": "設定 · COMMON",
+    "key": "generatorUpgradeFluidCost",
+    "page": "config.html#common-generatorUpgrade-generatorUpgradeFluidCost",
+    "keywords": "jdte.generatorUpgrade.generatorUpgradeFluidCost"
+  },
+  {
+    "name": "アップグレードアイテム設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-upgradeItems",
+    "keywords": "jdte.upgradeItems"
+  },
+  {
+    "name": "ダメージ増加アップグレードの最大数",
+    "category": "設定 · COMMON",
+    "key": "maxSharpnessUpgrades",
+    "page": "config.html#common-upgradeItems-maxSharpnessUpgrades",
+    "keywords": "jdte.upgradeItems.maxSharpnessUpgrades"
+  },
+  {
+    "name": "アップグレードごとのダメージ",
+    "category": "設定 · COMMON",
+    "key": "sharpnessDamagePerUpgrade",
+    "page": "config.html#common-upgradeItems-sharpnessDamagePerUpgrade",
+    "keywords": "jdte.upgradeItems.sharpnessDamagePerUpgrade"
+  },
+  {
+    "name": "ドロップ増加アップグレードの最大数",
+    "category": "設定 · COMMON",
+    "key": "maxLootingUpgrades",
+    "page": "config.html#common-upgradeItems-maxLootingUpgrades",
+    "keywords": "jdte.upgradeItems.maxLootingUpgrades"
+  },
+  {
+    "name": "発展型エネルギー送信機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-advancedEnergyTransmitter",
+    "keywords": "jdte.advancedEnergyTransmitter"
+  },
+  {
+    "name": "エネルギー容量（FE）",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-advancedEnergyTransmitter-energyCapacity",
+    "keywords": "jdte.advancedEnergyTransmitter.energyCapacity"
+  },
+  {
+    "name": "基本動作間隔",
+    "category": "設定 · COMMON",
+    "key": "baseTickDelay",
+    "page": "config.html#common-advancedEnergyTransmitter-baseTickDelay",
+    "keywords": "jdte.advancedEnergyTransmitter.baseTickDelay"
+  },
+  {
+    "name": "ターゲットキャッシュの更新間隔",
+    "category": "設定 · COMMON",
+    "key": "targetRefreshInterval",
+    "page": "config.html#common-advancedEnergyTransmitter-targetRefreshInterval",
+    "keywords": "jdte.advancedEnergyTransmitter.targetRefreshInterval"
+  },
+  {
+    "name": "ティックごとのスキャンブロック数",
+    "category": "設定 · COMMON",
+    "key": "scanBlocksPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-scanBlocksPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.scanBlocksPerTick"
+  },
+  {
+    "name": "操作ごとの最大試行ターゲット数",
+    "category": "設定 · COMMON",
+    "key": "maxTargetsPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-maxTargetsPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.maxTargetsPerTick"
+  },
+  {
+    "name": "ターゲットあたりの転送上限（FE）",
+    "category": "設定 · COMMON",
+    "key": "maxTransferPerTarget",
+    "page": "config.html#common-advancedEnergyTransmitter-maxTransferPerTarget",
+    "keywords": "jdte.advancedEnergyTransmitter.maxTransferPerTarget"
+  },
+  {
+    "name": "操作ごとの総転送予算（FE）",
+    "category": "設定 · COMMON",
+    "key": "transferBudgetPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-transferBudgetPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.transferBudgetPerTick"
+  },
+  {
+    "name": "オーバークロック転送倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockTransferMultiplier",
+    "page": "config.html#common-advancedEnergyTransmitter-overclockTransferMultiplier",
+    "keywords": "jdte.advancedEnergyTransmitter.overclockTransferMultiplier"
+  },
+  {
+    "name": "操作ごとの ME 抽出上限（FE）",
+    "category": "設定 · COMMON",
+    "key": "meExtractionLimitPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-meExtractionLimitPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.meExtractionLimitPerTick"
+  },
+  {
+    "name": "他の発展型エネルギー送信機を除外",
+    "category": "設定 · COMMON",
+    "key": "excludeTransmitters",
+    "page": "config.html#common-advancedEnergyTransmitter-excludeTransmitters",
+    "keywords": "jdte.advancedEnergyTransmitter.excludeTransmitters"
+  },
+  {
+    "name": "デフォルトでパーティクルを表示",
+    "category": "設定 · COMMON",
+    "key": "showParticlesByDefault",
+    "page": "config.html#common-advancedEnergyTransmitter-showParticlesByDefault",
+    "keywords": "jdte.advancedEnergyTransmitter.showParticlesByDefault"
+  },
+  {
+    "name": "操作ごとの最大パーティクル対象数",
+    "category": "設定 · COMMON",
+    "key": "maxParticleTargetsPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-maxParticleTargetsPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.maxParticleTargetsPerTick"
+  },
+  {
+    "name": "操作ごとの最大プレイヤー装備数",
+    "category": "設定 · COMMON",
+    "key": "playerChargeMaxItemsPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-playerChargeMaxItemsPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.playerChargeMaxItemsPerTick"
+  },
+  {
+    "name": "装備ごとの最大充電呼び出し回数",
+    "category": "設定 · COMMON",
+    "key": "playerChargeMaxCallsPerItem",
+    "page": "config.html#common-advancedEnergyTransmitter-playerChargeMaxCallsPerItem",
+    "keywords": "jdte.advancedEnergyTransmitter.playerChargeMaxCallsPerItem"
+  },
+  {
+    "name": "注入機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-infusion",
+    "keywords": "jdte.infusion"
+  },
+  {
+    "name": "スポーンエッグのModブラックリスト",
+    "category": "設定 · COMMON",
+    "key": "spawnEggModBlacklist",
+    "page": "config.html#common-infusion-spawnEggModBlacklist",
+    "keywords": "jdte.infusion.spawnEggModBlacklist"
+  },
+  {
+    "name": "ティア別ソーラーパネル設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-solarPanel",
+    "keywords": "jdte.solarPanel"
+  },
+  {
+    "name": "集光ソーラーパネルの発電量",
+    "category": "設定 · COMMON",
+    "key": "concentratedGeneration",
+    "page": "config.html#common-solarPanel-concentratedGeneration",
+    "keywords": "jdte.solarPanel.concentratedGeneration"
+  },
+  {
+    "name": "集光ソーラーパネルの容量",
+    "category": "設定 · COMMON",
+    "key": "concentratedCapacity",
+    "page": "config.html#common-solarPanel-concentratedCapacity",
+    "keywords": "jdte.solarPanel.concentratedCapacity"
+  },
+  {
+    "name": "特異点ソーラーパネルの発電量",
+    "category": "設定 · COMMON",
+    "key": "singularityGeneration",
+    "page": "config.html#common-solarPanel-singularityGeneration",
+    "keywords": "jdte.solarPanel.singularityGeneration"
+  },
+  {
+    "name": "特異点ソーラーパネルの容量",
+    "category": "設定 · COMMON",
+    "key": "singularityCapacity",
+    "page": "config.html#common-solarPanel-singularityCapacity",
+    "keywords": "jdte.solarPanel.singularityCapacity"
+  },
+  {
+    "name": "恒星核融合ソーラーパネルの発電量",
+    "category": "設定 · COMMON",
+    "key": "stellarFusionGeneration",
+    "page": "config.html#common-solarPanel-stellarFusionGeneration",
+    "keywords": "jdte.solarPanel.stellarFusionGeneration"
+  },
+  {
+    "name": "恒星核融合ソーラーパネルの容量",
+    "category": "設定 · COMMON",
+    "key": "stellarFusionCapacity",
+    "page": "config.html#common-solarPanel-stellarFusionCapacity",
+    "keywords": "jdte.solarPanel.stellarFusionCapacity"
+  },
+  {
+    "name": "次元崩壊ソーラーパネルの発電量",
+    "category": "設定 · COMMON",
+    "key": "dimensionalCollapseGeneration",
+    "page": "config.html#common-solarPanel-dimensionalCollapseGeneration",
+    "keywords": "jdte.solarPanel.dimensionalCollapseGeneration"
+  },
+  {
+    "name": "次元崩壊ソーラーパネルの容量",
+    "category": "設定 · COMMON",
+    "key": "dimensionalCollapseCapacity",
+    "page": "config.html#common-solarPanel-dimensionalCollapseCapacity",
+    "keywords": "jdte.solarPanel.dimensionalCollapseCapacity"
+  },
+  {
+    "name": "コンテンツの利用可否",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-content",
+    "keywords": "jdte.content"
+  },
+  {
+    "name": "無効化するブロック",
+    "category": "設定 · COMMON",
+    "key": "disabledBlocks",
+    "page": "config.html#common-content-disabledBlocks",
+    "keywords": "jdte.content.disabledBlocks"
+  },
+  {
+    "name": "無効化するレシピ",
+    "category": "設定 · COMMON",
+    "key": "disabledRecipes",
+    "page": "config.html#common-content-disabledRecipes",
+    "keywords": "jdte.content.disabledRecipes"
+  },
+  {
+    "name": "時間加速器を有効化",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorEnabled",
+    "page": "config.html#common-content-timeAcceleratorEnabled",
+    "keywords": "jdte.content.timeAcceleratorEnabled"
+  },
+  {
+    "name": "時間凍結器を有効化",
+    "category": "設定 · COMMON",
+    "key": "timeFreezerEnabled",
+    "page": "config.html#common-content-timeFreezerEnabled",
+    "keywords": "jdte.content.timeFreezerEnabled"
+  },
+  {
+    "name": "ぬいぐるみを表示",
+    "category": "設定 · COMMON",
+    "key": "showFumoDolls",
+    "page": "config.html#common-content-showFumoDolls",
+    "keywords": "jdte.content.showFumoDolls"
+  },
+  {
+    "name": "サーバー時間加速器設定",
+    "category": "設定 · SERVER",
+    "page": "config.html#server-timeAccelerator",
+    "keywords": "jdte.timeAccelerator"
+  },
+  {
+    "name": "一回のスケジュール実行ですべてのマシンを処理",
+    "category": "設定 · SERVER",
+    "key": "timeAcceleratorAccelerateAllMachines",
+    "page": "config.html#server-timeAccelerator-timeAcceleratorAccelerateAllMachines",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerateAllMachines"
+  },
+  {
+    "name": "加速の持続時間（秒）",
+    "category": "設定 · SERVER",
+    "key": "timeAcceleratorAccelerationDurationSeconds",
+    "page": "config.html#server-timeAccelerator-timeAcceleratorAccelerationDurationSeconds",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerationDurationSeconds"
+  },
+  {
+    "name": "ローカルシングルプレイの時間加速器デフォルト値",
+    "category": "設定 · CLIENT",
+    "page": "config.html#local-timeAccelerator",
+    "keywords": "jdte.timeAccelerator"
+  },
+  {
+    "name": "一回のスケジュール実行ですべてのマシンを処理（シングルプレイのデフォルト値）",
+    "category": "設定 · CLIENT",
+    "key": "timeAcceleratorAccelerateAllMachines",
+    "page": "config.html#local-timeAccelerator-timeAcceleratorAccelerateAllMachines",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerateAllMachines"
+  },
+  {
+    "name": "加速の持続時間（シングルプレイのデフォルト値）",
+    "category": "設定 · CLIENT",
+    "key": "timeAcceleratorAccelerationDurationSeconds",
+    "page": "config.html#local-timeAccelerator-timeAcceleratorAccelerationDurationSeconds",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerationDurationSeconds"
+  },
+  {
+    "name": "多機能時流ツールの入力設定",
+    "category": "設定 · CLIENT",
+    "page": "config.html#local-timeMultitool",
+    "keywords": "jdte.timeMultitool"
+  },
+  {
+    "name": "連続採掘の長押し遅延（ミリ秒）",
+    "category": "設定 · CLIENT",
+    "key": "continuousMiningHoldDelayMillis",
+    "page": "config.html#local-timeMultitool-continuousMiningHoldDelayMillis",
+    "keywords": "jdte.timeMultitool.continuousMiningHoldDelayMillis"
+  },
+  {
+    "name": "クローン設定",
+    "category": "設定 · SERVER",
+    "page": "config.html#server-clones",
+    "keywords": "jdte.clones"
+  },
+  {
+    "name": "プレイヤーごとのクローン総数上限",
+    "category": "設定 · SERVER",
+    "key": "maxClones",
+    "page": "config.html#server-clones-maxClones",
+    "keywords": "jdte.clones.maxClones"
+  },
+  {
+    "name": "プレイヤーごとの展開上限",
+    "category": "設定 · SERVER",
+    "key": "maxDeployed",
+    "page": "config.html#server-clones-maxDeployed",
+    "keywords": "jdte.clones.maxDeployed"
+  },
+  {
+    "name": "ティックあたりのクローン行動予算",
+    "category": "設定 · SERVER",
+    "key": "actionsPerTick",
+    "page": "config.html#server-clones-actionsPerTick",
+    "keywords": "jdte.clones.actionsPerTick"
+  },
+  {
+    "name": "生命流体消費（mB/秒）",
+    "category": "設定 · SERVER",
+    "key": "lifePerSecond",
+    "page": "config.html#server-clones-lifePerSecond",
+    "keywords": "jdte.clones.lifePerSecond"
+  },
+  {
+    "name": "生命維持のエネルギー消費（FE/秒）",
+    "category": "設定 · SERVER",
+    "key": "energyPerSecond",
+    "page": "config.html#server-clones-energyPerSecond",
+    "keywords": "jdte.clones.energyPerSecond"
+  },
+  {
+    "name": "供給途絶時の回収待機秒数",
+    "category": "設定 · SERVER",
+    "key": "recallSeconds",
+    "page": "config.html#server-clones-recallSeconds",
+    "keywords": "jdte.clones.recallSeconds"
+  }
+]

@@ -1,0 +1,8 @@
+# fr — pages-08 review notes
+
+- Output: `.i18n/out/fr/pages-08.json` (13 pages). Required check: PASS pages-08, exit 0, no errors or warnings.
+- `upgrades/ae-output-upgrade`: `point d'accès sans fil AE2` and `canaux` follow earlier French units and AE2 vocabulary; `Contrôleur de la Matrice de serres` is the contextual name for the JDTE-Matrix greenhouse matrix controller. `Récepteurs d'objets et de fluides` is a generic plural of the glossary's tiered receiver names.
+- `machines/life-extractor`: mode labels `Hostile`, `Amical` and `Tous` follow the prior French Bio Crusher page. `entités/s` is used for the throughput column; the config keys `jdte.lifeExtractor.fluidPerHealth` and `jdte.lifeExtractor.highHealthLossPercent` are unchanged.
+- `machines/crystal-incubator`: `Accélérateur de croissance de cristaux AE2` is an own rendering of the AE2 crystal growth accelerator; confirm against the official AE2 fr_FR name. `bourgeons cristallins` renders 晶芽 generically. `Just Dyna Things Echoing Budding`, `Data Energistics` and all four common/custom tags are retained verbatim. `Gel minéralisé` follows prior French goo pages.
+- `items/crafting-pattern`: interface labels are contextual renderings: `Enregistrer la recette`, `Effacer le schéma`, `emplacement d'échantillon`. The smithing ingredients use the glossary template names `Modèle : gemme céleste` and `Modèle : alliage d'éclipse` (also used in prior essence-upgrade pages), with `table de forge` as in those pages. The large capacity is formatted `2,147,483,647` for French readability.
+- `goo/warm-light-torch`: button/key labels `Terminé` and `Échap` are localized UI names; brightness and distance-fade descriptions are contextual. The warm-light torch name follows the glossary exactly.

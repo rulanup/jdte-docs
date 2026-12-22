@@ -1,0 +1,4551 @@
+[
+  {
+    "id": "capacity_upgrade",
+    "name": "Melhoria de capacidade",
+    "category": "Melhorias",
+    "summary": "Permite que a máquina armazene mais FE e fluido, e algumas máquinas de produção também desbloqueiam slots de saída.",
+    "page": "upgrades/capacity-upgrade.html#capacity_upgrade",
+    "icon": "assets/icons/capacity_upgrade.png",
+    "alias": "Capacity Upgrade"
+  },
+  {
+    "id": "ultimate_capacity_upgrade",
+    "name": "Melhoria suprema de capacidade",
+    "category": "Melhorias",
+    "summary": "Aumenta muito a capacidade de armazenamento e desbloqueia de uma vez todos os slots de saída das máquinas compatíveis.",
+    "page": "upgrades/ultimate-capacity-upgrade.html#ultimate_capacity_upgrade",
+    "icon": "assets/icons/ultimate_capacity_upgrade.png",
+    "alias": "Ultimate Capacity Upgrade"
+  },
+  {
+    "id": "overclock_upgrade",
+    "name": "Melhoria de overclock",
+    "category": "Melhorias",
+    "summary": "Reduz o intervalo das máquinas comuns para 1 tick, com duas execuções por tick.",
+    "page": "upgrades/overclock-upgrade.html#overclock_upgrade",
+    "icon": "assets/icons/overclock_upgrade.png",
+    "alias": "Overclock Upgrade"
+  },
+  {
+    "id": "ultimate_overclock_upgrade",
+    "name": "Melhoria suprema de overclock",
+    "category": "Melhorias",
+    "summary": "Troca um consumo maior de energia por 10 operações por tick e também pode fortalecer a Varinha do tempo.",
+    "page": "upgrades/ultimate-overclock-upgrade.html#ultimate_overclock_upgrade",
+    "icon": "assets/icons/ultimate_overclock_upgrade.png",
+    "alias": "Ultimate Overclock Upgrade"
+  },
+  {
+    "id": "underclock_upgrade",
+    "name": "Melhoria de underclock",
+    "category": "Melhorias",
+    "summary": "Faz equipamentos com carga baixa trabalharem uma vez a cada 40 ticks, reduzindo o consumo por operação.",
+    "page": "upgrades/underclock-upgrade.html#underclock_upgrade",
+    "icon": "assets/icons/underclock_upgrade.png",
+    "alias": "Underclock Upgrade"
+  },
+  {
+    "id": "fluid_upgrade",
+    "name": "Melhoria de fluido",
+    "category": "Melhorias",
+    "summary": "Dobra a capacidade de fluido da máquina por cartão, ideal para linhas que precisam de fornecimento contínuo.",
+    "page": "upgrades/fluid-upgrade.html#fluid_upgrade",
+    "icon": "assets/icons/fluid_upgrade.png",
+    "alias": "Fluid Upgrade"
+  },
+  {
+    "id": "fluid_storage_upgrade",
+    "name": "Melhoria de armazenamento de fluido",
+    "category": "Melhorias",
+    "summary": "Adiciona um tanque interno ao Clicador e reabastece automaticamente os recipientes de fluido nos slots.",
+    "page": "upgrades/fluid-storage-upgrade.html#fluid_storage_upgrade",
+    "icon": "assets/icons/fluid_storage_upgrade.png",
+    "alias": "Fluid Storage Upgrade"
+  },
+  {
+    "id": "generator_upgrade",
+    "name": "Melhoria de gerador",
+    "category": "Melhorias",
+    "summary": "Consome o dobro de combustível e gera o triplo de energia.",
+    "page": "upgrades/generator-upgrade.html#generator_upgrade",
+    "icon": "assets/icons/generator_upgrade.png",
+    "alias": "Generator Upgrade"
+  },
+  {
+    "id": "range_upgrade",
+    "name": "Melhoria de alcance",
+    "category": "Melhorias",
+    "summary": "Amplia o alcance configurável das máquinas de área.",
+    "page": "upgrades/range-upgrade.html#range_upgrade",
+    "icon": "assets/icons/range_upgrade.png",
+    "alias": "Range Upgrade"
+  },
+  {
+    "id": "filter_upgrade",
+    "name": "Melhoria de filtragem",
+    "category": "Melhorias",
+    "summary": "Acrescenta 9 slots de filtro por cartão, o que ajuda a montar listas de filtro mais longas.",
+    "page": "upgrades/filter-upgrade.html#filter_upgrade",
+    "icon": "assets/icons/filter_upgrade.png",
+    "alias": "Filter Upgrade"
+  },
+  {
+    "id": "creative_upgrade",
+    "name": "Melhoria criativa",
+    "category": "Melhorias",
+    "summary": "Dispensa o consumo de energia dos equipamentos compatíveis e concede o efeito de overclock.",
+    "page": "upgrades/creative-upgrade.html#creative_upgrade",
+    "icon": "assets/icons/creative_upgrade.png",
+    "alias": "Creative Upgrade"
+  },
+  {
+    "id": "fortune_upgrade",
+    "name": "Melhoria de fortuna",
+    "category": "Melhorias",
+    "summary": "Aumenta o nível de fortuna no rendimento de gosma ou na colheita de cristais.",
+    "page": "upgrades/fortune-upgrade.html#fortune_upgrade",
+    "icon": "assets/icons/fortune_upgrade.png",
+    "alias": "Fortune Upgrade"
+  },
+  {
+    "id": "precision_upgrade",
+    "name": "Melhoria de precisão",
+    "category": "Melhorias",
+    "summary": "Faz a Incubadora de cristais colher cristais com Toque de Seda.",
+    "page": "upgrades/precision-upgrade.html#precision_upgrade",
+    "icon": "assets/icons/precision_upgrade.png",
+    "alias": "Precision Upgrade"
+  },
+  {
+    "id": "ae_acceleration_upgrade",
+    "name": "Melhoria de aceleração AE",
+    "category": "Melhorias",
+    "summary": "Impulsiona dispositivos do AE2 com o Acelerador de tempo e, com o complemento instalado, acelera a rede inteira.",
+    "page": "upgrades/ae-acceleration-upgrade.html#ae_acceleration_upgrade",
+    "icon": "assets/icons/ae_acceleration_upgrade.png",
+    "alias": "AE Acceleration Upgrade"
+  },
+  {
+    "id": "ae_crafting_read_upgrade",
+    "name": "Melhoria de leitura de fabricação AE",
+    "category": "Melhorias",
+    "summary": "Lê as tarefas de fabricação da rede vinculada e só faz a máquina funcionar quando há tarefas.",
+    "page": "upgrades/ae-crafting-read-upgrade.html#ae_crafting_read_upgrade",
+    "icon": "assets/icons/ae_crafting_read_upgrade.png",
+    "alias": "AE Crafting Read Upgrade"
+  },
+  {
+    "id": "ae_output_upgrade",
+    "name": "Melhoria de saída AE",
+    "category": "Melhorias",
+    "summary": "Envia os produtos da máquina diretamente para a rede ME vinculada.",
+    "page": "upgrades/ae-output-upgrade.html#ae_output_upgrade",
+    "icon": "assets/icons/ae_output_upgrade.png",
+    "alias": "AE Output Upgrade"
+  },
+  {
+    "id": "advanced_ae_output_upgrade",
+    "name": "Melhoria avançada de saída AE",
+    "category": "Melhorias",
+    "summary": "Acelera o envio de retorno de itens e fluidos, ideal para linhas de produção de alto volume.",
+    "page": "upgrades/advanced-ae-output-upgrade.html#advanced_ae_output_upgrade",
+    "icon": "assets/icons/advanced_ae_output_upgrade.png",
+    "alias": "Advanced AE Output Upgrade"
+  },
+  {
+    "id": "ae_extraction_upgrade",
+    "name": "Melhoria de extração AE",
+    "category": "Melhorias",
+    "summary": "Reabastece fluido ou energia de equipamentos portáteis a partir da rede ME vinculada.",
+    "page": "upgrades/ae-extraction-upgrade.html#ae_extraction_upgrade",
+    "icon": "assets/icons/ae_extraction_upgrade.png",
+    "alias": "AE Extraction Upgrade"
+  },
+  {
+    "id": "entity_acceleration_upgrade",
+    "name": "Melhoria de aceleração de entidades",
+    "category": "Melhorias",
+    "summary": "Permite que a ferramenta de tempo acelere entidades por meio da forja.",
+    "page": "upgrades/entity-acceleration-upgrade.html#entity_acceleration_upgrade",
+    "icon": "assets/icons/entity_acceleration_upgrade.png",
+    "alias": "Entity Acceleration Upgrade"
+  },
+  {
+    "id": "essence_conversion_upgrade",
+    "name": "Melhoria de conversão de essência",
+    "category": "Melhorias",
+    "summary": "Converte em essência as sementes excedentes produzidas pela estufa.",
+    "page": "upgrades/essence-conversion-upgrade.html#essence_conversion_upgrade",
+    "icon": "assets/icons/essence_conversion_upgrade.png",
+    "alias": "Essence Conversion Upgrade"
+  },
+  {
+    "id": "seed_conversion_upgrade",
+    "name": "Melhoria de conversão de sementes",
+    "category": "Melhorias",
+    "summary": "Transforma as sementes excedentes produzidas pela estufa em essência.",
+    "page": "upgrades/seed-conversion-upgrade.html#seed_conversion_upgrade",
+    "icon": "assets/icons/seed_conversion_upgrade.png",
+    "alias": "Seed-to-Essence Upgrade"
+  },
+  {
+    "id": "looting_upgrade",
+    "name": "Melhoria de saque",
+    "category": "Melhorias",
+    "summary": "Aumenta o saque extra no Triturador biológico ou no Fabricador de espólios.",
+    "page": "upgrades/looting-upgrade.html#looting_upgrade",
+    "icon": "assets/icons/looting_upgrade.png",
+    "alias": "Looting Upgrade"
+  },
+  {
+    "id": "sharpness_upgrade",
+    "name": "Melhoria de afiação",
+    "category": "Melhorias",
+    "summary": "Aumenta o dano causado por cada ataque do Triturador biológico.",
+    "page": "upgrades/sharpness-upgrade.html#sharpness_upgrade",
+    "icon": "assets/icons/sharpness_upgrade.png",
+    "alias": "Sharpness Upgrade"
+  },
+  {
+    "id": "energy_brewing_upgrade",
+    "name": "Melhoria de preparo de poções com energia",
+    "category": "Melhorias",
+    "summary": "Usa FE em vez de pó de blaze para carregar o Preparador de poções avançado.",
+    "page": "upgrades/energy-brewing-upgrade.html#energy_brewing_upgrade",
+    "icon": "assets/icons/energy_brewing_upgrade.png",
+    "alias": "Energy Brewing Upgrade"
+  },
+  {
+    "id": "energy_overload_upgrade",
+    "name": "Melhoria de sobrecarga de energia",
+    "category": "Melhorias",
+    "summary": "Remove os limites de transferência por operação e por tick do Transmissor de energia.",
+    "page": "upgrades/energy-overload-upgrade.html#energy_overload_upgrade",
+    "icon": "assets/icons/energy_overload_upgrade.png",
+    "alias": "Energy Overload Upgrade"
+  },
+  {
+    "id": "upgrade_storage",
+    "name": "Armazenamento de melhorias",
+    "category": "Melhorias",
+    "summary": "Clique com o botão direito na mão para abrir 20 slots de armazenamento de melhorias, com até 64 cartões por slot.",
+    "page": "upgrades/upgrade-storage.html#upgrade_storage",
+    "icon": "assets/icons/upgrade_storage.png",
+    "alias": "Upgrade Storage"
+  },
+  {
+    "id": "advanced_upgrade_storage",
+    "name": "Armazenamento avançado de melhorias",
+    "category": "Melhorias",
+    "summary": "Armazena melhorias em 36 slots e permite instalá-las direto da barra lateral ao abrir a máquina.",
+    "page": "upgrades/upgrade-storage.html#advanced_upgrade_storage",
+    "icon": "assets/icons/advanced_upgrade_storage.png",
+    "alias": "Advanced Upgrade Storage"
+  },
+  {
+    "id": "thunderstorm_upgrade",
+    "name": "Melhoria de tempestade",
+    "category": "Melhorias",
+    "summary": "Permite que o Para-raios carregado funcione com tempo limpo ou em outras dimensões.",
+    "page": "upgrades/thunderstorm-upgrade.html#thunderstorm_upgrade",
+    "icon": "assets/icons/thunderstorm_upgrade.png",
+    "alias": "Thunderstorm Upgrade"
+  },
+  {
+    "id": "mixing_upgrade",
+    "name": "Melhoria de mistura em paralelo",
+    "category": "Melhorias",
+    "summary": "Permite que o Misturador de fluido processe até 8 lotes de receita de uma vez.",
+    "page": "upgrades/mixing-upgrade.html#mixing_upgrade",
+    "icon": "assets/icons/mixing_upgrade.png",
+    "alias": "Mixing Parallel Upgrade"
+  },
+  {
+    "id": "ultimate_mixing_parallel_upgrade",
+    "name": "Melhoria suprema de mistura em paralelo",
+    "category": "Melhorias",
+    "summary": "Define a quantidade real de lotes em paralelo conforme as entradas, a energia armazenada e o espaço de saída.",
+    "page": "upgrades/ultimate-mixing-parallel-upgrade.html#ultimate_mixing_parallel_upgrade",
+    "icon": "assets/icons/ultimate_mixing_parallel_upgrade.png",
+    "alias": "Ultimate Mixing Parallel Upgrade"
+  },
+  {
+    "id": "advanced_essence_conversion_upgrade",
+    "name": "Melhoria avançada de conversão de essência",
+    "category": "Melhorias",
+    "summary": "Vincula até 3 padrões de fabricação a um cartão de conversão de essência.",
+    "page": "upgrades/advanced-essence-conversion-upgrade.html#advanced_essence_conversion_upgrade",
+    "icon": "assets/icons/advanced_essence_conversion_upgrade.png",
+    "alias": "Advanced Essence Conversion Upgrade"
+  },
+  {
+    "id": "ultimate_essence_conversion_upgrade",
+    "name": "Melhoria suprema de conversão de essência",
+    "category": "Melhorias",
+    "summary": "Gerencia muitos padrões em um único cartão e preserva os vínculos anteriores à forja.",
+    "page": "upgrades/ultimate-essence-conversion-upgrade.html#ultimate_essence_conversion_upgrade",
+    "icon": "assets/icons/ultimate_essence_conversion_upgrade.png",
+    "alias": "Ultimate Essence Conversion Upgrade"
+  },
+  {
+    "id": "basic_time_accelerator",
+    "name": "Acelerador de tempo básico",
+    "category": "Tempo e energia",
+    "summary": "Consome apenas fluido de tempo: acelera 16 vezes por padrão e 32 vezes com overclock.",
+    "page": "time/time-accelerator.html#basic_time_accelerator",
+    "icon": "assets/icons/basic_time_accelerator.png",
+    "alias": "Basic Time Accelerator"
+  },
+  {
+    "id": "advanced_time_accelerator",
+    "name": "Acelerador de tempo avançado",
+    "category": "Tempo e energia",
+    "summary": "Usa FE e fluido de tempo para acelerar 64 vezes, ou 128 vezes com overclock.",
+    "page": "time/time-accelerator.html#advanced_time_accelerator",
+    "icon": "assets/icons/advanced_time_accelerator.png",
+    "alias": "Advanced Time Accelerator"
+  },
+  {
+    "id": "extended_time_accelerator",
+    "name": "Acelerador de tempo avançado estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Oferece 8 slots de melhoria e chega a 1024 vezes com overclock.",
+    "page": "time/time-accelerator.html#extended_time_accelerator",
+    "icon": "assets/icons/extended_time_accelerator.png",
+    "alias": "Extended Time Accelerator"
+  },
+  {
+    "id": "advanced_entity_accelerator",
+    "name": "Acelerador de entidades avançado",
+    "category": "Tempo e energia",
+    "summary": "Acelera a atualização das criaturas na área selecionada e usa ovos geradores para filtrar alvos.",
+    "page": "time/entity-accelerator.html#advanced_entity_accelerator",
+    "icon": "assets/icons/advanced_entity_accelerator.png",
+    "alias": "Advanced Entity Accelerator"
+  },
+  {
+    "id": "extended_entity_accelerator",
+    "name": "Acelerador de entidades estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Acelera a atualização das criaturas na área selecionada e usa ovos geradores para filtrar alvos.",
+    "page": "time/entity-accelerator.html#extended_entity_accelerator",
+    "icon": "assets/icons/extended_entity_accelerator.png",
+    "alias": "Extended Entity Accelerator"
+  },
+  {
+    "id": "time_freezer",
+    "name": "Congelador de tempo",
+    "category": "Tempo e energia",
+    "summary": "Trava separadamente a hora do dia e o clima da dimensão atual.",
+    "page": "time/time-freezer.html#time_freezer",
+    "icon": "assets/icons/time_freezer.png",
+    "alias": "Time Freezer"
+  },
+  {
+    "id": "extended_time_freezer",
+    "name": "Congelador de tempo estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Trava separadamente a hora do dia e o clima da dimensão atual.",
+    "page": "time/time-freezer.html#extended_time_freezer",
+    "icon": "assets/icons/extended_time_freezer.png",
+    "alias": "Extended Time Freezer"
+  },
+  {
+    "id": "concentrated_solar_panel",
+    "name": "Painel solar concentrado",
+    "category": "Tempo e energia",
+    "summary": "Gera FE conforme a luz e guarda no buffer interno o excedente momentâneo.",
+    "page": "time/solar-panels.html#concentrated_solar_panel",
+    "icon": "assets/icons/concentrated_solar_panel.png",
+    "alias": "Concentrated Solar Panel"
+  },
+  {
+    "id": "singularity_solar_panel",
+    "name": "Painel solar de singularidade",
+    "category": "Tempo e energia",
+    "summary": "Gera FE conforme a luz e guarda no buffer interno o excedente momentâneo.",
+    "page": "time/solar-panels.html#singularity_solar_panel",
+    "icon": "assets/icons/singularity_solar_panel.png",
+    "alias": "Singularity Solar Panel"
+  },
+  {
+    "id": "stellar_fusion_solar_panel",
+    "name": "Painel solar de fusão estelar",
+    "category": "Tempo e energia",
+    "summary": "Gera FE conforme a luz e guarda no buffer interno o excedente momentâneo.",
+    "page": "time/solar-panels.html#stellar_fusion_solar_panel",
+    "icon": "assets/icons/stellar_fusion_solar_panel.png",
+    "alias": "Stellar Fusion Solar Panel"
+  },
+  {
+    "id": "dimensional_collapse_solar_panel",
+    "name": "Painel solar de colapso dimensional",
+    "category": "Tempo e energia",
+    "summary": "Gera FE conforme a luz e guarda no buffer interno o excedente momentâneo.",
+    "page": "time/solar-panels.html#dimensional_collapse_solar_panel",
+    "icon": "assets/icons/dimensional_collapse_solar_panel.png",
+    "alias": "Dimensional Collapse Solar Panel"
+  },
+  {
+    "id": "creative_solar_panel",
+    "name": "Painel solar criativo",
+    "category": "Tempo e energia",
+    "summary": "Gera FE conforme a luz e guarda no buffer interno o excedente momentâneo.",
+    "page": "time/solar-panels.html#creative_solar_panel",
+    "icon": "assets/icons/creative_solar_panel.png",
+    "alias": "Creative Solar Panel"
+  },
+  {
+    "id": "advanced_bio_crusher",
+    "name": "Triturador biológico avançado",
+    "category": "Automação",
+    "summary": "Usa um jogador simulado para atacar e coletar saque, e converte a experiência em fluido de experiência.",
+    "page": "machines/bio-crusher.html#advanced_bio_crusher",
+    "icon": "assets/icons/advanced_bio_crusher.png",
+    "alias": "Advanced Bio Crusher"
+  },
+  {
+    "id": "extended_bio_crusher",
+    "name": "Triturador biológico estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Usa um jogador simulado para atacar e coletar saque, e converte a experiência em fluido de experiência.",
+    "page": "machines/bio-crusher.html#extended_bio_crusher",
+    "icon": "assets/icons/extended_bio_crusher.png",
+    "alias": "Extended Bio Crusher"
+  },
+  {
+    "id": "advanced_bio_extractor",
+    "name": "Extrator biológico avançado",
+    "category": "Automação",
+    "summary": "Coleta recursos como leite, lã e ovos de criaturas vivas.",
+    "page": "machines/bio-extractor.html#advanced_bio_extractor",
+    "icon": "assets/icons/advanced_bio_extractor.png",
+    "alias": "Advanced Bio Extractor"
+  },
+  {
+    "id": "extended_bio_extractor",
+    "name": "Extrator biológico estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Coleta recursos como leite, lã e ovos de criaturas vivas.",
+    "page": "machines/bio-extractor.html#extended_bio_extractor",
+    "icon": "assets/icons/extended_bio_extractor.png",
+    "alias": "Extended Bio Extractor"
+  },
+  {
+    "id": "advanced_gel_generator",
+    "name": "Gerador de gosma avançado",
+    "category": "Automação",
+    "summary": "Gera produtos de gosma a partir dos itens inseridos e aceita a Melhoria de fortuna.",
+    "page": "machines/gel-generator.html#advanced_gel_generator",
+    "icon": "assets/icons/advanced_gel_generator.png",
+    "alias": "Advanced Gel Generator"
+  },
+  {
+    "id": "extended_gel_generator",
+    "name": "Gerador de gosma estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Gera produtos de gosma a partir dos itens inseridos e aceita a Melhoria de fortuna.",
+    "page": "machines/gel-generator.html#extended_gel_generator",
+    "icon": "assets/icons/extended_gel_generator.png",
+    "alias": "Extended Gel Generator"
+  },
+  {
+    "id": "basic_glue_activator",
+    "name": "Ativador de cola básico",
+    "category": "Automação",
+    "summary": "Alimenta automaticamente as gosmas adormecidas do JDT e do JDTE dentro do alcance.",
+    "page": "machines/glue-activator.html#basic_glue_activator",
+    "icon": "assets/icons/basic_glue_activator.png",
+    "alias": "Basic Glue Activator"
+  },
+  {
+    "id": "advanced_glue_activator",
+    "name": "Ativador de cola avançado",
+    "category": "Automação",
+    "summary": "Alimenta automaticamente as gosmas adormecidas do JDT e do JDTE dentro do alcance.",
+    "page": "machines/glue-activator.html#advanced_glue_activator",
+    "icon": "assets/icons/advanced_glue_activator.png",
+    "alias": "Advanced Glue Activator"
+  },
+  {
+    "id": "extended_glue_activator",
+    "name": "Ativador de cola estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Alimenta automaticamente as gosmas adormecidas do JDT e do JDTE dentro do alcance.",
+    "page": "machines/glue-activator.html#extended_glue_activator",
+    "icon": "assets/icons/extended_glue_activator.png",
+    "alias": "Extended Glue Activator"
+  },
+  {
+    "id": "basic_fluid_stabilizer",
+    "name": "Estabilizador de fluido básico",
+    "category": "Automação",
+    "summary": "Converte blocos de fonte de fluido do mundo com o auxílio de catalisadores.",
+    "page": "machines/fluid-stabilizer.html#basic_fluid_stabilizer",
+    "icon": "assets/icons/basic_fluid_stabilizer.png",
+    "alias": "Basic Fluid Stabilizer"
+  },
+  {
+    "id": "advanced_fluid_stabilizer",
+    "name": "Estabilizador de fluido avançado",
+    "category": "Automação",
+    "summary": "Converte blocos de fonte de fluido do mundo com o auxílio de catalisadores.",
+    "page": "machines/fluid-stabilizer.html#advanced_fluid_stabilizer",
+    "icon": "assets/icons/advanced_fluid_stabilizer.png",
+    "alias": "Advanced Fluid Stabilizer"
+  },
+  {
+    "id": "extended_fluid_stabilizer",
+    "name": "Estabilizador de fluido estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Converte blocos de fonte de fluido do mundo com o auxílio de catalisadores.",
+    "page": "machines/fluid-stabilizer.html#extended_fluid_stabilizer",
+    "icon": "assets/icons/extended_fluid_stabilizer.png",
+    "alias": "Extended Fluid Stabilizer"
+  },
+  {
+    "id": "advanced_fluid_mixer",
+    "name": "Misturador de fluido avançado",
+    "category": "Automação",
+    "summary": "Mistura fluidos dentro da máquina e, com água e catalisadores, produz fluido de tempo.",
+    "page": "machines/fluid-mixer.html#advanced_fluid_mixer",
+    "icon": "assets/icons/advanced_fluid_mixer.png",
+    "alias": "Advanced Fluid Mixer"
+  },
+  {
+    "id": "extended_fluid_mixer",
+    "name": "Misturador de fluido estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Mistura fluidos dentro da máquina e, com água e catalisadores, produz fluido de tempo.",
+    "page": "machines/fluid-mixer.html#extended_fluid_mixer",
+    "icon": "assets/icons/extended_fluid_mixer.png",
+    "alias": "Extended Fluid Mixer"
+  },
+  {
+    "id": "advanced_infusion_machine",
+    "name": "Máquina de infusão avançada",
+    "category": "Automação",
+    "summary": "Infunde fluidos em itens para fabricar a Maçã da vida e ovos geradores.",
+    "page": "machines/infusion-machine.html#advanced_infusion_machine",
+    "icon": "assets/icons/advanced_infusion_machine.png",
+    "alias": "Advanced Infusion Machine"
+  },
+  {
+    "id": "extended_infusion_machine",
+    "name": "Máquina de infusão estendida",
+    "category": "Máquinas estendidas",
+    "summary": "Infunde fluidos em itens para fabricar a Maçã da vida e ovos geradores.",
+    "page": "machines/infusion-machine.html#extended_infusion_machine",
+    "icon": "assets/icons/extended_infusion_machine.png",
+    "alias": "Extended Infusion Machine"
+  },
+  {
+    "id": "advanced_potion_brewer",
+    "name": "Preparador de poções avançado",
+    "category": "Automação",
+    "summary": "Adiciona os ingredientes de preparo em sequência e conclui automaticamente receitas de poção com várias etapas.",
+    "page": "machines/potion-brewer.html#advanced_potion_brewer",
+    "icon": "assets/icons/advanced_potion_brewer.png",
+    "alias": "Advanced Potion Brewer"
+  },
+  {
+    "id": "loot_fabricator",
+    "name": "Fabricador de espólios",
+    "category": "Automação",
+    "summary": "Produz os saques da criatura correspondente com moldes de ovo gerador reutilizáveis.",
+    "page": "machines/loot-fabricator.html#loot_fabricator",
+    "icon": "assets/icons/loot_fabricator.png",
+    "alias": "Loot Fabricator"
+  },
+  {
+    "id": "advanced_life_extractor",
+    "name": "Extrator de vida avançado",
+    "category": "Automação",
+    "summary": "Extrai fluido da vida conforme a vida restante do alvo e não gera espólios.",
+    "page": "machines/life-extractor.html#advanced_life_extractor",
+    "icon": "assets/icons/advanced_life_extractor.png",
+    "alias": "Advanced Life Extractor"
+  },
+  {
+    "id": "extended_life_extractor",
+    "name": "Extrator de vida estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Extrai fluido da vida conforme a vida restante do alvo e não gera espólios.",
+    "page": "machines/life-extractor.html#extended_life_extractor",
+    "icon": "assets/icons/extended_life_extractor.png",
+    "alias": "Extended Life Extractor"
+  },
+  {
+    "id": "life_breeder",
+    "name": "Criador de vida",
+    "category": "Automação",
+    "summary": "Alimenta, reproduz e acelera o crescimento dos animais automaticamente, recolhendo os produtos ao redor.",
+    "page": "machines/life-breeder.html#life_breeder",
+    "icon": "assets/icons/life_breeder.png",
+    "alias": "Life Breeder"
+  },
+  {
+    "id": "life_synthesis_vat",
+    "name": "Tanque de síntese de vida",
+    "category": "Automação",
+    "summary": "Processa meios de cultura em lote e produz fluido da vida continuamente.",
+    "page": "machines/life-synthesis-vat.html#life_synthesis_vat",
+    "icon": "assets/icons/life_synthesis_vat.png",
+    "alias": "Life Synthesis Vat"
+  },
+  {
+    "id": "greenhouse",
+    "name": "Estufa",
+    "category": "Automação",
+    "summary": "Insira modelos reutilizáveis de culturas, flores ou mudas e colha os produtos automaticamente.",
+    "page": "machines/greenhouse.html#greenhouse",
+    "icon": "assets/icons/greenhouse.png",
+    "alias": "Greenhouse"
+  },
+  {
+    "id": "large_greenhouse",
+    "name": "Grande estufa",
+    "category": "Automação",
+    "summary": "Planta em paralelo com 12 slots de modelo, e todas as culturas compartilham um único compartimento de saída.",
+    "page": "machines/large-greenhouse.html#large_greenhouse",
+    "icon": "assets/icons/large_greenhouse.png",
+    "alias": "Large Greenhouse"
+  },
+  {
+    "id": "mineral_extractor",
+    "name": "Extrator de minerais",
+    "category": "Automação",
+    "summary": "Gera minérios conforme o bioma registrado no Levantamento mineral; a produção base exige apenas FE.",
+    "page": "machines/mineral-extractor.html#mineral_extractor",
+    "icon": "assets/icons/mineral_extractor.png",
+    "alias": "Mineral Extractor"
+  },
+  {
+    "id": "large_mineral_extractor",
+    "name": "Grande extrator de minerais",
+    "category": "Automação",
+    "summary": "Mescla quatro listagens minerais e concentra a extração de minerais em uma única estrutura.",
+    "page": "machines/large-mineral-extractor.html#large_mineral_extractor",
+    "icon": "assets/icons/large_mineral_extractor.png",
+    "alias": "Large Mineral Extractor"
+  },
+  {
+    "id": "bio_factory",
+    "name": "Fábrica biológica",
+    "category": "Automação",
+    "summary": "Produz itens e fluidos a partir de amostras de animais ou abelhas, sem precisar criá-los no mundo.",
+    "page": "machines/bio-factory.html#bio_factory",
+    "icon": "assets/icons/bio_factory.png",
+    "alias": "Bio Factory"
+  },
+  {
+    "id": "crystal_incubator",
+    "name": "Incubadora de cristais",
+    "category": "Automação",
+    "summary": "Acelera o crescimento dos brotos de cristal e colhe automaticamente os agregados maduros.",
+    "page": "machines/crystal-incubator.html#crystal_incubator",
+    "icon": "assets/icons/crystal_incubator.png",
+    "alias": "Crystal Incubator"
+  },
+  {
+    "id": "charged_lightning_rod",
+    "name": "Para-raios carregado",
+    "category": "Automação",
+    "summary": "Consome FE para gerar raios reais e permite ligar e desligar separadamente os efeitos visuais e sonoros dos raios.",
+    "page": "machines/charged-lightning-rod.html#charged_lightning_rod",
+    "icon": "assets/icons/charged_lightning_rod.png",
+    "alias": "Charged Lightning Rod"
+  },
+  {
+    "id": "extended_clicker",
+    "name": "Clicador avançado estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Simula o uso do item na mão e aceita a Melhoria de armazenamento de fluido.",
+    "page": "extended/extended-machines.html#extended_clicker",
+    "icon": "assets/icons/extended_clicker.png",
+    "alias": "Extended Clicker T2"
+  },
+  {
+    "id": "extended_generator",
+    "name": "Gerador à carvão estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Gera FE com combustível sólido e aceita a Melhoria de gerador.",
+    "page": "extended/extended-machines.html#extended_generator",
+    "icon": "assets/icons/extended_generator.png",
+    "alias": "Extended Coal Generator"
+  },
+  {
+    "id": "extended_experience_holder",
+    "name": "Depósito de experiência estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Coleta experiência próxima e devolve experiência conforme o dono e o nível do alvo.",
+    "page": "extended/extended-machines.html#extended_experience_holder",
+    "icon": "assets/icons/extended_experience_holder.png",
+    "alias": "Extended Experience Holder"
+  },
+  {
+    "id": "extended_fluid_generator",
+    "name": "Gerador à combustível estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Gera FE consumindo combustível líquido e oferece 8 slots de melhoria.",
+    "page": "extended/extended-machines.html#extended_fluid_generator",
+    "icon": "assets/icons/extended_fluid_generator.png",
+    "alias": "Extended Fluid Generator"
+  },
+  {
+    "id": "extended_block_breaker",
+    "name": "Quebra-blocos avançado estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Quebra automaticamente os blocos-alvo da área selecionada.",
+    "page": "extended/extended-machines.html#extended_block_breaker",
+    "icon": "assets/icons/extended_block_breaker.png",
+    "alias": "Extended Block Breaker T2"
+  },
+  {
+    "id": "extended_block_placer",
+    "name": "Colocador de blocos avançado estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Coloca na área selecionada os blocos dos slots de entrada.",
+    "page": "extended/extended-machines.html#extended_block_placer",
+    "icon": "assets/icons/extended_block_placer.png",
+    "alias": "Extended Block Placer T2"
+  },
+  {
+    "id": "extended_block_swapper",
+    "name": "Trocador avançado estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Substitui os blocos-alvo da área selecionada por um bloco especificado.",
+    "page": "extended/extended-machines.html#extended_block_swapper",
+    "icon": "assets/icons/extended_block_swapper.png",
+    "alias": "Extended Block Swapper T2"
+  },
+  {
+    "id": "extended_dropper",
+    "name": "Liberador avançado estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Lança itens no mundo conforme as condições definidas.",
+    "page": "extended/extended-machines.html#extended_dropper",
+    "icon": "assets/icons/extended_dropper.png",
+    "alias": "Extended Dropper T2"
+  },
+  {
+    "id": "extended_sensor",
+    "name": "Sensor avançado estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Detecta alvos na área selecionada e aciona equipamentos de redstone.",
+    "page": "extended/extended-machines.html#extended_sensor",
+    "icon": "assets/icons/extended_sensor.png",
+    "alias": "Extended Sensor T2"
+  },
+  {
+    "id": "extended_fluid_collector",
+    "name": "Coletor de fluido avançado estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Coleta blocos de fonte de fluido na área selecionada.",
+    "page": "extended/extended-machines.html#extended_fluid_collector",
+    "icon": "assets/icons/extended_fluid_collector.png",
+    "alias": "Extended Fluid Collector T2"
+  },
+  {
+    "id": "extended_fluid_placer",
+    "name": "Colocador de fluido avançado estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Despeja no mundo o fluido do tanque.",
+    "page": "extended/extended-machines.html#extended_fluid_placer",
+    "icon": "assets/icons/extended_fluid_placer.png",
+    "alias": "Extended Fluid Placer T2"
+  },
+  {
+    "id": "extended_upgrade",
+    "name": "Melhoria de extensão",
+    "category": "Máquinas estendidas",
+    "summary": "Segure o cartão de melhoria e clique com o botão direito em uma máquina compatível para convertê-la no lugar para a versão estendida.",
+    "page": "extended/extended-upgrade.html#extended_upgrade",
+    "icon": "assets/icons/extended_upgrade.png",
+    "alias": "Extended Upgrade"
+  },
+  {
+    "id": "basic_item_sender",
+    "name": "Colocador de itens básico",
+    "category": "Logística e energia",
+    "summary": "Envia itens para os contêineres-alvo dentro da área de atuação.",
+    "page": "logistics/item-sender.html#basic_item_sender",
+    "icon": "assets/icons/basic_item_sender.png",
+    "alias": "Basic Item Sender"
+  },
+  {
+    "id": "advanced_item_sender",
+    "name": "Colocador de itens avançado",
+    "category": "Logística e energia",
+    "summary": "Envia itens para os contêineres-alvo dentro da área de atuação.",
+    "page": "logistics/item-sender.html#advanced_item_sender",
+    "icon": "assets/icons/advanced_item_sender.png",
+    "alias": "Advanced Item Sender"
+  },
+  {
+    "id": "extended_item_sender",
+    "name": "Colocador de itens estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Envia itens para os contêineres-alvo dentro da área de atuação.",
+    "page": "logistics/item-sender.html#extended_item_sender",
+    "icon": "assets/icons/extended_item_sender.png",
+    "alias": "Extended Item Sender"
+  },
+  {
+    "id": "basic_item_receiver",
+    "name": "Receptor de itens básico",
+    "category": "Logística e energia",
+    "summary": "Recolhe itens dos contêineres dentro do alcance de efeito.",
+    "page": "logistics/item-receiver.html#basic_item_receiver",
+    "icon": "assets/icons/basic_item_receiver.png",
+    "alias": "Basic Item Receiver"
+  },
+  {
+    "id": "advanced_item_receiver",
+    "name": "Receptor de itens avançado",
+    "category": "Logística e energia",
+    "summary": "Recolhe itens dos contêineres dentro do alcance de efeito.",
+    "page": "logistics/item-receiver.html#advanced_item_receiver",
+    "icon": "assets/icons/advanced_item_receiver.png",
+    "alias": "Advanced Item Receiver"
+  },
+  {
+    "id": "extended_item_receiver",
+    "name": "Receptor de itens estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Recolhe itens dos contêineres dentro do alcance de efeito.",
+    "page": "logistics/item-receiver.html#extended_item_receiver",
+    "icon": "assets/icons/extended_item_receiver.png",
+    "alias": "Extended Item Receiver"
+  },
+  {
+    "id": "basic_fluid_sender",
+    "name": "Emissor de fluido básico",
+    "category": "Logística e energia",
+    "summary": "Envia fluido para contêineres próximos, ideal para fornecimento centralizado de líquidos.",
+    "page": "logistics/fluid-sender.html#basic_fluid_sender",
+    "icon": "assets/icons/basic_fluid_sender.png",
+    "alias": "Basic Fluid Sender"
+  },
+  {
+    "id": "advanced_fluid_sender",
+    "name": "Emissor de fluido avançado",
+    "category": "Logística e energia",
+    "summary": "Envia fluido para contêineres próximos, ideal para fornecimento centralizado de líquidos.",
+    "page": "logistics/fluid-sender.html#advanced_fluid_sender",
+    "icon": "assets/icons/advanced_fluid_sender.png",
+    "alias": "Advanced Fluid Sender"
+  },
+  {
+    "id": "extended_fluid_sender",
+    "name": "Emissor de fluido estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Envia fluido para contêineres próximos, ideal para fornecimento centralizado de líquidos.",
+    "page": "logistics/fluid-sender.html#extended_fluid_sender",
+    "icon": "assets/icons/extended_fluid_sender.png",
+    "alias": "Extended Fluid Sender"
+  },
+  {
+    "id": "basic_fluid_receiver",
+    "name": "Receptor de fluido básico",
+    "category": "Logística e energia",
+    "summary": "Puxa fluido dos contêineres próximos e o reúne no tanque da máquina.",
+    "page": "logistics/fluid-receiver.html#basic_fluid_receiver",
+    "icon": "assets/icons/basic_fluid_receiver.png",
+    "alias": "Basic Fluid Receiver"
+  },
+  {
+    "id": "advanced_fluid_receiver",
+    "name": "Receptor de fluido avançado",
+    "category": "Logística e energia",
+    "summary": "Puxa fluido dos contêineres próximos e o reúne no tanque da máquina.",
+    "page": "logistics/fluid-receiver.html#advanced_fluid_receiver",
+    "icon": "assets/icons/advanced_fluid_receiver.png",
+    "alias": "Advanced Fluid Receiver"
+  },
+  {
+    "id": "extended_fluid_receiver",
+    "name": "Receptor de fluido estendido",
+    "category": "Máquinas estendidas",
+    "summary": "Puxa fluido dos contêineres próximos e o reúne no tanque da máquina.",
+    "page": "logistics/fluid-receiver.html#extended_fluid_receiver",
+    "icon": "assets/icons/extended_fluid_receiver.png",
+    "alias": "Extended Fluid Receiver"
+  },
+  {
+    "id": "advanced_item_collector",
+    "name": "Coletor de itens avançado",
+    "category": "Logística e energia",
+    "summary": "Recolhe os itens caídos por perto e pode enviá-los direto para a rede ME.",
+    "page": "logistics/item-collector.html#advanced_item_collector",
+    "icon": "assets/icons/advanced_item_collector.png",
+    "alias": "Advanced Item Collector"
+  },
+  {
+    "id": "advanced_energy_transmitter",
+    "name": "Transmissor de energia avançado",
+    "category": "Logística e energia",
+    "summary": "Distribui FE aos equipamentos da área selecionada e ainda carrega equipamentos de jogadores entre dimensões.",
+    "page": "logistics/energy-transmitter.html#advanced_energy_transmitter",
+    "icon": "assets/icons/advanced_energy_transmitter.png",
+    "alias": "Advanced Energy Transmitter"
+  },
+  {
+    "id": "factory_packer",
+    "name": "Empacotador de fábrica",
+    "category": "Logística e energia",
+    "summary": "Seleciona e empacota uma área de fábrica para movê-la junto com os dados das máquinas.",
+    "page": "logistics/factory-packer.html#factory_packer",
+    "icon": "assets/icons/factory_packer.png",
+    "alias": "Factory Packer"
+  },
+  {
+    "id": "entity_suppressor",
+    "name": "Supressor de entidades",
+    "category": "Logística e energia",
+    "summary": "Controla a atualização, a geração e a renderização de entidades na área.",
+    "page": "logistics/entity-suppressor.html#entity_suppressor",
+    "icon": "assets/icons/entity_suppressor.png",
+    "alias": "Entity Suppressor"
+  },
+  {
+    "id": "range_blocker",
+    "name": "Bloqueador de alcance",
+    "category": "Logística e energia",
+    "summary": "Restringe a saída de entidades e bloqueia a atração de ímãs ou sons localizados.",
+    "page": "logistics/range-blocker.html#range_blocker",
+    "icon": "assets/icons/range_blocker.png",
+    "alias": "Range Blocker"
+  },
+  {
+    "id": "creative_energy_cell",
+    "name": "Célula de energia criativa",
+    "category": "Logística e energia",
+    "summary": "Fornece FE ilimitado aos equipamentos vizinhos nas seis faces e pode ser obtida com Gosma de maré crepuscular ou nos baús ocultos das ruínas.",
+    "page": "logistics/creative-energy-cell.html#creative_energy_cell",
+    "icon": "assets/icons/creative_energy_cell.png",
+    "alias": "Creative Energy Cell"
+  },
+  {
+    "id": "eclipsealloy_wrench",
+    "name": "Chave de Liga Eclipse",
+    "category": "Ferramentas e materiais",
+    "summary": "Gira ou desmonta máquinas, seleciona áreas e ajusta as configurações das máquinas em lote.",
+    "page": "items/eclipsealloy-wrench.html#eclipsealloy_wrench",
+    "icon": "assets/icons/eclipsealloy_wrench.png",
+    "alias": "Eclipse Alloy Wrench"
+  },
+  {
+    "id": "advanced_machine_settings_copier",
+    "name": "Configurador de máquinas avançado",
+    "category": "Ferramentas e materiais",
+    "summary": "Copia a configuração da máquina e adiciona ou devolve cartões de melhoria conforme a máquina de destino.",
+    "page": "items/eclipsealloy-wrench.html#advanced_machine_settings_copier",
+    "icon": "assets/icons/advanced_machine_settings_copier.png",
+    "alias": "Advanced Machine Settings Copier"
+  },
+  {
+    "id": "ultimate_time_wand",
+    "name": "Varinha do tempo suprema",
+    "category": "Ferramentas e materiais",
+    "summary": "Acelera manualmente um único alvo e permite aumentar o limite de multiplicação com cartões de melhoria.",
+    "page": "items/ultimate-time-wand.html#ultimate_time_wand",
+    "icon": "assets/icons/ultimate_time_wand.png",
+    "alias": "Ultimate Time Wand"
+  },
+  {
+    "id": "time_multitool",
+    "name": "Ferramenta multiuso do tempo",
+    "category": "Ferramentas e materiais",
+    "summary": "Uma única ferramenta cava, derruba árvores, remove terra e prepara o solo, consumindo fluido de tempo por bloco.",
+    "page": "items/time-multitool.html#time_multitool",
+    "icon": "assets/icons/time_multitool.png",
+    "alias": "Time Multitool"
+  },
+  {
+    "id": "ultimate_portal_gun",
+    "name": "Arma de portais suprema",
+    "category": "Ferramentas e materiais",
+    "summary": "Salva vários destinos, edita coordenadas e teletransporta entre dimensões.",
+    "page": "items/ultimate-portal-gun.html#ultimate_portal_gun",
+    "icon": "assets/icons/ultimate_portal_gun.png",
+    "alias": "Ultimate Portal Gun"
+  },
+  {
+    "id": "big_fluid_tank",
+    "name": "Grande tanque de fluido",
+    "category": "Ferramentas e materiais",
+    "summary": "Carrega fluido com você e escolhe para quais equipamentos reabastecer automaticamente.",
+    "page": "items/big-fluid-tank.html#big_fluid_tank",
+    "icon": "assets/icons/big_fluid_tank.png",
+    "alias": "Big Fluid Tank"
+  },
+  {
+    "id": "large_fuel_canister",
+    "name": "Grande recipiente de combustível",
+    "category": "Ferramentas e materiais",
+    "summary": "Carrega mais combustível para usar com o gerador portátil.",
+    "page": "items/large-fuel-canister.html#large_fuel_canister",
+    "icon": "assets/icons/large_fuel_canister.png",
+    "alias": "Large Fuel Canister"
+  },
+  {
+    "id": "large_pocket_generator",
+    "name": "Grande gerador portátil",
+    "category": "Ferramentas e materiais",
+    "summary": "Gera energia com combustível na mochila, com o quádruplo da capacidade de armazenamento da versão básica.",
+    "page": "items/large-pocket-generator.html#large_pocket_generator",
+    "icon": "assets/icons/large_pocket_generator.png",
+    "alias": "Large Pocket Generator"
+  },
+  {
+    "id": "large_potion_canister",
+    "name": "Grande recipiente de poção",
+    "category": "Ferramentas e materiais",
+    "summary": "Carrega até 4,000 mB de poção em um único recipiente.",
+    "page": "items/large-potion-canister.html#large_potion_canister",
+    "icon": "assets/icons/large_potion_canister.png",
+    "alias": "Large Potion Canister"
+  },
+  {
+    "id": "mineral_survey",
+    "name": "Levantamento mineral",
+    "category": "Ferramentas e materiais",
+    "summary": "Registra a composição mineral do bioma atual e serve de base de produção para o Extrator de minerais.",
+    "page": "items/mineral-survey.html#mineral_survey",
+    "icon": "assets/icons/mineral_survey.png",
+    "alias": "Mineral Survey"
+  },
+  {
+    "id": "crafting_pattern",
+    "name": "Padrão de fabricação",
+    "category": "Ferramentas e materiais",
+    "summary": "Registra uma receita em uma grade de nove espaços e a vincula a uma melhoria de conversão de essência na bigorna.",
+    "page": "items/crafting-pattern.html#crafting_pattern",
+    "icon": "assets/icons/crafting_pattern.png",
+    "alias": "Crafting Pattern"
+  },
+  {
+    "id": "time_fluid_catalyst",
+    "name": "Catalisador de fluido de tempo",
+    "category": "Ferramentas e materiais",
+    "summary": "Faz o estabilizador de fluido ou o misturador converter água em fluido de tempo.",
+    "page": "items/time-fluid-catalyst.html#time_fluid_catalyst",
+    "icon": "assets/icons/time_fluid_catalyst.png",
+    "alias": "Time Fluid Catalyst"
+  },
+  {
+    "id": "life_apple",
+    "name": "Maçã da vida",
+    "category": "Ferramentas e materiais",
+    "summary": "Criada ao infundir uma maçã; ao ser consumida, aumenta permanentemente os atributos de vida e de defesa.",
+    "page": "items/life-apple.html#life_apple",
+    "icon": "assets/icons/life_apple.png",
+    "alias": "Life Apple"
+  },
+  {
+    "id": "life_fluid_bucket",
+    "name": "Balde de fluido da vida",
+    "category": "Ferramentas e materiais",
+    "summary": "Transporta o fluido da vida para abastecer a Máquina de infusão, a gosma da vida e a Câmara de clonagem.",
+    "page": "items/life-fluid-bucket.html#life_fluid_bucket",
+    "icon": "assets/icons/life_fluid_bucket.png",
+    "alias": "Life Fluid Bucket"
+  },
+  {
+    "id": "wither_essence",
+    "name": "Essência do Wither",
+    "category": "Ferramentas e materiais",
+    "summary": "Obtenha essências de chefe com o Triturador biológico e use-as como ingrediente de ovos geradores especiais.",
+    "page": "items/boss-essences.html#wither_essence",
+    "icon": "assets/icons/wither_essence.png",
+    "alias": "Wither Essence"
+  },
+  {
+    "id": "ender_dragon_essence",
+    "name": "Essência do Dragão Ender",
+    "category": "Ferramentas e materiais",
+    "summary": "Obtenha essências de chefe com o Triturador biológico e use-as como ingrediente de ovos geradores especiais.",
+    "page": "items/boss-essences.html#ender_dragon_essence",
+    "icon": "assets/icons/ender_dragon_essence.png",
+    "alias": "Ender Dragon Essence"
+  },
+  {
+    "id": "elder_guardian_essence",
+    "name": "Essência do Guardião-Mestre",
+    "category": "Ferramentas e materiais",
+    "summary": "Obtenha essências de chefe com o Triturador biológico e use-as como ingrediente de ovos geradores especiais.",
+    "page": "items/boss-essences.html#elder_guardian_essence",
+    "icon": "assets/icons/elder_guardian_essence.png",
+    "alias": "Elder Guardian Essence"
+  },
+  {
+    "id": "wither_spawn_egg",
+    "name": "Ovo Gerador do Wither",
+    "category": "Ferramentas e materiais",
+    "summary": "Infunde essências em ovos geradores para reutilização no Fabricador de espólios.",
+    "page": "items/spawn-eggs.html#wither_spawn_egg",
+    "icon": "assets/icons/wither_spawn_egg.png",
+    "alias": "Wither Spawn Egg"
+  },
+  {
+    "id": "ender_dragon_spawn_egg",
+    "name": "Ovo Gerador do Dragão Ender",
+    "category": "Ferramentas e materiais",
+    "summary": "Infunde essências em ovos geradores para reutilização no Fabricador de espólios.",
+    "page": "items/spawn-eggs.html#ender_dragon_spawn_egg",
+    "icon": "assets/icons/ender_dragon_spawn_egg.png",
+    "alias": "Ender Dragon Spawn Egg"
+  },
+  {
+    "id": "repair_talisman",
+    "name": "Talismã de reparo",
+    "category": "Ferramentas e materiais",
+    "summary": "Consome energia dos itens carregados no inventário e repara periodicamente o equipamento danificado.",
+    "page": "items/repair-talisman.html#repair_talisman",
+    "icon": "assets/icons/repair_talisman.png",
+    "alias": "Repair Talisman"
+  },
+  {
+    "id": "factory_package",
+    "name": "Pacote de fábrica",
+    "category": "Ferramentas e materiais",
+    "summary": "Guarda uma fábrica já empacotada e permite pré-visualizar, girar e posicioná-la em um novo local.",
+    "page": "items/factory-package.html#factory_package",
+    "icon": "assets/icons/factory_package.png",
+    "alias": "Factory Package"
+  },
+  {
+    "id": "xingye_fumo",
+    "name": "Pelúcia de Xingye",
+    "category": "Ferramentas e materiais",
+    "summary": "Pelúcia decorativa",
+    "page": "items.html#xingye_fumo",
+    "icon": "assets/icons/xingye_fumo.png",
+    "alias": "Xingye Fumo"
+  },
+  {
+    "id": "cainiaoyo_fumo",
+    "name": "Pelúcia de Yunyouwan",
+    "category": "Ferramentas e materiais",
+    "summary": "Pelúcia decorativa",
+    "page": "items.html#cainiaoyo_fumo",
+    "icon": "assets/icons/cainiaoyo_fumo.png",
+    "alias": "Yunyouwan Fumo"
+  },
+  {
+    "id": "maiqilin_fumo",
+    "name": "Pelúcia de Maiqilin",
+    "category": "Ferramentas e materiais",
+    "summary": "Pelúcia decorativa",
+    "page": "items.html#maiqilin_fumo",
+    "icon": "assets/icons/maiqilin_fumo.png",
+    "alias": "Maiqilin Fumo"
+  },
+  {
+    "id": "engineering_journal",
+    "name": "Caderno de engenharia da gosma",
+    "category": "Ferramentas e materiais",
+    "summary": "Leve o caderno com você para conferir receitas de itens, demonstrações e aulas práticas.",
+    "page": "items/guide.html#engineering_journal",
+    "icon": "assets/icons/engineering_journal.png",
+    "alias": "Goo Field Notes"
+  },
+  {
+    "id": "rockmarrow_goo",
+    "name": "Gosma de medula rochosa",
+    "category": "Engenharia da gosma",
+    "summary": "Produz novas ligas com blocos de materiais do JDT ou transforma minérios em rocha-mãe de coleta repetível.",
+    "page": "goo/rockmarrow-goo.html#rockmarrow_goo",
+    "icon": "assets/icons/rockmarrow_goo.png",
+    "alias": "Rockmarrow Goo"
+  },
+  {
+    "id": "embercalyx_goo",
+    "name": "Gosma de cálice de brasa",
+    "category": "Engenharia da gosma",
+    "summary": "Produz novas ligas com blocos de materiais do JDT ou transforma minérios em rocha-mãe de coleta repetível.",
+    "page": "goo/rockmarrow-goo.html#embercalyx_goo",
+    "icon": "assets/icons/embercalyx_goo.png",
+    "alias": "Embercalyx Goo"
+  },
+  {
+    "id": "starpendant_goo",
+    "name": "Gosma de estrela pendente",
+    "category": "Engenharia da gosma",
+    "summary": "Produz novas ligas com blocos de materiais do JDT ou transforma minérios em rocha-mãe de coleta repetível.",
+    "page": "goo/rockmarrow-goo.html#starpendant_goo",
+    "icon": "assets/icons/starpendant_goo.png",
+    "alias": "Starpendant Goo"
+  },
+  {
+    "id": "dusktide_goo",
+    "name": "Gosma de maré crepuscular",
+    "category": "Engenharia da gosma",
+    "summary": "Produz novas ligas com blocos de materiais do JDT ou transforma minérios em rocha-mãe de coleta repetível.",
+    "page": "goo/rockmarrow-goo.html#dusktide_goo",
+    "icon": "assets/icons/dusktide_goo.png",
+    "alias": "Dusktide Goo"
+  },
+  {
+    "id": "mineral_mother_rock",
+    "name": "Rocha-mãe mineral",
+    "category": "Engenharia da gosma",
+    "summary": "Produz novas ligas com blocos de materiais do JDT ou transforma minérios em rocha-mãe de coleta repetível.",
+    "page": "goo/rockmarrow-goo.html#mineral_mother_rock",
+    "icon": "assets/icons/mineral_mother_rock.png",
+    "alias": "Mineral Mother Rock"
+  },
+  {
+    "id": "raw_rockvein_iron_cluster",
+    "name": "Agregado bruto de ferro de veio rochoso",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#raw_rockvein_iron_cluster",
+    "icon": "assets/icons/raw_rockvein_iron_cluster.png",
+    "alias": "Raw Rockvein Iron Cluster"
+  },
+  {
+    "id": "raw_rockvein_iron",
+    "name": "Ferro de veio rochoso bruto",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#raw_rockvein_iron",
+    "icon": "assets/icons/raw_rockvein_iron.png",
+    "alias": "Raw Rockvein Iron"
+  },
+  {
+    "id": "rockvein_iron_ingot",
+    "name": "Lingote de ferro de veio rochoso",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#rockvein_iron_ingot",
+    "icon": "assets/icons/rockvein_iron_ingot.png",
+    "alias": "Rockvein Iron Ingot"
+  },
+  {
+    "id": "rockvein_iron_block",
+    "name": "Bloco de ferro de veio rochoso",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#rockvein_iron_block",
+    "icon": "assets/icons/rockvein_iron_block.png",
+    "alias": "Block of Rockvein Iron"
+  },
+  {
+    "id": "raw_ashbloom_gold_cluster",
+    "name": "Agregado bruto de ouro de flor de cinza",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#raw_ashbloom_gold_cluster",
+    "icon": "assets/icons/raw_ashbloom_gold_cluster.png",
+    "alias": "Raw Ashbloom Gold Cluster"
+  },
+  {
+    "id": "raw_ashbloom_gold",
+    "name": "Ouro de flor de cinza bruto",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#raw_ashbloom_gold",
+    "icon": "assets/icons/raw_ashbloom_gold.png",
+    "alias": "Raw Ashbloom Gold"
+  },
+  {
+    "id": "ashbloom_gold_ingot",
+    "name": "Lingote de ouro de flor de cinza",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#ashbloom_gold_ingot",
+    "icon": "assets/icons/ashbloom_gold_ingot.png",
+    "alias": "Ashbloom Gold Ingot"
+  },
+  {
+    "id": "ashbloom_gold_block",
+    "name": "Bloco de ouro de flor de cinza",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#ashbloom_gold_block",
+    "icon": "assets/icons/ashbloom_gold_block.png",
+    "alias": "Block of Ashbloom Gold"
+  },
+  {
+    "id": "raw_starprism_cluster",
+    "name": "Agregado bruto de prisma estelar",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#raw_starprism_cluster",
+    "icon": "assets/icons/raw_starprism_cluster.png",
+    "alias": "Raw Starprism Cluster"
+  },
+  {
+    "id": "raw_starprism",
+    "name": "Prisma estelar bruto",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#raw_starprism",
+    "icon": "assets/icons/raw_starprism.png",
+    "alias": "Raw Starprism"
+  },
+  {
+    "id": "starprism_ingot",
+    "name": "Lingote de prisma estelar",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#starprism_ingot",
+    "icon": "assets/icons/starprism_ingot.png",
+    "alias": "Starprism Ingot"
+  },
+  {
+    "id": "starprism_block",
+    "name": "Bloco de prisma estelar",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#starprism_block",
+    "icon": "assets/icons/starprism_block.png",
+    "alias": "Block of Starprism"
+  },
+  {
+    "id": "raw_tide_etched_alloy_cluster",
+    "name": "Agregado bruto de liga gravada pela maré",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#raw_tide_etched_alloy_cluster",
+    "icon": "assets/icons/raw_tide_etched_alloy_cluster.png",
+    "alias": "Raw Tide-Etched Alloy Cluster"
+  },
+  {
+    "id": "raw_tide_etched_alloy",
+    "name": "Liga gravada pela maré bruta",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#raw_tide_etched_alloy",
+    "icon": "assets/icons/raw_tide_etched_alloy.png",
+    "alias": "Raw Tide-Etched Alloy"
+  },
+  {
+    "id": "tide_etched_alloy_ingot",
+    "name": "Lingote de liga gravada pela maré",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#tide_etched_alloy_ingot",
+    "icon": "assets/icons/tide_etched_alloy_ingot.png",
+    "alias": "Tide-Etched Alloy Ingot"
+  },
+  {
+    "id": "tide_etched_alloy_block",
+    "name": "Bloco de liga gravada pela maré",
+    "category": "Engenharia da gosma",
+    "summary": "Do aglomerado bruto ao lingote de liga: escolha o material conforme a máquina que você quer fabricar.",
+    "page": "goo/alloys.html#tide_etched_alloy_block",
+    "icon": "assets/icons/tide_etched_alloy_block.png",
+    "alias": "Block of Tide-Etched Alloy"
+  },
+  {
+    "id": "rockmarrow_soil",
+    "name": "Solo de gosma de medula rochosa",
+    "category": "Engenharia da gosma",
+    "summary": "Dispensa irrigação, evita o pisoteio e uma área de cultivo contígua pode usar um único contêiner.",
+    "page": "goo/soil.html#rockmarrow_soil",
+    "icon": "assets/icons/rockmarrow_soil.png",
+    "alias": "Rockmarrow Soil"
+  },
+  {
+    "id": "embercalyx_soil",
+    "name": "Solo de gosma de cálice de brasa",
+    "category": "Engenharia da gosma",
+    "summary": "Dispensa irrigação, evita o pisoteio e uma área de cultivo contígua pode usar um único contêiner.",
+    "page": "goo/soil.html#embercalyx_soil",
+    "icon": "assets/icons/embercalyx_soil.png",
+    "alias": "Embercalyx Soil"
+  },
+  {
+    "id": "starpendant_soil",
+    "name": "Solo de gosma de estrela pendente",
+    "category": "Engenharia da gosma",
+    "summary": "Dispensa irrigação, evita o pisoteio e uma área de cultivo contígua pode usar um único contêiner.",
+    "page": "goo/soil.html#starpendant_soil",
+    "icon": "assets/icons/starpendant_soil.png",
+    "alias": "Starpendant Soil"
+  },
+  {
+    "id": "dusktide_soil",
+    "name": "Solo de gosma de maré crepuscular",
+    "category": "Engenharia da gosma",
+    "summary": "Dispensa irrigação, evita o pisoteio e uma área de cultivo contígua pode usar um único contêiner.",
+    "page": "goo/soil.html#dusktide_soil",
+    "icon": "assets/icons/dusktide_soil.png",
+    "alias": "Dusktide Soil"
+  },
+  {
+    "id": "flintvein_coal",
+    "name": "Carvão de veio de sílex",
+    "category": "Engenharia da gosma",
+    "summary": "Produz combustível sólido de alto poder calorífico com os quatro níveis de gosma de mineralização.",
+    "page": "goo/catalyzed-coal.html#flintvein_coal",
+    "icon": "assets/icons/flintvein_coal.png",
+    "alias": "Flintvein Coal"
+  },
+  {
+    "id": "raw_flintvein_coal_cluster",
+    "name": "Carvão de veio de sílex bruto",
+    "category": "Engenharia da gosma",
+    "summary": "Produz combustível sólido de alto poder calorífico com os quatro níveis de gosma de mineralização.",
+    "page": "goo/catalyzed-coal.html#raw_flintvein_coal_cluster",
+    "icon": "assets/icons/raw_flintvein_coal_cluster.png",
+    "alias": "Raw Flintvein Coal"
+  },
+  {
+    "id": "flintvein_coal_block",
+    "name": "Bloco de carvão de veio de sílex",
+    "category": "Engenharia da gosma",
+    "summary": "Produz combustível sólido de alto poder calorífico com os quatro níveis de gosma de mineralização.",
+    "page": "goo/catalyzed-coal.html#flintvein_coal_block",
+    "icon": "assets/icons/flintvein_coal_block.png",
+    "alias": "Flintvein Coal Block"
+  },
+  {
+    "id": "scarlet_ember",
+    "name": "Brasa escarlate",
+    "category": "Engenharia da gosma",
+    "summary": "Produz combustível sólido de alto poder calorífico com os quatro níveis de gosma de mineralização.",
+    "page": "goo/catalyzed-coal.html#scarlet_ember",
+    "icon": "assets/icons/scarlet_ember.png",
+    "alias": "Scarlet Ember"
+  },
+  {
+    "id": "raw_scarlet_ember_cluster",
+    "name": "Brasa escarlate bruta",
+    "category": "Engenharia da gosma",
+    "summary": "Produz combustível sólido de alto poder calorífico com os quatro níveis de gosma de mineralização.",
+    "page": "goo/catalyzed-coal.html#raw_scarlet_ember_cluster",
+    "icon": "assets/icons/raw_scarlet_ember_cluster.png",
+    "alias": "Raw Scarlet Ember"
+  },
+  {
+    "id": "scarlet_ember_block",
+    "name": "Bloco de brasa escarlate",
+    "category": "Engenharia da gosma",
+    "summary": "Produz combustível sólido de alto poder calorífico com os quatro níveis de gosma de mineralização.",
+    "page": "goo/catalyzed-coal.html#scarlet_ember_block",
+    "icon": "assets/icons/scarlet_ember_block.png",
+    "alias": "Scarlet Ember Block"
+  },
+  {
+    "id": "starcrown_coal",
+    "name": "Carvão de coroa estelar",
+    "category": "Engenharia da gosma",
+    "summary": "Produz combustível sólido de alto poder calorífico com os quatro níveis de gosma de mineralização.",
+    "page": "goo/catalyzed-coal.html#starcrown_coal",
+    "icon": "assets/icons/starcrown_coal.png",
+    "alias": "Starcrown Coal"
+  },
+  {
+    "id": "raw_starcrown_coal_cluster",
+    "name": "Carvão de coroa estelar bruto",
+    "category": "Engenharia da gosma",
+    "summary": "Produz combustível sólido de alto poder calorífico com os quatro níveis de gosma de mineralização.",
+    "page": "goo/catalyzed-coal.html#raw_starcrown_coal_cluster",
+    "icon": "assets/icons/raw_starcrown_coal_cluster.png",
+    "alias": "Raw Starcrown Coal"
+  },
+  {
+    "id": "starcrown_coal_block",
+    "name": "Bloco de carvão de coroa estelar",
+    "category": "Engenharia da gosma",
+    "summary": "Produz combustível sólido de alto poder calorífico com os quatro níveis de gosma de mineralização.",
+    "page": "goo/catalyzed-coal.html#starcrown_coal_block",
+    "icon": "assets/icons/starcrown_coal_block.png",
+    "alias": "Starcrown Coal Block"
+  },
+  {
+    "id": "dusk_eclipse_ember",
+    "name": "Brasa do eclipse crepuscular",
+    "category": "Engenharia da gosma",
+    "summary": "Produz combustível sólido de alto poder calorífico com os quatro níveis de gosma de mineralização.",
+    "page": "goo/catalyzed-coal.html#dusk_eclipse_ember",
+    "icon": "assets/icons/dusk_eclipse_ember.png",
+    "alias": "Dusk Eclipse Ember"
+  },
+  {
+    "id": "raw_dusk_eclipse_ember_cluster",
+    "name": "Brasa do eclipse crepuscular bruta",
+    "category": "Engenharia da gosma",
+    "summary": "Produz combustível sólido de alto poder calorífico com os quatro níveis de gosma de mineralização.",
+    "page": "goo/catalyzed-coal.html#raw_dusk_eclipse_ember_cluster",
+    "icon": "assets/icons/raw_dusk_eclipse_ember_cluster.png",
+    "alias": "Raw Dusk Eclipse Ember"
+  },
+  {
+    "id": "dusk_eclipse_ember_block",
+    "name": "Bloco de brasa do eclipse crepuscular",
+    "category": "Engenharia da gosma",
+    "summary": "Produz combustível sólido de alto poder calorífico com os quatro níveis de gosma de mineralização.",
+    "page": "goo/catalyzed-coal.html#dusk_eclipse_ember_block",
+    "icon": "assets/icons/dusk_eclipse_ember_block.png",
+    "alias": "Dusk Eclipse Ember Block"
+  },
+  {
+    "id": "dusk_eclipse_fuel_bucket",
+    "name": "Balde de combustível do eclipse crepuscular",
+    "category": "Engenharia da gosma",
+    "summary": "Transporta separadamente o combustível bruto e o combustível refinado pronto para gerar energia.",
+    "page": "goo/fuel.html#dusk_eclipse_fuel_bucket",
+    "icon": "assets/icons/dusk_eclipse_fuel_bucket.png",
+    "alias": "Dusk Eclipse Fuel Bucket"
+  },
+  {
+    "id": "flintvein_fuel_bucket",
+    "name": "Balde de combustível de veio de sílex",
+    "category": "Engenharia da gosma",
+    "summary": "Transporta separadamente o combustível bruto e o combustível refinado pronto para gerar energia.",
+    "page": "goo/fuel.html#flintvein_fuel_bucket",
+    "icon": "assets/icons/flintvein_fuel_bucket.png",
+    "alias": "Flintvein Fuel Bucket"
+  },
+  {
+    "id": "scarlet_fuel_bucket",
+    "name": "Balde de combustível escarlate",
+    "category": "Engenharia da gosma",
+    "summary": "Transporta separadamente o combustível bruto e o combustível refinado pronto para gerar energia.",
+    "page": "goo/fuel.html#scarlet_fuel_bucket",
+    "icon": "assets/icons/scarlet_fuel_bucket.png",
+    "alias": "Scarlet Fuel Bucket"
+  },
+  {
+    "id": "starcrown_fuel_bucket",
+    "name": "Balde de combustível de coroa estelar",
+    "category": "Engenharia da gosma",
+    "summary": "Transporta separadamente o combustível bruto e o combustível refinado pronto para gerar energia.",
+    "page": "goo/fuel.html#starcrown_fuel_bucket",
+    "icon": "assets/icons/starcrown_fuel_bucket.png",
+    "alias": "Starcrown Fuel Bucket"
+  },
+  {
+    "id": "unrefined_dusk_eclipse_fuel_bucket",
+    "name": "Balde de combustível do eclipse crepuscular bruto",
+    "category": "Engenharia da gosma",
+    "summary": "Transporta separadamente o combustível bruto e o combustível refinado pronto para gerar energia.",
+    "page": "goo/fuel.html#unrefined_dusk_eclipse_fuel_bucket",
+    "icon": "assets/icons/unrefined_dusk_eclipse_fuel_bucket.png",
+    "alias": "Unrefined Dusk Eclipse Fuel Bucket"
+  },
+  {
+    "id": "unrefined_flintvein_fuel_bucket",
+    "name": "Balde de combustível de veio de sílex bruto",
+    "category": "Engenharia da gosma",
+    "summary": "Transporta separadamente o combustível bruto e o combustível refinado pronto para gerar energia.",
+    "page": "goo/fuel.html#unrefined_flintvein_fuel_bucket",
+    "icon": "assets/icons/unrefined_flintvein_fuel_bucket.png",
+    "alias": "Unrefined Flintvein Fuel Bucket"
+  },
+  {
+    "id": "unrefined_scarlet_fuel_bucket",
+    "name": "Balde de combustível escarlate bruto",
+    "category": "Engenharia da gosma",
+    "summary": "Transporta separadamente o combustível bruto e o combustível refinado pronto para gerar energia.",
+    "page": "goo/fuel.html#unrefined_scarlet_fuel_bucket",
+    "icon": "assets/icons/unrefined_scarlet_fuel_bucket.png",
+    "alias": "Unrefined Scarlet Fuel Bucket"
+  },
+  {
+    "id": "unrefined_starcrown_fuel_bucket",
+    "name": "Balde de combustível de coroa estelar bruto",
+    "category": "Engenharia da gosma",
+    "summary": "Transporta separadamente o combustível bruto e o combustível refinado pronto para gerar energia.",
+    "page": "goo/fuel.html#unrefined_starcrown_fuel_bucket",
+    "icon": "assets/icons/unrefined_starcrown_fuel_bucket.png",
+    "alias": "Unrefined Starcrown Fuel Bucket"
+  },
+  {
+    "id": "bio_mother_rock",
+    "name": "Rocha-mãe biológica",
+    "category": "Engenharia da gosma",
+    "summary": "Transforma criaturas com fluido da vida e colhe repetidamente o saque das bolsas maduras.",
+    "page": "goo/bio-mother-rock.html#bio_mother_rock",
+    "icon": "assets/icons/bio_mother_rock.png",
+    "alias": "Bio Mother Rock"
+  },
+  {
+    "id": "life_goo",
+    "name": "Gosma da vida",
+    "category": "Engenharia da gosma",
+    "summary": "Transforma criaturas com fluido da vida e colhe repetidamente o saque das bolsas maduras.",
+    "page": "goo/bio-mother-rock.html#life_goo",
+    "icon": "assets/icons/life_goo.png",
+    "alias": "Life Goo"
+  },
+  {
+    "id": "block_sampler",
+    "name": "Amostrador de blocos",
+    "category": "Engenharia da gosma",
+    "summary": "Aplica o material da amostra em blocos existentes, preservando a forma e a função originais.",
+    "page": "goo/pattern-goo.html#block_sampler",
+    "icon": "assets/icons/block_sampler.png",
+    "alias": "Block Sampler"
+  },
+  {
+    "id": "pattern_goo",
+    "name": "Gosma de padrão",
+    "category": "Engenharia da gosma",
+    "summary": "Aplica o material da amostra em blocos existentes, preservando a forma e a função originais.",
+    "page": "goo/pattern-goo.html#pattern_goo",
+    "icon": "assets/icons/pattern_goo.png",
+    "alias": "Pattern Goo"
+  },
+  {
+    "id": "pattern_restore_goo",
+    "name": "Gosma de restauração de padrão",
+    "category": "Engenharia da gosma",
+    "summary": "Aplica o material da amostra em blocos existentes, preservando a forma e a função originais.",
+    "page": "goo/pattern-goo.html#pattern_restore_goo",
+    "icon": "assets/icons/pattern_restore_goo.png",
+    "alias": "Pattern Restore Goo"
+  },
+  {
+    "id": "sampled_stairs",
+    "name": "Escadas padronizadas",
+    "category": "Engenharia da gosma",
+    "summary": "Aplica o material da amostra em blocos existentes, preservando a forma e a função originais.",
+    "page": "goo/pattern-goo.html#sampled_stairs",
+    "icon": "assets/icons/sampled_stairs.png",
+    "alias": "Patterned Stairs"
+  },
+  {
+    "id": "morph_goo",
+    "name": "Gosma de transformação",
+    "category": "Engenharia da gosma",
+    "summary": "Use a Gosma de transformação para montar portas interligadas e uma comporta que deixa criaturas passarem.",
+    "page": "goo/morph-goo.html#morph_goo",
+    "icon": "assets/icons/morph_goo.png",
+    "alias": "Morph Goo"
+  },
+  {
+    "id": "phase_block",
+    "name": "Bloco de fase",
+    "category": "Engenharia da gosma",
+    "summary": "Use a Gosma de transformação para montar portas interligadas e uma comporta que deixa criaturas passarem.",
+    "page": "goo/morph-goo.html#phase_block",
+    "icon": "assets/icons/phase_block.png",
+    "alias": "Phase Block"
+  },
+  {
+    "id": "tide_gate",
+    "name": "Comporta da maré",
+    "category": "Engenharia da gosma",
+    "summary": "Use a Gosma de transformação para montar portas interligadas e uma comporta que deixa criaturas passarem.",
+    "page": "goo/morph-goo.html#tide_gate",
+    "icon": "assets/icons/tide_gate.png",
+    "alias": "Tide Gate"
+  },
+  {
+    "id": "terrain_goo",
+    "name": "Gosma de terreno",
+    "category": "Engenharia da gosma",
+    "summary": "Registra uma amostra de bioma e altera o bioma e parte da superfície natural do chunk-alvo.",
+    "page": "goo/terrain-goo.html#terrain_goo",
+    "icon": "assets/icons/terrain_goo.png",
+    "alias": "Terrain Goo"
+  },
+  {
+    "id": "glow_goo",
+    "name": "Gosma brilhante",
+    "category": "Engenharia da gosma",
+    "summary": "Faz blocos do mesmo tipo brilharem em conjunto ou usa o pincel para definir a área iluminada.",
+    "page": "goo/glow-goo.html#glow_goo",
+    "icon": "assets/icons/glow_goo.png",
+    "alias": "Glow Goo"
+  },
+  {
+    "id": "glow_goo_brush",
+    "name": "Pincel de gosma brilhante",
+    "category": "Engenharia da gosma",
+    "summary": "Faz blocos do mesmo tipo brilharem em conjunto ou usa o pincel para definir a área iluminada.",
+    "page": "goo/glow-goo.html#glow_goo_brush",
+    "icon": "assets/icons/glow_goo_brush.png",
+    "alias": "Glow Goo Brush"
+  },
+  {
+    "id": "warm_light_torch",
+    "name": "Tocha de luz quente",
+    "category": "Engenharia da gosma",
+    "summary": "Define os raios de iluminação horizontal e vertical e permite ligar e desligar com redstone.",
+    "page": "goo/warm-light-torch.html#warm_light_torch",
+    "icon": "assets/icons/warm_light_torch.png",
+    "alias": "Warm Light Torch"
+  },
+  {
+    "id": "blazebloom_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma de Blazebloom",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#blazebloom_goo_fluid_bucket",
+    "icon": "assets/icons/blazebloom_goo_fluid_bucket.png",
+    "alias": "Blazebloom Goo Fluid Bucket"
+  },
+  {
+    "id": "dusktide_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma de maré crepuscular",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#dusktide_goo_fluid_bucket",
+    "icon": "assets/icons/dusktide_goo_fluid_bucket.png",
+    "alias": "Dusktide Goo Fluid Bucket"
+  },
+  {
+    "id": "embercalyx_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma de cálice de brasa",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#embercalyx_goo_fluid_bucket",
+    "icon": "assets/icons/embercalyx_goo_fluid_bucket.png",
+    "alias": "Embercalyx Goo Fluid Bucket"
+  },
+  {
+    "id": "glow_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma brilhante",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#glow_goo_fluid_bucket",
+    "icon": "assets/icons/glow_goo_fluid_bucket.png",
+    "alias": "Glow Goo Fluid Bucket"
+  },
+  {
+    "id": "life_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma da vida",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#life_goo_fluid_bucket",
+    "icon": "assets/icons/life_goo_fluid_bucket.png",
+    "alias": "Life Goo Fluid Bucket"
+  },
+  {
+    "id": "morph_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma de transformação",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#morph_goo_fluid_bucket",
+    "icon": "assets/icons/morph_goo_fluid_bucket.png",
+    "alias": "Morph Goo Fluid Bucket"
+  },
+  {
+    "id": "parasitic_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma parasitária",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#parasitic_goo_fluid_bucket",
+    "icon": "assets/icons/parasitic_goo_fluid_bucket.png",
+    "alias": "Parasitic Goo Fluid Bucket"
+  },
+  {
+    "id": "pattern_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma de padrão",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#pattern_goo_fluid_bucket",
+    "icon": "assets/icons/pattern_goo_fluid_bucket.png",
+    "alias": "Pattern Goo Fluid Bucket"
+  },
+  {
+    "id": "pattern_restore_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma de restauração de padrão",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#pattern_restore_goo_fluid_bucket",
+    "icon": "assets/icons/pattern_restore_goo_fluid_bucket.png",
+    "alias": "Pattern Restore Goo Fluid Bucket"
+  },
+  {
+    "id": "primogel_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma de Primogel",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#primogel_goo_fluid_bucket",
+    "icon": "assets/icons/primogel_goo_fluid_bucket.png",
+    "alias": "Primogel Goo Fluid Bucket"
+  },
+  {
+    "id": "rockmarrow_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma de medula rochosa",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#rockmarrow_goo_fluid_bucket",
+    "icon": "assets/icons/rockmarrow_goo_fluid_bucket.png",
+    "alias": "Rockmarrow Goo Fluid Bucket"
+  },
+  {
+    "id": "shadowpulse_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma de Shadowpulse",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#shadowpulse_goo_fluid_bucket",
+    "icon": "assets/icons/shadowpulse_goo_fluid_bucket.png",
+    "alias": "Shadowpulse Goo Fluid Bucket"
+  },
+  {
+    "id": "starpendant_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma de estrela pendente",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#starpendant_goo_fluid_bucket",
+    "icon": "assets/icons/starpendant_goo_fluid_bucket.png",
+    "alias": "Starpendant Goo Fluid Bucket"
+  },
+  {
+    "id": "terrain_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma de terreno",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#terrain_goo_fluid_bucket",
+    "icon": "assets/icons/terrain_goo_fluid_bucket.png",
+    "alias": "Terrain Goo Fluid Bucket"
+  },
+  {
+    "id": "voidshimmer_goo_fluid_bucket",
+    "name": "Balde de fluido de gosma de VoidShimmer",
+    "category": "Engenharia da gosma",
+    "summary": "Recolha, transporte e recoloque fluidos de gosma que carregam tempo restante ou amostras.",
+    "page": "goo/fluids.html#voidshimmer_goo_fluid_bucket",
+    "icon": "assets/icons/voidshimmer_goo_fluid_bucket.png",
+    "alias": "VoidShimmer Goo Fluid Bucket"
+  },
+  {
+    "id": "parasitic_goo",
+    "name": "Gosma parasitária",
+    "category": "Engenharia da gosma",
+    "summary": "Acelera máquinas conectadas do mesmo tipo e usa o pincel de gosma para traçar rotas logísticas.",
+    "page": "goo/parasitic-goo.html#parasitic_goo",
+    "icon": "assets/icons/parasitic_goo.png",
+    "alias": "Parasitic Goo"
+  },
+  {
+    "id": "goo_brush",
+    "name": "Pincel de gosma parasitária",
+    "category": "Engenharia da gosma",
+    "summary": "Acelera máquinas conectadas do mesmo tipo e usa o pincel de gosma para traçar rotas logísticas.",
+    "page": "goo/parasitic-goo.html#goo_brush",
+    "icon": "assets/icons/goo_brush.png",
+    "alias": "Parasitic Goo Brush"
+  },
+  {
+    "id": "goo_controller",
+    "name": "Controlador de rede de gosma",
+    "category": "Engenharia da gosma",
+    "summary": "Conecte o controlador à rede revestida. No editor de nós, escolha o canal, arraste uma linha da origem até o destino e clique na linha para configurar a filtragem.",
+    "page": "goo/network.html#goo_controller",
+    "icon": "assets/icons/goo_controller.png",
+    "alias": "Goo Network Controller"
+  },
+  {
+    "id": "goo_terminal",
+    "name": "Terminal de gosma portátil",
+    "category": "Engenharia da gosma",
+    "summary": "Vincule primeiro o Controlador de rede de gosma. Confira a dimensão e as coordenadas registradas no terminal e então abra a rede de destino a partir dele.",
+    "page": "goo/network.html#goo_terminal",
+    "icon": "assets/icons/goo_terminal.png",
+    "alias": "Goo Terminal"
+  },
+  {
+    "id": "player_clone_module",
+    "name": "Módulo de clone",
+    "category": "Ferramentas e materiais",
+    "summary": "Troque de corpo, cultive clones, repita ações com um chip de memória e programe clones para colher e recolher itens.",
+    "page": "items/player-clone-module.html#player_clone_module",
+    "icon": "assets/icons/player_clone_module.png",
+    "alias": "Clone Module"
+  },
+  {
+    "id": "clone_chamber",
+    "name": "Câmara de clonagem",
+    "category": "Ferramentas e materiais",
+    "summary": "Injete fluido da vida na câmara e clique com o botão direito usando um Núcleo de consciência já amostrado. O cultivo comum também exige 4 Lingotes de ouro de flor de cinza no inventário.",
+    "page": "items/player-clone-module.html#clone_chamber",
+    "icon": "assets/icons/clone_chamber.png",
+    "alias": "Clone Chamber"
+  },
+  {
+    "id": "consciousness_core",
+    "name": "Núcleo de consciência",
+    "category": "Ferramentas e materiais",
+    "summary": "Troque de corpo, cultive clones, repita ações com um chip de memória e programe clones para colher e recolher itens.",
+    "page": "items/player-clone-module.html#consciousness_core",
+    "icon": "assets/icons/consciousness_core.png",
+    "alias": "Consciousness Core"
+  },
+  {
+    "id": "advanced_consciousness_core",
+    "name": "Núcleo de consciência avançado",
+    "category": "Ferramentas e materiais",
+    "summary": "Troque de corpo, cultive clones, repita ações com um chip de memória e programe clones para colher e recolher itens.",
+    "page": "items/player-clone-module.html#advanced_consciousness_core",
+    "icon": "assets/icons/advanced_consciousness_core.png",
+    "alias": "Advanced Consciousness Core"
+  },
+  {
+    "id": "clone_life_support",
+    "name": "Estação de suporte de vida para clones",
+    "category": "Ferramentas e materiais",
+    "summary": "Selecione o corpo no terminal e clique com o botão direito na Estação de suporte de vida usando o Módulo de clone para vinculá-la. Deixe FE e fluido da vida conectados antes de implantar; redstone pode pausar.",
+    "page": "items/player-clone-module.html#clone_life_support",
+    "icon": "assets/icons/clone_life_support.png",
+    "alias": "Clone Life Support Station"
+  },
+  {
+    "id": "memory_chip",
+    "name": "Chip de memória",
+    "category": "Ferramentas e materiais",
+    "summary": "Selecione o corpo de origem e clique com o botão direito para gravar as ações. Clique agachado para escolher o intervalo do ciclo, entregue o chip ao corpo de destino e inicie o ciclo.",
+    "page": "items/player-clone-module.html#memory_chip",
+    "icon": "assets/icons/memory_chip.png",
+    "alias": "Memory Chip"
+  },
+  {
+    "id": "life_support_module",
+    "name": "Módulo de suporte de vida para clones",
+    "category": "Ferramentas e materiais",
+    "summary": "Troque de corpo, cultive clones, repita ações com um chip de memória e programe clones para colher e recolher itens.",
+    "page": "items/player-clone-module.html#life_support_module",
+    "icon": "assets/icons/life_support_module.png",
+    "alias": "Clone Life Support Module"
+  },
+  {
+    "id": "harvest_module",
+    "name": "Módulo de coleta para clones",
+    "category": "Ferramentas e materiais",
+    "summary": "Troque de corpo, cultive clones, repita ações com um chip de memória e programe clones para colher e recolher itens.",
+    "page": "items/player-clone-module.html#harvest_module",
+    "icon": "assets/icons/harvest_module.png",
+    "alias": "Clone Harvest Module"
+  },
+  {
+    "id": "recovery_module",
+    "name": "Módulo de recuperação para clones",
+    "category": "Ferramentas e materiais",
+    "summary": "Troque de corpo, cultive clones, repita ações com um chip de memória e programe clones para colher e recolher itens.",
+    "page": "items/player-clone-module.html#recovery_module",
+    "icon": "assets/icons/recovery_module.png",
+    "alias": "Clone Recovery Module"
+  },
+  {
+    "id": "life_fluid_source",
+    "name": "Fluido da vida",
+    "category": "Fluidos",
+    "summary": "Produza fluido da vida com criaturas ou culturas para abastecer a máquina de infusão, os equipamentos de clone e a gosma da vida.",
+    "page": "fluids/life.html#life_fluid_source",
+    "icon": "assets/icons/life_fluid_source.png",
+    "keywords": "life_fluid_flowing life_fluid_block",
+    "alias": "Life Fluid"
+  },
+  {
+    "id": "rockmarrow_goo_fluid_source",
+    "name": "Fluido de gosma de medula rochosa",
+    "category": "Fluidos",
+    "summary": "Catalisa de uma vez, ao longo de um canal, os minérios, blocos de material ou combustíveis que estiverem na linha.",
+    "page": "fluids/goo.html#rockmarrow_goo_fluid_source",
+    "icon": "assets/icons/rockmarrow_goo_fluid_source.png",
+    "keywords": "rockmarrow_goo_fluid_flowing rockmarrow_goo_fluid_block",
+    "alias": "Rockmarrow Goo Fluid"
+  },
+  {
+    "id": "embercalyx_goo_fluid_source",
+    "name": "Fluido de gosma de cálice de brasa",
+    "category": "Fluidos",
+    "summary": "Catalisa de uma vez, ao longo de um canal, os minérios, blocos de material ou combustíveis que estiverem na linha.",
+    "page": "fluids/goo.html#embercalyx_goo_fluid_source",
+    "icon": "assets/icons/embercalyx_goo_fluid_source.png",
+    "keywords": "embercalyx_goo_fluid_flowing embercalyx_goo_fluid_block",
+    "alias": "Embercalyx Goo Fluid"
+  },
+  {
+    "id": "starpendant_goo_fluid_source",
+    "name": "Fluido de gosma de estrela pendente",
+    "category": "Fluidos",
+    "summary": "Catalisa de uma vez, ao longo de um canal, os minérios, blocos de material ou combustíveis que estiverem na linha.",
+    "page": "fluids/goo.html#starpendant_goo_fluid_source",
+    "icon": "assets/icons/starpendant_goo_fluid_source.png",
+    "keywords": "starpendant_goo_fluid_flowing starpendant_goo_fluid_block",
+    "alias": "Starpendant Goo Fluid"
+  },
+  {
+    "id": "dusktide_goo_fluid_source",
+    "name": "Fluido de gosma de maré crepuscular",
+    "category": "Fluidos",
+    "summary": "Catalisa de uma vez, ao longo de um canal, os minérios, blocos de material ou combustíveis que estiverem na linha.",
+    "page": "fluids/goo.html#dusktide_goo_fluid_source",
+    "icon": "assets/icons/dusktide_goo_fluid_source.png",
+    "keywords": "dusktide_goo_fluid_flowing dusktide_goo_fluid_block",
+    "alias": "Dusktide Goo Fluid"
+  },
+  {
+    "id": "primogel_goo_fluid_source",
+    "name": "Fluido de gosma de Primogel",
+    "category": "Fluidos",
+    "summary": "Catalisa de uma vez, ao longo de um canal, os minérios, blocos de material ou combustíveis que estiverem na linha.",
+    "page": "fluids/goo.html#primogel_goo_fluid_source",
+    "icon": "assets/icons/primogel_goo_fluid_source.png",
+    "keywords": "primogel_goo_fluid_flowing primogel_goo_fluid_block",
+    "alias": "Primogel Goo Fluid"
+  },
+  {
+    "id": "blazebloom_goo_fluid_source",
+    "name": "Fluido de gosma de Blazebloom",
+    "category": "Fluidos",
+    "summary": "Catalisa de uma vez, ao longo de um canal, os minérios, blocos de material ou combustíveis que estiverem na linha.",
+    "page": "fluids/goo.html#blazebloom_goo_fluid_source",
+    "icon": "assets/icons/blazebloom_goo_fluid_source.png",
+    "keywords": "blazebloom_goo_fluid_flowing blazebloom_goo_fluid_block",
+    "alias": "Blazebloom Goo Fluid"
+  },
+  {
+    "id": "voidshimmer_goo_fluid_source",
+    "name": "Fluido de gosma de VoidShimmer",
+    "category": "Fluidos",
+    "summary": "Catalisa de uma vez, ao longo de um canal, os minérios, blocos de material ou combustíveis que estiverem na linha.",
+    "page": "fluids/goo.html#voidshimmer_goo_fluid_source",
+    "icon": "assets/icons/voidshimmer_goo_fluid_source.png",
+    "keywords": "voidshimmer_goo_fluid_flowing voidshimmer_goo_fluid_block",
+    "alias": "VoidShimmer Goo Fluid"
+  },
+  {
+    "id": "shadowpulse_goo_fluid_source",
+    "name": "Fluido de gosma de Shadowpulse",
+    "category": "Fluidos",
+    "summary": "Catalisa de uma vez, ao longo de um canal, os minérios, blocos de material ou combustíveis que estiverem na linha.",
+    "page": "fluids/goo.html#shadowpulse_goo_fluid_source",
+    "icon": "assets/icons/shadowpulse_goo_fluid_source.png",
+    "keywords": "shadowpulse_goo_fluid_flowing shadowpulse_goo_fluid_block",
+    "alias": "Shadowpulse Goo Fluid"
+  },
+  {
+    "id": "life_goo_fluid_source",
+    "name": "Fluido de gosma da vida",
+    "category": "Fluidos",
+    "summary": "Usar o fluxo para transformar criaturas, acelerar máquinas, mudar o bioma ou trocar o material e a iluminação de construções.",
+    "page": "fluids/special.html#life_goo_fluid_source",
+    "icon": "assets/icons/life_goo_fluid_source.png",
+    "keywords": "life_goo_fluid_flowing life_goo_fluid_block",
+    "alias": "Life Goo Fluid"
+  },
+  {
+    "id": "parasitic_goo_fluid_source",
+    "name": "Fluido de gosma parasitária",
+    "category": "Fluidos",
+    "summary": "Usar o fluxo para transformar criaturas, acelerar máquinas, mudar o bioma ou trocar o material e a iluminação de construções.",
+    "page": "fluids/special.html#parasitic_goo_fluid_source",
+    "icon": "assets/icons/parasitic_goo_fluid_source.png",
+    "keywords": "parasitic_goo_fluid_flowing parasitic_goo_fluid_block",
+    "alias": "Parasitic Goo Fluid"
+  },
+  {
+    "id": "terrain_goo_fluid_source",
+    "name": "Fluido de gosma de terreno",
+    "category": "Fluidos",
+    "summary": "Usar o fluxo para transformar criaturas, acelerar máquinas, mudar o bioma ou trocar o material e a iluminação de construções.",
+    "page": "fluids/special.html#terrain_goo_fluid_source",
+    "icon": "assets/icons/terrain_goo_fluid_source.png",
+    "keywords": "terrain_goo_fluid_flowing terrain_goo_fluid_block",
+    "alias": "Terrain Goo Fluid"
+  },
+  {
+    "id": "pattern_goo_fluid_source",
+    "name": "Fluido de gosma de padrão",
+    "category": "Fluidos",
+    "summary": "Usar o fluxo para transformar criaturas, acelerar máquinas, mudar o bioma ou trocar o material e a iluminação de construções.",
+    "page": "fluids/special.html#pattern_goo_fluid_source",
+    "icon": "assets/icons/pattern_goo_fluid_source.png",
+    "keywords": "pattern_goo_fluid_flowing pattern_goo_fluid_block",
+    "alias": "Pattern Goo Fluid"
+  },
+  {
+    "id": "pattern_restore_goo_fluid_source",
+    "name": "Fluido de gosma de restauração de padrão",
+    "category": "Fluidos",
+    "summary": "Usar o fluxo para transformar criaturas, acelerar máquinas, mudar o bioma ou trocar o material e a iluminação de construções.",
+    "page": "fluids/special.html#pattern_restore_goo_fluid_source",
+    "icon": "assets/icons/pattern_restore_goo_fluid_source.png",
+    "keywords": "pattern_restore_goo_fluid_flowing pattern_restore_goo_fluid_block",
+    "alias": "Pattern Restore Goo Fluid"
+  },
+  {
+    "id": "glow_goo_fluid_source",
+    "name": "Fluido de gosma brilhante",
+    "category": "Fluidos",
+    "summary": "Usar o fluxo para transformar criaturas, acelerar máquinas, mudar o bioma ou trocar o material e a iluminação de construções.",
+    "page": "fluids/special.html#glow_goo_fluid_source",
+    "icon": "assets/icons/glow_goo_fluid_source.png",
+    "keywords": "glow_goo_fluid_flowing glow_goo_fluid_block",
+    "alias": "Glow Goo Fluid"
+  },
+  {
+    "id": "morph_goo_fluid_source",
+    "name": "Fluido de gosma de transformação",
+    "category": "Fluidos",
+    "summary": "Usar o fluxo para transformar criaturas, acelerar máquinas, mudar o bioma ou trocar o material e a iluminação de construções.",
+    "page": "fluids/special.html#morph_goo_fluid_source",
+    "icon": "assets/icons/morph_goo_fluid_source.png",
+    "keywords": "morph_goo_fluid_flowing morph_goo_fluid_block",
+    "alias": "Morph Goo Fluid"
+  },
+  {
+    "id": "unrefined_flintvein_fuel_source",
+    "name": "Combustível de veio de sílex bruto",
+    "category": "Fluidos",
+    "summary": "Transforma carvão catalisado em combustível líquido bruto, refina com a gosma do mesmo nível e abastece o gerador a combustível.",
+    "page": "fluids/fuel.html#unrefined_flintvein_fuel_source",
+    "icon": "assets/icons/unrefined_flintvein_fuel_source.png",
+    "keywords": "unrefined_flintvein_fuel_flowing unrefined_flintvein_fuel_block",
+    "alias": "Unrefined Flintvein Fuel"
+  },
+  {
+    "id": "flintvein_fuel_source",
+    "name": "Combustível de veio de sílex",
+    "category": "Fluidos",
+    "summary": "Transforma carvão catalisado em combustível líquido bruto, refina com a gosma do mesmo nível e abastece o gerador a combustível.",
+    "page": "fluids/fuel.html#flintvein_fuel_source",
+    "icon": "assets/icons/flintvein_fuel_source.png",
+    "keywords": "flintvein_fuel_flowing flintvein_fuel_block",
+    "alias": "Flintvein Fuel"
+  },
+  {
+    "id": "unrefined_scarlet_fuel_source",
+    "name": "Combustível escarlate bruto",
+    "category": "Fluidos",
+    "summary": "Transforma carvão catalisado em combustível líquido bruto, refina com a gosma do mesmo nível e abastece o gerador a combustível.",
+    "page": "fluids/fuel.html#unrefined_scarlet_fuel_source",
+    "icon": "assets/icons/unrefined_scarlet_fuel_source.png",
+    "keywords": "unrefined_scarlet_fuel_flowing unrefined_scarlet_fuel_block",
+    "alias": "Unrefined Scarlet Fuel"
+  },
+  {
+    "id": "scarlet_fuel_source",
+    "name": "Combustível escarlate",
+    "category": "Fluidos",
+    "summary": "Transforma carvão catalisado em combustível líquido bruto, refina com a gosma do mesmo nível e abastece o gerador a combustível.",
+    "page": "fluids/fuel.html#scarlet_fuel_source",
+    "icon": "assets/icons/scarlet_fuel_source.png",
+    "keywords": "scarlet_fuel_flowing scarlet_fuel_block",
+    "alias": "Scarlet Fuel"
+  },
+  {
+    "id": "unrefined_starcrown_fuel_source",
+    "name": "Combustível de coroa estelar bruto",
+    "category": "Fluidos",
+    "summary": "Transforma carvão catalisado em combustível líquido bruto, refina com a gosma do mesmo nível e abastece o gerador a combustível.",
+    "page": "fluids/fuel.html#unrefined_starcrown_fuel_source",
+    "icon": "assets/icons/unrefined_starcrown_fuel_source.png",
+    "keywords": "unrefined_starcrown_fuel_flowing unrefined_starcrown_fuel_block",
+    "alias": "Unrefined Starcrown Fuel"
+  },
+  {
+    "id": "starcrown_fuel_source",
+    "name": "Combustível de coroa estelar",
+    "category": "Fluidos",
+    "summary": "Transforma carvão catalisado em combustível líquido bruto, refina com a gosma do mesmo nível e abastece o gerador a combustível.",
+    "page": "fluids/fuel.html#starcrown_fuel_source",
+    "icon": "assets/icons/starcrown_fuel_source.png",
+    "keywords": "starcrown_fuel_flowing starcrown_fuel_block",
+    "alias": "Starcrown Fuel"
+  },
+  {
+    "id": "unrefined_dusk_eclipse_fuel_source",
+    "name": "Combustível do eclipse crepuscular bruto",
+    "category": "Fluidos",
+    "summary": "Transforma carvão catalisado em combustível líquido bruto, refina com a gosma do mesmo nível e abastece o gerador a combustível.",
+    "page": "fluids/fuel.html#unrefined_dusk_eclipse_fuel_source",
+    "icon": "assets/icons/unrefined_dusk_eclipse_fuel_source.png",
+    "keywords": "unrefined_dusk_eclipse_fuel_flowing unrefined_dusk_eclipse_fuel_block",
+    "alias": "Unrefined Dusk Eclipse Fuel"
+  },
+  {
+    "id": "dusk_eclipse_fuel_source",
+    "name": "Combustível do eclipse crepuscular",
+    "category": "Fluidos",
+    "summary": "Transforma carvão catalisado em combustível líquido bruto, refina com a gosma do mesmo nível e abastece o gerador a combustível.",
+    "page": "fluids/fuel.html#dusk_eclipse_fuel_source",
+    "icon": "assets/icons/dusk_eclipse_fuel_source.png",
+    "keywords": "dusk_eclipse_fuel_flowing dusk_eclipse_fuel_block",
+    "alias": "Dusk Eclipse Fuel"
+  },
+  {
+    "name": "Início",
+    "page": "index.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Primeiros passos",
+    "page": "docs.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Ruínas de engenharia da gosma",
+    "page": "ruins.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Receitas KubeJS",
+    "page": "kubejs.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Engenharia da gosma",
+    "page": "goo.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Fluidos",
+    "page": "fluids.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Melhorias",
+    "page": "upgrades.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Tempo e energia",
+    "page": "time.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Automação",
+    "page": "machines.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Máquinas estendidas",
+    "page": "extended.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Logística e energia",
+    "page": "logistics.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Ferramentas e materiais",
+    "page": "items.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Referência de configuração",
+    "page": "config.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Registro de alterações",
+    "page": "changelog.html",
+    "category": "Documentação"
+  },
+  {
+    "name": "Acelerador de tempo",
+    "page": "time/time-accelerator.html",
+    "category": "Tempo e energia",
+    "icon": "assets/icons/basic_time_accelerator.png"
+  },
+  {
+    "name": "Acelerador de entidades",
+    "page": "time/entity-accelerator.html",
+    "category": "Tempo e energia",
+    "icon": "assets/icons/advanced_entity_accelerator.png"
+  },
+  {
+    "name": "Painéis solares por nível",
+    "page": "time/solar-panels.html",
+    "category": "Tempo e energia",
+    "icon": "assets/icons/concentrated_solar_panel.png"
+  },
+  {
+    "name": "Triturador biológico",
+    "page": "machines/bio-crusher.html",
+    "category": "Automação",
+    "icon": "assets/icons/advanced_bio_crusher.png"
+  },
+  {
+    "name": "Extrator biológico",
+    "page": "machines/bio-extractor.html",
+    "category": "Automação",
+    "icon": "assets/icons/advanced_bio_extractor.png"
+  },
+  {
+    "name": "Gerador de gosma",
+    "page": "machines/gel-generator.html",
+    "category": "Automação",
+    "icon": "assets/icons/advanced_gel_generator.png"
+  },
+  {
+    "name": "Ativador de cola",
+    "page": "machines/glue-activator.html",
+    "category": "Automação",
+    "icon": "assets/icons/basic_glue_activator.png"
+  },
+  {
+    "name": "Estabilizador de fluido",
+    "page": "machines/fluid-stabilizer.html",
+    "category": "Automação",
+    "icon": "assets/icons/basic_fluid_stabilizer.png"
+  },
+  {
+    "name": "Misturador de fluido",
+    "page": "machines/fluid-mixer.html",
+    "category": "Automação",
+    "icon": "assets/icons/advanced_fluid_mixer.png"
+  },
+  {
+    "name": "Máquina de infusão",
+    "page": "machines/infusion-machine.html",
+    "category": "Automação",
+    "icon": "assets/icons/advanced_infusion_machine.png"
+  },
+  {
+    "name": "Extrator de vida",
+    "page": "machines/life-extractor.html",
+    "category": "Automação",
+    "icon": "assets/icons/advanced_life_extractor.png"
+  },
+  {
+    "name": "Máquinas estendidas",
+    "page": "extended/extended-machines.html",
+    "category": "Máquinas estendidas",
+    "icon": "assets/icons/extended_clicker.png"
+  },
+  {
+    "name": "Colocador de itens",
+    "page": "logistics/item-sender.html",
+    "category": "Logística e energia",
+    "icon": "assets/icons/basic_item_sender.png"
+  },
+  {
+    "name": "Receptor de itens",
+    "page": "logistics/item-receiver.html",
+    "category": "Logística e energia",
+    "icon": "assets/icons/basic_item_receiver.png"
+  },
+  {
+    "name": "Emissor de fluido",
+    "page": "logistics/fluid-sender.html",
+    "category": "Logística e energia",
+    "icon": "assets/icons/basic_fluid_sender.png"
+  },
+  {
+    "name": "Receptor de fluido",
+    "page": "logistics/fluid-receiver.html",
+    "category": "Logística e energia",
+    "icon": "assets/icons/basic_fluid_receiver.png"
+  },
+  {
+    "name": "Essências de chefe",
+    "page": "items/boss-essences.html",
+    "category": "Ferramentas e materiais",
+    "icon": "assets/icons/wither_essence.png"
+  },
+  {
+    "name": "Ovos geradores",
+    "page": "items/spawn-eggs.html",
+    "category": "Ferramentas e materiais",
+    "icon": "assets/icons/wither_spawn_egg.png"
+  },
+  {
+    "name": "Gosma de mineralização e rocha-mãe mineral",
+    "page": "goo/rockmarrow-goo.html",
+    "category": "Engenharia da gosma",
+    "icon": "assets/icons/rockmarrow_goo.png"
+  },
+  {
+    "name": "Aglomerados de liga e fundição",
+    "page": "goo/alloys.html",
+    "category": "Engenharia da gosma",
+    "icon": "assets/icons/raw_rockvein_iron_cluster.png"
+  },
+  {
+    "name": "Solo de gosma e colheita automática",
+    "page": "goo/soil.html",
+    "category": "Engenharia da gosma",
+    "icon": "assets/icons/rockmarrow_soil.png"
+  },
+  {
+    "name": "Carvão catalisado",
+    "page": "goo/catalyzed-coal.html",
+    "category": "Engenharia da gosma",
+    "icon": "assets/icons/flintvein_coal.png"
+  },
+  {
+    "name": "Baldes de combustível",
+    "page": "goo/fuel.html",
+    "category": "Engenharia da gosma",
+    "icon": "assets/icons/dusk_eclipse_fuel_bucket.png"
+  },
+  {
+    "name": "Gosma da vida e rocha-mãe biológica",
+    "page": "goo/bio-mother-rock.html",
+    "category": "Engenharia da gosma",
+    "icon": "assets/icons/bio_mother_rock.png"
+  },
+  {
+    "name": "Gosma de padrão e restauração de material",
+    "page": "goo/pattern-goo.html",
+    "category": "Engenharia da gosma",
+    "icon": "assets/icons/block_sampler.png"
+  },
+  {
+    "name": "Gosma de transformação, bloco de fase e comporta da maré",
+    "page": "goo/morph-goo.html",
+    "category": "Engenharia da gosma",
+    "icon": "assets/icons/morph_goo.png"
+  },
+  {
+    "name": "Gosma brilhante e pintura",
+    "page": "goo/glow-goo.html",
+    "category": "Engenharia da gosma",
+    "icon": "assets/icons/glow_goo.png"
+  },
+  {
+    "name": "Baldes de fluido de gosma",
+    "page": "goo/fluids.html",
+    "category": "Engenharia da gosma",
+    "icon": "assets/icons/blazebloom_goo_fluid_bucket.png"
+  },
+  {
+    "name": "Gosma parasitária e revestimento",
+    "page": "goo/parasitic-goo.html",
+    "category": "Engenharia da gosma",
+    "icon": "assets/icons/parasitic_goo.png"
+  },
+  {
+    "name": "Controlador de rede de gosma e terminal portátil",
+    "page": "goo/network.html",
+    "category": "Engenharia da gosma",
+    "icon": "assets/icons/goo_controller.png"
+  },
+  {
+    "name": "Módulo de clone e clones",
+    "page": "items/player-clone-module.html",
+    "category": "Ferramentas e materiais",
+    "icon": "assets/icons/player_clone_module.png"
+  },
+  {
+    "name": "Mineralização e fluidos de gosma do JDT",
+    "page": "fluids/goo.html",
+    "category": "Fluidos",
+    "icon": "assets/icons/rockmarrow_goo_fluid_source.png"
+  },
+  {
+    "name": "Fluidos de gosma funcionais",
+    "page": "fluids/special.html",
+    "category": "Fluidos",
+    "icon": "assets/icons/life_goo_fluid_source.png"
+  },
+  {
+    "name": "Combustível líquido bruto e combustível líquido para geração",
+    "page": "fluids/fuel.html",
+    "category": "Fluidos",
+    "icon": "assets/icons/unrefined_flintvein_fuel_source.png"
+  },
+  {
+    "name": "Configurações do sistema de melhorias",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-upgrades",
+    "keywords": "jdte.upgrades"
+  },
+  {
+    "name": "Slots de filtro por melhoria",
+    "category": "configuração · COMMON",
+    "key": "filterSlotsPerUpgrade",
+    "page": "config.html#common-upgrades-filterSlotsPerUpgrade",
+    "keywords": "jdte.upgrades.filterSlotsPerUpgrade"
+  },
+  {
+    "name": "Multiplicador de energia do underclock",
+    "category": "configuração · COMMON",
+    "key": "underclockEnergyMultiplier",
+    "page": "config.html#common-upgrades-underclockEnergyMultiplier",
+    "keywords": "jdte.upgrades.underclockEnergyMultiplier"
+  },
+  {
+    "name": "Multiplicador de energia do overclock",
+    "category": "configuração · COMMON",
+    "key": "overclockEnergyMultiplier",
+    "page": "config.html#common-upgrades-overclockEnergyMultiplier",
+    "keywords": "jdte.upgrades.overclockEnergyMultiplier"
+  },
+  {
+    "name": "Velocidade de tick do underclock",
+    "category": "configuração · COMMON",
+    "key": "underclockTickSpeed",
+    "page": "config.html#common-upgrades-underclockTickSpeed",
+    "keywords": "jdte.upgrades.underclockTickSpeed"
+  },
+  {
+    "name": "Velocidade de tick do overclock",
+    "category": "configuração · COMMON",
+    "key": "overclockTickSpeed",
+    "page": "config.html#common-upgrades-overclockTickSpeed",
+    "keywords": "jdte.upgrades.overclockTickSpeed"
+  },
+  {
+    "name": "Raio base da área",
+    "category": "configuração · COMMON",
+    "key": "baseAreaRadius",
+    "page": "config.html#common-upgrades-baseAreaRadius",
+    "keywords": "jdte.upgrades.baseAreaRadius"
+  },
+  {
+    "name": "Deslocamento base da área",
+    "category": "configuração · COMMON",
+    "key": "baseAreaOffset",
+    "page": "config.html#common-upgrades-baseAreaOffset",
+    "keywords": "jdte.upgrades.baseAreaOffset"
+  },
+  {
+    "name": "Configurações do Acelerador de tempo",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-timeAccelerator",
+    "keywords": "jdte.timeAccelerator"
+  },
+  {
+    "name": "Capacidade base de fluido",
+    "category": "configuração · COMMON",
+    "key": "timeAcceleratorBaseFluidCapacity",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorBaseFluidCapacity",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorBaseFluidCapacity"
+  },
+  {
+    "name": "Multiplicador de consumo de fluido",
+    "category": "configuração · COMMON",
+    "key": "timeAcceleratorFluidCostMultiplier",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorFluidCostMultiplier",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorFluidCostMultiplier"
+  },
+  {
+    "name": "Multiplicador padrão do básico",
+    "category": "configuração · COMMON",
+    "key": "basicTimeAcceleratorDefaultMultiplier",
+    "page": "config.html#common-timeAccelerator-basicTimeAcceleratorDefaultMultiplier",
+    "keywords": "jdte.timeAccelerator.basicTimeAcceleratorDefaultMultiplier"
+  },
+  {
+    "name": "Multiplicador de overclock do básico",
+    "category": "configuração · COMMON",
+    "key": "basicTimeAcceleratorOverclockMultiplier",
+    "page": "config.html#common-timeAccelerator-basicTimeAcceleratorOverclockMultiplier",
+    "keywords": "jdte.timeAccelerator.basicTimeAcceleratorOverclockMultiplier"
+  },
+  {
+    "name": "Capacidade de energia do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedTimeAcceleratorEnergyCapacity",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorEnergyCapacity",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorEnergyCapacity"
+  },
+  {
+    "name": "Multiplicador máximo do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedTimeAcceleratorMaxMultiplier",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorMaxMultiplier",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorMaxMultiplier"
+  },
+  {
+    "name": "Multiplicador de overclock do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedTimeAcceleratorOverclockMultiplier",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorOverclockMultiplier",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorOverclockMultiplier"
+  },
+  {
+    "name": "Multiplicador padrão do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedTimeAcceleratorDefaultMultiplier",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorDefaultMultiplier",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorDefaultMultiplier"
+  },
+  {
+    "name": "Multiplicador máximo do estendido",
+    "category": "configuração · COMMON",
+    "key": "extendedTimeAcceleratorMaxMultiplier",
+    "page": "config.html#common-timeAccelerator-extendedTimeAcceleratorMaxMultiplier",
+    "keywords": "jdte.timeAccelerator.extendedTimeAcceleratorMaxMultiplier"
+  },
+  {
+    "name": "Multiplicador de overclock do estendido",
+    "category": "configuração · COMMON",
+    "key": "extendedTimeAcceleratorOverclockMultiplier",
+    "page": "config.html#common-timeAccelerator-extendedTimeAcceleratorOverclockMultiplier",
+    "keywords": "jdte.timeAccelerator.extendedTimeAcceleratorOverclockMultiplier"
+  },
+  {
+    "name": "Execuções por tick",
+    "category": "configuração · COMMON",
+    "key": "timeAcceleratorMaxExecutionsPerTick",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMaxExecutionsPerTick",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMaxExecutionsPerTick"
+  },
+  {
+    "name": "Varreduras por tick",
+    "category": "configuração · COMMON",
+    "key": "timeAcceleratorMaxScannedBlocksPerTick",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMaxScannedBlocksPerTick",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMaxScannedBlocksPerTick"
+  },
+  {
+    "name": "Limite de ticks pendentes",
+    "category": "configuração · COMMON",
+    "key": "timeAcceleratorMaxPendingTicks",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMaxPendingTicks",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMaxPendingTicks"
+  },
+  {
+    "name": "Lote de execução",
+    "category": "configuração · COMMON",
+    "key": "timeAcceleratorExecutionBatchSize",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorExecutionBatchSize",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorExecutionBatchSize"
+  },
+  {
+    "name": "Intervalo de atualização dos alvos de tick aleatório",
+    "category": "configuração · COMMON",
+    "key": "timeAcceleratorRandomRefreshInterval",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorRandomRefreshInterval",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorRandomRefreshInterval"
+  },
+  {
+    "name": "Intervalo de atualização dos alvos de máquinas",
+    "category": "configuração · COMMON",
+    "key": "timeAcceleratorMachineRefreshInterval",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMachineRefreshInterval",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMachineRefreshInterval"
+  },
+  {
+    "name": "Aceleração AE2",
+    "category": "configuração · COMMON",
+    "key": "timeAcceleratorAE2Enabled",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorAE2Enabled",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAE2Enabled"
+  },
+  {
+    "name": "Efeitos visuais do Acelerador de tempo",
+    "category": "configuração · COMMON",
+    "key": "timeAcceleratorEffectsEnabled",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorEffectsEnabled",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorEffectsEnabled"
+  },
+  {
+    "name": "Capacidade de fluido de tempo da Varinha do tempo suprema",
+    "category": "configuração · COMMON",
+    "key": "ultimateTimeWandFluidCapacity",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandFluidCapacity",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandFluidCapacity"
+  },
+  {
+    "name": "Capacidade de energia da Varinha do tempo suprema",
+    "category": "configuração · COMMON",
+    "key": "ultimateTimeWandEnergyCapacity",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandEnergyCapacity",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandEnergyCapacity"
+  },
+  {
+    "name": "Duração da Varinha do tempo suprema",
+    "category": "configuração · COMMON",
+    "key": "ultimateTimeWandDuration",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandDuration",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandDuration"
+  },
+  {
+    "name": "Multiplicador de consumo de fluido de tempo da Varinha do tempo suprema",
+    "category": "configuração · COMMON",
+    "key": "ultimateTimeWandBaseCostMultiplier",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandBaseCostMultiplier",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandBaseCostMultiplier"
+  },
+  {
+    "name": "Multiplicador de consumo de energia da Varinha do tempo suprema",
+    "category": "configuração · COMMON",
+    "key": "ultimateTimeWandEnergyCostMultiplier",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandEnergyCostMultiplier",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandEnergyCostMultiplier"
+  },
+  {
+    "name": "Manter consumo fracionário de fluido da Varinha do tempo suprema",
+    "category": "configuração · COMMON",
+    "key": "ultimateTimeWandFractionalFluidSettlement",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandFractionalFluidSettlement",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandFractionalFluidSettlement"
+  },
+  {
+    "name": "Acelerador de entidades",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-entityAccelerator",
+    "keywords": "jdte.entityAccelerator"
+  },
+  {
+    "name": "Limite de armazenamento de energia do avançado (FE)",
+    "category": "configuração · COMMON",
+    "key": "advancedEnergyCapacity",
+    "page": "config.html#common-entityAccelerator-advancedEnergyCapacity",
+    "keywords": "jdte.entityAccelerator.advancedEnergyCapacity"
+  },
+  {
+    "name": "Limite de armazenamento de energia do estendido (FE)",
+    "category": "configuração · COMMON",
+    "key": "extendedEnergyCapacity",
+    "page": "config.html#common-entityAccelerator-extendedEnergyCapacity",
+    "keywords": "jdte.entityAccelerator.extendedEnergyCapacity"
+  },
+  {
+    "name": "Capacidade base do tanque (mB)",
+    "category": "configuração · COMMON",
+    "key": "baseFluidCapacity",
+    "page": "config.html#common-entityAccelerator-baseFluidCapacity",
+    "keywords": "jdte.entityAccelerator.baseFluidCapacity"
+  },
+  {
+    "name": "Multiplicador padrão do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedDefaultMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedDefaultMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedDefaultMultiplier"
+  },
+  {
+    "name": "Limite máximo de multiplicador do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedMaxMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedMaxMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedMaxMultiplier"
+  },
+  {
+    "name": "Multiplicador de overclock do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedOverclockMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedOverclockMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedOverclockMultiplier"
+  },
+  {
+    "name": "Limite máximo de multiplicador do estendido",
+    "category": "configuração · COMMON",
+    "key": "extendedMaxMultiplier",
+    "page": "config.html#common-entityAccelerator-extendedMaxMultiplier",
+    "keywords": "jdte.entityAccelerator.extendedMaxMultiplier"
+  },
+  {
+    "name": "Multiplicador de overclock do estendido",
+    "category": "configuração · COMMON",
+    "key": "extendedOverclockMultiplier",
+    "page": "config.html#common-entityAccelerator-extendedOverclockMultiplier",
+    "keywords": "jdte.entityAccelerator.extendedOverclockMultiplier"
+  },
+  {
+    "name": "Multiplicador de consumo de fluido de tempo",
+    "category": "configuração · COMMON",
+    "key": "fluidCostMultiplier",
+    "page": "config.html#common-entityAccelerator-fluidCostMultiplier",
+    "keywords": "jdte.entityAccelerator.fluidCostMultiplier"
+  },
+  {
+    "name": "Coeficiente de consumo de fluido do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedTierFluidCostMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedTierFluidCostMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedTierFluidCostMultiplier"
+  },
+  {
+    "name": "Coeficiente de consumo de fluido do estendido",
+    "category": "configuração · COMMON",
+    "key": "extendedTierFluidCostMultiplier",
+    "page": "config.html#common-entityAccelerator-extendedTierFluidCostMultiplier",
+    "keywords": "jdte.entityAccelerator.extendedTierFluidCostMultiplier"
+  },
+  {
+    "name": "Máximo de entidades por tick do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedMaxEntitiesPerTick",
+    "page": "config.html#common-entityAccelerator-advancedMaxEntitiesPerTick",
+    "keywords": "jdte.entityAccelerator.advancedMaxEntitiesPerTick"
+  },
+  {
+    "name": "Máximo de entidades por tick do estendido",
+    "category": "configuração · COMMON",
+    "key": "extendedMaxEntitiesPerTick",
+    "page": "config.html#common-entityAccelerator-extendedMaxEntitiesPerTick",
+    "keywords": "jdte.entityAccelerator.extendedMaxEntitiesPerTick"
+  },
+  {
+    "name": "Configurações do Congelador de tempo",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-timeFreezer",
+    "keywords": "jdte.timeFreezer"
+  },
+  {
+    "name": "Capacidade de fluido de tempo",
+    "category": "configuração · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-timeFreezer-fluidCapacity",
+    "keywords": "jdte.timeFreezer.fluidCapacity"
+  },
+  {
+    "name": "Fluido de tempo por tick",
+    "category": "configuração · COMMON",
+    "key": "fluidPerTick",
+    "page": "config.html#common-timeFreezer-fluidPerTick",
+    "keywords": "jdte.timeFreezer.fluidPerTick"
+  },
+  {
+    "name": "Capacidade de energia",
+    "category": "configuração · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-timeFreezer-energyCapacity",
+    "keywords": "jdte.timeFreezer.energyCapacity"
+  },
+  {
+    "name": "FE por tick",
+    "category": "configuração · COMMON",
+    "key": "energyPerTick",
+    "page": "config.html#common-timeFreezer-energyPerTick",
+    "keywords": "jdte.timeFreezer.energyPerTick"
+  },
+  {
+    "name": "Configurações da Arma de portais suprema",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-ultimatePortalGun",
+    "keywords": "jdte.ultimatePortalGun"
+  },
+  {
+    "name": "Capacidade de fluido de portal",
+    "category": "configuração · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-ultimatePortalGun-fluidCapacity",
+    "keywords": "jdte.ultimatePortalGun.fluidCapacity"
+  },
+  {
+    "name": "Capacidade de energia",
+    "category": "configuração · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-ultimatePortalGun-energyCapacity",
+    "keywords": "jdte.ultimatePortalGun.energyCapacity"
+  },
+  {
+    "name": "FE por teletransporte",
+    "category": "configuração · COMMON",
+    "key": "energyCost",
+    "page": "config.html#common-ultimatePortalGun-energyCost",
+    "keywords": "jdte.ultimatePortalGun.energyCost"
+  },
+  {
+    "name": "Lista de bloqueio de dimensões de teletransporte",
+    "category": "configuração · COMMON",
+    "key": "teleportDimensionBlacklist",
+    "page": "config.html#common-ultimatePortalGun-teleportDimensionBlacklist",
+    "keywords": "jdte.ultimatePortalGun.teleportDimensionBlacklist"
+  },
+  {
+    "name": "Configurações do Triturador biológico",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-bioCrusher",
+    "keywords": "jdte.bioCrusher"
+  },
+  {
+    "name": "Capacidade de fluido",
+    "category": "configuração · COMMON",
+    "key": "bioCrusherFluidCapacity",
+    "page": "config.html#common-bioCrusher-bioCrusherFluidCapacity",
+    "keywords": "jdte.bioCrusher.bioCrusherFluidCapacity"
+  },
+  {
+    "name": "Consumo de energia",
+    "category": "configuração · COMMON",
+    "key": "bioCrusherEnergyCost",
+    "page": "config.html#common-bioCrusher-bioCrusherEnergyCost",
+    "keywords": "jdte.bioCrusher.bioCrusherEnergyCost"
+  },
+  {
+    "name": "Raio base",
+    "category": "configuração · COMMON",
+    "key": "bioCrusherBaseRadius",
+    "page": "config.html#common-bioCrusher-bioCrusherBaseRadius",
+    "keywords": "jdte.bioCrusher.bioCrusherBaseRadius"
+  },
+  {
+    "name": "Fluido de experiência por ponto",
+    "category": "configuração · COMMON",
+    "key": "experienceFluidPerPoint",
+    "page": "config.html#common-bioCrusher-experienceFluidPerPoint",
+    "keywords": "jdte.bioCrusher.experienceFluidPerPoint"
+  },
+  {
+    "name": "Multiplicador de slots da Melhoria de capacidade",
+    "category": "configuração · COMMON",
+    "key": "bioCrusherOutputSlotsPerCapacityUpgradeMultiplier",
+    "page": "config.html#common-bioCrusher-bioCrusherOutputSlotsPerCapacityUpgradeMultiplier",
+    "keywords": "jdte.bioCrusher.bioCrusherOutputSlotsPerCapacityUpgradeMultiplier"
+  },
+  {
+    "name": "Dano base",
+    "category": "configuração · COMMON",
+    "key": "bioCrusherBaseDamage",
+    "page": "config.html#common-bioCrusher-bioCrusherBaseDamage",
+    "keywords": "jdte.bioCrusher.bioCrusherBaseDamage"
+  },
+  {
+    "name": "Tempo de processamento",
+    "category": "configuração · COMMON",
+    "key": "bioCrusherProcessTime",
+    "page": "config.html#common-bioCrusher-bioCrusherProcessTime",
+    "keywords": "jdte.bioCrusher.bioCrusherProcessTime"
+  },
+  {
+    "name": "Respeitar restrições de dano",
+    "category": "configuração · COMMON",
+    "key": "respectDamageRestrictions",
+    "page": "config.html#common-bioCrusher-respectDamageRestrictions",
+    "keywords": "jdte.bioCrusher.respectDamageRestrictions"
+  },
+  {
+    "name": "Permitir destruição dos cristais do Guardião do Caos",
+    "category": "configuração · COMMON",
+    "key": "allowDestroyChaosGuardianCrystals",
+    "page": "config.html#common-bioCrusher-allowDestroyChaosGuardianCrystals",
+    "keywords": "jdte.bioCrusher.allowDestroyChaosGuardianCrystals"
+  },
+  {
+    "name": "Permitir morte instantânea do Guardião do Caos",
+    "category": "configuração · COMMON",
+    "key": "allowInstantKillChaosGuardian",
+    "page": "config.html#common-bioCrusher-allowInstantKillChaosGuardian",
+    "keywords": "jdte.bioCrusher.allowInstantKillChaosGuardian"
+  },
+  {
+    "name": "Chance de drop extra por saque",
+    "category": "configuração · COMMON",
+    "key": "lootingExtraDropChance",
+    "page": "config.html#common-bioCrusher-lootingExtraDropChance",
+    "keywords": "jdte.bioCrusher.lootingExtraDropChance"
+  },
+  {
+    "name": "Capacidade de energia do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedBioCrusherEnergyCapacity",
+    "page": "config.html#common-bioCrusher-advancedBioCrusherEnergyCapacity",
+    "keywords": "jdte.bioCrusher.advancedBioCrusherEnergyCapacity"
+  },
+  {
+    "name": "Capacidade de energia do estendido",
+    "category": "configuração · COMMON",
+    "key": "extendedBioCrusherEnergyCapacity",
+    "page": "config.html#common-bioCrusher-extendedBioCrusherEnergyCapacity",
+    "keywords": "jdte.bioCrusher.extendedBioCrusherEnergyCapacity"
+  },
+  {
+    "name": "Máximo de entidades do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedBioCrusherMaxEntities",
+    "page": "config.html#common-bioCrusher-advancedBioCrusherMaxEntities",
+    "keywords": "jdte.bioCrusher.advancedBioCrusherMaxEntities"
+  },
+  {
+    "name": "Máximo de entidades do estendido",
+    "category": "configuração · COMMON",
+    "key": "extendedBioCrusherMaxEntities",
+    "page": "config.html#common-bioCrusher-extendedBioCrusherMaxEntities",
+    "keywords": "jdte.bioCrusher.extendedBioCrusherMaxEntities"
+  },
+  {
+    "name": "Configurações do Extrator de vida",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-lifeExtractor",
+    "keywords": "jdte.lifeExtractor"
+  },
+  {
+    "name": "Produção por ponto de vida atual",
+    "category": "configuração · COMMON",
+    "key": "fluidPerHealth",
+    "page": "config.html#common-lifeExtractor-fluidPerHealth",
+    "keywords": "jdte.lifeExtractor.fluidPerHealth"
+  },
+  {
+    "name": "Perda marginal em vida alta",
+    "category": "configuração · COMMON",
+    "key": "highHealthLossPercent",
+    "page": "config.html#common-lifeExtractor-highHealthLossPercent",
+    "keywords": "jdte.lifeExtractor.highHealthLossPercent"
+  },
+  {
+    "name": "Configurações do Fabricador de espólios",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-lootFabricator",
+    "keywords": "jdte.lootFabricator"
+  },
+  {
+    "name": "Habilitar geração de receitas",
+    "category": "configuração · COMMON",
+    "key": "recipeGenerationEnabled",
+    "page": "config.html#common-lootFabricator-recipeGenerationEnabled",
+    "keywords": "jdte.lootFabricator.recipeGenerationEnabled"
+  },
+  {
+    "name": "Consumo de fluido da vida",
+    "category": "configuração · COMMON",
+    "key": "lifeFluidCostV2",
+    "page": "config.html#common-lootFabricator-lifeFluidCostV2",
+    "keywords": "jdte.lootFabricator.lifeFluidCostV2"
+  },
+  {
+    "name": "Consumo base de fluido de tempo",
+    "category": "configuração · COMMON",
+    "key": "baseTimeFluidCost",
+    "page": "config.html#common-lootFabricator-baseTimeFluidCost",
+    "keywords": "jdte.lootFabricator.baseTimeFluidCost"
+  },
+  {
+    "name": "Aumento de consumo de fluido por saque",
+    "category": "configuração · COMMON",
+    "key": "lootingFluidCostIncreasePercent",
+    "page": "config.html#common-lootFabricator-lootingFluidCostIncreasePercent",
+    "keywords": "jdte.lootFabricator.lootingFluidCostIncreasePercent"
+  },
+  {
+    "name": "Configurações do Extrator de minerais",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-mineralExtractor",
+    "keywords": "jdte.mineralExtractor"
+  },
+  {
+    "name": "Capacidade de energia",
+    "category": "configuração · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-mineralExtractor-energyCapacity",
+    "keywords": "jdte.mineralExtractor.energyCapacity"
+  },
+  {
+    "name": "Capacidade de fluido de experiência/tempo",
+    "category": "configuração · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-mineralExtractor-fluidCapacity",
+    "keywords": "jdte.mineralExtractor.fluidCapacity"
+  },
+  {
+    "name": "Consumo de energia por lote",
+    "category": "configuração · COMMON",
+    "key": "energyPerCycle",
+    "page": "config.html#common-mineralExtractor-energyPerCycle",
+    "keywords": "jdte.mineralExtractor.energyPerCycle"
+  },
+  {
+    "name": "Consumo de fluido de fortuna por lote",
+    "category": "configuração · COMMON",
+    "key": "experienceFluidPerCycle",
+    "page": "config.html#common-mineralExtractor-experienceFluidPerCycle",
+    "keywords": "jdte.mineralExtractor.experienceFluidPerCycle"
+  },
+  {
+    "name": "Fluido de tempo por lote acelerado extra",
+    "category": "configuração · COMMON",
+    "key": "timeFluidPerAcceleratedCycle",
+    "page": "config.html#common-mineralExtractor-timeFluidPerAcceleratedCycle",
+    "keywords": "jdte.mineralExtractor.timeFluidPerAcceleratedCycle"
+  },
+  {
+    "name": "Bônus de rendimento de fortuna",
+    "category": "configuração · COMMON",
+    "key": "fortuneBonusPercent",
+    "page": "config.html#common-mineralExtractor-fortuneBonusPercent",
+    "keywords": "jdte.mineralExtractor.fortuneBonusPercent"
+  },
+  {
+    "name": "Tempo base de processamento",
+    "category": "configuração · COMMON",
+    "key": "processTicks",
+    "page": "config.html#common-mineralExtractor-processTicks",
+    "keywords": "jdte.mineralExtractor.processTicks"
+  },
+  {
+    "name": "Intervalo de liquidação",
+    "category": "configuração · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-mineralExtractor-settlementInterval",
+    "keywords": "jdte.mineralExtractor.settlementInterval"
+  },
+  {
+    "name": "Multiplicador de velocidade padrão",
+    "category": "configuração · COMMON",
+    "key": "defaultMultiplier",
+    "page": "config.html#common-mineralExtractor-defaultMultiplier",
+    "keywords": "jdte.mineralExtractor.defaultMultiplier"
+  },
+  {
+    "name": "Multiplicador máximo de velocidade normal",
+    "category": "configuração · COMMON",
+    "key": "maxMultiplier",
+    "page": "config.html#common-mineralExtractor-maxMultiplier",
+    "keywords": "jdte.mineralExtractor.maxMultiplier"
+  },
+  {
+    "name": "Multiplicador máximo de velocidade com overclock",
+    "category": "configuração · COMMON",
+    "key": "overclockMaxMultiplier",
+    "page": "config.html#common-mineralExtractor-overclockMaxMultiplier",
+    "keywords": "jdte.mineralExtractor.overclockMaxMultiplier"
+  },
+  {
+    "name": "Máximo de lotes por liquidação",
+    "category": "configuração · COMMON",
+    "key": "maxCyclesPerSettlement",
+    "page": "config.html#common-mineralExtractor-maxCyclesPerSettlement",
+    "keywords": "jdte.mineralExtractor.maxCyclesPerSettlement"
+  },
+  {
+    "name": "Trabalho pendente máximo",
+    "category": "configuração · COMMON",
+    "key": "maxPendingWork",
+    "page": "config.html#common-mineralExtractor-maxPendingWork",
+    "keywords": "jdte.mineralExtractor.maxPendingWork"
+  },
+  {
+    "name": "Configurações de Emissores e Receptores",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-senderReceiver",
+    "keywords": "jdte.senderReceiver"
+  },
+  {
+    "name": "Slots de armazenamento",
+    "category": "configuração · COMMON",
+    "key": "senderStorageSlots",
+    "page": "config.html#common-senderReceiver-senderStorageSlots",
+    "keywords": "jdte.senderReceiver.senderStorageSlots"
+  },
+  {
+    "name": "Capacidade de energia de itens do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedItemSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-advancedItemSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.advancedItemSenderEnergyCapacity"
+  },
+  {
+    "name": "Consumo de energia de itens do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedItemSenderEnergyCost",
+    "page": "config.html#common-senderReceiver-advancedItemSenderEnergyCost",
+    "keywords": "jdte.senderReceiver.advancedItemSenderEnergyCost"
+  },
+  {
+    "name": "Capacidade de energia de itens do estendido",
+    "category": "configuração · COMMON",
+    "key": "extendedItemSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-extendedItemSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.extendedItemSenderEnergyCapacity"
+  },
+  {
+    "name": "Capacidade de energia de fluidos do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedFluidSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-advancedFluidSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.advancedFluidSenderEnergyCapacity"
+  },
+  {
+    "name": "Consumo de energia de fluidos do avançado",
+    "category": "configuração · COMMON",
+    "key": "advancedFluidSenderEnergyCost",
+    "page": "config.html#common-senderReceiver-advancedFluidSenderEnergyCost",
+    "keywords": "jdte.senderReceiver.advancedFluidSenderEnergyCost"
+  },
+  {
+    "name": "Capacidade de energia de fluidos do estendido",
+    "category": "configuração · COMMON",
+    "key": "extendedFluidSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-extendedFluidSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.extendedFluidSenderEnergyCapacity"
+  },
+  {
+    "name": "Capacidade de fluido",
+    "category": "configuração · COMMON",
+    "key": "fluidSenderFluidCapacity",
+    "page": "config.html#common-senderReceiver-fluidSenderFluidCapacity",
+    "keywords": "jdte.senderReceiver.fluidSenderFluidCapacity"
+  },
+  {
+    "name": "Lote ilimitado do Emissor de fluidos",
+    "category": "configuração · COMMON",
+    "key": "fluidSenderUnlimitedTransfer",
+    "page": "config.html#common-senderReceiver-fluidSenderUnlimitedTransfer",
+    "keywords": "jdte.senderReceiver.fluidSenderUnlimitedTransfer"
+  },
+  {
+    "name": "Lote de itens da E/S automática",
+    "category": "configuração · COMMON",
+    "key": "autoIoItemTransferRate",
+    "page": "config.html#common-senderReceiver-autoIoItemTransferRate",
+    "keywords": "jdte.senderReceiver.autoIoItemTransferRate"
+  },
+  {
+    "name": "Lote de fluidos da E/S automática",
+    "category": "configuração · COMMON",
+    "key": "autoIoFluidTransferRate",
+    "page": "config.html#common-senderReceiver-autoIoFluidTransferRate",
+    "keywords": "jdte.senderReceiver.autoIoFluidTransferRate"
+  },
+  {
+    "name": "Lote de transferência de itens",
+    "category": "configuração · COMMON",
+    "key": "senderReceiverItemTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverItemTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverItemTransferRate"
+  },
+  {
+    "name": "Lote de itens com overclock",
+    "category": "configuração · COMMON",
+    "key": "senderReceiverOverclockItemTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverOverclockItemTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverOverclockItemTransferRate"
+  },
+  {
+    "name": "Lote de transferência de fluidos",
+    "category": "configuração · COMMON",
+    "key": "senderReceiverFluidTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverFluidTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverFluidTransferRate"
+  },
+  {
+    "name": "Lote de fluidos com overclock",
+    "category": "configuração · COMMON",
+    "key": "senderReceiverOverclockFluidTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverOverclockFluidTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverOverclockFluidTransferRate"
+  },
+  {
+    "name": "Intervalo inicial de nova tentativa ociosa",
+    "category": "configuração · COMMON",
+    "key": "transferFailureBackoffStart",
+    "page": "config.html#common-senderReceiver-transferFailureBackoffStart",
+    "keywords": "jdte.senderReceiver.transferFailureBackoffStart"
+  },
+  {
+    "name": "Intervalo máximo de nova tentativa ociosa",
+    "category": "configuração · COMMON",
+    "key": "transferFailureBackoffMax",
+    "page": "config.html#common-senderReceiver-transferFailureBackoffMax",
+    "keywords": "jdte.senderReceiver.transferFailureBackoffMax"
+  },
+  {
+    "name": "Configurações do Coletor de itens avançado",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-advancedItemCollector",
+    "keywords": "jdte.advancedItemCollector"
+  },
+  {
+    "name": "Transferência de pilhas grandes antes da quebra",
+    "category": "configuração · COMMON",
+    "key": "preDrainEnabled",
+    "page": "config.html#common-advancedItemCollector-preDrainEnabled",
+    "keywords": "jdte.advancedItemCollector.preDrainEnabled"
+  },
+  {
+    "name": "Limite para transferência antes da quebra",
+    "category": "configuração · COMMON",
+    "key": "preDrainThreshold",
+    "page": "config.html#common-advancedItemCollector-preDrainThreshold",
+    "keywords": "jdte.advancedItemCollector.preDrainThreshold"
+  },
+  {
+    "name": "Transferência direta para a rede ME",
+    "category": "configuração · COMMON",
+    "key": "meDirectTransferEnabled",
+    "page": "config.html#common-advancedItemCollector-meDirectTransferEnabled",
+    "keywords": "jdte.advancedItemCollector.meDirectTransferEnabled"
+  },
+  {
+    "name": "Coletar drops existentes",
+    "category": "configuração · COMMON",
+    "key": "existingItemScanEnabled",
+    "page": "config.html#common-advancedItemCollector-existingItemScanEnabled",
+    "keywords": "jdte.advancedItemCollector.existingItemScanEnabled"
+  },
+  {
+    "name": "Intervalo de varredura de drops existentes",
+    "category": "configuração · COMMON",
+    "key": "existingItemScanInterval",
+    "page": "config.html#common-advancedItemCollector-existingItemScanInterval",
+    "keywords": "jdte.advancedItemCollector.existingItemScanInterval"
+  },
+  {
+    "name": "Limite de varredura de drops existentes",
+    "category": "configuração · COMMON",
+    "key": "existingItemScanLimit",
+    "page": "config.html#common-advancedItemCollector-existingItemScanLimit",
+    "keywords": "jdte.advancedItemCollector.existingItemScanLimit"
+  },
+  {
+    "name": "Supressor de entidades",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-entitySuppressor",
+    "keywords": "jdte.entitySuppressor"
+  },
+  {
+    "name": "Capacidade de energia",
+    "category": "configuração · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-entitySuppressor-energyCapacity",
+    "keywords": "jdte.entitySuppressor.energyCapacity"
+  },
+  {
+    "name": "Energia por tick ativo",
+    "category": "configuração · COMMON",
+    "key": "energyPerTick",
+    "page": "config.html#common-entitySuppressor-energyPerTick",
+    "keywords": "jdte.entitySuppressor.energyPerTick"
+  },
+  {
+    "name": "Proteger entidades nomeadas",
+    "category": "configuração · COMMON",
+    "key": "protectNamed",
+    "page": "config.html#common-entitySuppressor-protectNamed",
+    "keywords": "jdte.entitySuppressor.protectNamed"
+  },
+  {
+    "name": "Proteger entidades domesticadas",
+    "category": "configuração · COMMON",
+    "key": "protectTamed",
+    "page": "config.html#common-entitySuppressor-protectTamed",
+    "keywords": "jdte.entitySuppressor.protectTamed"
+  },
+  {
+    "name": "Proteger entidades chefe",
+    "category": "configuração · COMMON",
+    "key": "protectBosses",
+    "page": "config.html#common-entitySuppressor-protectBosses",
+    "keywords": "jdte.entitySuppressor.protectBosses"
+  },
+  {
+    "name": "Remover entidades existentes correspondentes",
+    "category": "configuração · COMMON",
+    "key": "removeExistingEntities",
+    "page": "config.html#common-entitySuppressor-removeExistingEntities",
+    "keywords": "jdte.entitySuppressor.removeExistingEntities"
+  },
+  {
+    "name": "Bloqueador de alcance",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-rangeBlocker",
+    "keywords": "jdte.rangeBlocker"
+  },
+  {
+    "name": "Capacidade de energia",
+    "category": "configuração · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-rangeBlocker-energyCapacity",
+    "keywords": "jdte.rangeBlocker.energyCapacity"
+  },
+  {
+    "name": "Energia do modo contenção por tick ativo",
+    "category": "configuração · COMMON",
+    "key": "containmentEnergyPerTick",
+    "page": "config.html#common-rangeBlocker-containmentEnergyPerTick",
+    "keywords": "jdte.rangeBlocker.containmentEnergyPerTick"
+  },
+  {
+    "name": "Energia do modo desmagnetização por tick ativo",
+    "category": "configuração · COMMON",
+    "key": "demagnetizationEnergyPerTick",
+    "page": "config.html#common-rangeBlocker-demagnetizationEnergyPerTick",
+    "keywords": "jdte.rangeBlocker.demagnetizationEnergyPerTick"
+  },
+  {
+    "name": "Energia do modo silêncio por tick",
+    "category": "configuração · COMMON",
+    "key": "silenceEnergyPerTick",
+    "page": "config.html#common-rangeBlocker-silenceEnergyPerTick",
+    "keywords": "jdte.rangeBlocker.silenceEnergyPerTick"
+  },
+  {
+    "name": "Proteger entidades nomeadas",
+    "category": "configuração · COMMON",
+    "key": "protectNamed",
+    "page": "config.html#common-rangeBlocker-protectNamed",
+    "keywords": "jdte.rangeBlocker.protectNamed"
+  },
+  {
+    "name": "Proteger entidades domesticadas",
+    "category": "configuração · COMMON",
+    "key": "protectTamed",
+    "page": "config.html#common-rangeBlocker-protectTamed",
+    "keywords": "jdte.rangeBlocker.protectTamed"
+  },
+  {
+    "name": "Proteger entidades chefe",
+    "category": "configuração · COMMON",
+    "key": "protectBosses",
+    "page": "config.html#common-rangeBlocker-protectBosses",
+    "keywords": "jdte.rangeBlocker.protectBosses"
+  },
+  {
+    "name": "Integração com a desmagnetização do Mekanism",
+    "category": "configuração · COMMON",
+    "key": "mekanismIntegration",
+    "page": "config.html#common-rangeBlocker-mekanismIntegration",
+    "keywords": "jdte.rangeBlocker.mekanismIntegration"
+  },
+  {
+    "name": "Conter projéteis que não são de jogadores",
+    "category": "configuração · COMMON",
+    "key": "containProjectiles",
+    "page": "config.html#common-rangeBlocker-containProjectiles",
+    "keywords": "jdte.rangeBlocker.containProjectiles"
+  },
+  {
+    "name": "Conter projéteis sem dono",
+    "category": "configuração · COMMON",
+    "key": "containOwnerlessProjectiles",
+    "page": "config.html#common-rangeBlocker-containOwnerlessProjectiles",
+    "keywords": "jdte.rangeBlocker.containOwnerlessProjectiles"
+  },
+  {
+    "name": "Limitar o efeito de explosões de projéteis",
+    "category": "configuração · COMMON",
+    "key": "containProjectileExplosions",
+    "page": "config.html#common-rangeBlocker-containProjectileExplosions",
+    "keywords": "jdte.rangeBlocker.containProjectileExplosions"
+  },
+  {
+    "name": "Configurações do Talismã de reparo",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-repairTalisman",
+    "keywords": "jdte.repairTalisman"
+  },
+  {
+    "name": "Durabilidade reparada por ciclo",
+    "category": "configuração · COMMON",
+    "key": "amountPerCycle",
+    "page": "config.html#common-repairTalisman-amountPerCycle",
+    "keywords": "jdte.repairTalisman.amountPerCycle"
+  },
+  {
+    "name": "Intervalo do ciclo de reparo (ticks)",
+    "category": "configuração · COMMON",
+    "key": "cycleInterval",
+    "page": "config.html#common-repairTalisman-cycleInterval",
+    "keywords": "jdte.repairTalisman.cycleInterval"
+  },
+  {
+    "name": "Custo de FE por ponto de durabilidade",
+    "category": "configuração · COMMON",
+    "key": "energyPerDurability",
+    "page": "config.html#common-repairTalisman-energyPerDurability",
+    "keywords": "jdte.repairTalisman.energyPerDurability"
+  },
+  {
+    "name": "Configurações da Melhoria de saída AE",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-aeOutput",
+    "keywords": "jdte.aeOutput"
+  },
+  {
+    "name": "Intervalo de retorno (ticks)",
+    "category": "configuração · COMMON",
+    "key": "returnInterval",
+    "page": "config.html#common-aeOutput-returnInterval",
+    "keywords": "jdte.aeOutput.returnInterval"
+  },
+  {
+    "name": "Empacotador de fábrica",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-factoryPacker",
+    "keywords": "jdte.factoryPacker"
+  },
+  {
+    "name": "Capacidade de energia",
+    "category": "configuração · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-factoryPacker-energyCapacity",
+    "keywords": "jdte.factoryPacker.energyCapacity"
+  },
+  {
+    "name": "Raio base da área",
+    "category": "configuração · COMMON",
+    "key": "baseRadius",
+    "page": "config.html#common-factoryPacker-baseRadius",
+    "keywords": "jdte.factoryPacker.baseRadius"
+  },
+  {
+    "name": "Energia por bloco empacotado",
+    "category": "configuração · COMMON",
+    "key": "energyPerBlock",
+    "page": "config.html#common-factoryPacker-energyPerBlock",
+    "keywords": "jdte.factoryPacker.energyPerBlock"
+  },
+  {
+    "name": "Operações por tick",
+    "category": "configuração · COMMON",
+    "key": "blocksPerTick",
+    "page": "config.html#common-factoryPacker-blocksPerTick",
+    "keywords": "jdte.factoryPacker.blocksPerTick"
+  },
+  {
+    "name": "Tentativas de recaptura por mudança na origem",
+    "category": "configuração · COMMON",
+    "key": "sourceChangeRetries",
+    "page": "config.html#common-factoryPacker-sourceChangeRetries",
+    "keywords": "jdte.factoryPacker.sourceChangeRetries"
+  },
+  {
+    "name": "Comprimento máximo por eixo",
+    "category": "configuração · COMMON",
+    "key": "maxAxis",
+    "page": "config.html#common-factoryPacker-maxAxis",
+    "keywords": "jdte.factoryPacker.maxAxis"
+  },
+  {
+    "name": "Volume máximo da área",
+    "category": "configuração · COMMON",
+    "key": "maxVolume",
+    "page": "config.html#common-factoryPacker-maxVolume",
+    "keywords": "jdte.factoryPacker.maxVolume"
+  },
+  {
+    "name": "Bytes comprimidos máximos do pacote",
+    "category": "configuração · COMMON",
+    "key": "maxCompressedBytes",
+    "page": "config.html#common-factoryPacker-maxCompressedBytes",
+    "keywords": "jdte.factoryPacker.maxCompressedBytes"
+  },
+  {
+    "name": "Bytes carregados máximos do pacote",
+    "category": "configuração · COMMON",
+    "key": "maxUncompressedBytes",
+    "page": "config.html#common-factoryPacker-maxUncompressedBytes",
+    "keywords": "jdte.factoryPacker.maxUncompressedBytes"
+  },
+  {
+    "name": "Máximo de blocos na pré-visualização",
+    "category": "configuração · COMMON",
+    "key": "previewMaxBlocks",
+    "page": "config.html#common-factoryPacker-previewMaxBlocks",
+    "keywords": "jdte.factoryPacker.previewMaxBlocks"
+  },
+  {
+    "name": "Máximo de entidades raiz empacotadas",
+    "category": "configuração · COMMON",
+    "key": "maxEntities",
+    "page": "config.html#common-factoryPacker-maxEntities",
+    "keywords": "jdte.factoryPacker.maxEntities"
+  },
+  {
+    "name": "Energia por entidade empacotada",
+    "category": "configuração · COMMON",
+    "key": "energyPerEntity",
+    "page": "config.html#common-factoryPacker-energyPerEntity",
+    "keywords": "jdte.factoryPacker.energyPerEntity"
+  },
+  {
+    "name": "Mover entidades",
+    "category": "configuração · COMMON",
+    "key": "moveEntities",
+    "page": "config.html#common-factoryPacker-moveEntities",
+    "keywords": "jdte.factoryPacker.moveEntities"
+  },
+  {
+    "name": "Ticks agendados para movimentação",
+    "category": "configuração · COMMON",
+    "key": "moveScheduledTicks",
+    "page": "config.html#common-factoryPacker-moveScheduledTicks",
+    "keywords": "jdte.factoryPacker.moveScheduledTicks"
+  },
+  {
+    "name": "Remapear links de coordenadas internos",
+    "category": "configuração · COMMON",
+    "key": "remapInternalLinks",
+    "page": "config.html#common-factoryPacker-remapInternalLinks",
+    "keywords": "jdte.factoryPacker.remapInternalLinks"
+  },
+  {
+    "name": "Usar estratégias de movimento de mods",
+    "category": "configuração · COMMON",
+    "key": "useModMoveStrategies",
+    "page": "config.html#common-factoryPacker-useModMoveStrategies",
+    "keywords": "jdte.factoryPacker.useModMoveStrategies"
+  },
+  {
+    "name": "Enviar mensagens de operação no chat",
+    "category": "configuração · COMMON",
+    "key": "chatNotifications",
+    "page": "config.html#common-factoryPacker-chatNotifications",
+    "keywords": "jdte.factoryPacker.chatNotifications"
+  },
+  {
+    "name": "Preparador de poções avançado",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-advancedPotionBrewer",
+    "keywords": "jdte.advancedPotionBrewer"
+  },
+  {
+    "name": "Rejeitar entrada do Provedor de Padrões no slot de combustível",
+    "category": "configuração · COMMON",
+    "key": "rejectPatternProviderFuelInput",
+    "page": "config.html#common-advancedPotionBrewer-rejectPatternProviderFuelInput",
+    "keywords": "jdte.advancedPotionBrewer.rejectPatternProviderFuelInput"
+  },
+  {
+    "name": "Custo de combustível de energia (FE por Pó de Blaze)",
+    "category": "configuração · COMMON",
+    "key": "energyPerBlazePowder",
+    "page": "config.html#common-advancedPotionBrewer-energyPerBlazePowder",
+    "keywords": "jdte.advancedPotionBrewer.energyPerBlazePowder"
+  },
+  {
+    "name": "Incubadora de cristais",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-crystalIncubator",
+    "keywords": "jdte.crystalIncubator"
+  },
+  {
+    "name": "Capacidade de fluido de tempo",
+    "category": "configuração · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-crystalIncubator-fluidCapacity",
+    "keywords": "jdte.crystalIncubator.fluidCapacity"
+  },
+  {
+    "name": "Capacidade de energia",
+    "category": "configuração · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-crystalIncubator-energyCapacity",
+    "keywords": "jdte.crystalIncubator.energyCapacity"
+  },
+  {
+    "name": "Multiplicador de consumo de energia",
+    "category": "configuração · COMMON",
+    "key": "energyCostMultiplier",
+    "page": "config.html#common-crystalIncubator-energyCostMultiplier",
+    "keywords": "jdte.crystalIncubator.energyCostMultiplier"
+  },
+  {
+    "name": "Multiplicador máximo ajustável de indução",
+    "category": "configuração · COMMON",
+    "key": "maxMultiplier",
+    "page": "config.html#common-crystalIncubator-maxMultiplier",
+    "keywords": "jdte.crystalIncubator.maxMultiplier"
+  },
+  {
+    "name": "Multiplicador de indução com overclock",
+    "category": "configuração · COMMON",
+    "key": "overclockMultiplier",
+    "page": "config.html#common-crystalIncubator-overclockMultiplier",
+    "keywords": "jdte.crystalIncubator.overclockMultiplier"
+  },
+  {
+    "name": "Multiplicador de consumo de fluido de tempo",
+    "category": "configuração · COMMON",
+    "key": "fluidCostMultiplier",
+    "page": "config.html#common-crystalIncubator-fluidCostMultiplier",
+    "keywords": "jdte.crystalIncubator.fluidCostMultiplier"
+  },
+  {
+    "name": "Aceleradores de crescimento do AE2 equivalentes em 8x",
+    "category": "configuração · COMMON",
+    "key": "regularGrowthAcceleratorsAt8x",
+    "page": "config.html#common-crystalIncubator-regularGrowthAcceleratorsAt8x",
+    "keywords": "jdte.crystalIncubator.regularGrowthAcceleratorsAt8x"
+  },
+  {
+    "name": "Lote de varredura da área",
+    "category": "configuração · COMMON",
+    "key": "scanBatchSize",
+    "page": "config.html#common-crystalIncubator-scanBatchSize",
+    "keywords": "jdte.crystalIncubator.scanBatchSize"
+  },
+  {
+    "name": "Intervalo de atualização do cache de rochas-mãe",
+    "category": "configuração · COMMON",
+    "key": "cacheRefreshInterval",
+    "page": "config.html#common-crystalIncubator-cacheRefreshInterval",
+    "keywords": "jdte.crystalIncubator.cacheRefreshInterval"
+  },
+  {
+    "name": "Rochas-mãe processadas por tick",
+    "category": "configuração · COMMON",
+    "key": "motherBatchSize",
+    "page": "config.html#common-crystalIncubator-motherBatchSize",
+    "keywords": "jdte.crystalIncubator.motherBatchSize"
+  },
+  {
+    "name": "Máximo de operações de indução por tick",
+    "category": "configuração · COMMON",
+    "key": "growthOperationsPerTick",
+    "page": "config.html#common-crystalIncubator-growthOperationsPerTick",
+    "keywords": "jdte.crystalIncubator.growthOperationsPerTick"
+  },
+  {
+    "name": "Máximo de operações de coleta por tick",
+    "category": "configuração · COMMON",
+    "key": "harvestOperationsPerTick",
+    "page": "config.html#common-crystalIncubator-harvestOperationsPerTick",
+    "keywords": "jdte.crystalIncubator.harvestOperationsPerTick"
+  },
+  {
+    "name": "Tentativas de indução por rocha-mãe do Just Dyna Things",
+    "category": "configuração · COMMON",
+    "key": "dynaGrowthAttempts",
+    "page": "config.html#common-crystalIncubator-dynaGrowthAttempts",
+    "keywords": "jdte.crystalIncubator.dynaGrowthAttempts"
+  },
+  {
+    "name": "Estufa",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-greenhouse",
+    "keywords": "jdte.greenhouse"
+  },
+  {
+    "name": "Habilitar geração de receitas",
+    "category": "configuração · COMMON",
+    "key": "recipeGenerationEnabled",
+    "page": "config.html#common-greenhouse-recipeGenerationEnabled",
+    "keywords": "jdte.greenhouse.recipeGenerationEnabled"
+  },
+  {
+    "name": "Capacidade de fluido",
+    "category": "configuração · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-greenhouse-fluidCapacity",
+    "keywords": "jdte.greenhouse.fluidCapacity"
+  },
+  {
+    "name": "Capacidade de energia",
+    "category": "configuração · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-greenhouse-energyCapacity",
+    "keywords": "jdte.greenhouse.energyCapacity"
+  },
+  {
+    "name": "Trabalho de crescimento em 1x",
+    "category": "configuração · COMMON",
+    "key": "baseMultiplier",
+    "page": "config.html#common-greenhouse-baseMultiplier",
+    "keywords": "jdte.greenhouse.baseMultiplier"
+  },
+  {
+    "name": "Multiplicador de velocidade padrão",
+    "category": "configuração · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-greenhouse-defaultSpeedMultiplier",
+    "keywords": "jdte.greenhouse.defaultSpeedMultiplier"
+  },
+  {
+    "name": "Multiplicador máximo de velocidade",
+    "category": "configuração · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-greenhouse-maxSpeedMultiplier",
+    "keywords": "jdte.greenhouse.maxSpeedMultiplier"
+  },
+  {
+    "name": "Multiplicador máximo de velocidade com overclock",
+    "category": "configuração · COMMON",
+    "key": "overclockMaxSpeedMultiplier",
+    "page": "config.html#common-greenhouse-overclockMaxSpeedMultiplier",
+    "keywords": "jdte.greenhouse.overclockMaxSpeedMultiplier"
+  },
+  {
+    "name": "Divisor de consumo de fluido da receita",
+    "category": "configuração · COMMON",
+    "key": "fluidCostDivisor",
+    "page": "config.html#common-greenhouse-fluidCostDivisor",
+    "keywords": "jdte.greenhouse.fluidCostDivisor"
+  },
+  {
+    "name": "Intervalo de liquidação em lote",
+    "category": "configuração · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-greenhouse-settlementInterval",
+    "keywords": "jdte.greenhouse.settlementInterval"
+  },
+  {
+    "name": "Trabalho de crescimento padrão por colheita",
+    "category": "configuração · COMMON",
+    "key": "defaultGrowthWork",
+    "page": "config.html#common-greenhouse-defaultGrowthWork",
+    "keywords": "jdte.greenhouse.defaultGrowthWork"
+  },
+  {
+    "name": "Energia por colheita",
+    "category": "configuração · COMMON",
+    "key": "energyPerHarvestV2",
+    "page": "config.html#common-greenhouse-energyPerHarvestV2",
+    "keywords": "jdte.greenhouse.energyPerHarvestV2"
+  },
+  {
+    "name": "Custo base de fluido do Mystical Agriculture",
+    "category": "configuração · COMMON",
+    "key": "mysticalBaseFluidCost",
+    "page": "config.html#common-greenhouse-mysticalBaseFluidCost",
+    "keywords": "jdte.greenhouse.mysticalBaseFluidCost"
+  },
+  {
+    "name": "Percentual de aumento do trabalho de crescimento por nível do Mystical Agriculture",
+    "category": "configuração · COMMON",
+    "key": "mysticalTierGrowthPercent",
+    "page": "config.html#common-greenhouse-mysticalTierGrowthPercent",
+    "keywords": "jdte.greenhouse.mysticalTierGrowthPercent"
+  },
+  {
+    "name": "Custo de fluido de culturas genéricas",
+    "category": "configuração · COMMON",
+    "key": "genericFluidCost",
+    "page": "config.html#common-greenhouse-genericFluidCost",
+    "keywords": "jdte.greenhouse.genericFluidCost"
+  },
+  {
+    "name": "Máximo de colheitas por liquidação",
+    "category": "configuração · COMMON",
+    "key": "maxHarvestsPerSettlementV2",
+    "page": "config.html#common-greenhouse-maxHarvestsPerSettlementV2",
+    "keywords": "jdte.greenhouse.maxHarvestsPerSettlementV2"
+  },
+  {
+    "name": "Trabalho pendente máximo por slot de plantio",
+    "category": "configuração · COMMON",
+    "key": "maxPendingWork",
+    "page": "config.html#common-greenhouse-maxPendingWork",
+    "keywords": "jdte.greenhouse.maxPendingWork"
+  },
+  {
+    "name": "Itens de saída automática por contêiner adjacente por tick",
+    "category": "configuração · COMMON",
+    "key": "eventOutputItemBudget",
+    "page": "config.html#common-greenhouse-eventOutputItemBudget",
+    "keywords": "jdte.greenhouse.eventOutputItemBudget"
+  },
+  {
+    "name": "Tipos de item de saída automática por contêiner adjacente por tick",
+    "category": "configuração · COMMON",
+    "key": "eventOutputTypeBudget",
+    "page": "config.html#common-greenhouse-eventOutputTypeBudget",
+    "keywords": "jdte.greenhouse.eventOutputTypeBudget"
+  },
+  {
+    "name": "Chamadas de provedores de colheita dinâmica por tick",
+    "category": "configuração · COMMON",
+    "key": "dynamicHarvestCallsPerTick",
+    "page": "config.html#common-greenhouse-dynamicHarvestCallsPerTick",
+    "keywords": "jdte.greenhouse.dynamicHarvestCallsPerTick"
+  },
+  {
+    "name": "Tanque de síntese de vida",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-lifeSynthesisVat",
+    "keywords": "jdte.lifeSynthesisVat"
+  },
+  {
+    "name": "Capacidade de energia",
+    "category": "configuração · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-lifeSynthesisVat-energyCapacity",
+    "keywords": "jdte.lifeSynthesisVat.energyCapacity"
+  },
+  {
+    "name": "Capacidade do tanque de fluido",
+    "category": "configuração · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-lifeSynthesisVat-fluidCapacity",
+    "keywords": "jdte.lifeSynthesisVat.fluidCapacity"
+  },
+  {
+    "name": "Taxa base de trabalho de cultivo",
+    "category": "configuração · COMMON",
+    "key": "baseWorkRate",
+    "page": "config.html#common-lifeSynthesisVat-baseWorkRate",
+    "keywords": "jdte.lifeSynthesisVat.baseWorkRate"
+  },
+  {
+    "name": "Multiplicador de velocidade padrão",
+    "category": "configuração · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-lifeSynthesisVat-defaultSpeedMultiplier",
+    "keywords": "jdte.lifeSynthesisVat.defaultSpeedMultiplier"
+  },
+  {
+    "name": "Multiplicador máximo de velocidade",
+    "category": "configuração · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-lifeSynthesisVat-maxSpeedMultiplier",
+    "keywords": "jdte.lifeSynthesisVat.maxSpeedMultiplier"
+  },
+  {
+    "name": "Multiplicador máximo de velocidade com overclock",
+    "category": "configuração · COMMON",
+    "key": "overclockMaxSpeedMultiplier",
+    "page": "config.html#common-lifeSynthesisVat-overclockMaxSpeedMultiplier",
+    "keywords": "jdte.lifeSynthesisVat.overclockMaxSpeedMultiplier"
+  },
+  {
+    "name": "Intervalo de liquidação em lote",
+    "category": "configuração · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-lifeSynthesisVat-settlementInterval",
+    "keywords": "jdte.lifeSynthesisVat.settlementInterval"
+  },
+  {
+    "name": "Fluido de tempo por lote acelerado",
+    "category": "configuração · COMMON",
+    "key": "timeFluidPerBatch",
+    "page": "config.html#common-lifeSynthesisVat-timeFluidPerBatch",
+    "keywords": "jdte.lifeSynthesisVat.timeFluidPerBatch"
+  },
+  {
+    "name": "Máximo de fluido da vida pendente",
+    "category": "configuração · COMMON",
+    "key": "pendingLifeFluidCap",
+    "page": "config.html#common-lifeSynthesisVat-pendingLifeFluidCap",
+    "keywords": "jdte.lifeSynthesisVat.pendingLifeFluidCap"
+  },
+  {
+    "name": "Máximo de lotes por liquidação",
+    "category": "configuração · COMMON",
+    "key": "maxBatchesPerSettlement",
+    "page": "config.html#common-lifeSynthesisVat-maxBatchesPerSettlement",
+    "keywords": "jdte.lifeSynthesisVat.maxBatchesPerSettlement"
+  },
+  {
+    "name": "Fábrica biológica",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-bioFactory",
+    "keywords": "jdte.bioFactory"
+  },
+  {
+    "name": "Habilitar geração de receitas",
+    "category": "configuração · COMMON",
+    "key": "recipeGenerationEnabled",
+    "page": "config.html#common-bioFactory-recipeGenerationEnabled",
+    "keywords": "jdte.bioFactory.recipeGenerationEnabled"
+  },
+  {
+    "name": "Capacidade do tanque de fluido",
+    "category": "configuração · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-bioFactory-fluidCapacity",
+    "keywords": "jdte.bioFactory.fluidCapacity"
+  },
+  {
+    "name": "Capacidade de energia",
+    "category": "configuração · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-bioFactory-energyCapacity",
+    "keywords": "jdte.bioFactory.energyCapacity"
+  },
+  {
+    "name": "Consumo padrão de energia por ciclo",
+    "category": "configuração · COMMON",
+    "key": "energyPerCycle",
+    "page": "config.html#common-bioFactory-energyPerCycle",
+    "keywords": "jdte.bioFactory.energyPerCycle"
+  },
+  {
+    "name": "Ciclo padrão de produção",
+    "category": "configuração · COMMON",
+    "key": "baseProcessTicks",
+    "page": "config.html#common-bioFactory-baseProcessTicks",
+    "keywords": "jdte.bioFactory.baseProcessTicks"
+  },
+  {
+    "name": "Intervalo de liquidação em lote",
+    "category": "configuração · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-bioFactory-settlementInterval",
+    "keywords": "jdte.bioFactory.settlementInterval"
+  },
+  {
+    "name": "Fluido de tempo por ciclo acelerado",
+    "category": "configuração · COMMON",
+    "key": "timeFluidPerCycle",
+    "page": "config.html#common-bioFactory-timeFluidPerCycle",
+    "keywords": "jdte.bioFactory.timeFluidPerCycle"
+  },
+  {
+    "name": "Multiplicador máximo de velocidade",
+    "category": "configuração · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-bioFactory-maxSpeedMultiplier",
+    "keywords": "jdte.bioFactory.maxSpeedMultiplier"
+  },
+  {
+    "name": "Multiplicador de velocidade padrão",
+    "category": "configuração · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-bioFactory-defaultSpeedMultiplier",
+    "keywords": "jdte.bioFactory.defaultSpeedMultiplier"
+  },
+  {
+    "name": "Multiplicador máximo de velocidade com overclock",
+    "category": "configuração · COMMON",
+    "key": "overclockMaxSpeedMultiplier",
+    "page": "config.html#common-bioFactory-overclockMaxSpeedMultiplier",
+    "keywords": "jdte.bioFactory.overclockMaxSpeedMultiplier"
+  },
+  {
+    "name": "Fluido da vida por ciclo com bônus",
+    "category": "configuração · COMMON",
+    "key": "lifeFluidPerCycle",
+    "page": "config.html#common-bioFactory-lifeFluidPerCycle",
+    "keywords": "jdte.bioFactory.lifeFluidPerCycle"
+  },
+  {
+    "name": "Multiplicador de rendimento de fluido da vida",
+    "category": "configuração · COMMON",
+    "key": "lifeYieldMultiplier",
+    "page": "config.html#common-bioFactory-lifeYieldMultiplier",
+    "keywords": "jdte.bioFactory.lifeYieldMultiplier"
+  },
+  {
+    "name": "Fluido mínimo de floração do Productive Bees (não consumido)",
+    "category": "configuração · COMMON",
+    "key": "processFluidPerCycle",
+    "page": "config.html#common-bioFactory-processFluidPerCycle",
+    "keywords": "jdte.bioFactory.processFluidPerCycle"
+  },
+  {
+    "name": "Multiplicador de consumo de fluido de tempo de receitas externas",
+    "category": "configuração · COMMON",
+    "key": "externalTimeFluidCostMultiplier",
+    "page": "config.html#common-bioFactory-externalTimeFluidCostMultiplier",
+    "keywords": "jdte.bioFactory.externalTimeFluidCostMultiplier"
+  },
+  {
+    "name": "Multiplicador de consumo de fluido da vida de receitas externas",
+    "category": "configuração · COMMON",
+    "key": "externalLifeFluidCostMultiplier",
+    "page": "config.html#common-bioFactory-externalLifeFluidCostMultiplier",
+    "keywords": "jdte.bioFactory.externalLifeFluidCostMultiplier"
+  },
+  {
+    "name": "Criador de vida",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-lifeBreeder",
+    "keywords": "jdte.lifeBreeder"
+  },
+  {
+    "name": "Capacidade de energia",
+    "category": "configuração · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-lifeBreeder-energyCapacity",
+    "keywords": "jdte.lifeBreeder.energyCapacity"
+  },
+  {
+    "name": "Capacidade de fluido da vida",
+    "category": "configuração · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-lifeBreeder-fluidCapacity",
+    "keywords": "jdte.lifeBreeder.fluidCapacity"
+  },
+  {
+    "name": "Energia por reprodução",
+    "category": "configuração · COMMON",
+    "key": "breedEnergyCost",
+    "page": "config.html#common-lifeBreeder-breedEnergyCost",
+    "keywords": "jdte.lifeBreeder.breedEnergyCost"
+  },
+  {
+    "name": "Fluido da vida por reprodução",
+    "category": "configuração · COMMON",
+    "key": "breedFluidCost",
+    "page": "config.html#common-lifeBreeder-breedFluidCost",
+    "keywords": "jdte.lifeBreeder.breedFluidCost"
+  },
+  {
+    "name": "Energia por tick biológico",
+    "category": "configuração · COMMON",
+    "key": "energyPerGrowthTick",
+    "page": "config.html#common-lifeBreeder-energyPerGrowthTick",
+    "keywords": "jdte.lifeBreeder.energyPerGrowthTick"
+  },
+  {
+    "name": "Ticks biológicos por mB",
+    "category": "configuração · COMMON",
+    "key": "growthTicksPerMb",
+    "page": "config.html#common-lifeBreeder-growthTicksPerMb",
+    "keywords": "jdte.lifeBreeder.growthTicksPerMb"
+  },
+  {
+    "name": "Multiplicador de consumo de fluido da vida",
+    "category": "configuração · COMMON",
+    "key": "fluidCostMultiplierV3",
+    "page": "config.html#common-lifeBreeder-fluidCostMultiplierV3",
+    "keywords": "jdte.lifeBreeder.fluidCostMultiplierV3"
+  },
+  {
+    "name": "Tempo de reprodução para cálculo de custo",
+    "category": "configuração · COMMON",
+    "key": "breedingCooldownTicks",
+    "page": "config.html#common-lifeBreeder-breedingCooldownTicks",
+    "keywords": "jdte.lifeBreeder.breedingCooldownTicks"
+  },
+  {
+    "name": "Intervalo de processamento",
+    "category": "configuração · COMMON",
+    "key": "processingInterval",
+    "page": "config.html#common-lifeBreeder-processingInterval",
+    "keywords": "jdte.lifeBreeder.processingInterval"
+  },
+  {
+    "name": "Máximo de entidades inspecionadas por ciclo",
+    "category": "configuração · COMMON",
+    "key": "maxEntitiesInspected",
+    "page": "config.html#common-lifeBreeder-maxEntitiesInspected",
+    "keywords": "jdte.lifeBreeder.maxEntitiesInspected"
+  },
+  {
+    "name": "Máximo de pares por ciclo",
+    "category": "configuração · COMMON",
+    "key": "maxPairsPerCycle",
+    "page": "config.html#common-lifeBreeder-maxPairsPerCycle",
+    "keywords": "jdte.lifeBreeder.maxPairsPerCycle"
+  },
+  {
+    "name": "Máximo de animais com crescimento acelerado por ciclo",
+    "category": "configuração · COMMON",
+    "key": "maxAnimalsGrownPerCycle",
+    "page": "config.html#common-lifeBreeder-maxAnimalsGrownPerCycle",
+    "keywords": "jdte.lifeBreeder.maxAnimalsGrownPerCycle"
+  },
+  {
+    "name": "Limite de população por tipo",
+    "category": "configuração · COMMON",
+    "key": "maxAnimalsPerType",
+    "page": "config.html#common-lifeBreeder-maxAnimalsPerType",
+    "keywords": "jdte.lifeBreeder.maxAnimalsPerType"
+  },
+  {
+    "name": "Máximo de drops coletados por ciclo",
+    "category": "configuração · COMMON",
+    "key": "maxDropsCollectedPerCycle",
+    "page": "config.html#common-lifeBreeder-maxDropsCollectedPerCycle",
+    "keywords": "jdte.lifeBreeder.maxDropsCollectedPerCycle"
+  },
+  {
+    "name": "Multiplicador de velocidade padrão",
+    "category": "configuração · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-lifeBreeder-defaultSpeedMultiplier",
+    "keywords": "jdte.lifeBreeder.defaultSpeedMultiplier"
+  },
+  {
+    "name": "Multiplicador máximo de velocidade",
+    "category": "configuração · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-lifeBreeder-maxSpeedMultiplier",
+    "keywords": "jdte.lifeBreeder.maxSpeedMultiplier"
+  },
+  {
+    "name": "Configurações do Gerador de gosma",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-gelGenerator",
+    "keywords": "jdte.gelGenerator"
+  },
+  {
+    "name": "Slots de entrada",
+    "category": "configuração · COMMON",
+    "key": "gelGeneratorInputSlots",
+    "page": "config.html#common-gelGenerator-gelGeneratorInputSlots",
+    "keywords": "jdte.gelGenerator.gelGeneratorInputSlots"
+  },
+  {
+    "name": "Slots de saída",
+    "category": "configuração · COMMON",
+    "key": "gelGeneratorOutputSlots",
+    "page": "config.html#common-gelGenerator-gelGeneratorOutputSlots",
+    "keywords": "jdte.gelGenerator.gelGeneratorOutputSlots"
+  },
+  {
+    "name": "Capacidade de fluido",
+    "category": "configuração · COMMON",
+    "key": "gelGeneratorFluidCapacity",
+    "page": "config.html#common-gelGenerator-gelGeneratorFluidCapacity",
+    "keywords": "jdte.gelGenerator.gelGeneratorFluidCapacity"
+  },
+  {
+    "name": "Capacidade de energia",
+    "category": "configuração · COMMON",
+    "key": "gelGeneratorEnergyCapacity",
+    "page": "config.html#common-gelGenerator-gelGeneratorEnergyCapacity",
+    "keywords": "jdte.gelGenerator.gelGeneratorEnergyCapacity"
+  },
+  {
+    "name": "Quantidade de conversão de fluido",
+    "category": "configuração · COMMON",
+    "key": "gelGeneratorFluidConversionAmount",
+    "page": "config.html#common-gelGenerator-gelGeneratorFluidConversionAmount",
+    "keywords": "jdte.gelGenerator.gelGeneratorFluidConversionAmount"
+  },
+  {
+    "name": "Usos de combustível por item",
+    "category": "configuração · COMMON",
+    "key": "gelGeneratorFuelUsesPerItem",
+    "page": "config.html#common-gelGenerator-gelGeneratorFuelUsesPerItem",
+    "keywords": "jdte.gelGenerator.gelGeneratorFuelUsesPerItem"
+  },
+  {
+    "name": "Consumo de energia",
+    "category": "configuração · COMMON",
+    "key": "gelGeneratorEnergyCost",
+    "page": "config.html#common-gelGenerator-gelGeneratorEnergyCost",
+    "keywords": "jdte.gelGenerator.gelGeneratorEnergyCost"
+  },
+  {
+    "name": "Configurações da Melhoria de gerador",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-generatorUpgrade",
+    "keywords": "jdte.generatorUpgrade"
+  },
+  {
+    "name": "Multiplicador de energia",
+    "category": "configuração · COMMON",
+    "key": "generatorUpgradeEnergyMultiplier",
+    "page": "config.html#common-generatorUpgrade-generatorUpgradeEnergyMultiplier",
+    "keywords": "jdte.generatorUpgrade.generatorUpgradeEnergyMultiplier"
+  },
+  {
+    "name": "Consumo de fluido",
+    "category": "configuração · COMMON",
+    "key": "generatorUpgradeFluidCost",
+    "page": "config.html#common-generatorUpgrade-generatorUpgradeFluidCost",
+    "keywords": "jdte.generatorUpgrade.generatorUpgradeFluidCost"
+  },
+  {
+    "name": "Configurações de itens de melhoria",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-upgradeItems",
+    "keywords": "jdte.upgradeItems"
+  },
+  {
+    "name": "Máximo de Melhorias de afiação",
+    "category": "configuração · COMMON",
+    "key": "maxSharpnessUpgrades",
+    "page": "config.html#common-upgradeItems-maxSharpnessUpgrades",
+    "keywords": "jdte.upgradeItems.maxSharpnessUpgrades"
+  },
+  {
+    "name": "Dano por melhoria",
+    "category": "configuração · COMMON",
+    "key": "sharpnessDamagePerUpgrade",
+    "page": "config.html#common-upgradeItems-sharpnessDamagePerUpgrade",
+    "keywords": "jdte.upgradeItems.sharpnessDamagePerUpgrade"
+  },
+  {
+    "name": "Máximo de Melhorias de saque",
+    "category": "configuração · COMMON",
+    "key": "maxLootingUpgrades",
+    "page": "config.html#common-upgradeItems-maxLootingUpgrades",
+    "keywords": "jdte.upgradeItems.maxLootingUpgrades"
+  },
+  {
+    "name": "Configurações do Transmissor de energia avançado",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-advancedEnergyTransmitter",
+    "keywords": "jdte.advancedEnergyTransmitter"
+  },
+  {
+    "name": "Capacidade de energia (FE)",
+    "category": "configuração · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-advancedEnergyTransmitter-energyCapacity",
+    "keywords": "jdte.advancedEnergyTransmitter.energyCapacity"
+  },
+  {
+    "name": "Atraso base de tick",
+    "category": "configuração · COMMON",
+    "key": "baseTickDelay",
+    "page": "config.html#common-advancedEnergyTransmitter-baseTickDelay",
+    "keywords": "jdte.advancedEnergyTransmitter.baseTickDelay"
+  },
+  {
+    "name": "Intervalo de atualização de alvos",
+    "category": "configuração · COMMON",
+    "key": "targetRefreshInterval",
+    "page": "config.html#common-advancedEnergyTransmitter-targetRefreshInterval",
+    "keywords": "jdte.advancedEnergyTransmitter.targetRefreshInterval"
+  },
+  {
+    "name": "Blocos verificados por tick",
+    "category": "configuração · COMMON",
+    "key": "scanBlocksPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-scanBlocksPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.scanBlocksPerTick"
+  },
+  {
+    "name": "Máximo de alvos por tentativa",
+    "category": "configuração · COMMON",
+    "key": "maxTargetsPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-maxTargetsPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.maxTargetsPerTick"
+  },
+  {
+    "name": "Transferência máxima por alvo (FE)",
+    "category": "configuração · COMMON",
+    "key": "maxTransferPerTarget",
+    "page": "config.html#common-advancedEnergyTransmitter-maxTransferPerTarget",
+    "keywords": "jdte.advancedEnergyTransmitter.maxTransferPerTarget"
+  },
+  {
+    "name": "Orçamento total de transferência (FE)",
+    "category": "configuração · COMMON",
+    "key": "transferBudgetPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-transferBudgetPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.transferBudgetPerTick"
+  },
+  {
+    "name": "Multiplicador de transferência com overclock",
+    "category": "configuração · COMMON",
+    "key": "overclockTransferMultiplier",
+    "page": "config.html#common-advancedEnergyTransmitter-overclockTransferMultiplier",
+    "keywords": "jdte.advancedEnergyTransmitter.overclockTransferMultiplier"
+  },
+  {
+    "name": "Limite de extração de ME (FE)",
+    "category": "configuração · COMMON",
+    "key": "meExtractionLimitPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-meExtractionLimitPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.meExtractionLimitPerTick"
+  },
+  {
+    "name": "Excluir outros Transmissores de energia avançados",
+    "category": "configuração · COMMON",
+    "key": "excludeTransmitters",
+    "page": "config.html#common-advancedEnergyTransmitter-excludeTransmitters",
+    "keywords": "jdte.advancedEnergyTransmitter.excludeTransmitters"
+  },
+  {
+    "name": "Mostrar partículas por padrão",
+    "category": "configuração · COMMON",
+    "key": "showParticlesByDefault",
+    "page": "config.html#common-advancedEnergyTransmitter-showParticlesByDefault",
+    "keywords": "jdte.advancedEnergyTransmitter.showParticlesByDefault"
+  },
+  {
+    "name": "Máximo de alvos com partículas por operação",
+    "category": "configuração · COMMON",
+    "key": "maxParticleTargetsPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-maxParticleTargetsPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.maxParticleTargetsPerTick"
+  },
+  {
+    "name": "Máximo de itens do jogador por operação",
+    "category": "configuração · COMMON",
+    "key": "playerChargeMaxItemsPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-playerChargeMaxItemsPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.playerChargeMaxItemsPerTick"
+  },
+  {
+    "name": "Máximo de chamadas de carga por item",
+    "category": "configuração · COMMON",
+    "key": "playerChargeMaxCallsPerItem",
+    "page": "config.html#common-advancedEnergyTransmitter-playerChargeMaxCallsPerItem",
+    "keywords": "jdte.advancedEnergyTransmitter.playerChargeMaxCallsPerItem"
+  },
+  {
+    "name": "Configurações da Máquina de infusão",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-infusion",
+    "keywords": "jdte.infusion"
+  },
+  {
+    "name": "Lista de bloqueio de mods para ovos geradores",
+    "category": "configuração · COMMON",
+    "key": "spawnEggModBlacklist",
+    "page": "config.html#common-infusion-spawnEggModBlacklist",
+    "keywords": "jdte.infusion.spawnEggModBlacklist"
+  },
+  {
+    "name": "Configurações dos painéis solares por nível",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-solarPanel",
+    "keywords": "jdte.solarPanel"
+  },
+  {
+    "name": "Geração do Painel solar concentrado",
+    "category": "configuração · COMMON",
+    "key": "concentratedGeneration",
+    "page": "config.html#common-solarPanel-concentratedGeneration",
+    "keywords": "jdte.solarPanel.concentratedGeneration"
+  },
+  {
+    "name": "Capacidade do Painel solar concentrado",
+    "category": "configuração · COMMON",
+    "key": "concentratedCapacity",
+    "page": "config.html#common-solarPanel-concentratedCapacity",
+    "keywords": "jdte.solarPanel.concentratedCapacity"
+  },
+  {
+    "name": "Geração do Painel solar de singularidade",
+    "category": "configuração · COMMON",
+    "key": "singularityGeneration",
+    "page": "config.html#common-solarPanel-singularityGeneration",
+    "keywords": "jdte.solarPanel.singularityGeneration"
+  },
+  {
+    "name": "Capacidade do Painel solar de singularidade",
+    "category": "configuração · COMMON",
+    "key": "singularityCapacity",
+    "page": "config.html#common-solarPanel-singularityCapacity",
+    "keywords": "jdte.solarPanel.singularityCapacity"
+  },
+  {
+    "name": "Geração do Painel solar de fusão estelar",
+    "category": "configuração · COMMON",
+    "key": "stellarFusionGeneration",
+    "page": "config.html#common-solarPanel-stellarFusionGeneration",
+    "keywords": "jdte.solarPanel.stellarFusionGeneration"
+  },
+  {
+    "name": "Capacidade do Painel solar de fusão estelar",
+    "category": "configuração · COMMON",
+    "key": "stellarFusionCapacity",
+    "page": "config.html#common-solarPanel-stellarFusionCapacity",
+    "keywords": "jdte.solarPanel.stellarFusionCapacity"
+  },
+  {
+    "name": "Geração do Painel solar de colapso dimensional",
+    "category": "configuração · COMMON",
+    "key": "dimensionalCollapseGeneration",
+    "page": "config.html#common-solarPanel-dimensionalCollapseGeneration",
+    "keywords": "jdte.solarPanel.dimensionalCollapseGeneration"
+  },
+  {
+    "name": "Capacidade do Painel solar de colapso dimensional",
+    "category": "configuração · COMMON",
+    "key": "dimensionalCollapseCapacity",
+    "page": "config.html#common-solarPanel-dimensionalCollapseCapacity",
+    "keywords": "jdte.solarPanel.dimensionalCollapseCapacity"
+  },
+  {
+    "name": "Disponibilidade de conteúdo",
+    "category": "configuração · COMMON",
+    "page": "config.html#common-content",
+    "keywords": "jdte.content"
+  },
+  {
+    "name": "Blocos desativados",
+    "category": "configuração · COMMON",
+    "key": "disabledBlocks",
+    "page": "config.html#common-content-disabledBlocks",
+    "keywords": "jdte.content.disabledBlocks"
+  },
+  {
+    "name": "Receitas desativadas",
+    "category": "configuração · COMMON",
+    "key": "disabledRecipes",
+    "page": "config.html#common-content-disabledRecipes",
+    "keywords": "jdte.content.disabledRecipes"
+  },
+  {
+    "name": "Ativar Aceleradores de tempo",
+    "category": "configuração · COMMON",
+    "key": "timeAcceleratorEnabled",
+    "page": "config.html#common-content-timeAcceleratorEnabled",
+    "keywords": "jdte.content.timeAcceleratorEnabled"
+  },
+  {
+    "name": "Ativar Congeladores de tempo",
+    "category": "configuração · COMMON",
+    "key": "timeFreezerEnabled",
+    "page": "config.html#common-content-timeFreezerEnabled",
+    "keywords": "jdte.content.timeFreezerEnabled"
+  },
+  {
+    "name": "Mostrar pelúcias",
+    "category": "configuração · COMMON",
+    "key": "showFumoDolls",
+    "page": "config.html#common-content-showFumoDolls",
+    "keywords": "jdte.content.showFumoDolls"
+  },
+  {
+    "name": "Configurações do Acelerador de tempo no servidor",
+    "category": "configuração · SERVER",
+    "page": "config.html#server-timeAccelerator",
+    "keywords": "jdte.timeAccelerator"
+  },
+  {
+    "name": "Processar todas as máquinas em uma execução do agendador",
+    "category": "configuração · SERVER",
+    "key": "timeAcceleratorAccelerateAllMachines",
+    "page": "config.html#server-timeAccelerator-timeAcceleratorAccelerateAllMachines",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerateAllMachines"
+  },
+  {
+    "name": "Duração da aceleração (segundos)",
+    "category": "configuração · SERVER",
+    "key": "timeAcceleratorAccelerationDurationSeconds",
+    "page": "config.html#server-timeAccelerator-timeAcceleratorAccelerationDurationSeconds",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerationDurationSeconds"
+  },
+  {
+    "name": "Padrões locais do Acelerador de tempo no modo um jogador",
+    "category": "configuração · CLIENT",
+    "page": "config.html#local-timeAccelerator",
+    "keywords": "jdte.timeAccelerator"
+  },
+  {
+    "name": "Processar todas as máquinas (padrão do modo um jogador)",
+    "category": "configuração · CLIENT",
+    "key": "timeAcceleratorAccelerateAllMachines",
+    "page": "config.html#local-timeAccelerator-timeAcceleratorAccelerateAllMachines",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerateAllMachines"
+  },
+  {
+    "name": "Duração da aceleração (padrão do modo um jogador)",
+    "category": "configuração · CLIENT",
+    "key": "timeAcceleratorAccelerationDurationSeconds",
+    "page": "config.html#local-timeAccelerator-timeAcceleratorAccelerationDurationSeconds",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerationDurationSeconds"
+  },
+  {
+    "name": "Entrada da Ferramenta multiuso do tempo",
+    "category": "configuração · CLIENT",
+    "page": "config.html#local-timeMultitool",
+    "keywords": "jdte.timeMultitool"
+  },
+  {
+    "name": "Atraso de pressionamento para mineração contínua (ms)",
+    "category": "configuração · CLIENT",
+    "key": "continuousMiningHoldDelayMillis",
+    "page": "config.html#local-timeMultitool-continuousMiningHoldDelayMillis",
+    "keywords": "jdte.timeMultitool.continuousMiningHoldDelayMillis"
+  },
+  {
+    "name": "Configurações de clones",
+    "category": "configuração · SERVER",
+    "page": "config.html#server-clones",
+    "keywords": "jdte.clones"
+  },
+  {
+    "name": "Total de clones por jogador",
+    "category": "configuração · SERVER",
+    "key": "maxClones",
+    "page": "config.html#server-clones-maxClones",
+    "keywords": "jdte.clones.maxClones"
+  },
+  {
+    "name": "Clones implantados por jogador",
+    "category": "configuração · SERVER",
+    "key": "maxDeployed",
+    "page": "config.html#server-clones-maxDeployed",
+    "keywords": "jdte.clones.maxDeployed"
+  },
+  {
+    "name": "Ações de clone por tick",
+    "category": "configuração · SERVER",
+    "key": "actionsPerTick",
+    "page": "config.html#server-clones-actionsPerTick",
+    "keywords": "jdte.clones.actionsPerTick"
+  },
+  {
+    "name": "Consumo de fluido da vida para suporte (mB/segundo)",
+    "category": "configuração · SERVER",
+    "key": "lifePerSecond",
+    "page": "config.html#server-clones-lifePerSecond",
+    "keywords": "jdte.clones.lifePerSecond"
+  },
+  {
+    "name": "Consumo de energia para suporte (FE/segundo)",
+    "category": "configuração · SERVER",
+    "key": "energyPerSecond",
+    "page": "config.html#server-clones-energyPerSecond",
+    "keywords": "jdte.clones.energyPerSecond"
+  },
+  {
+    "name": "Segundos sem suprimento antes do recolhimento",
+    "category": "configuração · SERVER",
+    "key": "recallSeconds",
+    "page": "config.html#server-clones-recallSeconds",
+    "keywords": "jdte.clones.recallSeconds"
+  }
+]

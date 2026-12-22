@@ -1,0 +1,1162 @@
+{
+  "common/upgrades": {
+    "title": "升級系統設定",
+    "options": {
+      "filterSlotsPerUpgrade": {
+        "name": "每項升級的過濾槽數",
+        "desc": "每張過濾升級卡增加的額外過濾槽數量"
+      },
+      "underclockEnergyMultiplier": {
+        "name": "降頻能耗倍率",
+        "desc": "降頻能耗倍率（0.2 = 原始值的 20%）"
+      },
+      "overclockEnergyMultiplier": {
+        "name": "超頻能耗倍率",
+        "desc": "超頻能耗倍率（3 = 原始值的 3 倍）"
+      },
+      "underclockTickSpeed": {
+        "name": "降頻刻速度",
+        "desc": "降頻刻速度（將機器鎖定為這個刻間隔）"
+      },
+      "overclockTickSpeed": {
+        "name": "超頻刻速度",
+        "desc": "超頻刻速度（將機器鎖定為這個刻間隔）"
+      },
+      "baseAreaRadius": {
+        "name": "基礎區域半徑",
+        "desc": "範圍升級的基礎區域半徑"
+      },
+      "baseAreaOffset": {
+        "name": "基礎區域偏移",
+        "desc": "範圍升級的基礎區域偏移"
+      }
+    }
+  },
+  "common/timeAccelerator": {
+    "title": "時間加速器設定",
+    "options": {
+      "timeAcceleratorBaseFluidCapacity": {
+        "name": "基礎流體容量",
+        "desc": "時間加速器的基礎流體容量（mB）"
+      },
+      "timeAcceleratorFluidCostMultiplier": {
+        "name": "流體消耗倍率",
+        "desc": "套用初級/高級/擴展等級的 1/2/5 倍成本之前，所適用的基礎時間流體消耗倍率。1.0 表示依 JDT 時間手杖 30 秒的消耗量換算。"
+      },
+      "basicTimeAcceleratorDefaultMultiplier": {
+        "name": "初級預設倍率",
+        "desc": "初級時間加速器的預設倍率"
+      },
+      "basicTimeAcceleratorOverclockMultiplier": {
+        "name": "初級超頻倍率",
+        "desc": "初級時間加速器的超頻倍率"
+      },
+      "advancedTimeAcceleratorEnergyCapacity": {
+        "name": "高級能量容量",
+        "desc": "高級時間加速器的能量容量"
+      },
+      "advancedTimeAcceleratorMaxMultiplier": {
+        "name": "高級最大倍率",
+        "desc": "高級時間加速器的最大可調整倍率"
+      },
+      "advancedTimeAcceleratorOverclockMultiplier": {
+        "name": "高級超頻倍率",
+        "desc": "高級時間加速器的超頻倍率"
+      },
+      "advancedTimeAcceleratorDefaultMultiplier": {
+        "name": "高級預設倍率",
+        "desc": "高級時間加速器的預設倍率"
+      },
+      "extendedTimeAcceleratorMaxMultiplier": {
+        "name": "擴展最大倍率",
+        "desc": "擴展高級時間加速器的最大可調整倍率"
+      },
+      "extendedTimeAcceleratorOverclockMultiplier": {
+        "name": "擴展超頻倍率",
+        "desc": "擴展高級時間加速器安裝超頻升級或創造升級後的倍率"
+      },
+      "timeAcceleratorMaxExecutionsPerTick": {
+        "name": "每刻執行上限",
+        "desc": "每個伺服器刻最多執行的受管理虛擬刻數；超出部分會繼續排隊，不受目前 MSPT 影響"
+      },
+      "timeAcceleratorMaxScannedBlocksPerTick": {
+        "name": "每刻掃描上限",
+        "desc": "每個伺服器刻最多掃描的隨機刻方塊位置數"
+      },
+      "timeAcceleratorMaxPendingTicks": {
+        "name": "待執行刻數上限",
+        "desc": "每個作用中目標最多保留的已付費虛擬刻數"
+      },
+      "timeAcceleratorExecutionBatchSize": {
+        "name": "執行批次",
+        "desc": "輪換至其他目標前，為目前目標執行的虛擬刻數"
+      },
+      "timeAcceleratorRandomRefreshInterval": {
+        "name": "隨機刻目標重新整理間隔",
+        "desc": "重新整理隨機刻方塊目標快取的間隔刻數"
+      },
+      "timeAcceleratorMachineRefreshInterval": {
+        "name": "機器目標重新整理間隔",
+        "desc": "重新整理方塊實體機器目標快取的間隔刻數"
+      },
+      "timeAcceleratorAE2Enabled": {
+        "name": "AE2 加速",
+        "desc": "允許裝有 AE 加速升級的時間加速器加速 AE2；JDTE-AE 附屬模組會啟用完整的 Grid 生命週期"
+      },
+      "timeAcceleratorEffectsEnabled": {
+        "name": "時間加速器視覺特效",
+        "desc": "啟用加速方塊上方的視覺覆蓋層實體。設為 false 可完全停用特效實體，並降低網路封包開銷。"
+      },
+      "ultimateTimeWandFluidCapacity": {
+        "name": "頂級時間手杖的時間流體容量",
+        "desc": "頂級時間手杖的時間流體容量（mB）"
+      },
+      "ultimateTimeWandEnergyCapacity": {
+        "name": "頂級時間手杖的能量容量",
+        "desc": "頂級時間手杖的 FE 容量"
+      },
+      "ultimateTimeWandDuration": {
+        "name": "頂級時間手杖的持續時間",
+        "desc": "頂級時間手杖的效果持續時間（刻）"
+      },
+      "ultimateTimeWandBaseCostMultiplier": {
+        "name": "頂級時間手杖的時間流體消耗倍率",
+        "desc": "頂級時間手杖的基礎時間流體消耗倍率"
+      },
+      "ultimateTimeWandEnergyCostMultiplier": {
+        "name": "頂級時間手杖的能量消耗倍率",
+        "desc": "頂級時間手杖的 FE 基礎消耗倍率"
+      },
+      "ultimateTimeWandFractionalFluidSettlement": {
+        "name": "保留頂級時間手杖的小數流體消耗",
+        "desc": "在結算之間保留頂級時間手杖的小數流體消耗"
+      }
+    }
+  },
+  "common/entityAccelerator": {
+    "title": "實體加速器",
+    "options": {
+      "advancedEnergyCapacity": {
+        "name": "高級儲能上限（FE）"
+      },
+      "extendedEnergyCapacity": {
+        "name": "擴展儲能上限（FE）"
+      },
+      "baseFluidCapacity": {
+        "name": "基礎儲罐容量（mB）"
+      },
+      "advancedDefaultMultiplier": {
+        "name": "高級預設倍率"
+      },
+      "advancedMaxMultiplier": {
+        "name": "高級倍率上限"
+      },
+      "advancedOverclockMultiplier": {
+        "name": "高級超頻倍率"
+      },
+      "extendedMaxMultiplier": {
+        "name": "擴展倍率上限"
+      },
+      "extendedOverclockMultiplier": {
+        "name": "擴展超頻倍率"
+      },
+      "fluidCostMultiplier": {
+        "name": "時間流體消耗倍率"
+      },
+      "advancedTierFluidCostMultiplier": {
+        "name": "高級流體消耗係數"
+      },
+      "extendedTierFluidCostMultiplier": {
+        "name": "擴展流體消耗係數"
+      },
+      "advancedMaxEntitiesPerTick": {
+        "name": "高級每刻最多處理的實體數"
+      },
+      "extendedMaxEntitiesPerTick": {
+        "name": "擴展每刻最多處理的實體數"
+      }
+    }
+  },
+  "common/timeFreezer": {
+    "title": "時間定格器設定",
+    "options": {
+      "fluidCapacity": {
+        "name": "時間流體容量",
+        "desc": "時間定格器與擴展時間定格器的時間流體槽容量（mB）"
+      },
+      "fluidPerTick": {
+        "name": "每刻時間流體消耗",
+        "desc": "定格時間與天氣時每刻消耗的時間流體"
+      },
+      "energyCapacity": {
+        "name": "能量容量",
+        "desc": "時間定格器與擴展時間定格器的 FE 容量"
+      },
+      "energyPerTick": {
+        "name": "每刻耗能",
+        "desc": "定格時間與天氣時每刻消耗的 FE"
+      }
+    }
+  },
+  "common/ultimatePortalGun": {
+    "title": "頂級傳送槍設定",
+    "options": {
+      "fluidCapacity": {
+        "name": "傳送流體容量",
+        "desc": "傳送流體罐容量（mB，預設 1000 B）"
+      },
+      "energyCapacity": {
+        "name": "能量容量",
+        "desc": "頂級傳送槍的 FE 容量"
+      },
+      "energyCost": {
+        "name": "每次傳送耗能",
+        "desc": "每次傳送消耗的 FE"
+      },
+      "teleportDimensionBlacklist": {
+        "name": "傳送維度黑名單",
+        "desc": "從傳送維度選擇清單中隱藏的維度（資源位置 ID）"
+      }
+    }
+  },
+  "common/bioCrusher": {
+    "title": "生物粉碎機設定",
+    "options": {
+      "bioCrusherFluidCapacity": {
+        "name": "流體容量",
+        "desc": "生物粉碎機基礎流體容量（mB）"
+      },
+      "bioCrusherEnergyCost": {
+        "name": "能量消耗",
+        "desc": "每次操作的基礎能量消耗"
+      },
+      "bioCrusherBaseRadius": {
+        "name": "基礎半徑",
+        "desc": "生物粉碎機基礎搜尋半徑"
+      },
+      "experienceFluidPerPoint": {
+        "name": "每點經驗流體量",
+        "desc": "實體實際掉落的每點經驗可轉換為多少 mB 經驗流體"
+      },
+      "bioCrusherOutputSlotsPerCapacityUpgradeMultiplier": {
+        "name": "容量升級槽位倍率",
+        "desc": "每張容量升級開啟的輸出槽位數量倍率（基礎 9 格，預設 2 倍即每張 +18 格）"
+      },
+      "bioCrusherBaseDamage": {
+        "name": "基礎傷害",
+        "desc": "生物粉碎機基礎傷害"
+      },
+      "bioCrusherProcessTime": {
+        "name": "處理時間",
+        "desc": "處理時間（tick）"
+      },
+      "respectDamageRestrictions": {
+        "name": "遵守傷害限制",
+        "desc": "假玩家攻擊後，實體仍存活時不再強制擊殺。預設關閉。"
+      },
+      "allowDestroyChaosGuardianCrystals": {
+        "name": "允許破壞混沌守衛水晶",
+        "desc": "允許生物粉碎機自動破壞龍之研究的外層混沌守衛水晶。預設關閉。"
+      },
+      "allowInstantKillChaosGuardian": {
+        "name": "允許秒殺混沌守衛",
+        "desc": "允許生物粉碎機使用歸因於假玩家的傷害，秒殺龍之研究的混沌守衛。預設關閉。"
+      },
+      "lootingExtraDropChance": {
+        "name": "掠奪額外掉落機率",
+        "desc": "每級掠奪的額外掉落機率（0.5 = 50%）"
+      },
+      "advancedBioCrusherEnergyCapacity": {
+        "name": "高級能量容量",
+        "desc": "高級生物粉碎機能量容量"
+      },
+      "extendedBioCrusherEnergyCapacity": {
+        "name": "擴展能量容量",
+        "desc": "擴展生物粉碎機能量容量"
+      },
+      "advancedBioCrusherMaxEntities": {
+        "name": "高級最大實體數",
+        "desc": "每 tick 處理的最大實體數（高級）"
+      },
+      "extendedBioCrusherMaxEntities": {
+        "name": "擴展最大實體數",
+        "desc": "每 tick 處理的最大實體數（擴展）"
+      }
+    }
+  },
+  "common/lifeExtractor": {
+    "title": "生命提取器設定",
+    "options": {
+      "fluidPerHealth": {
+        "name": "每點目前生命值產量",
+        "desc": "實體每點目前生命值的基礎生命流體量（mB，預設 0.1；機器最終會套用 5 倍產量倍率）"
+      },
+      "highHealthLossPercent": {
+        "name": "高生命值邊際損耗",
+        "desc": "超過前 100 點生命值後，每個 100 點生命值區間的單位產率衰減幅度（%，預設 10）"
+      }
+    }
+  },
+  "common/lootFabricator": {
+    "title": "戰利品製造機設定",
+    "options": {
+      "recipeGenerationEnabled": {
+        "name": "啟用配方生成",
+        "desc": "關閉後，不再生成戰利品製造機的動態 JEI 配方；機器仍可正常使用。"
+      },
+      "lifeFluidCostV2": {
+        "name": "生命流體消耗",
+        "desc": "每次成功製造戰利品所消耗的生命流體量（mB）"
+      },
+      "baseTimeFluidCost": {
+        "name": "基礎時間流體消耗",
+        "desc": "每次成功製造戰利品的基礎時間流體消耗單位，每個單位為 0.2 mB。機器速度越快，消耗單位會按整數倍提高；不足 1 mB 的成本會跨批次累計。"
+      },
+      "lootingFluidCostIncreasePercent": {
+        "name": "掠奪流體消耗增加",
+        "desc": "戰利品製造機每張掠奪升級所額外增加的生命流體與時間流體消耗百分比"
+      }
+    }
+  },
+  "common/mineralExtractor": {
+    "title": "礦物提取機設定",
+    "options": {
+      "energyCapacity": {
+        "name": "能量容量"
+      },
+      "fluidCapacity": {
+        "name": "經驗/時間流體容量"
+      },
+      "energyPerCycle": {
+        "name": "每批能量消耗"
+      },
+      "experienceFluidPerCycle": {
+        "name": "每批幸運流體消耗",
+        "desc": "每個獲得幸運增產的批次所消耗的可選流體量；不供應時仍可正常生產。設為 0 時可免費獲得幸運加成。"
+      },
+      "timeFluidPerAcceleratedCycle": {
+        "name": "每個額外加速批次的時間流體消耗",
+        "desc": "僅超出基礎 1x 的額外批次會消耗此流體，基礎批次不會消耗。設為 0 時，加速不消耗流體。"
+      },
+      "fortuneBonusPercent": {
+        "name": "幸運產率加成"
+      },
+      "processTicks": {
+        "name": "基礎處理時間"
+      },
+      "settlementInterval": {
+        "name": "結算間隔"
+      },
+      "defaultMultiplier": {
+        "name": "預設速度倍率"
+      },
+      "maxMultiplier": {
+        "name": "一般最大速度倍率"
+      },
+      "overclockMaxMultiplier": {
+        "name": "超頻最大速度倍率"
+      },
+      "maxCyclesPerSettlement": {
+        "name": "單次最大結算批次"
+      },
+      "maxPendingWork": {
+        "name": "最大待處理工作量"
+      }
+    }
+  },
+  "common/senderReceiver": {
+    "title": "發送器/接收器設定",
+    "options": {
+      "senderStorageSlots": {
+        "name": "儲存槽位",
+        "desc": "物品放置器/接收器的內部儲存槽位數"
+      },
+      "advancedItemSenderEnergyCapacity": {
+        "name": "高級物品能量容量",
+        "desc": "高級物品放置器的能量容量"
+      },
+      "advancedItemSenderEnergyCost": {
+        "name": "高級物品能量消耗",
+        "desc": "高級物品放置器每次操作的能量消耗"
+      },
+      "extendedItemSenderEnergyCapacity": {
+        "name": "擴展物品能量容量",
+        "desc": "擴展物品放置器的能量容量"
+      },
+      "advancedFluidSenderEnergyCapacity": {
+        "name": "高級流體能量容量",
+        "desc": "高級流體發送器的能量容量"
+      },
+      "advancedFluidSenderEnergyCost": {
+        "name": "高級流體能量消耗",
+        "desc": "高級流體發送器每次操作的能量消耗"
+      },
+      "extendedFluidSenderEnergyCapacity": {
+        "name": "擴展流體能量容量",
+        "desc": "擴展流體發送器的能量容量"
+      },
+      "fluidSenderFluidCapacity": {
+        "name": "流體容量",
+        "desc": "流體發送器/接收器的基礎流體容量（mB）"
+      },
+      "fluidSenderUnlimitedTransfer": {
+        "name": "流體發送器無限批次",
+        "desc": "流體發送器每次操作會發送內部全部可用流體，不受一般與超頻批次上限的限制"
+      },
+      "autoIoItemTransferRate": {
+        "name": "自動 I/O 物品批次",
+        "desc": "每個方向每次自動 I/O 操作最多傳輸的物品數量"
+      },
+      "autoIoFluidTransferRate": {
+        "name": "自動 I/O 流體批次",
+        "desc": "每個方向每次自動 I/O 操作最多傳輸的流體量（mB）"
+      },
+      "senderReceiverItemTransferRate": {
+        "name": "物品傳輸批次",
+        "desc": "未安裝超頻升級時，發送器/接收器每次操作最多傳輸的物品數量"
+      },
+      "senderReceiverOverclockItemTransferRate": {
+        "name": "超頻物品批次",
+        "desc": "安裝超頻升級或創造升級時，發送器/接收器每次操作最多傳輸的物品數量"
+      },
+      "senderReceiverFluidTransferRate": {
+        "name": "流體傳輸批次",
+        "desc": "未安裝超頻升級時，發送器/接收器每次操作最多傳輸的流體量（mB）"
+      },
+      "senderReceiverOverclockFluidTransferRate": {
+        "name": "超頻流體批次",
+        "desc": "安裝超頻升級或創造升級時，發送器/接收器每次操作最多傳輸的流體量（mB）"
+      },
+      "transferFailureBackoffStart": {
+        "name": "閒置重試初始間隔",
+        "desc": "傳輸未移動任何內容後的初始重試間隔（刻）"
+      },
+      "transferFailureBackoffMax": {
+        "name": "閒置重試最大間隔",
+        "desc": "持續閒置時的最大重試間隔（刻）"
+      }
+    }
+  },
+  "common/advancedItemCollector": {
+    "title": "高級物品拾取器設定",
+    "options": {
+      "preDrainEnabled": {
+        "name": "破壞前超大堆疊直接傳輸",
+        "desc": "在破壞方塊、生成掉落實體之前，直接轉移容器中的超大堆疊"
+      },
+      "preDrainThreshold": {
+        "name": "破壞前直接傳輸閾值",
+        "desc": "當來源容器的單一槽位達到此物品數量時，即啟用破壞前直接傳輸"
+      },
+      "meDirectTransferEnabled": {
+        "name": "ME 網路直接傳輸",
+        "desc": "當 ME 介面的一般物品能力無法完整接收掉落物時，直接寫入 AE2 ME 儲存"
+      },
+      "existingItemScanEnabled": {
+        "name": "收集既有掉落物",
+        "desc": "定期收集設定範圍內已經存在的掉落實體"
+      },
+      "existingItemScanInterval": {
+        "name": "既有掉落物掃描間隔",
+        "desc": "每台拾取器兩次既有掉落物掃描之間的最小刻數"
+      },
+      "existingItemScanLimit": {
+        "name": "既有掉落物掃描上限",
+        "desc": "每台拾取器單次掃描最多處理的既有掉落實體數量"
+      }
+    }
+  },
+  "common/entitySuppressor": {
+    "title": "實體抑制器",
+    "options": {
+      "energyCapacity": {
+        "name": "能量容量"
+      },
+      "energyPerTick": {
+        "name": "每運作 Tick 耗能"
+      },
+      "protectNamed": {
+        "name": "保護命名實體"
+      },
+      "protectTamed": {
+        "name": "保護已馴服實體"
+      },
+      "protectBosses": {
+        "name": "保護 Boss 實體"
+      },
+      "removeExistingEntities": {
+        "name": "清除現有相符實體",
+        "desc": "在方塊實體模式啟用期間，定期移除符合條件的現有實體"
+      }
+    }
+  },
+  "common/rangeBlocker": {
+    "title": "範圍屏蔽器",
+    "options": {
+      "energyCapacity": {
+        "name": "能量容量"
+      },
+      "containmentEnergyPerTick": {
+        "name": "圍困模式每個工作刻耗能"
+      },
+      "demagnetizationEnergyPerTick": {
+        "name": "退磁模式每個工作刻耗能",
+        "desc": "退磁模式每個運作刻所消耗的 FE"
+      },
+      "silenceEnergyPerTick": {
+        "name": "消音模式每刻耗能",
+        "desc": "消音模式啟用期間每刻消耗的 FE"
+      },
+      "protectNamed": {
+        "name": "保護已命名實體"
+      },
+      "protectTamed": {
+        "name": "保護已馴服實體"
+      },
+      "protectBosses": {
+        "name": "保護 Boss 實體"
+      },
+      "mekanismIntegration": {
+        "name": "Mekanism 退磁相容",
+        "desc": "讓 Mekanism 的 MekaSuit 磁力吸引效果受退磁力場約束"
+      },
+      "containProjectiles": {
+        "name": "圍困非玩家投射物",
+        "desc": "在非玩家投射物越過圍困力場邊界之前將其摧毀"
+      },
+      "containOwnerlessProjectiles": {
+        "name": "圍困無主投射物",
+        "desc": "圍困沒有所有者的投射物，包括未提供所有者資訊的模組投射物"
+      },
+      "containProjectileExplosions": {
+        "name": "限制投射物爆炸影響範圍",
+        "desc": "防止受圍困的投射物所引發的爆炸影響力場外的方塊與實體"
+      }
+    }
+  },
+  "common/repairTalisman": {
+    "title": "修復護符設定",
+    "options": {
+      "amountPerCycle": {
+        "name": "每週期修復耐久",
+        "desc": "背包中攜帶修復護符時，每個修復週期為每件受損物品所修復的耐久度點數"
+      },
+      "cycleInterval": {
+        "name": "修復週期（刻）",
+        "desc": "兩次修復之間的間隔刻數；設為 0 時護符失效"
+      },
+      "energyPerDurability": {
+        "name": "每點耐久度的 FE 費用",
+        "desc": "每修復 1 點耐久度時，從玩家背包中已充能的能量物品抽取的 FE；設為 0 時免費修復"
+      }
+    }
+  },
+  "common/aeOutput": {
+    "title": "AE 返回升級設定",
+    "options": {
+      "returnInterval": {
+        "name": "返回間隔（刻）",
+        "desc": "安裝 AE 返回升級的機器兩次向 AE 回流產物之間的間隔刻數"
+      }
+    }
+  },
+  "common/factoryPacker": {
+    "title": "工廠打包機",
+    "options": {
+      "energyCapacity": {
+        "name": "能量容量"
+      },
+      "baseRadius": {
+        "name": "基礎範圍半徑",
+        "desc": "工廠打包機的基礎 X/Y/Z 半徑；範圍升級會使此半徑乘以二的冪次"
+      },
+      "energyPerBlock": {
+        "name": "每個打包方塊耗能",
+        "desc": "每捕獲一個非空氣方塊所消耗的 FE"
+      },
+      "blocksPerTick": {
+        "name": "每 Tick 操作數量",
+        "desc": "每個伺服器 tick 最多可執行的捕獲、剪切、放置或更新操作數量；超頻升級與創造升級則可使用此預算的四倍"
+      },
+      "sourceChangeRetries": {
+        "name": "來源區域變化重新捕獲次數",
+        "desc": "打包期間來源拓撲改變時，重新捕獲嘗試次數的上限"
+      },
+      "maxAxis": {
+        "name": "單軸最大長度",
+        "desc": "每軸的硬性安全上限；低於 65 的舊版數值會校正為新的預設值"
+      },
+      "maxVolume": {
+        "name": "最大範圍體積",
+        "desc": "所選範圍體積的硬性安全上限；低於 65536 的舊版數值會校正為新的預設值"
+      },
+      "maxCompressedBytes": {
+        "name": "包裹最大壓縮位元組數"
+      },
+      "maxUncompressedBytes": {
+        "name": "包裹最大載入位元組數"
+      },
+      "previewMaxBlocks": {
+        "name": "最大預覽方塊數",
+        "desc": "手持包裹進行結構預覽時，傳送給單一用戶端的最多方塊位置數量"
+      },
+      "maxEntities": {
+        "name": "最大打包根實體數",
+        "desc": "單一包裹可儲存的最大根實體數量，包含其乘客樹在內"
+      },
+      "energyPerEntity": {
+        "name": "每個打包實體耗能"
+      },
+      "moveEntities": {
+        "name": "搬運實體"
+      },
+      "moveScheduledTicks": {
+        "name": "搬運排程 Tick"
+      },
+      "remapInternalLinks": {
+        "name": "重寫內部座標連結",
+        "desc": "重新定位已識別且指向打包區域內部的絕對方塊位置"
+      },
+      "useModMoveStrategies": {
+        "name": "使用模組移動策略",
+        "desc": "在可用時使用模組公開的移動策略，包括 AE2 的方塊實體移動掛鉤"
+      },
+      "chatNotifications": {
+        "name": "向聊天欄發送操作訊息",
+        "desc": "將操作階段、重試、詳細的來源變化及結果傳送到發起玩家的聊天欄"
+      }
+    }
+  },
+  "common/advancedPotionBrewer": {
+    "title": "高級煉藥機",
+    "options": {
+      "rejectPatternProviderFuelInput": {
+        "name": "拒絕 ME 樣板供應器向燃料槽輸入",
+        "desc": "拒絕相鄰的 AE2 合成樣板供應器將烈焰粉插入燃料槽"
+      },
+      "energyPerBlazePowder": {
+        "name": "能量燃料費用（FE/每份烈焰粉）",
+        "desc": "安裝能量釀造升級後，每購買一次相當於一份烈焰粉的燃料充能（20 次釀造）所消耗的 FE；設為 0 則能量燃料免費"
+      }
+    }
+  },
+  "common/crystalIncubator": {
+    "title": "水晶培育機",
+    "options": {
+      "fluidCapacity": {
+        "name": "時間流體容量"
+      },
+      "energyCapacity": {
+        "name": "能量容量"
+      },
+      "energyCostMultiplier": {
+        "name": "能量消耗倍率",
+        "desc": "套用於與 JDT 時間手杖等效的 FE 使用量的倍率"
+      },
+      "maxMultiplier": {
+        "name": "最大可調催生倍率"
+      },
+      "overclockMultiplier": {
+        "name": "超頻催生倍率"
+      },
+      "fluidCostMultiplier": {
+        "name": "時間流體消耗倍率",
+        "desc": "套用於與 JDT 時間手杖等效的流體使用量的倍率"
+      },
+      "regularGrowthAcceleratorsAt8x": {
+        "name": "8x 時等效的 AE2 晶體催生器數量",
+        "desc": "8x 時用於普通母岩方塊的等效 AE2 晶體催生器數量；每個等效催生器每 10 刻呼叫一次 randomTick"
+      },
+      "scanBatchSize": {
+        "name": "範圍掃描批次"
+      },
+      "cacheRefreshInterval": {
+        "name": "母岩快取重新整理間隔"
+      },
+      "motherBatchSize": {
+        "name": "每刻處理的母岩數量"
+      },
+      "growthOperationsPerTick": {
+        "name": "每刻最大催生操作數"
+      },
+      "harvestOperationsPerTick": {
+        "name": "每刻最大回收操作數"
+      },
+      "dynaGrowthAttempts": {
+        "name": "每塊 Just Dyna Things 母岩的催生嘗試次數"
+      }
+    }
+  },
+  "common/greenhouse": {
+    "title": "溫室",
+    "options": {
+      "recipeGenerationEnabled": {
+        "name": "啟用配方生成",
+        "desc": "關閉後，不再生成溫室與大型溫室的動態 JEI 配方；資料包配方仍可使用。"
+      },
+      "fluidCapacity": {
+        "name": "流體容量"
+      },
+      "energyCapacity": {
+        "name": "能量容量"
+      },
+      "baseMultiplier": {
+        "name": "1 倍速生長工作量"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "預設速度倍率"
+      },
+      "maxSpeedMultiplier": {
+        "name": "最大速度倍率"
+      },
+      "overclockMaxSpeedMultiplier": {
+        "name": "超頻最大速度倍率"
+      },
+      "fluidCostDivisor": {
+        "name": "配方流體消耗除數"
+      },
+      "settlementInterval": {
+        "name": "批次結算間隔",
+        "desc": "批次生產結算之間相隔的刻數"
+      },
+      "defaultGrowthWork": {
+        "name": "每次收穫的預設生長工作量"
+      },
+      "energyPerHarvestV2": {
+        "name": "每次收穫能耗"
+      },
+      "mysticalBaseFluidCost": {
+        "name": "神秘農業基礎流體成本",
+        "desc": "神秘農業的時間流體成本，是此數值乘以作物階級的平方"
+      },
+      "mysticalTierGrowthPercent": {
+        "name": "神秘農業各階生長工作量增幅百分比",
+        "desc": "神秘農業作物高於階級 1 後，每提升一個階級時，生長工作量的增加百分比"
+      },
+      "genericFluidCost": {
+        "name": "通用作物流體成本"
+      },
+      "maxHarvestsPerSettlementV2": {
+        "name": "每次結算的最大收穫次數"
+      },
+      "maxPendingWork": {
+        "name": "每個種子槽位最大待結算工作量",
+        "desc": "每個溫室種植槽位可儲存的最大待結算工作量"
+      },
+      "eventOutputItemBudget": {
+        "name": "每個相鄰容器每刻自動輸出物品上限",
+        "desc": "每個真實伺服器刻，單座溫室最多可推送至單一相鄰物品處理器的物品數量"
+      },
+      "eventOutputTypeBudget": {
+        "name": "每個相鄰容器每刻自動輸出物品種類上限",
+        "desc": "每個真實伺服器刻，單座溫室最多可提供給單一相鄰物品處理器的不同物品種類數量"
+      },
+      "dynamicHarvestCallsPerTick": {
+        "name": "每刻動態收穫提供器呼叫上限",
+        "desc": "每個真實伺服器刻，由單座溫室共用的精確動態收穫提供器呼叫次數上限"
+      }
+    }
+  },
+  "common/lifeSynthesisVat": {
+    "title": "生命合成艙",
+    "options": {
+      "energyCapacity": {
+        "name": "能量容量"
+      },
+      "fluidCapacity": {
+        "name": "流體罐容量"
+      },
+      "baseWorkRate": {
+        "name": "基礎培養速率",
+        "desc": "每經過一個 tick，每單位速度倍率所累積的培養工作量"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "預設速度倍率"
+      },
+      "maxSpeedMultiplier": {
+        "name": "最大速度倍率"
+      },
+      "overclockMaxSpeedMultiplier": {
+        "name": "超頻最大速度倍率"
+      },
+      "settlementInterval": {
+        "name": "批次結算間隔",
+        "desc": "批次生產結算之間相隔的 tick 數"
+      },
+      "timeFluidPerBatch": {
+        "name": "加速批次時間流體消耗",
+        "desc": "處於加速狀態時，每完成一個批次所消耗的時間流體（0 表示停用加速）"
+      },
+      "pendingLifeFluidCap": {
+        "name": "待蒸餾生命流體上限",
+        "desc": "待蒸餾（尚未蒸餾）的生命流體積壓上限，以 mB 為單位"
+      },
+      "maxBatchesPerSettlement": {
+        "name": "每次結算最大批次數",
+        "desc": "每次結算最多處理的已完成批次數量"
+      }
+    }
+  },
+  "common/bioFactory": {
+    "title": "生物工廠",
+    "options": {
+      "recipeGenerationEnabled": {
+        "name": "啟用配方生成",
+        "desc": "關閉後，不再生成生物工廠的動態 JEI 配方；資料包配方仍可使用。"
+      },
+      "fluidCapacity": {
+        "name": "流體槽容量"
+      },
+      "energyCapacity": {
+        "name": "能量容量"
+      },
+      "energyPerCycle": {
+        "name": "預設單次能耗"
+      },
+      "baseProcessTicks": {
+        "name": "預設生產週期"
+      },
+      "settlementInterval": {
+        "name": "批次結算間隔",
+        "desc": "輕量生產結算之間的間隔刻數"
+      },
+      "timeFluidPerCycle": {
+        "name": "加速週期的時間流體消耗"
+      },
+      "maxSpeedMultiplier": {
+        "name": "最大速度倍率"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "預設速度倍率"
+      },
+      "overclockMaxSpeedMultiplier": {
+        "name": "超頻最大速度倍率"
+      },
+      "lifeFluidPerCycle": {
+        "name": "增產週期的生命流體消耗"
+      },
+      "lifeYieldMultiplier": {
+        "name": "生命流體產量倍率"
+      },
+      "processFluidPerCycle": {
+        "name": "資源蜜蜂最低開花流體（不消耗）",
+        "desc": "資源蜜蜂所需的最低開花流體；此流體為可重複使用的催化劑，不會被消耗"
+      },
+      "externalTimeFluidCostMultiplier": {
+        "name": "外部配方時間流體消耗倍率"
+      },
+      "externalLifeFluidCostMultiplier": {
+        "name": "外部配方生命流體消耗倍率"
+      }
+    }
+  },
+  "common/lifeBreeder": {
+    "title": "生命繁育器",
+    "options": {
+      "energyCapacity": {
+        "name": "能量容量"
+      },
+      "fluidCapacity": {
+        "name": "生命流體容量"
+      },
+      "breedEnergyCost": {
+        "name": "每次繁殖耗能"
+      },
+      "breedFluidCost": {
+        "name": "每次繁殖生命流體消耗"
+      },
+      "energyPerGrowthTick": {
+        "name": "每個生物刻耗能",
+        "desc": "每跳過一刻的生物年齡或繁殖冷卻時間所消耗的 FE"
+      },
+      "growthTicksPerMb": {
+        "name": "每 mB 加速的生物刻數",
+        "desc": "每 mB 生命流體可跳過的生物年齡或冷卻刻數"
+      },
+      "fluidCostMultiplierV3": {
+        "name": "生命流體消耗倍率",
+        "desc": "將生物時間換算為生命流體後所套用的倍率"
+      },
+      "breedingCooldownTicks": {
+        "name": "繁殖成本換算時間",
+        "desc": "用於計算完成一次繁殖操作所需成本的生物時間；原版動物與村民使用 6000 刻"
+      },
+      "processingInterval": {
+        "name": "處理間隔",
+        "desc": "有限區域的處理週期之間的間隔刻數"
+      },
+      "maxEntitiesInspected": {
+        "name": "每輪最大檢查實體數"
+      },
+      "maxPairsPerCycle": {
+        "name": "每輪最大繁殖對數"
+      },
+      "maxAnimalsGrownPerCycle": {
+        "name": "每輪最大成長加速數量"
+      },
+      "maxAnimalsPerType": {
+        "name": "每類生物數量上限",
+        "desc": "當某類生物的數量達到此值時，暫停該類生物的繁殖；設為 0 可停用密度防護機制"
+      },
+      "maxDropsCollectedPerCycle": {
+        "name": "每輪最大回收掉落物數"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "預設速度倍率"
+      },
+      "maxSpeedMultiplier": {
+        "name": "最大速度倍率"
+      }
+    }
+  },
+  "common/gelGenerator": {
+    "title": "凝膠產生器設定",
+    "options": {
+      "gelGeneratorInputSlots": {
+        "name": "輸入槽位",
+        "desc": "輸入槽位數量"
+      },
+      "gelGeneratorOutputSlots": {
+        "name": "輸出槽位",
+        "desc": "輸出槽位數量"
+      },
+      "gelGeneratorFluidCapacity": {
+        "name": "流體容量",
+        "desc": "基礎流體容量（mB）"
+      },
+      "gelGeneratorEnergyCapacity": {
+        "name": "能量容量",
+        "desc": "基礎能量容量"
+      },
+      "gelGeneratorFluidConversionAmount": {
+        "name": "流體轉換量",
+        "desc": "每次操作的流體轉換量（mB）"
+      },
+      "gelGeneratorFuelUsesPerItem": {
+        "name": "每物品燃料次數",
+        "desc": "每個食物物品的使用次數"
+      },
+      "gelGeneratorEnergyCost": {
+        "name": "能量消耗",
+        "desc": "每次轉換的基礎能量消耗"
+      }
+    }
+  },
+  "common/generatorUpgrade": {
+    "title": "發電機升級設定",
+    "options": {
+      "generatorUpgradeEnergyMultiplier": {
+        "name": "能量倍率",
+        "desc": "發電機升級的能量輸出倍率"
+      },
+      "generatorUpgradeFluidCost": {
+        "name": "流體消耗",
+        "desc": "發電機升級每 tick 的流體消耗（mB）"
+      }
+    }
+  },
+  "common/upgradeItems": {
+    "title": "升級物品設定",
+    "options": {
+      "maxSharpnessUpgrades": {
+        "name": "最大鋒利升級數",
+        "desc": "可堆疊的最大鋒利升級數量"
+      },
+      "sharpnessDamagePerUpgrade": {
+        "name": "每升級傷害",
+        "desc": "每個鋒利升級增加的傷害"
+      },
+      "maxLootingUpgrades": {
+        "name": "最大掠奪升級數",
+        "desc": "可堆疊的最大掠奪升級數量"
+      }
+    }
+  },
+  "common/advancedEnergyTransmitter": {
+    "title": "高級能量傳輸器設定",
+    "options": {
+      "energyCapacity": {
+        "name": "能量容量（FE）",
+        "desc": "內部能量緩衝大小（FE）"
+      },
+      "baseTickDelay": {
+        "name": "基礎工作間隔",
+        "desc": "兩次傳輸操作之間的基礎 tick 間隔"
+      },
+      "targetRefreshInterval": {
+        "name": "目標快取重新整理間隔",
+        "desc": "完成一次目標掃描後，到啟動下一次分批掃描之間的 tick 間隔"
+      },
+      "scanBlocksPerTick": {
+        "name": "每 tick 掃描方塊數",
+        "desc": "重建目標快取時，每個伺服器端 tick 最多檢查的方塊位置數量"
+      },
+      "maxTargetsPerTick": {
+        "name": "每次最大嘗試目標數",
+        "desc": "每次傳輸最多檢查的快取目標數，已滿或失效的目標同樣計入預算"
+      },
+      "maxTransferPerTarget": {
+        "name": "單一目標傳輸上限（FE）",
+        "desc": "每次操作傳送給單一目標的最大 FE；0 表示不限制"
+      },
+      "transferBudgetPerTick": {
+        "name": "每次總傳輸預算（FE）",
+        "desc": "超頻倍率生效前，每次操作最多可向所有目標傳送的 FE 總量"
+      },
+      "overclockTransferMultiplier": {
+        "name": "超頻傳輸倍率",
+        "desc": "安裝超頻升級後，總傳輸預算與 ME 取電預算的倍率"
+      },
+      "meExtractionLimitPerTick": {
+        "name": "每次 ME 取電上限（FE）",
+        "desc": "超頻倍率生效前，每次操作最多可從應用通量 ME 能源儲存提取的 FE；0 表示停用"
+      },
+      "excludeTransmitters": {
+        "name": "排除其他高級能量傳輸器",
+        "desc": "避免高級能量傳輸器之間形成互相充電的循環"
+      },
+      "showParticlesByDefault": {
+        "name": "預設顯示粒子",
+        "desc": "新放置的傳輸器是否預設顯示粒子效果"
+      },
+      "maxParticleTargetsPerTick": {
+        "name": "每次最大粒子目標數",
+        "desc": "每次傳輸最多為多少個成功目標各生成一個粒子"
+      },
+      "playerChargeMaxItemsPerTick": {
+        "name": "每次最大玩家裝備數",
+        "desc": "每次操作最多檢查多少件綁定玩家的快捷欄、護甲、副手與飾品裝備"
+      },
+      "playerChargeMaxCallsPerItem": {
+        "name": "每件裝備最大充能呼叫次數",
+        "desc": "為相容於單次接收限流的裝備，每件裝備每次操作允許的最大充能呼叫次數"
+      }
+    }
+  },
+  "common/infusion": {
+    "title": "灌注機設定",
+    "options": {
+      "spawnEggModBlacklist": {
+        "name": "生怪蛋模組黑名單",
+        "desc": "模組 ID（如 \"occultism\"），其生怪蛋不參與灌注機的動態生怪蛋配方生成；也接受完整的物品/實體 ID"
+      }
+    }
+  },
+  "common/solarPanel": {
+    "title": "分級太陽能板設定",
+    "options": {
+      "concentratedGeneration": {
+        "name": "聚能太陽能板發電量"
+      },
+      "concentratedCapacity": {
+        "name": "聚能太陽能板容量"
+      },
+      "singularityGeneration": {
+        "name": "奇點太陽能板發電量"
+      },
+      "singularityCapacity": {
+        "name": "奇點太陽能板容量"
+      },
+      "stellarFusionGeneration": {
+        "name": "恆星核融合太陽能板發電量"
+      },
+      "stellarFusionCapacity": {
+        "name": "恆星核融合太陽能板容量"
+      },
+      "dimensionalCollapseGeneration": {
+        "name": "維度坍縮太陽能板發電量"
+      },
+      "dimensionalCollapseCapacity": {
+        "name": "維度坍縮太陽能板容量"
+      }
+    }
+  },
+  "common/content": {
+    "title": "內容可用性",
+    "options": {
+      "disabledBlocks": {
+        "name": "停用方塊",
+        "desc": "填寫要停用的方塊 ID 或目錄前綴；省略命名空間時預設為 jdte。"
+      },
+      "disabledRecipes": {
+        "name": "停用配方",
+        "desc": "填寫要停用的配方 ID 或目錄前綴；省略命名空間時預設為 jdte，填寫 greenhouse 也會比對 greenhouse/wheat 等後代配方。"
+      },
+      "timeAcceleratorEnabled": {
+        "name": "啟用時間加速器",
+        "desc": "關閉後，初級時間加速器、高級時間加速器與擴展高級時間加速器仍會保留註冊 ID 以相容存檔，但無法放置、開啟或運作。"
+      },
+      "timeFreezerEnabled": {
+        "name": "啟用時間定格器",
+        "desc": "關閉後，時間定格器與擴展時間定格器仍會保留註冊 ID 以相容存檔，但無法放置、開啟或運作。"
+      },
+      "showFumoDolls": {
+        "name": "顯示玩偶",
+        "desc": "在創造物品欄、創造模式搜尋和 JEI 中顯示星野玩偶、雲遊玩玩偶與麥淇淋玩偶，預設關閉。修改後需要重新進入世界。"
+      }
+    }
+  },
+  "server/timeAccelerator": {
+    "title": "伺服器時間加速器設定",
+    "options": {
+      "timeAcceleratorAccelerateAllMachines": {
+        "name": "一次排程處理所有機器",
+        "desc": "以伺服器端為準的選項。一次排程即處理所有已發現的機器，可能造成伺服器卡頓；世界運作期間為唯讀。",
+        "tooltip": "以伺服器端為準的選項。開啟後，會在一次排程中處理所有已發現的機器，機器較多時可能造成伺服器卡頓；世界運作期間為唯讀。獨立或遠端伺服器的管理員必須先停止伺服器，再編輯 world/serverconfig/jdte/time-accelerator-server.toml，並重新啟動伺服器以載入修改。"
+      },
+      "timeAcceleratorAccelerationDurationSeconds": {
+        "name": "加速持續時間（秒）",
+        "desc": "以伺服器端為準的單次加速持續時間，範圍為 1-60 秒；世界運作期間為唯讀，並在伺服器啟動時從伺服器設定載入。",
+        "tooltip": "以伺服器端為準的單次加速持續時間，範圍為 1-60 秒；世界運作期間為唯讀。獨立或遠端伺服器的管理員必須先停止伺服器，再編輯 world/serverconfig/jdte/time-accelerator-server.toml，並重新啟動伺服器以載入修改。"
+      }
+    }
+  },
+  "local/timeAccelerator": {
+    "title": "本機單人遊戲時間加速器預設值",
+    "options": {
+      "timeAcceleratorAccelerateAllMachines": {
+        "name": "一次排程處理所有機器（單人預設值）",
+        "desc": "本機單人遊戲中，一次排程處理所有已發現機器的預設值。",
+        "tooltip": "可在主選單編輯，僅在單人遊戲的內建伺服器啟動時套用。處理所有已發現的機器可能會造成伺服器卡頓；進入世界後即為唯讀，且絕不會修改獨立伺服器或遠端多人伺服器。"
+      },
+      "timeAcceleratorAccelerationDurationSeconds": {
+        "name": "加速持續時間（單人預設值）",
+        "desc": "本機單人遊戲的加速持續時間預設值，範圍為 1-60 秒。",
+        "tooltip": "可在主選單中於 1-60 秒範圍內編輯，並在下次單人遊戲的內建伺服器啟動時套用；進入世界後即為唯讀，且絕不會修改獨立伺服器或遠端多人伺服器。"
+      }
+    }
+  },
+  "local/timeMultitool": {
+    "title": "多功能時間工具輸入設定",
+    "options": {
+      "continuousMiningHoldDelayMillis": {
+        "name": "連續挖掘長按延遲（毫秒）",
+        "desc": "按住攻擊鍵達到此時間長度後，即可繼續挖掘其他方塊；預設 250 毫秒。",
+        "tooltip": "短按時會保持在首次瞄準的方塊。可設為 200 或 300 毫秒，設為 0 則關閉延遲；放開攻擊鍵後即重設。"
+      }
+    }
+  },
+  "server/clones": {
+    "title": "複製體設定",
+    "options": {
+      "maxClones": {
+        "name": "每人複製體總上限"
+      },
+      "maxDeployed": {
+        "name": "每人部署上限"
+      },
+      "actionsPerTick": {
+        "name": "每刻複製體動作預算"
+      },
+      "lifePerSecond": {
+        "name": "生命流體消耗（mB/秒）"
+      },
+      "energyPerSecond": {
+        "name": "維生能耗（FE/秒）"
+      },
+      "recallSeconds": {
+        "name": "斷供後召回等待秒數"
+      }
+    }
+  }
+}

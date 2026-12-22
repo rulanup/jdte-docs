@@ -24,7 +24,7 @@ button{cursor:pointer;background:none;border:0;padding:0}
 button,a,summary{touch-action:manipulation}
 :focus-visible{outline:3px solid var(--brand);outline-offset:3px}
 ::selection{background:#50baff55}
-button,a{transition:color .16s,background .16s,border-color .16s,box-shadow .16s,transform .16s}
+button,a{transition:border-color .16s,box-shadow .16s,transform .16s}
 .i{height:19px;width:19px;flex:none;vertical-align:middle}
 .i-external{width:14px;height:14px}
 .pixel{image-rendering:pixelated;object-fit:contain;flex:none;vertical-align:middle}
@@ -232,7 +232,7 @@ dialog::backdrop{background:#0c1d32a0;backdrop-filter:blur(5px)}
 #results a{display:flex;align-items:center;gap:14px;padding:10px 14px;color:var(--text);border-radius:9px}
 #results a:hover,#results [aria-selected=true]{background:var(--soft);color:var(--link)}
 #results small,.tips{font-size:12px;color:var(--muted);display:block}
-#results>small{padding:4px 14px 9px}
+#search-status{display:block;padding:10px 24px 0;color:var(--muted);font-size:13px}
 .tips{border-top:1px solid var(--line);padding:10px 20px}
 #notice:not(:empty){position:fixed;z-index:80;bottom:30px;left:50%;transform:translateX(-50%);background:var(--text);color:var(--panel);padding:10px 16px;border-radius:10px;font-size:14px}
 @media(max-width:1199px){
@@ -330,3 +330,49 @@ dialog::backdrop{background:#0c1d32a0;backdrop-filter:blur(5px)}
   .hero-copy .release{font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Language selector and longer labels */
+#locale{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px;font:inherit;font-size:14px;max-width:110px}
+html[lang=en] .brand{letter-spacing:0}
+html[lang=en] .bar{gap:12px}
+html[lang=en] .search-button{max-width:205px}
+html[lang=en] .topnav{gap:15px}
+html[lang=en] .hero h1{font-size:clamp(42px,5vw,78px)}
+html[lang=en] .card code{overflow-wrap:anywhere}
+html[lang=en] .card>div{min-width:0}
+ @media(max-width:1000px){.topnav{display:none}
+}
+@media(max-width:560px){.bar,.landing .bar,html[lang=en] .bar{gap:4px}
+#locale{width:82px;padding:5px;font-size:13px}
+.brand{font-size:16px}
+.brand img{width:26px;height:26px}
+.theme{width:28px}
+.search-button{width:28px}
+.buttons a{white-space:normal}
+.hero-copy{min-width:0}
+}
+@media(max-width:360px){.brand img{display:none}
+}
+
+
+@media(max-width:960px){
+  html[lang=en] .categories>a:nth-child(-n+2){display:block}
+  html[lang=en] .categories>a:nth-child(-n+2)>div{flex-direction:row;margin-bottom:10px}
+  html[lang=en] .categories h3{overflow-wrap:normal;gap:6px}
+}
+@media(max-width:560px){
+  html[lang=en] .landing .categories{grid-template-columns:1fr}
+  html[lang=en] .landing .categories>a{display:grid;grid-template-columns:78px 1fr;column-gap:12px;align-items:center}
+  html[lang=en] .landing .categories>a>div{grid-row:1/3;flex-direction:column;gap:5px;margin:0}
+  html[lang=en] .landing .categories h3{margin:0 0 4px}
+  html[lang=en] .section-bar{flex-wrap:wrap;gap:5px}
+  html[lang=en] .section-bar h2{font-size:20px}
+}
+
+/* Keep multi-digit category totals together beside long translations. */
+.sidebar summary small{flex:none;white-space:nowrap;overflow-wrap:normal}
+
+main :is(p,li,td,blockquote) a:not(.card,.hash,.primary,.item-link){
+  text-decoration:underline;text-underline-offset:.17em;text-decoration-thickness:from-font
+}
+@media(forced-colors:active){#results [aria-selected=true]{outline:2px solid Highlight}}

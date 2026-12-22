@@ -12,7 +12,7 @@ function sidebar(s,slug,category) {
       <summary>${icon(s,categories[key][0],23)}${name} <small>${s.byCategory[key].length}</small>${svg('next')}</summary>
       <a class="sub" href="${s.base}${key}.html" ${slug===key?'aria-current="page"':''}>分类总览</a>
       ${s.byCategory[key].map(e=>`<a class="sub" data-entry="${e.id}" href="${s.base}${e.url}">${icon(s,e.id,19)}${esc(e.name)}</a>`).join('')}
-    </details>`).join('')}</nav></aside><button class="shade" data-close aria-label="关闭导航遮罩"></button>`;
+    </details>`).join('')}</nav></aside><button class="shade" tabindex="-1" data-close aria-label="关闭导航遮罩"></button>`;
 }
 
 function frame(s,key,html,toc,page) {
@@ -41,16 +41,16 @@ ${key==='404'?'<base href="'+base+'">':''}
 ${landing?'':`<button class="hamburger" aria-label="打开导航" aria-expanded="false" aria-controls="sidebar">${svg('menu')}</button>`}
 <a class="brand" href="${base}index.html">${icon(s,'advanced_time_accelerator',36)}JDT Extras</a>
 <a class="version" href="${base}changelog.html">${s.versionLabel}</a>
-<button class="search-button" data-search aria-label="搜索文档">${svg('search')}<span>搜索文档</span><kbd>Ctrl K</kbd></button>
+<button class="search-button" data-search aria-labelledby="search-caption search-shortcut" aria-keyshortcuts="Control+k Meta+k" aria-haspopup="dialog">${svg('search')}<span id="search-caption">搜索文档</span> <kbd id="search-shortcut">Ctrl K</kbd></button>
 <nav class="topnav">${shortcut('index','首页')}${shortcut('docs','文档')}${shortcut('changelog','更新日志')}<a href="${s.site.repository}">GitHub ${svg('external')}</a></nav>
 <button class="theme" aria-label="切换主题">${svg('sun')}${svg('moon')}</button>
 </div></header>
 <div class="layout">${landing?'':sidebar(s,key,category)}
-<main id="main">${nav}${html}
+<main id="main" tabindex="-1">${nav}${html}
 <footer><span>JDT Extras · ${s.versionLabel}</span><a href="${s.site.repository}${s.site.preview?'':'/tree/'+s.site.revision}">${s.site.preview?'项目主页':'源码 '+s.site.revision.slice(0,8)} ${svg('external')}</a></footer>
 </main>${contents}</div>
-<dialog aria-label="搜索文档"><div class="search-line">${svg('search')}<input type="search" role="combobox" aria-label="搜索关键词" aria-controls="results" aria-expanded="true" autocomplete="off" placeholder="输入中文名称、注册 ID 或配置键"><button data-dismiss aria-label="关闭搜索">${svg('close')}</button></div>
-<div role="listbox" id="results"></div><div class="tips">↑ ↓ 选择　 Enter 打开　 Esc 关闭</div></dialog>
+<dialog aria-label="搜索文档"><div class="search-line">${svg('search')}<input type="search" role="combobox" aria-label="搜索关键词" aria-controls="results" aria-expanded="true" autocomplete="off" placeholder="输入名称、注册 ID 或配置键"><button data-dismiss aria-label="关闭搜索">${svg('close')}</button></div>
+<small id="search-status" role="status" aria-live="polite"></small><div role="listbox" aria-label="搜索文档" id="results"></div><div class="tips">↑ ↓ 选择　 Enter 打开　 Esc 关闭</div></dialog>
 <div id="notice" role="status"></div>
 </body></html>
 `;

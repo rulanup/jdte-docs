@@ -8,7 +8,7 @@ export function local(base, href) {
   return href.startsWith(base) ? href : base + href.replace(/^\//,'');
 }
 
-export function markdown(source, base) {
+export function markdown(source, base, anchors=[]) {
   const ids = new Set(), toc = [];
   const parser = new Marked({
     extensions: [{
@@ -28,7 +28,7 @@ export function markdown(source, base) {
         const text = this.parser.parseInline(tokens);
         const title = text.replace(/<[^>]+>/g,'');
         const slug = title.trim().replace(/\s+/g,'-').replace(/[^\p{L}\p{N}_-]+/gu,'') || 'section';
-        let id = slug;
+        let id = anchors[ids.size]||slug;
         for (let i=2; ids.has(id); i++) id = slug+'-'+i;
         ids.add(id);
         if (depth <= 3) toc.push({id,title,depth});

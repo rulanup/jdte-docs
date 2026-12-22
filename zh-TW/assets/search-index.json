@@ -1,0 +1,4551 @@
+[
+  {
+    "id": "capacity_upgrade",
+    "name": "容量升級",
+    "category": "升級卡",
+    "summary": "讓機器容納更多 FE 與流體，部分生產機器還能解鎖輸出槽。",
+    "page": "upgrades/capacity-upgrade.html#capacity_upgrade",
+    "icon": "assets/icons/capacity_upgrade.png",
+    "alias": "Capacity Upgrade"
+  },
+  {
+    "id": "ultimate_capacity_upgrade",
+    "name": "頂級容量升級",
+    "category": "升級卡",
+    "summary": "大幅提升儲存容量，並一次解鎖支援機器的全部輸出槽。",
+    "page": "upgrades/ultimate-capacity-upgrade.html#ultimate_capacity_upgrade",
+    "icon": "assets/icons/ultimate_capacity_upgrade.png",
+    "alias": "Ultimate Capacity Upgrade"
+  },
+  {
+    "id": "overclock_upgrade",
+    "name": "超頻升級",
+    "category": "升級卡",
+    "summary": "把普通機器的間隔縮短到 1 tick，每 tick 執行兩次。",
+    "page": "upgrades/overclock-upgrade.html#overclock_upgrade",
+    "icon": "assets/icons/overclock_upgrade.png",
+    "alias": "Overclock Upgrade"
+  },
+  {
+    "id": "ultimate_overclock_upgrade",
+    "name": "頂級超頻升級",
+    "category": "升級卡",
+    "summary": "以更高的耗電量換取每刻 10 次操作，也可強化時間手杖。",
+    "page": "upgrades/ultimate-overclock-upgrade.html#ultimate_overclock_upgrade",
+    "icon": "assets/icons/ultimate_overclock_upgrade.png",
+    "alias": "Ultimate Overclock Upgrade"
+  },
+  {
+    "id": "underclock_upgrade",
+    "name": "降頻升級",
+    "category": "升級卡",
+    "summary": "讓低負載裝置每 40 tick 工作一次，降低單次能耗。",
+    "page": "upgrades/underclock-upgrade.html#underclock_upgrade",
+    "icon": "assets/icons/underclock_upgrade.png",
+    "alias": "Underclock Upgrade"
+  },
+  {
+    "id": "fluid_upgrade",
+    "name": "流體升級",
+    "category": "升級卡",
+    "summary": "每張可使機器的流體容量加倍，適合需要持續供液的生產線。",
+    "page": "upgrades/fluid-upgrade.html#fluid_upgrade",
+    "icon": "assets/icons/fluid_upgrade.png",
+    "alias": "Fluid Upgrade"
+  },
+  {
+    "id": "fluid_storage_upgrade",
+    "name": "流體儲存升級",
+    "category": "升級卡",
+    "summary": "給點擊器加入內部儲罐，自動補充槽位中的流體容器。",
+    "page": "upgrades/fluid-storage-upgrade.html#fluid_storage_upgrade",
+    "icon": "assets/icons/fluid_storage_upgrade.png",
+    "alias": "Fluid Storage Upgrade"
+  },
+  {
+    "id": "generator_upgrade",
+    "name": "發電機升級",
+    "category": "升級卡",
+    "summary": "消耗兩倍燃料，獲得三倍發電量。",
+    "page": "upgrades/generator-upgrade.html#generator_upgrade",
+    "icon": "assets/icons/generator_upgrade.png",
+    "alias": "Generator Upgrade"
+  },
+  {
+    "id": "range_upgrade",
+    "name": "範圍升級",
+    "category": "升級卡",
+    "summary": "擴大區域機器可設定的作用範圍。",
+    "page": "upgrades/range-upgrade.html#range_upgrade",
+    "icon": "assets/icons/range_upgrade.png",
+    "alias": "Range Upgrade"
+  },
+  {
+    "id": "filter_upgrade",
+    "name": "過濾升級",
+    "category": "升級卡",
+    "summary": "每張增加 9 個過濾槽，方便設定更長的過濾清單。",
+    "page": "upgrades/filter-upgrade.html#filter_upgrade",
+    "icon": "assets/icons/filter_upgrade.png",
+    "alias": "Filter Upgrade"
+  },
+  {
+    "id": "creative_upgrade",
+    "name": "創造升級",
+    "category": "升級卡",
+    "summary": "免除受支援裝置的能量消耗，並提供超頻效果。",
+    "page": "upgrades/creative-upgrade.html#creative_upgrade",
+    "icon": "assets/icons/creative_upgrade.png",
+    "alias": "Creative Upgrade"
+  },
+  {
+    "id": "fortune_upgrade",
+    "name": "幸運升級",
+    "category": "升級卡",
+    "summary": "提高凝膠產量或採收晶體時的幸運等級。",
+    "page": "upgrades/fortune-upgrade.html#fortune_upgrade",
+    "icon": "assets/icons/fortune_upgrade.png",
+    "alias": "Fortune Upgrade"
+  },
+  {
+    "id": "precision_upgrade",
+    "name": "精準升級",
+    "category": "升級卡",
+    "summary": "讓水晶培育機以絲綢之觸的方式收穫晶體。",
+    "page": "upgrades/precision-upgrade.html#precision_upgrade",
+    "icon": "assets/icons/precision_upgrade.png",
+    "alias": "Precision Upgrade"
+  },
+  {
+    "id": "ae_acceleration_upgrade",
+    "name": "AE 加速升級",
+    "category": "升級卡",
+    "summary": "用時間加速器推動 AE2 裝置，安裝配套附屬模組後即可加速整個網路。",
+    "page": "upgrades/ae-acceleration-upgrade.html#ae_acceleration_upgrade",
+    "icon": "assets/icons/ae_acceleration_upgrade.png",
+    "alias": "AE Acceleration Upgrade"
+  },
+  {
+    "id": "ae_crafting_read_upgrade",
+    "name": "AE 合成讀取升級",
+    "category": "升級卡",
+    "summary": "讀取綁定網路的合成任務，只在有任務時執行機器。",
+    "page": "upgrades/ae-crafting-read-upgrade.html#ae_crafting_read_upgrade",
+    "icon": "assets/icons/ae_crafting_read_upgrade.png",
+    "alias": "AE Crafting Read Upgrade"
+  },
+  {
+    "id": "ae_output_upgrade",
+    "name": "AE 輸出升級",
+    "category": "升級卡",
+    "summary": "將機器產物直接送入綁定的 ME 網路。",
+    "page": "upgrades/ae-output-upgrade.html#ae_output_upgrade",
+    "icon": "assets/icons/ae_output_upgrade.png",
+    "alias": "AE Output Upgrade"
+  },
+  {
+    "id": "advanced_ae_output_upgrade",
+    "name": "高級 AE 輸出升級",
+    "category": "升級卡",
+    "summary": "加快物品與流體的回傳速度，適合高吞吐量的生產線。",
+    "page": "upgrades/advanced-ae-output-upgrade.html#advanced_ae_output_upgrade",
+    "icon": "assets/icons/advanced_ae_output_upgrade.png",
+    "alias": "Advanced AE Output Upgrade"
+  },
+  {
+    "id": "ae_extraction_upgrade",
+    "name": "AE 提取升級",
+    "category": "升級卡",
+    "summary": "從綁定的 ME 網路為攜帶式裝置補充流體或能量。",
+    "page": "upgrades/ae-extraction-upgrade.html#ae_extraction_upgrade",
+    "icon": "assets/icons/ae_extraction_upgrade.png",
+    "alias": "AE Extraction Upgrade"
+  },
+  {
+    "id": "entity_acceleration_upgrade",
+    "name": "實體加速升級",
+    "category": "升級卡",
+    "summary": "透過鍛造讓時間工具支援實體加速。",
+    "page": "upgrades/entity-acceleration-upgrade.html#entity_acceleration_upgrade",
+    "icon": "assets/icons/entity_acceleration_upgrade.png",
+    "alias": "Entity Acceleration Upgrade"
+  },
+  {
+    "id": "essence_conversion_upgrade",
+    "name": "精華轉化升級",
+    "category": "升級卡",
+    "summary": "將溫室收穫的精華依合成樣板轉換為目標物品。",
+    "page": "upgrades/essence-conversion-upgrade.html#essence_conversion_upgrade",
+    "icon": "assets/icons/essence_conversion_upgrade.png",
+    "alias": "Essence Conversion Upgrade"
+  },
+  {
+    "id": "seed_conversion_upgrade",
+    "name": "種子轉化升級",
+    "category": "升級卡",
+    "summary": "將溫室產出的多餘種子轉化為精華。",
+    "page": "upgrades/seed-conversion-upgrade.html#seed_conversion_upgrade",
+    "icon": "assets/icons/seed_conversion_upgrade.png",
+    "alias": "Seed-to-Essence Upgrade"
+  },
+  {
+    "id": "looting_upgrade",
+    "name": "掠奪升級",
+    "category": "升級卡",
+    "summary": "增加生物粉碎機或戰利品製造機的額外掉落。",
+    "page": "upgrades/looting-upgrade.html#looting_upgrade",
+    "icon": "assets/icons/looting_upgrade.png",
+    "alias": "Looting Upgrade"
+  },
+  {
+    "id": "sharpness_upgrade",
+    "name": "鋒利升級",
+    "category": "升級卡",
+    "summary": "提高生物粉碎機每次攻擊造成的傷害。",
+    "page": "upgrades/sharpness-upgrade.html#sharpness_upgrade",
+    "icon": "assets/icons/sharpness_upgrade.png",
+    "alias": "Sharpness Upgrade"
+  },
+  {
+    "id": "energy_brewing_upgrade",
+    "name": "能量釀造升級",
+    "category": "升級卡",
+    "summary": "以 FE 取代烈焰粉，為高級煉藥機充能。",
+    "page": "upgrades/energy-brewing-upgrade.html#energy_brewing_upgrade",
+    "icon": "assets/icons/energy_brewing_upgrade.png",
+    "alias": "Energy Brewing Upgrade"
+  },
+  {
+    "id": "energy_overload_upgrade",
+    "name": "能量過載升級",
+    "category": "升級卡",
+    "summary": "解除能量傳輸器的單次與每 tick 傳輸限制。",
+    "page": "upgrades/energy-overload-upgrade.html#energy_overload_upgrade",
+    "icon": "assets/icons/energy_overload_upgrade.png",
+    "alias": "Energy Overload Upgrade"
+  },
+  {
+    "id": "upgrade_storage",
+    "name": "升級儲存器",
+    "category": "升級卡",
+    "summary": "手持時按右鍵，即可開啟 20 格升級儲存空間，每格最多可收納 64 張升級卡。",
+    "page": "upgrades/upgrade-storage.html#upgrade_storage",
+    "icon": "assets/icons/upgrade_storage.png",
+    "alias": "Upgrade Storage"
+  },
+  {
+    "id": "advanced_upgrade_storage",
+    "name": "高級升級儲存器",
+    "category": "升級卡",
+    "summary": "在 36 個槽位中收納升級，開啟機器時可從側邊欄直接安裝。",
+    "page": "upgrades/upgrade-storage.html#advanced_upgrade_storage",
+    "icon": "assets/icons/advanced_upgrade_storage.png",
+    "alias": "Advanced Upgrade Storage"
+  },
+  {
+    "id": "thunderstorm_upgrade",
+    "name": "雷暴升級",
+    "category": "升級卡",
+    "summary": "讓帶電避雷針在晴天或其他維度也能工作。",
+    "page": "upgrades/thunderstorm-upgrade.html#thunderstorm_upgrade",
+    "icon": "assets/icons/thunderstorm_upgrade.png",
+    "alias": "Thunderstorm Upgrade"
+  },
+  {
+    "id": "mixing_upgrade",
+    "name": "混合並行升級",
+    "category": "升級卡",
+    "summary": "讓流體混合器一次最多處理 8 批配方。",
+    "page": "upgrades/mixing-upgrade.html#mixing_upgrade",
+    "icon": "assets/icons/mixing_upgrade.png",
+    "alias": "Mixing Parallel Upgrade"
+  },
+  {
+    "id": "ultimate_mixing_parallel_upgrade",
+    "name": "頂級混合並行升級",
+    "category": "升級卡",
+    "summary": "依輸入、儲能和輸出空間決定實際並行批次數。",
+    "page": "upgrades/ultimate-mixing-parallel-upgrade.html#ultimate_mixing_parallel_upgrade",
+    "icon": "assets/icons/ultimate_mixing_parallel_upgrade.png",
+    "alias": "Ultimate Mixing Parallel Upgrade"
+  },
+  {
+    "id": "advanced_essence_conversion_upgrade",
+    "name": "高級精華轉化升級",
+    "category": "升級卡",
+    "summary": "為一張精華轉化卡綁定最多 3 個合成樣板。",
+    "page": "upgrades/advanced-essence-conversion-upgrade.html#advanced_essence_conversion_upgrade",
+    "icon": "assets/icons/advanced_essence_conversion_upgrade.png",
+    "alias": "Advanced Essence Conversion Upgrade"
+  },
+  {
+    "id": "ultimate_essence_conversion_upgrade",
+    "name": "頂級精華轉化升級",
+    "category": "升級卡",
+    "summary": "在同一張卡上管理大量樣板，保留鍛造前的綁定。",
+    "page": "upgrades/ultimate-essence-conversion-upgrade.html#ultimate_essence_conversion_upgrade",
+    "icon": "assets/icons/ultimate_essence_conversion_upgrade.png",
+    "alias": "Ultimate Essence Conversion Upgrade"
+  },
+  {
+    "id": "basic_time_accelerator",
+    "name": "初級時間加速器",
+    "category": "時間機器",
+    "summary": "僅消耗時間流體，預設加速至 16 倍，超頻後為 32 倍。",
+    "page": "time/time-accelerator.html#basic_time_accelerator",
+    "icon": "assets/icons/basic_time_accelerator.png",
+    "alias": "Basic Time Accelerator"
+  },
+  {
+    "id": "advanced_time_accelerator",
+    "name": "高級時間加速器",
+    "category": "時間機器",
+    "summary": "使用 FE 與時間流體加速至 64 倍，超頻後為 128 倍。",
+    "page": "time/time-accelerator.html#advanced_time_accelerator",
+    "icon": "assets/icons/advanced_time_accelerator.png",
+    "alias": "Advanced Time Accelerator"
+  },
+  {
+    "id": "extended_time_accelerator",
+    "name": "擴展高級時間加速器",
+    "category": "擴展機器",
+    "summary": "提供 8 個升級槽，超頻後最高可達 1024 倍。",
+    "page": "time/time-accelerator.html#extended_time_accelerator",
+    "icon": "assets/icons/extended_time_accelerator.png",
+    "alias": "Extended Time Accelerator"
+  },
+  {
+    "id": "advanced_entity_accelerator",
+    "name": "高級實體加速器",
+    "category": "時間機器",
+    "summary": "在所選區域內加快生物更新，並用生怪蛋篩選目標。",
+    "page": "time/entity-accelerator.html#advanced_entity_accelerator",
+    "icon": "assets/icons/advanced_entity_accelerator.png",
+    "alias": "Advanced Entity Accelerator"
+  },
+  {
+    "id": "extended_entity_accelerator",
+    "name": "擴展實體加速器",
+    "category": "擴展機器",
+    "summary": "在所選區域內加快生物更新，並用生怪蛋篩選目標。",
+    "page": "time/entity-accelerator.html#extended_entity_accelerator",
+    "icon": "assets/icons/extended_entity_accelerator.png",
+    "alias": "Extended Entity Accelerator"
+  },
+  {
+    "id": "time_freezer",
+    "name": "時間定格器",
+    "category": "時間機器",
+    "summary": "分別鎖定目前維度的晝夜時間和天氣。",
+    "page": "time/time-freezer.html#time_freezer",
+    "icon": "assets/icons/time_freezer.png",
+    "alias": "Time Freezer"
+  },
+  {
+    "id": "extended_time_freezer",
+    "name": "擴展時間定格器",
+    "category": "擴展機器",
+    "summary": "分別鎖定目前維度的晝夜時間和天氣。",
+    "page": "time/time-freezer.html#extended_time_freezer",
+    "icon": "assets/icons/extended_time_freezer.png",
+    "alias": "Extended Time Freezer"
+  },
+  {
+    "id": "concentrated_solar_panel",
+    "name": "聚能太陽能板",
+    "category": "時間機器",
+    "summary": "依光照發電，用內建緩衝儲存暫時用不完的 FE。",
+    "page": "time/solar-panels.html#concentrated_solar_panel",
+    "icon": "assets/icons/concentrated_solar_panel.png",
+    "alias": "Concentrated Solar Panel"
+  },
+  {
+    "id": "singularity_solar_panel",
+    "name": "奇點太陽能板",
+    "category": "時間機器",
+    "summary": "依光照發電，用內建緩衝儲存暫時用不完的 FE。",
+    "page": "time/solar-panels.html#singularity_solar_panel",
+    "icon": "assets/icons/singularity_solar_panel.png",
+    "alias": "Singularity Solar Panel"
+  },
+  {
+    "id": "stellar_fusion_solar_panel",
+    "name": "恆星核融合太陽能板",
+    "category": "時間機器",
+    "summary": "依光照發電，用內建緩衝儲存暫時用不完的 FE。",
+    "page": "time/solar-panels.html#stellar_fusion_solar_panel",
+    "icon": "assets/icons/stellar_fusion_solar_panel.png",
+    "alias": "Stellar Fusion Solar Panel"
+  },
+  {
+    "id": "dimensional_collapse_solar_panel",
+    "name": "維度坍縮太陽能板",
+    "category": "時間機器",
+    "summary": "依光照發電，用內建緩衝儲存暫時用不完的 FE。",
+    "page": "time/solar-panels.html#dimensional_collapse_solar_panel",
+    "icon": "assets/icons/dimensional_collapse_solar_panel.png",
+    "alias": "Dimensional Collapse Solar Panel"
+  },
+  {
+    "id": "creative_solar_panel",
+    "name": "創造太陽能板",
+    "category": "時間機器",
+    "summary": "依光照發電，用內建緩衝儲存暫時用不完的 FE。",
+    "page": "time/solar-panels.html#creative_solar_panel",
+    "icon": "assets/icons/creative_solar_panel.png",
+    "alias": "Creative Solar Panel"
+  },
+  {
+    "id": "advanced_bio_crusher",
+    "name": "高級生物粉碎機",
+    "category": "自動化機器",
+    "summary": "用模擬玩家攻擊收集戰利品，將經驗轉換為經驗流體。",
+    "page": "machines/bio-crusher.html#advanced_bio_crusher",
+    "icon": "assets/icons/advanced_bio_crusher.png",
+    "alias": "Advanced Bio Crusher"
+  },
+  {
+    "id": "extended_bio_crusher",
+    "name": "擴展生物粉碎機",
+    "category": "擴展機器",
+    "summary": "用模擬玩家攻擊收集戰利品，將經驗轉換為經驗流體。",
+    "page": "machines/bio-crusher.html#extended_bio_crusher",
+    "icon": "assets/icons/extended_bio_crusher.png",
+    "alias": "Extended Bio Crusher"
+  },
+  {
+    "id": "advanced_bio_extractor",
+    "name": "高級生物提取機",
+    "category": "自動化機器",
+    "summary": "從活體生物身上採集牛奶、羊毛與雞蛋等資源。",
+    "page": "machines/bio-extractor.html#advanced_bio_extractor",
+    "icon": "assets/icons/advanced_bio_extractor.png",
+    "alias": "Advanced Bio Extractor"
+  },
+  {
+    "id": "extended_bio_extractor",
+    "name": "擴展生物提取機",
+    "category": "擴展機器",
+    "summary": "從活體生物身上採集牛奶、羊毛與雞蛋等資源。",
+    "page": "machines/bio-extractor.html#extended_bio_extractor",
+    "icon": "assets/icons/extended_bio_extractor.png",
+    "alias": "Extended Bio Extractor"
+  },
+  {
+    "id": "advanced_gel_generator",
+    "name": "高級凝膠產生器",
+    "category": "自動化機器",
+    "summary": "依投入的物品生成凝膠產物，支援幸運升級。",
+    "page": "machines/gel-generator.html#advanced_gel_generator",
+    "icon": "assets/icons/advanced_gel_generator.png",
+    "alias": "Advanced Gel Generator"
+  },
+  {
+    "id": "extended_gel_generator",
+    "name": "擴展凝膠產生器",
+    "category": "擴展機器",
+    "summary": "依投入的物品生成凝膠產物，支援幸運升級。",
+    "page": "machines/gel-generator.html#extended_gel_generator",
+    "icon": "assets/icons/extended_gel_generator.png",
+    "alias": "Extended Gel Generator"
+  },
+  {
+    "id": "basic_glue_activator",
+    "name": "初級黏膠活化器",
+    "category": "自動化機器",
+    "summary": "給範圍內休眠的 JDT 與 JDTE 凝膠自動餵食。",
+    "page": "machines/glue-activator.html#basic_glue_activator",
+    "icon": "assets/icons/basic_glue_activator.png",
+    "alias": "Basic Glue Activator"
+  },
+  {
+    "id": "advanced_glue_activator",
+    "name": "高級黏膠活化器",
+    "category": "自動化機器",
+    "summary": "給範圍內休眠的 JDT 與 JDTE 凝膠自動餵食。",
+    "page": "machines/glue-activator.html#advanced_glue_activator",
+    "icon": "assets/icons/advanced_glue_activator.png",
+    "alias": "Advanced Glue Activator"
+  },
+  {
+    "id": "extended_glue_activator",
+    "name": "擴展黏膠活化器",
+    "category": "擴展機器",
+    "summary": "給範圍內休眠的 JDT 與 JDTE 凝膠自動餵食。",
+    "page": "machines/glue-activator.html#extended_glue_activator",
+    "icon": "assets/icons/extended_glue_activator.png",
+    "alias": "Extended Glue Activator"
+  },
+  {
+    "id": "basic_fluid_stabilizer",
+    "name": "初級流體穩定器",
+    "category": "自動化機器",
+    "summary": "藉由催化劑轉換世界中的流體源方塊。",
+    "page": "machines/fluid-stabilizer.html#basic_fluid_stabilizer",
+    "icon": "assets/icons/basic_fluid_stabilizer.png",
+    "alias": "Basic Fluid Stabilizer"
+  },
+  {
+    "id": "advanced_fluid_stabilizer",
+    "name": "高級流體穩定器",
+    "category": "自動化機器",
+    "summary": "藉由催化劑轉換世界中的流體源方塊。",
+    "page": "machines/fluid-stabilizer.html#advanced_fluid_stabilizer",
+    "icon": "assets/icons/advanced_fluid_stabilizer.png",
+    "alias": "Advanced Fluid Stabilizer"
+  },
+  {
+    "id": "extended_fluid_stabilizer",
+    "name": "擴展流體穩定器",
+    "category": "擴展機器",
+    "summary": "藉由催化劑轉換世界中的流體源方塊。",
+    "page": "machines/fluid-stabilizer.html#extended_fluid_stabilizer",
+    "icon": "assets/icons/extended_fluid_stabilizer.png",
+    "alias": "Extended Fluid Stabilizer"
+  },
+  {
+    "id": "advanced_fluid_mixer",
+    "name": "高級流體混合器",
+    "category": "自動化機器",
+    "summary": "在機器內混合流體，可用水和催化劑生產時間流體。",
+    "page": "machines/fluid-mixer.html#advanced_fluid_mixer",
+    "icon": "assets/icons/advanced_fluid_mixer.png",
+    "alias": "Advanced Fluid Mixer"
+  },
+  {
+    "id": "extended_fluid_mixer",
+    "name": "擴展流體混合器",
+    "category": "擴展機器",
+    "summary": "在機器內混合流體，可用水和催化劑生產時間流體。",
+    "page": "machines/fluid-mixer.html#extended_fluid_mixer",
+    "icon": "assets/icons/extended_fluid_mixer.png",
+    "alias": "Extended Fluid Mixer"
+  },
+  {
+    "id": "advanced_infusion_machine",
+    "name": "高級灌注機",
+    "category": "自動化機器",
+    "summary": "把流體灌入物品，製作生命蘋果和生怪蛋。",
+    "page": "machines/infusion-machine.html#advanced_infusion_machine",
+    "icon": "assets/icons/advanced_infusion_machine.png",
+    "alias": "Advanced Infusion Machine"
+  },
+  {
+    "id": "extended_infusion_machine",
+    "name": "擴展灌注機",
+    "category": "擴展機器",
+    "summary": "把流體灌入物品，製作生命蘋果和生怪蛋。",
+    "page": "machines/infusion-machine.html#extended_infusion_machine",
+    "icon": "assets/icons/extended_infusion_machine.png",
+    "alias": "Extended Infusion Machine"
+  },
+  {
+    "id": "advanced_potion_brewer",
+    "name": "高級煉藥機",
+    "category": "自動化機器",
+    "summary": "依順序加入釀造材料，自動完成多步藥水配方。",
+    "page": "machines/potion-brewer.html#advanced_potion_brewer",
+    "icon": "assets/icons/advanced_potion_brewer.png",
+    "alias": "Advanced Potion Brewer"
+  },
+  {
+    "id": "loot_fabricator",
+    "name": "戰利品製造機",
+    "category": "自動化機器",
+    "summary": "用可重複使用的生怪蛋模板生產對應生物的掉落物。",
+    "page": "machines/loot-fabricator.html#loot_fabricator",
+    "icon": "assets/icons/loot_fabricator.png",
+    "alias": "Loot Fabricator"
+  },
+  {
+    "id": "advanced_life_extractor",
+    "name": "高級生命提取器",
+    "category": "自動化機器",
+    "summary": "依目標的剩餘生命值提取生命流體，不會產生戰利品。",
+    "page": "machines/life-extractor.html#advanced_life_extractor",
+    "icon": "assets/icons/advanced_life_extractor.png",
+    "alias": "Advanced Life Extractor"
+  },
+  {
+    "id": "extended_life_extractor",
+    "name": "擴展生命提取器",
+    "category": "擴展機器",
+    "summary": "依目標的剩餘生命值提取生命流體，不會產生戰利品。",
+    "page": "machines/life-extractor.html#extended_life_extractor",
+    "icon": "assets/icons/extended_life_extractor.png",
+    "alias": "Extended Life Extractor"
+  },
+  {
+    "id": "life_breeder",
+    "name": "生命繁育器",
+    "category": "自動化機器",
+    "summary": "自動餵食、繁殖與催熟動物，並收集周圍的產物。",
+    "page": "machines/life-breeder.html#life_breeder",
+    "icon": "assets/icons/life_breeder.png",
+    "alias": "Life Breeder"
+  },
+  {
+    "id": "life_synthesis_vat",
+    "name": "生命合成艙",
+    "category": "自動化機器",
+    "summary": "批次處理培養材料，持續生產生命流體。",
+    "page": "machines/life-synthesis-vat.html#life_synthesis_vat",
+    "icon": "assets/icons/life_synthesis_vat.png",
+    "alias": "Life Synthesis Vat"
+  },
+  {
+    "id": "greenhouse",
+    "name": "溫室",
+    "category": "自動化機器",
+    "summary": "放入可重複使用的作物、花朵或樹苗模板，自動收穫產物。",
+    "page": "machines/greenhouse.html#greenhouse",
+    "icon": "assets/icons/greenhouse.png",
+    "alias": "Greenhouse"
+  },
+  {
+    "id": "large_greenhouse",
+    "name": "大型溫室",
+    "category": "自動化機器",
+    "summary": "用 12 個模板槽並行種植，所有作物共用一個輸出倉。",
+    "page": "machines/large-greenhouse.html#large_greenhouse",
+    "icon": "assets/icons/large_greenhouse.png",
+    "alias": "Large Greenhouse"
+  },
+  {
+    "id": "mineral_extractor",
+    "name": "礦物提取機",
+    "category": "自動化機器",
+    "summary": "根據礦物清單記錄的生態域生成礦石，基礎生產只需 FE。",
+    "page": "machines/mineral-extractor.html#mineral_extractor",
+    "icon": "assets/icons/mineral_extractor.png",
+    "alias": "Mineral Extractor"
+  },
+  {
+    "id": "large_mineral_extractor",
+    "name": "大型礦物提取機",
+    "category": "自動化機器",
+    "summary": "合併四份礦物清單，在一套結構內集中提取礦物。",
+    "page": "machines/large-mineral-extractor.html#large_mineral_extractor",
+    "icon": "assets/icons/large_mineral_extractor.png",
+    "alias": "Large Mineral Extractor"
+  },
+  {
+    "id": "bio_factory",
+    "name": "生物工廠",
+    "category": "自動化機器",
+    "summary": "以動物或蜜蜂樣本生產物品與流體，無需在世界中飼養。",
+    "page": "machines/bio-factory.html#bio_factory",
+    "icon": "assets/icons/bio_factory.png",
+    "alias": "Bio Factory"
+  },
+  {
+    "id": "crystal_incubator",
+    "name": "水晶培育機",
+    "category": "自動化機器",
+    "summary": "加快晶芽生長，自動採收成熟晶簇。",
+    "page": "machines/crystal-incubator.html#crystal_incubator",
+    "icon": "assets/icons/crystal_incubator.png",
+    "alias": "Crystal Incubator"
+  },
+  {
+    "id": "charged_lightning_rod",
+    "name": "帶電避雷針",
+    "category": "自動化機器",
+    "summary": "消耗 FE 產生真實閃電，支援獨立開關閃電視覺效果與音效。",
+    "page": "machines/charged-lightning-rod.html#charged_lightning_rod",
+    "icon": "assets/icons/charged_lightning_rod.png",
+    "alias": "Charged Lightning Rod"
+  },
+  {
+    "id": "extended_clicker",
+    "name": "擴展高級點擊器",
+    "category": "擴展機器",
+    "summary": "模擬使用手中的物品，支援安裝流體儲存升級。",
+    "page": "extended/extended-machines.html#extended_clicker",
+    "icon": "assets/icons/extended_clicker.png",
+    "alias": "Extended Clicker T2"
+  },
+  {
+    "id": "extended_generator",
+    "name": "擴展煤炭發電機",
+    "category": "擴展機器",
+    "summary": "以固體燃料發電，支援發電機升級。",
+    "page": "extended/extended-machines.html#extended_generator",
+    "icon": "assets/icons/extended_generator.png",
+    "alias": "Extended Coal Generator"
+  },
+  {
+    "id": "extended_experience_holder",
+    "name": "擴展經驗儲存器",
+    "category": "擴展機器",
+    "summary": "收集附近的經驗，並依所有者與目標等級的設定返還經驗。",
+    "page": "extended/extended-machines.html#extended_experience_holder",
+    "icon": "assets/icons/extended_experience_holder.png",
+    "alias": "Extended Experience Holder"
+  },
+  {
+    "id": "extended_fluid_generator",
+    "name": "擴展燃液發電機",
+    "category": "擴展機器",
+    "summary": "消耗液體燃料發電，提供 8 個升級槽。",
+    "page": "extended/extended-machines.html#extended_fluid_generator",
+    "icon": "assets/icons/extended_fluid_generator.png",
+    "alias": "Extended Fluid Generator"
+  },
+  {
+    "id": "extended_block_breaker",
+    "name": "擴展高級方塊破壞器",
+    "category": "擴展機器",
+    "summary": "自動破壞選區中的目標方塊。",
+    "page": "extended/extended-machines.html#extended_block_breaker",
+    "icon": "assets/icons/extended_block_breaker.png",
+    "alias": "Extended Block Breaker T2"
+  },
+  {
+    "id": "extended_block_placer",
+    "name": "擴展高級方塊放置器",
+    "category": "擴展機器",
+    "summary": "在選區內放置輸入槽中的方塊。",
+    "page": "extended/extended-machines.html#extended_block_placer",
+    "icon": "assets/icons/extended_block_placer.png",
+    "alias": "Extended Block Placer T2"
+  },
+  {
+    "id": "extended_block_swapper",
+    "name": "擴展高級方塊替換器",
+    "category": "擴展機器",
+    "summary": "將選區中的目標方塊替換成指定方塊。",
+    "page": "extended/extended-machines.html#extended_block_swapper",
+    "icon": "assets/icons/extended_block_swapper.png",
+    "alias": "Extended Block Swapper T2"
+  },
+  {
+    "id": "extended_dropper",
+    "name": "擴展高級投擲器",
+    "category": "擴展機器",
+    "summary": "依照設定條件向世界中投出物品。",
+    "page": "extended/extended-machines.html#extended_dropper",
+    "icon": "assets/icons/extended_dropper.png",
+    "alias": "Extended Dropper T2"
+  },
+  {
+    "id": "extended_sensor",
+    "name": "擴展高級感測器",
+    "category": "擴展機器",
+    "summary": "偵測選區內的目標，並連動紅石設備。",
+    "page": "extended/extended-machines.html#extended_sensor",
+    "icon": "assets/icons/extended_sensor.png",
+    "alias": "Extended Sensor T2"
+  },
+  {
+    "id": "extended_fluid_collector",
+    "name": "擴展高級流體收集器",
+    "category": "擴展機器",
+    "summary": "從選區中收集流體源方塊。",
+    "page": "extended/extended-machines.html#extended_fluid_collector",
+    "icon": "assets/icons/extended_fluid_collector.png",
+    "alias": "Extended Fluid Collector T2"
+  },
+  {
+    "id": "extended_fluid_placer",
+    "name": "擴展高級流體放置器",
+    "category": "擴展機器",
+    "summary": "將儲罐中的流體放置到世界中。",
+    "page": "extended/extended-machines.html#extended_fluid_placer",
+    "icon": "assets/icons/extended_fluid_placer.png",
+    "alias": "Extended Fluid Placer T2"
+  },
+  {
+    "id": "extended_upgrade",
+    "name": "擴展升級",
+    "category": "擴展機器",
+    "summary": "手持升級卡對相容的機器按右鍵，即可在原地轉換為擴展版。",
+    "page": "extended/extended-upgrade.html#extended_upgrade",
+    "icon": "assets/icons/extended_upgrade.png",
+    "alias": "Extended Upgrade"
+  },
+  {
+    "id": "basic_item_sender",
+    "name": "初級物品放置器",
+    "category": "物流與能量",
+    "summary": "把物品送到作用範圍內的目標容器。",
+    "page": "logistics/item-sender.html#basic_item_sender",
+    "icon": "assets/icons/basic_item_sender.png",
+    "alias": "Basic Item Sender"
+  },
+  {
+    "id": "advanced_item_sender",
+    "name": "高級物品放置器",
+    "category": "物流與能量",
+    "summary": "把物品送到作用範圍內的目標容器。",
+    "page": "logistics/item-sender.html#advanced_item_sender",
+    "icon": "assets/icons/advanced_item_sender.png",
+    "alias": "Advanced Item Sender"
+  },
+  {
+    "id": "extended_item_sender",
+    "name": "擴展物品放置器",
+    "category": "擴展機器",
+    "summary": "把物品送到作用範圍內的目標容器。",
+    "page": "logistics/item-sender.html#extended_item_sender",
+    "icon": "assets/icons/extended_item_sender.png",
+    "alias": "Extended Item Sender"
+  },
+  {
+    "id": "basic_item_receiver",
+    "name": "初級物品接收器",
+    "category": "物流與能量",
+    "summary": "從作用範圍內的容器收取物品。",
+    "page": "logistics/item-receiver.html#basic_item_receiver",
+    "icon": "assets/icons/basic_item_receiver.png",
+    "alias": "Basic Item Receiver"
+  },
+  {
+    "id": "advanced_item_receiver",
+    "name": "高級物品接收器",
+    "category": "物流與能量",
+    "summary": "從作用範圍內的容器收取物品。",
+    "page": "logistics/item-receiver.html#advanced_item_receiver",
+    "icon": "assets/icons/advanced_item_receiver.png",
+    "alias": "Advanced Item Receiver"
+  },
+  {
+    "id": "extended_item_receiver",
+    "name": "擴展物品接收器",
+    "category": "擴展機器",
+    "summary": "從作用範圍內的容器收取物品。",
+    "page": "logistics/item-receiver.html#extended_item_receiver",
+    "icon": "assets/icons/extended_item_receiver.png",
+    "alias": "Extended Item Receiver"
+  },
+  {
+    "id": "basic_fluid_sender",
+    "name": "初級流體發送器",
+    "category": "物流與能量",
+    "summary": "向附近的容器輸送流體，適合集中供液。",
+    "page": "logistics/fluid-sender.html#basic_fluid_sender",
+    "icon": "assets/icons/basic_fluid_sender.png",
+    "alias": "Basic Fluid Sender"
+  },
+  {
+    "id": "advanced_fluid_sender",
+    "name": "高級流體發送器",
+    "category": "物流與能量",
+    "summary": "向附近的容器輸送流體，適合集中供液。",
+    "page": "logistics/fluid-sender.html#advanced_fluid_sender",
+    "icon": "assets/icons/advanced_fluid_sender.png",
+    "alias": "Advanced Fluid Sender"
+  },
+  {
+    "id": "extended_fluid_sender",
+    "name": "擴展流體發送器",
+    "category": "擴展機器",
+    "summary": "向附近的容器輸送流體，適合集中供液。",
+    "page": "logistics/fluid-sender.html#extended_fluid_sender",
+    "icon": "assets/icons/extended_fluid_sender.png",
+    "alias": "Extended Fluid Sender"
+  },
+  {
+    "id": "basic_fluid_receiver",
+    "name": "初級流體接收器",
+    "category": "物流與能量",
+    "summary": "從附近的容器抽取流體，匯入機器儲罐。",
+    "page": "logistics/fluid-receiver.html#basic_fluid_receiver",
+    "icon": "assets/icons/basic_fluid_receiver.png",
+    "alias": "Basic Fluid Receiver"
+  },
+  {
+    "id": "advanced_fluid_receiver",
+    "name": "高級流體接收器",
+    "category": "物流與能量",
+    "summary": "從附近的容器抽取流體，匯入機器儲罐。",
+    "page": "logistics/fluid-receiver.html#advanced_fluid_receiver",
+    "icon": "assets/icons/advanced_fluid_receiver.png",
+    "alias": "Advanced Fluid Receiver"
+  },
+  {
+    "id": "extended_fluid_receiver",
+    "name": "擴展流體接收器",
+    "category": "擴展機器",
+    "summary": "從附近的容器抽取流體，匯入機器儲罐。",
+    "page": "logistics/fluid-receiver.html#extended_fluid_receiver",
+    "icon": "assets/icons/extended_fluid_receiver.png",
+    "alias": "Extended Fluid Receiver"
+  },
+  {
+    "id": "advanced_item_collector",
+    "name": "高級物品拾取器",
+    "category": "物流與能量",
+    "summary": "收集附近的掉落物，可將物品直接送入 ME 網路。",
+    "page": "logistics/item-collector.html#advanced_item_collector",
+    "icon": "assets/icons/advanced_item_collector.png",
+    "alias": "Advanced Item Collector"
+  },
+  {
+    "id": "advanced_energy_transmitter",
+    "name": "高級能量傳輸器",
+    "category": "物流與能量",
+    "summary": "為所選區域的設備分配 FE，還能跨維度為玩家裝備充電。",
+    "page": "logistics/energy-transmitter.html#advanced_energy_transmitter",
+    "icon": "assets/icons/advanced_energy_transmitter.png",
+    "alias": "Advanced Energy Transmitter"
+  },
+  {
+    "id": "factory_packer",
+    "name": "工廠打包機",
+    "category": "物流與能量",
+    "summary": "選定工廠區域並打包，連同機器資料一起搬遷。",
+    "page": "logistics/factory-packer.html#factory_packer",
+    "icon": "assets/icons/factory_packer.png",
+    "alias": "Factory Packer"
+  },
+  {
+    "id": "entity_suppressor",
+    "name": "實體抑制器",
+    "category": "物流與能量",
+    "summary": "控制區域內實體的更新、生成與渲染。",
+    "page": "logistics/entity-suppressor.html#entity_suppressor",
+    "icon": "assets/icons/entity_suppressor.png",
+    "alias": "Entity Suppressor"
+  },
+  {
+    "id": "range_blocker",
+    "name": "範圍屏蔽器",
+    "category": "物流與能量",
+    "summary": "限制實體越界，屏蔽磁鐵吸取或局部音效。",
+    "page": "logistics/range-blocker.html#range_blocker",
+    "icon": "assets/icons/range_blocker.png",
+    "alias": "Range Blocker"
+  },
+  {
+    "id": "creative_energy_cell",
+    "name": "創造能量單元",
+    "category": "物流與能量",
+    "summary": "為六個面方向的相鄰設備供應無限 FE，可透過晦潮凝膠或遺城隱藏箱取得。",
+    "page": "logistics/creative-energy-cell.html#creative_energy_cell",
+    "icon": "assets/icons/creative_energy_cell.png",
+    "alias": "Creative Energy Cell"
+  },
+  {
+    "id": "eclipsealloy_wrench",
+    "name": "蝕空合金扳手",
+    "category": "工具與材料",
+    "summary": "旋轉或拆卸機器、選擇區域，並批次調整機器設定。",
+    "page": "items/eclipsealloy-wrench.html#eclipsealloy_wrench",
+    "icon": "assets/icons/eclipsealloy_wrench.png",
+    "alias": "Eclipse Alloy Wrench"
+  },
+  {
+    "id": "advanced_machine_settings_copier",
+    "name": "高級機器設定複製器",
+    "category": "工具與材料",
+    "summary": "複製機器設定，並依目標機器的需要補齊或退回升級卡。",
+    "page": "items/eclipsealloy-wrench.html#advanced_machine_settings_copier",
+    "icon": "assets/icons/advanced_machine_settings_copier.png",
+    "alias": "Advanced Machine Settings Copier"
+  },
+  {
+    "id": "ultimate_time_wand",
+    "name": "頂級時間手杖",
+    "category": "工具與材料",
+    "summary": "手動加速單一目標，可用升級卡提高倍率上限。",
+    "page": "items/ultimate-time-wand.html#ultimate_time_wand",
+    "icon": "assets/icons/ultimate_time_wand.png",
+    "alias": "Ultimate Time Wand"
+  },
+  {
+    "id": "time_multitool",
+    "name": "多功能時間工具",
+    "category": "工具與材料",
+    "summary": "一件工具完成挖掘、伐木、鏟土和耕作，依方塊消耗時間流體。",
+    "page": "items/time-multitool.html#time_multitool",
+    "icon": "assets/icons/time_multitool.png",
+    "alias": "Time Multitool"
+  },
+  {
+    "id": "ultimate_portal_gun",
+    "name": "頂級傳送槍",
+    "category": "工具與材料",
+    "summary": "儲存多個傳送點、編輯座標，並在維度之間傳送。",
+    "page": "items/ultimate-portal-gun.html#ultimate_portal_gun",
+    "icon": "assets/icons/ultimate_portal_gun.png",
+    "alias": "Ultimate Portal Gun"
+  },
+  {
+    "id": "big_fluid_tank",
+    "name": "大型流體儲罐",
+    "category": "工具與材料",
+    "summary": "隨身儲存流體，並可選擇要為哪些裝置自動補充。",
+    "page": "items/big-fluid-tank.html#big_fluid_tank",
+    "icon": "assets/icons/big_fluid_tank.png",
+    "alias": "Big Fluid Tank"
+  },
+  {
+    "id": "large_fuel_canister",
+    "name": "大型燃料罐",
+    "category": "工具與材料",
+    "summary": "攜帶更多燃料，配合攜帶式發電機使用。",
+    "page": "items/large-fuel-canister.html#large_fuel_canister",
+    "icon": "assets/icons/large_fuel_canister.png",
+    "alias": "Large Fuel Canister"
+  },
+  {
+    "id": "large_pocket_generator",
+    "name": "大型攜帶式發電機",
+    "category": "工具與材料",
+    "summary": "使用隨身燃料發電，儲能容量為基礎版本的四倍。",
+    "page": "items/large-pocket-generator.html#large_pocket_generator",
+    "icon": "assets/icons/large_pocket_generator.png",
+    "alias": "Large Pocket Generator"
+  },
+  {
+    "id": "large_potion_canister",
+    "name": "大型藥水罐",
+    "category": "工具與材料",
+    "summary": "以一個容器攜帶最多 4,000 mB 的藥水。",
+    "page": "items/large-potion-canister.html#large_potion_canister",
+    "icon": "assets/icons/large_potion_canister.png",
+    "alias": "Large Potion Canister"
+  },
+  {
+    "id": "mineral_survey",
+    "name": "礦物清單",
+    "category": "工具與材料",
+    "summary": "記錄目前生態域的礦物組成，作為提取機的生產依據。",
+    "page": "items/mineral-survey.html#mineral_survey",
+    "icon": "assets/icons/mineral_survey.png",
+    "alias": "Mineral Survey"
+  },
+  {
+    "id": "crafting_pattern",
+    "name": "合成樣板",
+    "category": "工具與材料",
+    "summary": "用九宮格記錄配方，並在鐵砧上綁定精華轉化升級。",
+    "page": "items/crafting-pattern.html#crafting_pattern",
+    "icon": "assets/icons/crafting_pattern.png",
+    "alias": "Crafting Pattern"
+  },
+  {
+    "id": "time_fluid_catalyst",
+    "name": "時間流體催化劑",
+    "category": "工具與材料",
+    "summary": "讓流體穩定器或混合器把水轉成時間流體。",
+    "page": "items/time-fluid-catalyst.html#time_fluid_catalyst",
+    "icon": "assets/icons/time_fluid_catalyst.png",
+    "alias": "Time Fluid Catalyst"
+  },
+  {
+    "id": "life_apple",
+    "name": "生命蘋果",
+    "category": "工具與材料",
+    "summary": "由蘋果灌注而成，食用後可永久增加生命和防禦屬性。",
+    "page": "items/life-apple.html#life_apple",
+    "icon": "assets/icons/life_apple.png",
+    "alias": "Life Apple"
+  },
+  {
+    "id": "life_fluid_bucket",
+    "name": "生命流體桶",
+    "category": "工具與材料",
+    "summary": "運送生命流體，為灌注機、生命凝膠和複製體培育艙供液。",
+    "page": "items/life-fluid-bucket.html#life_fluid_bucket",
+    "icon": "assets/icons/life_fluid_bucket.png",
+    "alias": "Life Fluid Bucket"
+  },
+  {
+    "id": "wither_essence",
+    "name": "凋零怪精華",
+    "category": "工具與材料",
+    "summary": "用生物粉碎機取得首領精華，作為特殊生怪蛋的原料。",
+    "page": "items/boss-essences.html#wither_essence",
+    "icon": "assets/icons/wither_essence.png",
+    "alias": "Wither Essence"
+  },
+  {
+    "id": "ender_dragon_essence",
+    "name": "終界龍精華",
+    "category": "工具與材料",
+    "summary": "用生物粉碎機取得首領精華，作為特殊生怪蛋的原料。",
+    "page": "items/boss-essences.html#ender_dragon_essence",
+    "icon": "assets/icons/ender_dragon_essence.png",
+    "alias": "Ender Dragon Essence"
+  },
+  {
+    "id": "elder_guardian_essence",
+    "name": "遠古深海守衛精華",
+    "category": "工具與材料",
+    "summary": "用生物粉碎機取得首領精華，作為特殊生怪蛋的原料。",
+    "page": "items/boss-essences.html#elder_guardian_essence",
+    "icon": "assets/icons/elder_guardian_essence.png",
+    "alias": "Elder Guardian Essence"
+  },
+  {
+    "id": "wither_spawn_egg",
+    "name": "凋零怪 生怪蛋",
+    "category": "工具與材料",
+    "summary": "把精華灌注成生怪蛋，供戰利品製造機重複使用。",
+    "page": "items/spawn-eggs.html#wither_spawn_egg",
+    "icon": "assets/icons/wither_spawn_egg.png",
+    "alias": "Wither Spawn Egg"
+  },
+  {
+    "id": "ender_dragon_spawn_egg",
+    "name": "終界龍 生怪蛋",
+    "category": "工具與材料",
+    "summary": "把精華灌注成生怪蛋，供戰利品製造機重複使用。",
+    "page": "items/spawn-eggs.html#ender_dragon_spawn_egg",
+    "icon": "assets/icons/ender_dragon_spawn_egg.png",
+    "alias": "Ender Dragon Spawn Egg"
+  },
+  {
+    "id": "repair_talisman",
+    "name": "修復護符",
+    "category": "工具與材料",
+    "summary": "從背包中的儲能物品取電，定期修復受損裝備。",
+    "page": "items/repair-talisman.html#repair_talisman",
+    "icon": "assets/icons/repair_talisman.png",
+    "alias": "Repair Talisman"
+  },
+  {
+    "id": "factory_package",
+    "name": "工廠包裹",
+    "category": "工具與材料",
+    "summary": "儲存一座已打包的工廠，可預覽、旋轉後放置到新位置。",
+    "page": "items/factory-package.html#factory_package",
+    "icon": "assets/icons/factory_package.png",
+    "alias": "Factory Package"
+  },
+  {
+    "id": "xingye_fumo",
+    "name": "星野玩偶",
+    "category": "工具與材料",
+    "summary": "裝飾玩偶",
+    "page": "items.html#xingye_fumo",
+    "icon": "assets/icons/xingye_fumo.png",
+    "alias": "Xingye Fumo"
+  },
+  {
+    "id": "cainiaoyo_fumo",
+    "name": "雲遊玩玩偶",
+    "category": "工具與材料",
+    "summary": "裝飾玩偶",
+    "page": "items.html#cainiaoyo_fumo",
+    "icon": "assets/icons/cainiaoyo_fumo.png",
+    "alias": "Yunyouwan Fumo"
+  },
+  {
+    "id": "maiqilin_fumo",
+    "name": "麥淇淋玩偶",
+    "category": "工具與材料",
+    "summary": "裝飾玩偶",
+    "page": "items.html#maiqilin_fumo",
+    "icon": "assets/icons/maiqilin_fumo.png",
+    "alias": "Maiqilin Fumo"
+  },
+  {
+    "id": "engineering_journal",
+    "name": "凝膠工程手記",
+    "category": "工具與材料",
+    "summary": "隨身攜帶手記，查看物品配方、演示與實機課程。",
+    "page": "items/guide.html#engineering_journal",
+    "icon": "assets/icons/engineering_journal.png",
+    "alias": "Goo Field Notes"
+  },
+  {
+    "id": "rockmarrow_goo",
+    "name": "岩髓凝膠",
+    "category": "凝膠工程",
+    "summary": "用 JDT 材料方塊生產新合金，或將礦石培育成可重複採收的母岩。",
+    "page": "goo/rockmarrow-goo.html#rockmarrow_goo",
+    "icon": "assets/icons/rockmarrow_goo.png",
+    "alias": "Rockmarrow Goo"
+  },
+  {
+    "id": "embercalyx_goo",
+    "name": "燼萼凝膠",
+    "category": "凝膠工程",
+    "summary": "用 JDT 材料方塊生產新合金，或將礦石培育成可重複採收的母岩。",
+    "page": "goo/rockmarrow-goo.html#embercalyx_goo",
+    "icon": "assets/icons/embercalyx_goo.png",
+    "alias": "Embercalyx Goo"
+  },
+  {
+    "id": "starpendant_goo",
+    "name": "垂星凝膠",
+    "category": "凝膠工程",
+    "summary": "用 JDT 材料方塊生產新合金，或將礦石培育成可重複採收的母岩。",
+    "page": "goo/rockmarrow-goo.html#starpendant_goo",
+    "icon": "assets/icons/starpendant_goo.png",
+    "alias": "Starpendant Goo"
+  },
+  {
+    "id": "dusktide_goo",
+    "name": "晦潮凝膠",
+    "category": "凝膠工程",
+    "summary": "用 JDT 材料方塊生產新合金，或將礦石培育成可重複採收的母岩。",
+    "page": "goo/rockmarrow-goo.html#dusktide_goo",
+    "icon": "assets/icons/dusktide_goo.png",
+    "alias": "Dusktide Goo"
+  },
+  {
+    "id": "mineral_mother_rock",
+    "name": "礦物母岩",
+    "category": "凝膠工程",
+    "summary": "用 JDT 材料方塊生產新合金，或將礦石培育成可重複採收的母岩。",
+    "page": "goo/rockmarrow-goo.html#mineral_mother_rock",
+    "icon": "assets/icons/mineral_mother_rock.png",
+    "alias": "Mineral Mother Rock"
+  },
+  {
+    "id": "raw_rockvein_iron_cluster",
+    "name": "岩紋鐵原礦簇",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#raw_rockvein_iron_cluster",
+    "icon": "assets/icons/raw_rockvein_iron_cluster.png",
+    "alias": "Raw Rockvein Iron Cluster"
+  },
+  {
+    "id": "raw_rockvein_iron",
+    "name": "岩紋鐵原礦",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#raw_rockvein_iron",
+    "icon": "assets/icons/raw_rockvein_iron.png",
+    "alias": "Raw Rockvein Iron"
+  },
+  {
+    "id": "rockvein_iron_ingot",
+    "name": "岩紋鐵錠",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#rockvein_iron_ingot",
+    "icon": "assets/icons/rockvein_iron_ingot.png",
+    "alias": "Rockvein Iron Ingot"
+  },
+  {
+    "id": "rockvein_iron_block",
+    "name": "岩紋鐵塊",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#rockvein_iron_block",
+    "icon": "assets/icons/rockvein_iron_block.png",
+    "alias": "Block of Rockvein Iron"
+  },
+  {
+    "id": "raw_ashbloom_gold_cluster",
+    "name": "燼花金原礦簇",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#raw_ashbloom_gold_cluster",
+    "icon": "assets/icons/raw_ashbloom_gold_cluster.png",
+    "alias": "Raw Ashbloom Gold Cluster"
+  },
+  {
+    "id": "raw_ashbloom_gold",
+    "name": "燼花金原礦",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#raw_ashbloom_gold",
+    "icon": "assets/icons/raw_ashbloom_gold.png",
+    "alias": "Raw Ashbloom Gold"
+  },
+  {
+    "id": "ashbloom_gold_ingot",
+    "name": "燼花金錠",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#ashbloom_gold_ingot",
+    "icon": "assets/icons/ashbloom_gold_ingot.png",
+    "alias": "Ashbloom Gold Ingot"
+  },
+  {
+    "id": "ashbloom_gold_block",
+    "name": "燼花金塊",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#ashbloom_gold_block",
+    "icon": "assets/icons/ashbloom_gold_block.png",
+    "alias": "Block of Ashbloom Gold"
+  },
+  {
+    "id": "raw_starprism_cluster",
+    "name": "星稜原礦簇",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#raw_starprism_cluster",
+    "icon": "assets/icons/raw_starprism_cluster.png",
+    "alias": "Raw Starprism Cluster"
+  },
+  {
+    "id": "raw_starprism",
+    "name": "星稜原礦",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#raw_starprism",
+    "icon": "assets/icons/raw_starprism.png",
+    "alias": "Raw Starprism"
+  },
+  {
+    "id": "starprism_ingot",
+    "name": "星稜錠",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#starprism_ingot",
+    "icon": "assets/icons/starprism_ingot.png",
+    "alias": "Starprism Ingot"
+  },
+  {
+    "id": "starprism_block",
+    "name": "星稜塊",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#starprism_block",
+    "icon": "assets/icons/starprism_block.png",
+    "alias": "Block of Starprism"
+  },
+  {
+    "id": "raw_tide_etched_alloy_cluster",
+    "name": "回刻合金原礦簇",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#raw_tide_etched_alloy_cluster",
+    "icon": "assets/icons/raw_tide_etched_alloy_cluster.png",
+    "alias": "Raw Tide-Etched Alloy Cluster"
+  },
+  {
+    "id": "raw_tide_etched_alloy",
+    "name": "回刻合金原礦",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#raw_tide_etched_alloy",
+    "icon": "assets/icons/raw_tide_etched_alloy.png",
+    "alias": "Raw Tide-Etched Alloy"
+  },
+  {
+    "id": "tide_etched_alloy_ingot",
+    "name": "回刻合金錠",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#tide_etched_alloy_ingot",
+    "icon": "assets/icons/tide_etched_alloy_ingot.png",
+    "alias": "Tide-Etched Alloy Ingot"
+  },
+  {
+    "id": "tide_etched_alloy_block",
+    "name": "回刻合金塊",
+    "category": "凝膠工程",
+    "summary": "從原礦簇到合金錠，依要合成的機器選擇材料。",
+    "page": "goo/alloys.html#tide_etched_alloy_block",
+    "icon": "assets/icons/tide_etched_alloy_block.png",
+    "alias": "Block of Tide-Etched Alloy"
+  },
+  {
+    "id": "rockmarrow_soil",
+    "name": "岩髓凝膠土壤",
+    "category": "凝膠工程",
+    "summary": "免灌溉、防踩踏，整片相連的田地可共用一個容器。",
+    "page": "goo/soil.html#rockmarrow_soil",
+    "icon": "assets/icons/rockmarrow_soil.png",
+    "alias": "Rockmarrow Soil"
+  },
+  {
+    "id": "embercalyx_soil",
+    "name": "燼萼凝膠土壤",
+    "category": "凝膠工程",
+    "summary": "免灌溉、防踩踏，整片相連的田地可共用一個容器。",
+    "page": "goo/soil.html#embercalyx_soil",
+    "icon": "assets/icons/embercalyx_soil.png",
+    "alias": "Embercalyx Soil"
+  },
+  {
+    "id": "starpendant_soil",
+    "name": "垂星凝膠土壤",
+    "category": "凝膠工程",
+    "summary": "免灌溉、防踩踏，整片相連的田地可共用一個容器。",
+    "page": "goo/soil.html#starpendant_soil",
+    "icon": "assets/icons/starpendant_soil.png",
+    "alias": "Starpendant Soil"
+  },
+  {
+    "id": "dusktide_soil",
+    "name": "晦潮凝膠土壤",
+    "category": "凝膠工程",
+    "summary": "免灌溉、防踩踏，整片相連的田地可共用一個容器。",
+    "page": "goo/soil.html#dusktide_soil",
+    "icon": "assets/icons/dusktide_soil.png",
+    "alias": "Dusktide Soil"
+  },
+  {
+    "id": "flintvein_coal",
+    "name": "燧脈煤炭",
+    "category": "凝膠工程",
+    "summary": "用四檔礦化凝膠製作高熱值固體燃料。",
+    "page": "goo/catalyzed-coal.html#flintvein_coal",
+    "icon": "assets/icons/flintvein_coal.png",
+    "alias": "Flintvein Coal"
+  },
+  {
+    "id": "raw_flintvein_coal_cluster",
+    "name": "燧脈煤炭原礦",
+    "category": "凝膠工程",
+    "summary": "用四檔礦化凝膠製作高熱值固體燃料。",
+    "page": "goo/catalyzed-coal.html#raw_flintvein_coal_cluster",
+    "icon": "assets/icons/raw_flintvein_coal_cluster.png",
+    "alias": "Raw Flintvein Coal"
+  },
+  {
+    "id": "flintvein_coal_block",
+    "name": "燧脈煤炭塊",
+    "category": "凝膠工程",
+    "summary": "用四檔礦化凝膠製作高熱值固體燃料。",
+    "page": "goo/catalyzed-coal.html#flintvein_coal_block",
+    "icon": "assets/icons/flintvein_coal_block.png",
+    "alias": "Flintvein Coal Block"
+  },
+  {
+    "id": "scarlet_ember",
+    "name": "緋焰燼質",
+    "category": "凝膠工程",
+    "summary": "用四檔礦化凝膠製作高熱值固體燃料。",
+    "page": "goo/catalyzed-coal.html#scarlet_ember",
+    "icon": "assets/icons/scarlet_ember.png",
+    "alias": "Scarlet Ember"
+  },
+  {
+    "id": "raw_scarlet_ember_cluster",
+    "name": "緋焰燼質原礦",
+    "category": "凝膠工程",
+    "summary": "用四檔礦化凝膠製作高熱值固體燃料。",
+    "page": "goo/catalyzed-coal.html#raw_scarlet_ember_cluster",
+    "icon": "assets/icons/raw_scarlet_ember_cluster.png",
+    "alias": "Raw Scarlet Ember"
+  },
+  {
+    "id": "scarlet_ember_block",
+    "name": "緋焰燼質塊",
+    "category": "凝膠工程",
+    "summary": "用四檔礦化凝膠製作高熱值固體燃料。",
+    "page": "goo/catalyzed-coal.html#scarlet_ember_block",
+    "icon": "assets/icons/scarlet_ember_block.png",
+    "alias": "Scarlet Ember Block"
+  },
+  {
+    "id": "starcrown_coal",
+    "name": "星冕煤炭",
+    "category": "凝膠工程",
+    "summary": "用四檔礦化凝膠製作高熱值固體燃料。",
+    "page": "goo/catalyzed-coal.html#starcrown_coal",
+    "icon": "assets/icons/starcrown_coal.png",
+    "alias": "Starcrown Coal"
+  },
+  {
+    "id": "raw_starcrown_coal_cluster",
+    "name": "星冕煤炭原礦",
+    "category": "凝膠工程",
+    "summary": "用四檔礦化凝膠製作高熱值固體燃料。",
+    "page": "goo/catalyzed-coal.html#raw_starcrown_coal_cluster",
+    "icon": "assets/icons/raw_starcrown_coal_cluster.png",
+    "alias": "Raw Starcrown Coal"
+  },
+  {
+    "id": "starcrown_coal_block",
+    "name": "星冕煤炭塊",
+    "category": "凝膠工程",
+    "summary": "用四檔礦化凝膠製作高熱值固體燃料。",
+    "page": "goo/catalyzed-coal.html#starcrown_coal_block",
+    "icon": "assets/icons/starcrown_coal_block.png",
+    "alias": "Starcrown Coal Block"
+  },
+  {
+    "id": "dusk_eclipse_ember",
+    "name": "晦蝕燼質",
+    "category": "凝膠工程",
+    "summary": "用四檔礦化凝膠製作高熱值固體燃料。",
+    "page": "goo/catalyzed-coal.html#dusk_eclipse_ember",
+    "icon": "assets/icons/dusk_eclipse_ember.png",
+    "alias": "Dusk Eclipse Ember"
+  },
+  {
+    "id": "raw_dusk_eclipse_ember_cluster",
+    "name": "晦蝕燼質原礦",
+    "category": "凝膠工程",
+    "summary": "用四檔礦化凝膠製作高熱值固體燃料。",
+    "page": "goo/catalyzed-coal.html#raw_dusk_eclipse_ember_cluster",
+    "icon": "assets/icons/raw_dusk_eclipse_ember_cluster.png",
+    "alias": "Raw Dusk Eclipse Ember"
+  },
+  {
+    "id": "dusk_eclipse_ember_block",
+    "name": "晦蝕燼質塊",
+    "category": "凝膠工程",
+    "summary": "用四檔礦化凝膠製作高熱值固體燃料。",
+    "page": "goo/catalyzed-coal.html#dusk_eclipse_ember_block",
+    "icon": "assets/icons/dusk_eclipse_ember_block.png",
+    "alias": "Dusk Eclipse Ember Block"
+  },
+  {
+    "id": "dusk_eclipse_fuel_bucket",
+    "name": "晦蝕燃液桶",
+    "category": "凝膠工程",
+    "summary": "分別運送未精煉燃液與可直接用於發電的精煉燃液。",
+    "page": "goo/fuel.html#dusk_eclipse_fuel_bucket",
+    "icon": "assets/icons/dusk_eclipse_fuel_bucket.png",
+    "alias": "Dusk Eclipse Fuel Bucket"
+  },
+  {
+    "id": "flintvein_fuel_bucket",
+    "name": "燧脈燃液桶",
+    "category": "凝膠工程",
+    "summary": "分別運送未精煉燃液與可直接用於發電的精煉燃液。",
+    "page": "goo/fuel.html#flintvein_fuel_bucket",
+    "icon": "assets/icons/flintvein_fuel_bucket.png",
+    "alias": "Flintvein Fuel Bucket"
+  },
+  {
+    "id": "scarlet_fuel_bucket",
+    "name": "緋焰燃液桶",
+    "category": "凝膠工程",
+    "summary": "分別運送未精煉燃液與可直接用於發電的精煉燃液。",
+    "page": "goo/fuel.html#scarlet_fuel_bucket",
+    "icon": "assets/icons/scarlet_fuel_bucket.png",
+    "alias": "Scarlet Fuel Bucket"
+  },
+  {
+    "id": "starcrown_fuel_bucket",
+    "name": "星冕燃液桶",
+    "category": "凝膠工程",
+    "summary": "分別運送未精煉燃液與可直接用於發電的精煉燃液。",
+    "page": "goo/fuel.html#starcrown_fuel_bucket",
+    "icon": "assets/icons/starcrown_fuel_bucket.png",
+    "alias": "Starcrown Fuel Bucket"
+  },
+  {
+    "id": "unrefined_dusk_eclipse_fuel_bucket",
+    "name": "未精煉的晦蝕燃液桶",
+    "category": "凝膠工程",
+    "summary": "分別運送未精煉燃液與可直接用於發電的精煉燃液。",
+    "page": "goo/fuel.html#unrefined_dusk_eclipse_fuel_bucket",
+    "icon": "assets/icons/unrefined_dusk_eclipse_fuel_bucket.png",
+    "alias": "Unrefined Dusk Eclipse Fuel Bucket"
+  },
+  {
+    "id": "unrefined_flintvein_fuel_bucket",
+    "name": "未精煉的燧脈燃液桶",
+    "category": "凝膠工程",
+    "summary": "分別運送未精煉燃液與可直接用於發電的精煉燃液。",
+    "page": "goo/fuel.html#unrefined_flintvein_fuel_bucket",
+    "icon": "assets/icons/unrefined_flintvein_fuel_bucket.png",
+    "alias": "Unrefined Flintvein Fuel Bucket"
+  },
+  {
+    "id": "unrefined_scarlet_fuel_bucket",
+    "name": "未精煉的緋焰燃液桶",
+    "category": "凝膠工程",
+    "summary": "分別運送未精煉燃液與可直接用於發電的精煉燃液。",
+    "page": "goo/fuel.html#unrefined_scarlet_fuel_bucket",
+    "icon": "assets/icons/unrefined_scarlet_fuel_bucket.png",
+    "alias": "Unrefined Scarlet Fuel Bucket"
+  },
+  {
+    "id": "unrefined_starcrown_fuel_bucket",
+    "name": "未精煉的星冕燃液桶",
+    "category": "凝膠工程",
+    "summary": "分別運送未精煉燃液與可直接用於發電的精煉燃液。",
+    "page": "goo/fuel.html#unrefined_starcrown_fuel_bucket",
+    "icon": "assets/icons/unrefined_starcrown_fuel_bucket.png",
+    "alias": "Unrefined Starcrown Fuel Bucket"
+  },
+  {
+    "id": "bio_mother_rock",
+    "name": "生物母岩",
+    "category": "凝膠工程",
+    "summary": "用生命流體轉化生物，反覆收穫成熟莢囊中的戰利品。",
+    "page": "goo/bio-mother-rock.html#bio_mother_rock",
+    "icon": "assets/icons/bio_mother_rock.png",
+    "alias": "Bio Mother Rock"
+  },
+  {
+    "id": "life_goo",
+    "name": "生命凝膠",
+    "category": "凝膠工程",
+    "summary": "用生命流體轉化生物，反覆收穫成熟莢囊中的戰利品。",
+    "page": "goo/bio-mother-rock.html#life_goo",
+    "icon": "assets/icons/life_goo.png",
+    "alias": "Life Goo"
+  },
+  {
+    "id": "block_sampler",
+    "name": "方塊取樣器",
+    "category": "凝膠工程",
+    "summary": "為現有方塊換上樣本材質，保留原有的形狀和功能。",
+    "page": "goo/pattern-goo.html#block_sampler",
+    "icon": "assets/icons/block_sampler.png",
+    "alias": "Block Sampler"
+  },
+  {
+    "id": "pattern_goo",
+    "name": "紋鑄凝膠",
+    "category": "凝膠工程",
+    "summary": "為現有方塊換上樣本材質，保留原有的形狀和功能。",
+    "page": "goo/pattern-goo.html#pattern_goo",
+    "icon": "assets/icons/pattern_goo.png",
+    "alias": "Pattern Goo"
+  },
+  {
+    "id": "pattern_restore_goo",
+    "name": "紋鑄復原凝膠",
+    "category": "凝膠工程",
+    "summary": "為現有方塊換上樣本材質，保留原有的形狀和功能。",
+    "page": "goo/pattern-goo.html#pattern_restore_goo",
+    "icon": "assets/icons/pattern_restore_goo.png",
+    "alias": "Pattern Restore Goo"
+  },
+  {
+    "id": "sampled_stairs",
+    "name": "紋鑄階梯",
+    "category": "凝膠工程",
+    "summary": "為現有方塊換上樣本材質，保留原有的形狀和功能。",
+    "page": "goo/pattern-goo.html#sampled_stairs",
+    "icon": "assets/icons/sampled_stairs.png",
+    "alias": "Patterned Stairs"
+  },
+  {
+    "id": "morph_goo",
+    "name": "形態凝膠",
+    "category": "凝膠工程",
+    "summary": "用形態凝膠製作連動門和允許生物通行的水閘。",
+    "page": "goo/morph-goo.html#morph_goo",
+    "icon": "assets/icons/morph_goo.png",
+    "alias": "Morph Goo"
+  },
+  {
+    "id": "phase_block",
+    "name": "折相方塊",
+    "category": "凝膠工程",
+    "summary": "用形態凝膠製作連動門和允許生物通行的水閘。",
+    "page": "goo/morph-goo.html#phase_block",
+    "icon": "assets/icons/phase_block.png",
+    "alias": "Phase Block"
+  },
+  {
+    "id": "tide_gate",
+    "name": "潮幕水閘",
+    "category": "凝膠工程",
+    "summary": "用形態凝膠製作連動門和允許生物通行的水閘。",
+    "page": "goo/morph-goo.html#tide_gate",
+    "icon": "assets/icons/tide_gate.png",
+    "alias": "Tide Gate"
+  },
+  {
+    "id": "terrain_goo",
+    "name": "地貌凝膠",
+    "category": "凝膠工程",
+    "summary": "記錄生態域樣本，改變目標區塊的生態域與部分天然地表。",
+    "page": "goo/terrain-goo.html#terrain_goo",
+    "icon": "assets/icons/terrain_goo.png",
+    "alias": "Terrain Goo"
+  },
+  {
+    "id": "glow_goo",
+    "name": "螢光凝膠",
+    "category": "凝膠工程",
+    "summary": "讓同類方塊連片發光，或用刷子指定照明範圍。",
+    "page": "goo/glow-goo.html#glow_goo",
+    "icon": "assets/icons/glow_goo.png",
+    "alias": "Glow Goo"
+  },
+  {
+    "id": "glow_goo_brush",
+    "name": "螢光凝膠刷",
+    "category": "凝膠工程",
+    "summary": "讓同類方塊連片發光，或用刷子指定照明範圍。",
+    "page": "goo/glow-goo.html#glow_goo_brush",
+    "icon": "assets/icons/glow_goo_brush.png",
+    "alias": "Glow Goo Brush"
+  },
+  {
+    "id": "warm_light_torch",
+    "name": "暖光火把",
+    "category": "凝膠工程",
+    "summary": "設定水平與垂直照明範圍，並用紅石控制開關。",
+    "page": "goo/warm-light-torch.html#warm_light_torch",
+    "icon": "assets/icons/warm_light_torch.png",
+    "alias": "Warm Light Torch"
+  },
+  {
+    "id": "blazebloom_goo_fluid_bucket",
+    "name": "烈焰蕾凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#blazebloom_goo_fluid_bucket",
+    "icon": "assets/icons/blazebloom_goo_fluid_bucket.png",
+    "alias": "Blazebloom Goo Fluid Bucket"
+  },
+  {
+    "id": "dusktide_goo_fluid_bucket",
+    "name": "晦潮凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#dusktide_goo_fluid_bucket",
+    "icon": "assets/icons/dusktide_goo_fluid_bucket.png",
+    "alias": "Dusktide Goo Fluid Bucket"
+  },
+  {
+    "id": "embercalyx_goo_fluid_bucket",
+    "name": "燼萼凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#embercalyx_goo_fluid_bucket",
+    "icon": "assets/icons/embercalyx_goo_fluid_bucket.png",
+    "alias": "Embercalyx Goo Fluid Bucket"
+  },
+  {
+    "id": "glow_goo_fluid_bucket",
+    "name": "螢光凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#glow_goo_fluid_bucket",
+    "icon": "assets/icons/glow_goo_fluid_bucket.png",
+    "alias": "Glow Goo Fluid Bucket"
+  },
+  {
+    "id": "life_goo_fluid_bucket",
+    "name": "生命凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#life_goo_fluid_bucket",
+    "icon": "assets/icons/life_goo_fluid_bucket.png",
+    "alias": "Life Goo Fluid Bucket"
+  },
+  {
+    "id": "morph_goo_fluid_bucket",
+    "name": "形態凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#morph_goo_fluid_bucket",
+    "icon": "assets/icons/morph_goo_fluid_bucket.png",
+    "alias": "Morph Goo Fluid Bucket"
+  },
+  {
+    "id": "parasitic_goo_fluid_bucket",
+    "name": "寄生凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#parasitic_goo_fluid_bucket",
+    "icon": "assets/icons/parasitic_goo_fluid_bucket.png",
+    "alias": "Parasitic Goo Fluid Bucket"
+  },
+  {
+    "id": "pattern_goo_fluid_bucket",
+    "name": "紋鑄凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#pattern_goo_fluid_bucket",
+    "icon": "assets/icons/pattern_goo_fluid_bucket.png",
+    "alias": "Pattern Goo Fluid Bucket"
+  },
+  {
+    "id": "pattern_restore_goo_fluid_bucket",
+    "name": "紋鑄復原凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#pattern_restore_goo_fluid_bucket",
+    "icon": "assets/icons/pattern_restore_goo_fluid_bucket.png",
+    "alias": "Pattern Restore Goo Fluid Bucket"
+  },
+  {
+    "id": "primogel_goo_fluid_bucket",
+    "name": "原初漿凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#primogel_goo_fluid_bucket",
+    "icon": "assets/icons/primogel_goo_fluid_bucket.png",
+    "alias": "Primogel Goo Fluid Bucket"
+  },
+  {
+    "id": "rockmarrow_goo_fluid_bucket",
+    "name": "岩髓凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#rockmarrow_goo_fluid_bucket",
+    "icon": "assets/icons/rockmarrow_goo_fluid_bucket.png",
+    "alias": "Rockmarrow Goo Fluid Bucket"
+  },
+  {
+    "id": "shadowpulse_goo_fluid_bucket",
+    "name": "暗影脈凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#shadowpulse_goo_fluid_bucket",
+    "icon": "assets/icons/shadowpulse_goo_fluid_bucket.png",
+    "alias": "Shadowpulse Goo Fluid Bucket"
+  },
+  {
+    "id": "starpendant_goo_fluid_bucket",
+    "name": "垂星凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#starpendant_goo_fluid_bucket",
+    "icon": "assets/icons/starpendant_goo_fluid_bucket.png",
+    "alias": "Starpendant Goo Fluid Bucket"
+  },
+  {
+    "id": "terrain_goo_fluid_bucket",
+    "name": "地貌凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#terrain_goo_fluid_bucket",
+    "icon": "assets/icons/terrain_goo_fluid_bucket.png",
+    "alias": "Terrain Goo Fluid Bucket"
+  },
+  {
+    "id": "voidshimmer_goo_fluid_bucket",
+    "name": "虛空輝凝膠流體桶",
+    "category": "凝膠工程",
+    "summary": "收取、運輸並重新放置帶有剩餘時間或樣本的凝膠流體。",
+    "page": "goo/fluids.html#voidshimmer_goo_fluid_bucket",
+    "icon": "assets/icons/voidshimmer_goo_fluid_bucket.png",
+    "alias": "VoidShimmer Goo Fluid Bucket"
+  },
+  {
+    "id": "parasitic_goo",
+    "name": "寄生凝膠",
+    "category": "凝膠工程",
+    "summary": "為相連的同類機器加速，並用寄生凝膠刷鋪設物流線路。",
+    "page": "goo/parasitic-goo.html#parasitic_goo",
+    "icon": "assets/icons/parasitic_goo.png",
+    "alias": "Parasitic Goo"
+  },
+  {
+    "id": "goo_brush",
+    "name": "寄生凝膠刷",
+    "category": "凝膠工程",
+    "summary": "為相連的同類機器加速，並用寄生凝膠刷鋪設物流線路。",
+    "page": "goo/parasitic-goo.html#goo_brush",
+    "icon": "assets/icons/goo_brush.png",
+    "alias": "Parasitic Goo Brush"
+  },
+  {
+    "id": "goo_controller",
+    "name": "凝膠網路控制器",
+    "category": "凝膠工程",
+    "summary": "讓凝膠網路控制器接入塗層網路。在節點編輯器中選擇通道，從貨源拖曳線條到目的地，再點擊連線，設定過濾。",
+    "page": "goo/network.html#goo_controller",
+    "icon": "assets/icons/goo_controller.png",
+    "alias": "Goo Network Controller"
+  },
+  {
+    "id": "goo_terminal",
+    "name": "攜帶式凝膠終端機",
+    "category": "凝膠工程",
+    "summary": "先綁定凝膠網路控制器。檢查攜帶式凝膠終端機上記錄的維度與座標，再從攜帶式凝膠終端機開啟目標網路。",
+    "page": "goo/network.html#goo_terminal",
+    "icon": "assets/icons/goo_terminal.png",
+    "alias": "Goo Terminal"
+  },
+  {
+    "id": "player_clone_module",
+    "name": "分身模組",
+    "category": "工具與材料",
+    "summary": "切換身體、培育複製體，用記憶晶片重播動作，安排分身收割與拾取。",
+    "page": "items/player-clone-module.html#player_clone_module",
+    "icon": "assets/icons/player_clone_module.png",
+    "alias": "Clone Module"
+  },
+  {
+    "id": "clone_chamber",
+    "name": "複製體培育艙",
+    "category": "工具與材料",
+    "summary": "向複製體培育艙內注入生命流體，再用已取樣的意識核心右鍵點擊。普通培育還需隨身攜帶 4 個燼花金錠。",
+    "page": "items/player-clone-module.html#clone_chamber",
+    "icon": "assets/icons/clone_chamber.png",
+    "alias": "Clone Chamber"
+  },
+  {
+    "id": "consciousness_core",
+    "name": "意識核心",
+    "category": "工具與材料",
+    "summary": "切換身體、培育複製體，用記憶晶片重播動作，安排分身收割與拾取。",
+    "page": "items/player-clone-module.html#consciousness_core",
+    "icon": "assets/icons/consciousness_core.png",
+    "alias": "Consciousness Core"
+  },
+  {
+    "id": "advanced_consciousness_core",
+    "name": "高級意識核心",
+    "category": "工具與材料",
+    "summary": "切換身體、培育複製體，用記憶晶片重播動作，安排分身收割與拾取。",
+    "page": "items/player-clone-module.html#advanced_consciousness_core",
+    "icon": "assets/icons/advanced_consciousness_core.png",
+    "alias": "Advanced Consciousness Core"
+  },
+  {
+    "id": "clone_life_support",
+    "name": "複製體維生站",
+    "category": "工具與材料",
+    "summary": "在終端機中選取身體，用分身模組右鍵點擊複製體維生站進行綁定。接通 FE 與生命流體後再部署，紅石訊號可暫停運作。",
+    "page": "items/player-clone-module.html#clone_life_support",
+    "icon": "assets/icons/clone_life_support.png",
+    "alias": "Clone Life Support Station"
+  },
+  {
+    "id": "memory_chip",
+    "name": "記憶晶片",
+    "category": "工具與材料",
+    "summary": "選取來源身體，按右鍵寫入錄製的動作。潛行時按右鍵選擇循環間隔，再把記憶晶片交給目標身體並啟動循環。",
+    "page": "items/player-clone-module.html#memory_chip",
+    "icon": "assets/icons/memory_chip.png",
+    "alias": "Memory Chip"
+  },
+  {
+    "id": "life_support_module",
+    "name": "複製體維生模組",
+    "category": "工具與材料",
+    "summary": "切換身體、培育複製體，用記憶晶片重播動作，安排分身收割與拾取。",
+    "page": "items/player-clone-module.html#life_support_module",
+    "icon": "assets/icons/life_support_module.png",
+    "alias": "Clone Life Support Module"
+  },
+  {
+    "id": "harvest_module",
+    "name": "複製體採集模組",
+    "category": "工具與材料",
+    "summary": "切換身體、培育複製體，用記憶晶片重播動作，安排分身收割與拾取。",
+    "page": "items/player-clone-module.html#harvest_module",
+    "icon": "assets/icons/harvest_module.png",
+    "alias": "Clone Harvest Module"
+  },
+  {
+    "id": "recovery_module",
+    "name": "複製體回收模組",
+    "category": "工具與材料",
+    "summary": "切換身體、培育複製體，用記憶晶片重播動作，安排分身收割與拾取。",
+    "page": "items/player-clone-module.html#recovery_module",
+    "icon": "assets/icons/recovery_module.png",
+    "alias": "Clone Recovery Module"
+  },
+  {
+    "id": "life_fluid_source",
+    "name": "生命流體",
+    "category": "流體",
+    "summary": "用生物或作物生產生命流體，供應灌注機、複製體設備與生命凝膠。",
+    "page": "fluids/life.html#life_fluid_source",
+    "icon": "assets/icons/life_fluid_source.png",
+    "keywords": "life_fluid_flowing life_fluid_block",
+    "alias": "Life Fluid"
+  },
+  {
+    "id": "rockmarrow_goo_fluid_source",
+    "name": "岩髓凝膠流體",
+    "category": "流體",
+    "summary": "用一條溝槽同時催化沿線的礦石、材料塊或燃液。",
+    "page": "fluids/goo.html#rockmarrow_goo_fluid_source",
+    "icon": "assets/icons/rockmarrow_goo_fluid_source.png",
+    "keywords": "rockmarrow_goo_fluid_flowing rockmarrow_goo_fluid_block",
+    "alias": "Rockmarrow Goo Fluid"
+  },
+  {
+    "id": "embercalyx_goo_fluid_source",
+    "name": "燼萼凝膠流體",
+    "category": "流體",
+    "summary": "用一條溝槽同時催化沿線的礦石、材料塊或燃液。",
+    "page": "fluids/goo.html#embercalyx_goo_fluid_source",
+    "icon": "assets/icons/embercalyx_goo_fluid_source.png",
+    "keywords": "embercalyx_goo_fluid_flowing embercalyx_goo_fluid_block",
+    "alias": "Embercalyx Goo Fluid"
+  },
+  {
+    "id": "starpendant_goo_fluid_source",
+    "name": "垂星凝膠流體",
+    "category": "流體",
+    "summary": "用一條溝槽同時催化沿線的礦石、材料塊或燃液。",
+    "page": "fluids/goo.html#starpendant_goo_fluid_source",
+    "icon": "assets/icons/starpendant_goo_fluid_source.png",
+    "keywords": "starpendant_goo_fluid_flowing starpendant_goo_fluid_block",
+    "alias": "Starpendant Goo Fluid"
+  },
+  {
+    "id": "dusktide_goo_fluid_source",
+    "name": "晦潮凝膠流體",
+    "category": "流體",
+    "summary": "用一條溝槽同時催化沿線的礦石、材料塊或燃液。",
+    "page": "fluids/goo.html#dusktide_goo_fluid_source",
+    "icon": "assets/icons/dusktide_goo_fluid_source.png",
+    "keywords": "dusktide_goo_fluid_flowing dusktide_goo_fluid_block",
+    "alias": "Dusktide Goo Fluid"
+  },
+  {
+    "id": "primogel_goo_fluid_source",
+    "name": "原初漿凝膠流體",
+    "category": "流體",
+    "summary": "用一條溝槽同時催化沿線的礦石、材料塊或燃液。",
+    "page": "fluids/goo.html#primogel_goo_fluid_source",
+    "icon": "assets/icons/primogel_goo_fluid_source.png",
+    "keywords": "primogel_goo_fluid_flowing primogel_goo_fluid_block",
+    "alias": "Primogel Goo Fluid"
+  },
+  {
+    "id": "blazebloom_goo_fluid_source",
+    "name": "烈焰蕾凝膠流體",
+    "category": "流體",
+    "summary": "用一條溝槽同時催化沿線的礦石、材料塊或燃液。",
+    "page": "fluids/goo.html#blazebloom_goo_fluid_source",
+    "icon": "assets/icons/blazebloom_goo_fluid_source.png",
+    "keywords": "blazebloom_goo_fluid_flowing blazebloom_goo_fluid_block",
+    "alias": "Blazebloom Goo Fluid"
+  },
+  {
+    "id": "voidshimmer_goo_fluid_source",
+    "name": "虛空輝凝膠流體",
+    "category": "流體",
+    "summary": "用一條溝槽同時催化沿線的礦石、材料塊或燃液。",
+    "page": "fluids/goo.html#voidshimmer_goo_fluid_source",
+    "icon": "assets/icons/voidshimmer_goo_fluid_source.png",
+    "keywords": "voidshimmer_goo_fluid_flowing voidshimmer_goo_fluid_block",
+    "alias": "VoidShimmer Goo Fluid"
+  },
+  {
+    "id": "shadowpulse_goo_fluid_source",
+    "name": "暗影脈凝膠流體",
+    "category": "流體",
+    "summary": "用一條溝槽同時催化沿線的礦石、材料塊或燃液。",
+    "page": "fluids/goo.html#shadowpulse_goo_fluid_source",
+    "icon": "assets/icons/shadowpulse_goo_fluid_source.png",
+    "keywords": "shadowpulse_goo_fluid_flowing shadowpulse_goo_fluid_block",
+    "alias": "Shadowpulse Goo Fluid"
+  },
+  {
+    "id": "life_goo_fluid_source",
+    "name": "生命凝膠流體",
+    "category": "流體",
+    "summary": "用液流轉化生物、加速機器、改變生態域，或給建築換材質和照明。",
+    "page": "fluids/special.html#life_goo_fluid_source",
+    "icon": "assets/icons/life_goo_fluid_source.png",
+    "keywords": "life_goo_fluid_flowing life_goo_fluid_block",
+    "alias": "Life Goo Fluid"
+  },
+  {
+    "id": "parasitic_goo_fluid_source",
+    "name": "寄生凝膠流體",
+    "category": "流體",
+    "summary": "用液流轉化生物、加速機器、改變生態域，或給建築換材質和照明。",
+    "page": "fluids/special.html#parasitic_goo_fluid_source",
+    "icon": "assets/icons/parasitic_goo_fluid_source.png",
+    "keywords": "parasitic_goo_fluid_flowing parasitic_goo_fluid_block",
+    "alias": "Parasitic Goo Fluid"
+  },
+  {
+    "id": "terrain_goo_fluid_source",
+    "name": "地貌凝膠流體",
+    "category": "流體",
+    "summary": "用液流轉化生物、加速機器、改變生態域，或給建築換材質和照明。",
+    "page": "fluids/special.html#terrain_goo_fluid_source",
+    "icon": "assets/icons/terrain_goo_fluid_source.png",
+    "keywords": "terrain_goo_fluid_flowing terrain_goo_fluid_block",
+    "alias": "Terrain Goo Fluid"
+  },
+  {
+    "id": "pattern_goo_fluid_source",
+    "name": "紋鑄凝膠流體",
+    "category": "流體",
+    "summary": "用液流轉化生物、加速機器、改變生態域，或給建築換材質和照明。",
+    "page": "fluids/special.html#pattern_goo_fluid_source",
+    "icon": "assets/icons/pattern_goo_fluid_source.png",
+    "keywords": "pattern_goo_fluid_flowing pattern_goo_fluid_block",
+    "alias": "Pattern Goo Fluid"
+  },
+  {
+    "id": "pattern_restore_goo_fluid_source",
+    "name": "紋鑄復原凝膠流體",
+    "category": "流體",
+    "summary": "用液流轉化生物、加速機器、改變生態域，或給建築換材質和照明。",
+    "page": "fluids/special.html#pattern_restore_goo_fluid_source",
+    "icon": "assets/icons/pattern_restore_goo_fluid_source.png",
+    "keywords": "pattern_restore_goo_fluid_flowing pattern_restore_goo_fluid_block",
+    "alias": "Pattern Restore Goo Fluid"
+  },
+  {
+    "id": "glow_goo_fluid_source",
+    "name": "螢光凝膠流體",
+    "category": "流體",
+    "summary": "用液流轉化生物、加速機器、改變生態域，或給建築換材質和照明。",
+    "page": "fluids/special.html#glow_goo_fluid_source",
+    "icon": "assets/icons/glow_goo_fluid_source.png",
+    "keywords": "glow_goo_fluid_flowing glow_goo_fluid_block",
+    "alias": "Glow Goo Fluid"
+  },
+  {
+    "id": "morph_goo_fluid_source",
+    "name": "形態凝膠流體",
+    "category": "流體",
+    "summary": "用液流轉化生物、加速機器、改變生態域，或給建築換材質和照明。",
+    "page": "fluids/special.html#morph_goo_fluid_source",
+    "icon": "assets/icons/morph_goo_fluid_source.png",
+    "keywords": "morph_goo_fluid_flowing morph_goo_fluid_block",
+    "alias": "Morph Goo Fluid"
+  },
+  {
+    "id": "unrefined_flintvein_fuel_source",
+    "name": "未精煉的燧脈燃液",
+    "category": "流體",
+    "summary": "將催化煤炭製成未精煉燃液，再用同階凝膠精煉，供給燃液發電機。",
+    "page": "fluids/fuel.html#unrefined_flintvein_fuel_source",
+    "icon": "assets/icons/unrefined_flintvein_fuel_source.png",
+    "keywords": "unrefined_flintvein_fuel_flowing unrefined_flintvein_fuel_block",
+    "alias": "Unrefined Flintvein Fuel"
+  },
+  {
+    "id": "flintvein_fuel_source",
+    "name": "燧脈燃液",
+    "category": "流體",
+    "summary": "將催化煤炭製成未精煉燃液，再用同階凝膠精煉，供給燃液發電機。",
+    "page": "fluids/fuel.html#flintvein_fuel_source",
+    "icon": "assets/icons/flintvein_fuel_source.png",
+    "keywords": "flintvein_fuel_flowing flintvein_fuel_block",
+    "alias": "Flintvein Fuel"
+  },
+  {
+    "id": "unrefined_scarlet_fuel_source",
+    "name": "未精煉的緋焰燃液",
+    "category": "流體",
+    "summary": "將催化煤炭製成未精煉燃液，再用同階凝膠精煉，供給燃液發電機。",
+    "page": "fluids/fuel.html#unrefined_scarlet_fuel_source",
+    "icon": "assets/icons/unrefined_scarlet_fuel_source.png",
+    "keywords": "unrefined_scarlet_fuel_flowing unrefined_scarlet_fuel_block",
+    "alias": "Unrefined Scarlet Fuel"
+  },
+  {
+    "id": "scarlet_fuel_source",
+    "name": "緋焰燃液",
+    "category": "流體",
+    "summary": "將催化煤炭製成未精煉燃液，再用同階凝膠精煉，供給燃液發電機。",
+    "page": "fluids/fuel.html#scarlet_fuel_source",
+    "icon": "assets/icons/scarlet_fuel_source.png",
+    "keywords": "scarlet_fuel_flowing scarlet_fuel_block",
+    "alias": "Scarlet Fuel"
+  },
+  {
+    "id": "unrefined_starcrown_fuel_source",
+    "name": "未精煉的星冕燃液",
+    "category": "流體",
+    "summary": "將催化煤炭製成未精煉燃液，再用同階凝膠精煉，供給燃液發電機。",
+    "page": "fluids/fuel.html#unrefined_starcrown_fuel_source",
+    "icon": "assets/icons/unrefined_starcrown_fuel_source.png",
+    "keywords": "unrefined_starcrown_fuel_flowing unrefined_starcrown_fuel_block",
+    "alias": "Unrefined Starcrown Fuel"
+  },
+  {
+    "id": "starcrown_fuel_source",
+    "name": "星冕燃液",
+    "category": "流體",
+    "summary": "將催化煤炭製成未精煉燃液，再用同階凝膠精煉，供給燃液發電機。",
+    "page": "fluids/fuel.html#starcrown_fuel_source",
+    "icon": "assets/icons/starcrown_fuel_source.png",
+    "keywords": "starcrown_fuel_flowing starcrown_fuel_block",
+    "alias": "Starcrown Fuel"
+  },
+  {
+    "id": "unrefined_dusk_eclipse_fuel_source",
+    "name": "未精煉的晦蝕燃液",
+    "category": "流體",
+    "summary": "將催化煤炭製成未精煉燃液，再用同階凝膠精煉，供給燃液發電機。",
+    "page": "fluids/fuel.html#unrefined_dusk_eclipse_fuel_source",
+    "icon": "assets/icons/unrefined_dusk_eclipse_fuel_source.png",
+    "keywords": "unrefined_dusk_eclipse_fuel_flowing unrefined_dusk_eclipse_fuel_block",
+    "alias": "Unrefined Dusk Eclipse Fuel"
+  },
+  {
+    "id": "dusk_eclipse_fuel_source",
+    "name": "晦蝕燃液",
+    "category": "流體",
+    "summary": "將催化煤炭製成未精煉燃液，再用同階凝膠精煉，供給燃液發電機。",
+    "page": "fluids/fuel.html#dusk_eclipse_fuel_source",
+    "icon": "assets/icons/dusk_eclipse_fuel_source.png",
+    "keywords": "dusk_eclipse_fuel_flowing dusk_eclipse_fuel_block",
+    "alias": "Dusk Eclipse Fuel"
+  },
+  {
+    "name": "首頁",
+    "page": "index.html",
+    "category": "文件"
+  },
+  {
+    "name": "入門指南",
+    "page": "docs.html",
+    "category": "文件"
+  },
+  {
+    "name": "凝膠工程遺城",
+    "page": "ruins.html",
+    "category": "文件"
+  },
+  {
+    "name": "KubeJS 配方",
+    "page": "kubejs.html",
+    "category": "文件"
+  },
+  {
+    "name": "凝膠工程",
+    "page": "goo.html",
+    "category": "文件"
+  },
+  {
+    "name": "流體",
+    "page": "fluids.html",
+    "category": "文件"
+  },
+  {
+    "name": "升級卡",
+    "page": "upgrades.html",
+    "category": "文件"
+  },
+  {
+    "name": "時間機器",
+    "page": "time.html",
+    "category": "文件"
+  },
+  {
+    "name": "自動化機器",
+    "page": "machines.html",
+    "category": "文件"
+  },
+  {
+    "name": "擴展機器",
+    "page": "extended.html",
+    "category": "文件"
+  },
+  {
+    "name": "物流與能量",
+    "page": "logistics.html",
+    "category": "文件"
+  },
+  {
+    "name": "工具與材料",
+    "page": "items.html",
+    "category": "文件"
+  },
+  {
+    "name": "設定參考",
+    "page": "config.html",
+    "category": "文件"
+  },
+  {
+    "name": "更新日誌",
+    "page": "changelog.html",
+    "category": "文件"
+  },
+  {
+    "name": "時間加速器",
+    "page": "time/time-accelerator.html",
+    "category": "時間機器",
+    "icon": "assets/icons/basic_time_accelerator.png"
+  },
+  {
+    "name": "實體加速器",
+    "page": "time/entity-accelerator.html",
+    "category": "時間機器",
+    "icon": "assets/icons/advanced_entity_accelerator.png"
+  },
+  {
+    "name": "分級太陽能板",
+    "page": "time/solar-panels.html",
+    "category": "時間機器",
+    "icon": "assets/icons/concentrated_solar_panel.png"
+  },
+  {
+    "name": "生物粉碎機",
+    "page": "machines/bio-crusher.html",
+    "category": "自動化機器",
+    "icon": "assets/icons/advanced_bio_crusher.png"
+  },
+  {
+    "name": "生物提取機",
+    "page": "machines/bio-extractor.html",
+    "category": "自動化機器",
+    "icon": "assets/icons/advanced_bio_extractor.png"
+  },
+  {
+    "name": "凝膠產生器",
+    "page": "machines/gel-generator.html",
+    "category": "自動化機器",
+    "icon": "assets/icons/advanced_gel_generator.png"
+  },
+  {
+    "name": "黏膠活化器",
+    "page": "machines/glue-activator.html",
+    "category": "自動化機器",
+    "icon": "assets/icons/basic_glue_activator.png"
+  },
+  {
+    "name": "流體穩定器",
+    "page": "machines/fluid-stabilizer.html",
+    "category": "自動化機器",
+    "icon": "assets/icons/basic_fluid_stabilizer.png"
+  },
+  {
+    "name": "流體混合器",
+    "page": "machines/fluid-mixer.html",
+    "category": "自動化機器",
+    "icon": "assets/icons/advanced_fluid_mixer.png"
+  },
+  {
+    "name": "灌注機",
+    "page": "machines/infusion-machine.html",
+    "category": "自動化機器",
+    "icon": "assets/icons/advanced_infusion_machine.png"
+  },
+  {
+    "name": "生命提取器",
+    "page": "machines/life-extractor.html",
+    "category": "自動化機器",
+    "icon": "assets/icons/advanced_life_extractor.png"
+  },
+  {
+    "name": "擴展機器",
+    "page": "extended/extended-machines.html",
+    "category": "擴展機器",
+    "icon": "assets/icons/extended_clicker.png"
+  },
+  {
+    "name": "物品放置器",
+    "page": "logistics/item-sender.html",
+    "category": "物流與能量",
+    "icon": "assets/icons/basic_item_sender.png"
+  },
+  {
+    "name": "物品接收器",
+    "page": "logistics/item-receiver.html",
+    "category": "物流與能量",
+    "icon": "assets/icons/basic_item_receiver.png"
+  },
+  {
+    "name": "流體發送器",
+    "page": "logistics/fluid-sender.html",
+    "category": "物流與能量",
+    "icon": "assets/icons/basic_fluid_sender.png"
+  },
+  {
+    "name": "流體接收器",
+    "page": "logistics/fluid-receiver.html",
+    "category": "物流與能量",
+    "icon": "assets/icons/basic_fluid_receiver.png"
+  },
+  {
+    "name": "BOSS 精華",
+    "page": "items/boss-essences.html",
+    "category": "工具與材料",
+    "icon": "assets/icons/wither_essence.png"
+  },
+  {
+    "name": "生怪蛋",
+    "page": "items/spawn-eggs.html",
+    "category": "工具與材料",
+    "icon": "assets/icons/wither_spawn_egg.png"
+  },
+  {
+    "name": "礦化凝膠與礦物母岩",
+    "page": "goo/rockmarrow-goo.html",
+    "category": "凝膠工程",
+    "icon": "assets/icons/rockmarrow_goo.png"
+  },
+  {
+    "name": "合金礦簇與冶煉",
+    "page": "goo/alloys.html",
+    "category": "凝膠工程",
+    "icon": "assets/icons/raw_rockvein_iron_cluster.png"
+  },
+  {
+    "name": "凝膠土壤與自動收穫",
+    "page": "goo/soil.html",
+    "category": "凝膠工程",
+    "icon": "assets/icons/rockmarrow_soil.png"
+  },
+  {
+    "name": "催化煤炭",
+    "page": "goo/catalyzed-coal.html",
+    "category": "凝膠工程",
+    "icon": "assets/icons/flintvein_coal.png"
+  },
+  {
+    "name": "燃液桶",
+    "page": "goo/fuel.html",
+    "category": "凝膠工程",
+    "icon": "assets/icons/dusk_eclipse_fuel_bucket.png"
+  },
+  {
+    "name": "生命凝膠與生物母岩",
+    "page": "goo/bio-mother-rock.html",
+    "category": "凝膠工程",
+    "icon": "assets/icons/bio_mother_rock.png"
+  },
+  {
+    "name": "紋鑄凝膠與材質復原",
+    "page": "goo/pattern-goo.html",
+    "category": "凝膠工程",
+    "icon": "assets/icons/block_sampler.png"
+  },
+  {
+    "name": "形態凝膠、折相方塊與水閘",
+    "page": "goo/morph-goo.html",
+    "category": "凝膠工程",
+    "icon": "assets/icons/morph_goo.png"
+  },
+  {
+    "name": "螢光凝膠與塗刷",
+    "page": "goo/glow-goo.html",
+    "category": "凝膠工程",
+    "icon": "assets/icons/glow_goo.png"
+  },
+  {
+    "name": "凝膠流體桶",
+    "page": "goo/fluids.html",
+    "category": "凝膠工程",
+    "icon": "assets/icons/blazebloom_goo_fluid_bucket.png"
+  },
+  {
+    "name": "寄生凝膠與塗層",
+    "page": "goo/parasitic-goo.html",
+    "category": "凝膠工程",
+    "icon": "assets/icons/parasitic_goo.png"
+  },
+  {
+    "name": "凝膠網路控制器與攜帶式終端機",
+    "page": "goo/network.html",
+    "category": "凝膠工程",
+    "icon": "assets/icons/goo_controller.png"
+  },
+  {
+    "name": "分身模組與複製體",
+    "page": "items/player-clone-module.html",
+    "category": "工具與材料",
+    "icon": "assets/icons/player_clone_module.png"
+  },
+  {
+    "name": "礦化與 JDT 凝膠流體",
+    "page": "fluids/goo.html",
+    "category": "流體",
+    "icon": "assets/icons/rockmarrow_goo_fluid_source.png"
+  },
+  {
+    "name": "功能凝膠流體",
+    "page": "fluids/special.html",
+    "category": "流體",
+    "icon": "assets/icons/life_goo_fluid_source.png"
+  },
+  {
+    "name": "未精煉燃液與發電燃液",
+    "page": "fluids/fuel.html",
+    "category": "流體",
+    "icon": "assets/icons/unrefined_flintvein_fuel_source.png"
+  },
+  {
+    "name": "升級系統設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-upgrades",
+    "keywords": "jdte.upgrades"
+  },
+  {
+    "name": "每項升級的過濾槽數",
+    "category": "設定 · COMMON",
+    "key": "filterSlotsPerUpgrade",
+    "page": "config.html#common-upgrades-filterSlotsPerUpgrade",
+    "keywords": "jdte.upgrades.filterSlotsPerUpgrade"
+  },
+  {
+    "name": "降頻能耗倍率",
+    "category": "設定 · COMMON",
+    "key": "underclockEnergyMultiplier",
+    "page": "config.html#common-upgrades-underclockEnergyMultiplier",
+    "keywords": "jdte.upgrades.underclockEnergyMultiplier"
+  },
+  {
+    "name": "超頻能耗倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockEnergyMultiplier",
+    "page": "config.html#common-upgrades-overclockEnergyMultiplier",
+    "keywords": "jdte.upgrades.overclockEnergyMultiplier"
+  },
+  {
+    "name": "降頻刻速度",
+    "category": "設定 · COMMON",
+    "key": "underclockTickSpeed",
+    "page": "config.html#common-upgrades-underclockTickSpeed",
+    "keywords": "jdte.upgrades.underclockTickSpeed"
+  },
+  {
+    "name": "超頻刻速度",
+    "category": "設定 · COMMON",
+    "key": "overclockTickSpeed",
+    "page": "config.html#common-upgrades-overclockTickSpeed",
+    "keywords": "jdte.upgrades.overclockTickSpeed"
+  },
+  {
+    "name": "基礎區域半徑",
+    "category": "設定 · COMMON",
+    "key": "baseAreaRadius",
+    "page": "config.html#common-upgrades-baseAreaRadius",
+    "keywords": "jdte.upgrades.baseAreaRadius"
+  },
+  {
+    "name": "基礎區域偏移",
+    "category": "設定 · COMMON",
+    "key": "baseAreaOffset",
+    "page": "config.html#common-upgrades-baseAreaOffset",
+    "keywords": "jdte.upgrades.baseAreaOffset"
+  },
+  {
+    "name": "時間加速器設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-timeAccelerator",
+    "keywords": "jdte.timeAccelerator"
+  },
+  {
+    "name": "基礎流體容量",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorBaseFluidCapacity",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorBaseFluidCapacity",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorBaseFluidCapacity"
+  },
+  {
+    "name": "流體消耗倍率",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorFluidCostMultiplier",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorFluidCostMultiplier",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorFluidCostMultiplier"
+  },
+  {
+    "name": "初級預設倍率",
+    "category": "設定 · COMMON",
+    "key": "basicTimeAcceleratorDefaultMultiplier",
+    "page": "config.html#common-timeAccelerator-basicTimeAcceleratorDefaultMultiplier",
+    "keywords": "jdte.timeAccelerator.basicTimeAcceleratorDefaultMultiplier"
+  },
+  {
+    "name": "初級超頻倍率",
+    "category": "設定 · COMMON",
+    "key": "basicTimeAcceleratorOverclockMultiplier",
+    "page": "config.html#common-timeAccelerator-basicTimeAcceleratorOverclockMultiplier",
+    "keywords": "jdte.timeAccelerator.basicTimeAcceleratorOverclockMultiplier"
+  },
+  {
+    "name": "高級能量容量",
+    "category": "設定 · COMMON",
+    "key": "advancedTimeAcceleratorEnergyCapacity",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorEnergyCapacity",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorEnergyCapacity"
+  },
+  {
+    "name": "高級最大倍率",
+    "category": "設定 · COMMON",
+    "key": "advancedTimeAcceleratorMaxMultiplier",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorMaxMultiplier",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorMaxMultiplier"
+  },
+  {
+    "name": "高級超頻倍率",
+    "category": "設定 · COMMON",
+    "key": "advancedTimeAcceleratorOverclockMultiplier",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorOverclockMultiplier",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorOverclockMultiplier"
+  },
+  {
+    "name": "高級預設倍率",
+    "category": "設定 · COMMON",
+    "key": "advancedTimeAcceleratorDefaultMultiplier",
+    "page": "config.html#common-timeAccelerator-advancedTimeAcceleratorDefaultMultiplier",
+    "keywords": "jdte.timeAccelerator.advancedTimeAcceleratorDefaultMultiplier"
+  },
+  {
+    "name": "擴展最大倍率",
+    "category": "設定 · COMMON",
+    "key": "extendedTimeAcceleratorMaxMultiplier",
+    "page": "config.html#common-timeAccelerator-extendedTimeAcceleratorMaxMultiplier",
+    "keywords": "jdte.timeAccelerator.extendedTimeAcceleratorMaxMultiplier"
+  },
+  {
+    "name": "擴展超頻倍率",
+    "category": "設定 · COMMON",
+    "key": "extendedTimeAcceleratorOverclockMultiplier",
+    "page": "config.html#common-timeAccelerator-extendedTimeAcceleratorOverclockMultiplier",
+    "keywords": "jdte.timeAccelerator.extendedTimeAcceleratorOverclockMultiplier"
+  },
+  {
+    "name": "每刻執行上限",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorMaxExecutionsPerTick",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMaxExecutionsPerTick",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMaxExecutionsPerTick"
+  },
+  {
+    "name": "每刻掃描上限",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorMaxScannedBlocksPerTick",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMaxScannedBlocksPerTick",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMaxScannedBlocksPerTick"
+  },
+  {
+    "name": "待執行刻數上限",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorMaxPendingTicks",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMaxPendingTicks",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMaxPendingTicks"
+  },
+  {
+    "name": "執行批次",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorExecutionBatchSize",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorExecutionBatchSize",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorExecutionBatchSize"
+  },
+  {
+    "name": "隨機刻目標重新整理間隔",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorRandomRefreshInterval",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorRandomRefreshInterval",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorRandomRefreshInterval"
+  },
+  {
+    "name": "機器目標重新整理間隔",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorMachineRefreshInterval",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorMachineRefreshInterval",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorMachineRefreshInterval"
+  },
+  {
+    "name": "AE2 加速",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorAE2Enabled",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorAE2Enabled",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAE2Enabled"
+  },
+  {
+    "name": "時間加速器視覺特效",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorEffectsEnabled",
+    "page": "config.html#common-timeAccelerator-timeAcceleratorEffectsEnabled",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorEffectsEnabled"
+  },
+  {
+    "name": "頂級時間手杖的時間流體容量",
+    "category": "設定 · COMMON",
+    "key": "ultimateTimeWandFluidCapacity",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandFluidCapacity",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandFluidCapacity"
+  },
+  {
+    "name": "頂級時間手杖的能量容量",
+    "category": "設定 · COMMON",
+    "key": "ultimateTimeWandEnergyCapacity",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandEnergyCapacity",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandEnergyCapacity"
+  },
+  {
+    "name": "頂級時間手杖的持續時間",
+    "category": "設定 · COMMON",
+    "key": "ultimateTimeWandDuration",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandDuration",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandDuration"
+  },
+  {
+    "name": "頂級時間手杖的時間流體消耗倍率",
+    "category": "設定 · COMMON",
+    "key": "ultimateTimeWandBaseCostMultiplier",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandBaseCostMultiplier",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandBaseCostMultiplier"
+  },
+  {
+    "name": "頂級時間手杖的能量消耗倍率",
+    "category": "設定 · COMMON",
+    "key": "ultimateTimeWandEnergyCostMultiplier",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandEnergyCostMultiplier",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandEnergyCostMultiplier"
+  },
+  {
+    "name": "保留頂級時間手杖的小數流體消耗",
+    "category": "設定 · COMMON",
+    "key": "ultimateTimeWandFractionalFluidSettlement",
+    "page": "config.html#common-timeAccelerator-ultimateTimeWandFractionalFluidSettlement",
+    "keywords": "jdte.timeAccelerator.ultimateTimeWandFractionalFluidSettlement"
+  },
+  {
+    "name": "實體加速器",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-entityAccelerator",
+    "keywords": "jdte.entityAccelerator"
+  },
+  {
+    "name": "高級儲能上限（FE）",
+    "category": "設定 · COMMON",
+    "key": "advancedEnergyCapacity",
+    "page": "config.html#common-entityAccelerator-advancedEnergyCapacity",
+    "keywords": "jdte.entityAccelerator.advancedEnergyCapacity"
+  },
+  {
+    "name": "擴展儲能上限（FE）",
+    "category": "設定 · COMMON",
+    "key": "extendedEnergyCapacity",
+    "page": "config.html#common-entityAccelerator-extendedEnergyCapacity",
+    "keywords": "jdte.entityAccelerator.extendedEnergyCapacity"
+  },
+  {
+    "name": "基礎儲罐容量（mB）",
+    "category": "設定 · COMMON",
+    "key": "baseFluidCapacity",
+    "page": "config.html#common-entityAccelerator-baseFluidCapacity",
+    "keywords": "jdte.entityAccelerator.baseFluidCapacity"
+  },
+  {
+    "name": "高級預設倍率",
+    "category": "設定 · COMMON",
+    "key": "advancedDefaultMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedDefaultMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedDefaultMultiplier"
+  },
+  {
+    "name": "高級倍率上限",
+    "category": "設定 · COMMON",
+    "key": "advancedMaxMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedMaxMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedMaxMultiplier"
+  },
+  {
+    "name": "高級超頻倍率",
+    "category": "設定 · COMMON",
+    "key": "advancedOverclockMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedOverclockMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedOverclockMultiplier"
+  },
+  {
+    "name": "擴展倍率上限",
+    "category": "設定 · COMMON",
+    "key": "extendedMaxMultiplier",
+    "page": "config.html#common-entityAccelerator-extendedMaxMultiplier",
+    "keywords": "jdte.entityAccelerator.extendedMaxMultiplier"
+  },
+  {
+    "name": "擴展超頻倍率",
+    "category": "設定 · COMMON",
+    "key": "extendedOverclockMultiplier",
+    "page": "config.html#common-entityAccelerator-extendedOverclockMultiplier",
+    "keywords": "jdte.entityAccelerator.extendedOverclockMultiplier"
+  },
+  {
+    "name": "時間流體消耗倍率",
+    "category": "設定 · COMMON",
+    "key": "fluidCostMultiplier",
+    "page": "config.html#common-entityAccelerator-fluidCostMultiplier",
+    "keywords": "jdte.entityAccelerator.fluidCostMultiplier"
+  },
+  {
+    "name": "高級流體消耗係數",
+    "category": "設定 · COMMON",
+    "key": "advancedTierFluidCostMultiplier",
+    "page": "config.html#common-entityAccelerator-advancedTierFluidCostMultiplier",
+    "keywords": "jdte.entityAccelerator.advancedTierFluidCostMultiplier"
+  },
+  {
+    "name": "擴展流體消耗係數",
+    "category": "設定 · COMMON",
+    "key": "extendedTierFluidCostMultiplier",
+    "page": "config.html#common-entityAccelerator-extendedTierFluidCostMultiplier",
+    "keywords": "jdte.entityAccelerator.extendedTierFluidCostMultiplier"
+  },
+  {
+    "name": "高級每刻最多處理的實體數",
+    "category": "設定 · COMMON",
+    "key": "advancedMaxEntitiesPerTick",
+    "page": "config.html#common-entityAccelerator-advancedMaxEntitiesPerTick",
+    "keywords": "jdte.entityAccelerator.advancedMaxEntitiesPerTick"
+  },
+  {
+    "name": "擴展每刻最多處理的實體數",
+    "category": "設定 · COMMON",
+    "key": "extendedMaxEntitiesPerTick",
+    "page": "config.html#common-entityAccelerator-extendedMaxEntitiesPerTick",
+    "keywords": "jdte.entityAccelerator.extendedMaxEntitiesPerTick"
+  },
+  {
+    "name": "時間定格器設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-timeFreezer",
+    "keywords": "jdte.timeFreezer"
+  },
+  {
+    "name": "時間流體容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-timeFreezer-fluidCapacity",
+    "keywords": "jdte.timeFreezer.fluidCapacity"
+  },
+  {
+    "name": "每刻時間流體消耗",
+    "category": "設定 · COMMON",
+    "key": "fluidPerTick",
+    "page": "config.html#common-timeFreezer-fluidPerTick",
+    "keywords": "jdte.timeFreezer.fluidPerTick"
+  },
+  {
+    "name": "能量容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-timeFreezer-energyCapacity",
+    "keywords": "jdte.timeFreezer.energyCapacity"
+  },
+  {
+    "name": "每刻耗能",
+    "category": "設定 · COMMON",
+    "key": "energyPerTick",
+    "page": "config.html#common-timeFreezer-energyPerTick",
+    "keywords": "jdte.timeFreezer.energyPerTick"
+  },
+  {
+    "name": "頂級傳送槍設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-ultimatePortalGun",
+    "keywords": "jdte.ultimatePortalGun"
+  },
+  {
+    "name": "傳送流體容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-ultimatePortalGun-fluidCapacity",
+    "keywords": "jdte.ultimatePortalGun.fluidCapacity"
+  },
+  {
+    "name": "能量容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-ultimatePortalGun-energyCapacity",
+    "keywords": "jdte.ultimatePortalGun.energyCapacity"
+  },
+  {
+    "name": "每次傳送耗能",
+    "category": "設定 · COMMON",
+    "key": "energyCost",
+    "page": "config.html#common-ultimatePortalGun-energyCost",
+    "keywords": "jdte.ultimatePortalGun.energyCost"
+  },
+  {
+    "name": "傳送維度黑名單",
+    "category": "設定 · COMMON",
+    "key": "teleportDimensionBlacklist",
+    "page": "config.html#common-ultimatePortalGun-teleportDimensionBlacklist",
+    "keywords": "jdte.ultimatePortalGun.teleportDimensionBlacklist"
+  },
+  {
+    "name": "生物粉碎機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-bioCrusher",
+    "keywords": "jdte.bioCrusher"
+  },
+  {
+    "name": "流體容量",
+    "category": "設定 · COMMON",
+    "key": "bioCrusherFluidCapacity",
+    "page": "config.html#common-bioCrusher-bioCrusherFluidCapacity",
+    "keywords": "jdte.bioCrusher.bioCrusherFluidCapacity"
+  },
+  {
+    "name": "能量消耗",
+    "category": "設定 · COMMON",
+    "key": "bioCrusherEnergyCost",
+    "page": "config.html#common-bioCrusher-bioCrusherEnergyCost",
+    "keywords": "jdte.bioCrusher.bioCrusherEnergyCost"
+  },
+  {
+    "name": "基礎半徑",
+    "category": "設定 · COMMON",
+    "key": "bioCrusherBaseRadius",
+    "page": "config.html#common-bioCrusher-bioCrusherBaseRadius",
+    "keywords": "jdte.bioCrusher.bioCrusherBaseRadius"
+  },
+  {
+    "name": "每點經驗流體量",
+    "category": "設定 · COMMON",
+    "key": "experienceFluidPerPoint",
+    "page": "config.html#common-bioCrusher-experienceFluidPerPoint",
+    "keywords": "jdte.bioCrusher.experienceFluidPerPoint"
+  },
+  {
+    "name": "容量升級槽位倍率",
+    "category": "設定 · COMMON",
+    "key": "bioCrusherOutputSlotsPerCapacityUpgradeMultiplier",
+    "page": "config.html#common-bioCrusher-bioCrusherOutputSlotsPerCapacityUpgradeMultiplier",
+    "keywords": "jdte.bioCrusher.bioCrusherOutputSlotsPerCapacityUpgradeMultiplier"
+  },
+  {
+    "name": "基礎傷害",
+    "category": "設定 · COMMON",
+    "key": "bioCrusherBaseDamage",
+    "page": "config.html#common-bioCrusher-bioCrusherBaseDamage",
+    "keywords": "jdte.bioCrusher.bioCrusherBaseDamage"
+  },
+  {
+    "name": "處理時間",
+    "category": "設定 · COMMON",
+    "key": "bioCrusherProcessTime",
+    "page": "config.html#common-bioCrusher-bioCrusherProcessTime",
+    "keywords": "jdte.bioCrusher.bioCrusherProcessTime"
+  },
+  {
+    "name": "遵守傷害限制",
+    "category": "設定 · COMMON",
+    "key": "respectDamageRestrictions",
+    "page": "config.html#common-bioCrusher-respectDamageRestrictions",
+    "keywords": "jdte.bioCrusher.respectDamageRestrictions"
+  },
+  {
+    "name": "允許破壞混沌守衛水晶",
+    "category": "設定 · COMMON",
+    "key": "allowDestroyChaosGuardianCrystals",
+    "page": "config.html#common-bioCrusher-allowDestroyChaosGuardianCrystals",
+    "keywords": "jdte.bioCrusher.allowDestroyChaosGuardianCrystals"
+  },
+  {
+    "name": "允許秒殺混沌守衛",
+    "category": "設定 · COMMON",
+    "key": "allowInstantKillChaosGuardian",
+    "page": "config.html#common-bioCrusher-allowInstantKillChaosGuardian",
+    "keywords": "jdte.bioCrusher.allowInstantKillChaosGuardian"
+  },
+  {
+    "name": "掠奪額外掉落機率",
+    "category": "設定 · COMMON",
+    "key": "lootingExtraDropChance",
+    "page": "config.html#common-bioCrusher-lootingExtraDropChance",
+    "keywords": "jdte.bioCrusher.lootingExtraDropChance"
+  },
+  {
+    "name": "高級能量容量",
+    "category": "設定 · COMMON",
+    "key": "advancedBioCrusherEnergyCapacity",
+    "page": "config.html#common-bioCrusher-advancedBioCrusherEnergyCapacity",
+    "keywords": "jdte.bioCrusher.advancedBioCrusherEnergyCapacity"
+  },
+  {
+    "name": "擴展能量容量",
+    "category": "設定 · COMMON",
+    "key": "extendedBioCrusherEnergyCapacity",
+    "page": "config.html#common-bioCrusher-extendedBioCrusherEnergyCapacity",
+    "keywords": "jdte.bioCrusher.extendedBioCrusherEnergyCapacity"
+  },
+  {
+    "name": "高級最大實體數",
+    "category": "設定 · COMMON",
+    "key": "advancedBioCrusherMaxEntities",
+    "page": "config.html#common-bioCrusher-advancedBioCrusherMaxEntities",
+    "keywords": "jdte.bioCrusher.advancedBioCrusherMaxEntities"
+  },
+  {
+    "name": "擴展最大實體數",
+    "category": "設定 · COMMON",
+    "key": "extendedBioCrusherMaxEntities",
+    "page": "config.html#common-bioCrusher-extendedBioCrusherMaxEntities",
+    "keywords": "jdte.bioCrusher.extendedBioCrusherMaxEntities"
+  },
+  {
+    "name": "生命提取器設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-lifeExtractor",
+    "keywords": "jdte.lifeExtractor"
+  },
+  {
+    "name": "每點目前生命值產量",
+    "category": "設定 · COMMON",
+    "key": "fluidPerHealth",
+    "page": "config.html#common-lifeExtractor-fluidPerHealth",
+    "keywords": "jdte.lifeExtractor.fluidPerHealth"
+  },
+  {
+    "name": "高生命值邊際損耗",
+    "category": "設定 · COMMON",
+    "key": "highHealthLossPercent",
+    "page": "config.html#common-lifeExtractor-highHealthLossPercent",
+    "keywords": "jdte.lifeExtractor.highHealthLossPercent"
+  },
+  {
+    "name": "戰利品製造機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-lootFabricator",
+    "keywords": "jdte.lootFabricator"
+  },
+  {
+    "name": "啟用配方生成",
+    "category": "設定 · COMMON",
+    "key": "recipeGenerationEnabled",
+    "page": "config.html#common-lootFabricator-recipeGenerationEnabled",
+    "keywords": "jdte.lootFabricator.recipeGenerationEnabled"
+  },
+  {
+    "name": "生命流體消耗",
+    "category": "設定 · COMMON",
+    "key": "lifeFluidCostV2",
+    "page": "config.html#common-lootFabricator-lifeFluidCostV2",
+    "keywords": "jdte.lootFabricator.lifeFluidCostV2"
+  },
+  {
+    "name": "基礎時間流體消耗",
+    "category": "設定 · COMMON",
+    "key": "baseTimeFluidCost",
+    "page": "config.html#common-lootFabricator-baseTimeFluidCost",
+    "keywords": "jdte.lootFabricator.baseTimeFluidCost"
+  },
+  {
+    "name": "掠奪流體消耗增加",
+    "category": "設定 · COMMON",
+    "key": "lootingFluidCostIncreasePercent",
+    "page": "config.html#common-lootFabricator-lootingFluidCostIncreasePercent",
+    "keywords": "jdte.lootFabricator.lootingFluidCostIncreasePercent"
+  },
+  {
+    "name": "礦物提取機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-mineralExtractor",
+    "keywords": "jdte.mineralExtractor"
+  },
+  {
+    "name": "能量容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-mineralExtractor-energyCapacity",
+    "keywords": "jdte.mineralExtractor.energyCapacity"
+  },
+  {
+    "name": "經驗/時間流體容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-mineralExtractor-fluidCapacity",
+    "keywords": "jdte.mineralExtractor.fluidCapacity"
+  },
+  {
+    "name": "每批能量消耗",
+    "category": "設定 · COMMON",
+    "key": "energyPerCycle",
+    "page": "config.html#common-mineralExtractor-energyPerCycle",
+    "keywords": "jdte.mineralExtractor.energyPerCycle"
+  },
+  {
+    "name": "每批幸運流體消耗",
+    "category": "設定 · COMMON",
+    "key": "experienceFluidPerCycle",
+    "page": "config.html#common-mineralExtractor-experienceFluidPerCycle",
+    "keywords": "jdte.mineralExtractor.experienceFluidPerCycle"
+  },
+  {
+    "name": "每個額外加速批次的時間流體消耗",
+    "category": "設定 · COMMON",
+    "key": "timeFluidPerAcceleratedCycle",
+    "page": "config.html#common-mineralExtractor-timeFluidPerAcceleratedCycle",
+    "keywords": "jdte.mineralExtractor.timeFluidPerAcceleratedCycle"
+  },
+  {
+    "name": "幸運產率加成",
+    "category": "設定 · COMMON",
+    "key": "fortuneBonusPercent",
+    "page": "config.html#common-mineralExtractor-fortuneBonusPercent",
+    "keywords": "jdte.mineralExtractor.fortuneBonusPercent"
+  },
+  {
+    "name": "基礎處理時間",
+    "category": "設定 · COMMON",
+    "key": "processTicks",
+    "page": "config.html#common-mineralExtractor-processTicks",
+    "keywords": "jdte.mineralExtractor.processTicks"
+  },
+  {
+    "name": "結算間隔",
+    "category": "設定 · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-mineralExtractor-settlementInterval",
+    "keywords": "jdte.mineralExtractor.settlementInterval"
+  },
+  {
+    "name": "預設速度倍率",
+    "category": "設定 · COMMON",
+    "key": "defaultMultiplier",
+    "page": "config.html#common-mineralExtractor-defaultMultiplier",
+    "keywords": "jdte.mineralExtractor.defaultMultiplier"
+  },
+  {
+    "name": "一般最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "maxMultiplier",
+    "page": "config.html#common-mineralExtractor-maxMultiplier",
+    "keywords": "jdte.mineralExtractor.maxMultiplier"
+  },
+  {
+    "name": "超頻最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockMaxMultiplier",
+    "page": "config.html#common-mineralExtractor-overclockMaxMultiplier",
+    "keywords": "jdte.mineralExtractor.overclockMaxMultiplier"
+  },
+  {
+    "name": "單次最大結算批次",
+    "category": "設定 · COMMON",
+    "key": "maxCyclesPerSettlement",
+    "page": "config.html#common-mineralExtractor-maxCyclesPerSettlement",
+    "keywords": "jdte.mineralExtractor.maxCyclesPerSettlement"
+  },
+  {
+    "name": "最大待處理工作量",
+    "category": "設定 · COMMON",
+    "key": "maxPendingWork",
+    "page": "config.html#common-mineralExtractor-maxPendingWork",
+    "keywords": "jdte.mineralExtractor.maxPendingWork"
+  },
+  {
+    "name": "發送器/接收器設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-senderReceiver",
+    "keywords": "jdte.senderReceiver"
+  },
+  {
+    "name": "儲存槽位",
+    "category": "設定 · COMMON",
+    "key": "senderStorageSlots",
+    "page": "config.html#common-senderReceiver-senderStorageSlots",
+    "keywords": "jdte.senderReceiver.senderStorageSlots"
+  },
+  {
+    "name": "高級物品能量容量",
+    "category": "設定 · COMMON",
+    "key": "advancedItemSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-advancedItemSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.advancedItemSenderEnergyCapacity"
+  },
+  {
+    "name": "高級物品能量消耗",
+    "category": "設定 · COMMON",
+    "key": "advancedItemSenderEnergyCost",
+    "page": "config.html#common-senderReceiver-advancedItemSenderEnergyCost",
+    "keywords": "jdte.senderReceiver.advancedItemSenderEnergyCost"
+  },
+  {
+    "name": "擴展物品能量容量",
+    "category": "設定 · COMMON",
+    "key": "extendedItemSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-extendedItemSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.extendedItemSenderEnergyCapacity"
+  },
+  {
+    "name": "高級流體能量容量",
+    "category": "設定 · COMMON",
+    "key": "advancedFluidSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-advancedFluidSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.advancedFluidSenderEnergyCapacity"
+  },
+  {
+    "name": "高級流體能量消耗",
+    "category": "設定 · COMMON",
+    "key": "advancedFluidSenderEnergyCost",
+    "page": "config.html#common-senderReceiver-advancedFluidSenderEnergyCost",
+    "keywords": "jdte.senderReceiver.advancedFluidSenderEnergyCost"
+  },
+  {
+    "name": "擴展流體能量容量",
+    "category": "設定 · COMMON",
+    "key": "extendedFluidSenderEnergyCapacity",
+    "page": "config.html#common-senderReceiver-extendedFluidSenderEnergyCapacity",
+    "keywords": "jdte.senderReceiver.extendedFluidSenderEnergyCapacity"
+  },
+  {
+    "name": "流體容量",
+    "category": "設定 · COMMON",
+    "key": "fluidSenderFluidCapacity",
+    "page": "config.html#common-senderReceiver-fluidSenderFluidCapacity",
+    "keywords": "jdte.senderReceiver.fluidSenderFluidCapacity"
+  },
+  {
+    "name": "流體發送器無限批次",
+    "category": "設定 · COMMON",
+    "key": "fluidSenderUnlimitedTransfer",
+    "page": "config.html#common-senderReceiver-fluidSenderUnlimitedTransfer",
+    "keywords": "jdte.senderReceiver.fluidSenderUnlimitedTransfer"
+  },
+  {
+    "name": "自動 I/O 物品批次",
+    "category": "設定 · COMMON",
+    "key": "autoIoItemTransferRate",
+    "page": "config.html#common-senderReceiver-autoIoItemTransferRate",
+    "keywords": "jdte.senderReceiver.autoIoItemTransferRate"
+  },
+  {
+    "name": "自動 I/O 流體批次",
+    "category": "設定 · COMMON",
+    "key": "autoIoFluidTransferRate",
+    "page": "config.html#common-senderReceiver-autoIoFluidTransferRate",
+    "keywords": "jdte.senderReceiver.autoIoFluidTransferRate"
+  },
+  {
+    "name": "物品傳輸批次",
+    "category": "設定 · COMMON",
+    "key": "senderReceiverItemTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverItemTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverItemTransferRate"
+  },
+  {
+    "name": "超頻物品批次",
+    "category": "設定 · COMMON",
+    "key": "senderReceiverOverclockItemTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverOverclockItemTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverOverclockItemTransferRate"
+  },
+  {
+    "name": "流體傳輸批次",
+    "category": "設定 · COMMON",
+    "key": "senderReceiverFluidTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverFluidTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverFluidTransferRate"
+  },
+  {
+    "name": "超頻流體批次",
+    "category": "設定 · COMMON",
+    "key": "senderReceiverOverclockFluidTransferRate",
+    "page": "config.html#common-senderReceiver-senderReceiverOverclockFluidTransferRate",
+    "keywords": "jdte.senderReceiver.senderReceiverOverclockFluidTransferRate"
+  },
+  {
+    "name": "閒置重試初始間隔",
+    "category": "設定 · COMMON",
+    "key": "transferFailureBackoffStart",
+    "page": "config.html#common-senderReceiver-transferFailureBackoffStart",
+    "keywords": "jdte.senderReceiver.transferFailureBackoffStart"
+  },
+  {
+    "name": "閒置重試最大間隔",
+    "category": "設定 · COMMON",
+    "key": "transferFailureBackoffMax",
+    "page": "config.html#common-senderReceiver-transferFailureBackoffMax",
+    "keywords": "jdte.senderReceiver.transferFailureBackoffMax"
+  },
+  {
+    "name": "高級物品拾取器設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-advancedItemCollector",
+    "keywords": "jdte.advancedItemCollector"
+  },
+  {
+    "name": "破壞前超大堆疊直接傳輸",
+    "category": "設定 · COMMON",
+    "key": "preDrainEnabled",
+    "page": "config.html#common-advancedItemCollector-preDrainEnabled",
+    "keywords": "jdte.advancedItemCollector.preDrainEnabled"
+  },
+  {
+    "name": "破壞前直接傳輸閾值",
+    "category": "設定 · COMMON",
+    "key": "preDrainThreshold",
+    "page": "config.html#common-advancedItemCollector-preDrainThreshold",
+    "keywords": "jdte.advancedItemCollector.preDrainThreshold"
+  },
+  {
+    "name": "ME 網路直接傳輸",
+    "category": "設定 · COMMON",
+    "key": "meDirectTransferEnabled",
+    "page": "config.html#common-advancedItemCollector-meDirectTransferEnabled",
+    "keywords": "jdte.advancedItemCollector.meDirectTransferEnabled"
+  },
+  {
+    "name": "收集既有掉落物",
+    "category": "設定 · COMMON",
+    "key": "existingItemScanEnabled",
+    "page": "config.html#common-advancedItemCollector-existingItemScanEnabled",
+    "keywords": "jdte.advancedItemCollector.existingItemScanEnabled"
+  },
+  {
+    "name": "既有掉落物掃描間隔",
+    "category": "設定 · COMMON",
+    "key": "existingItemScanInterval",
+    "page": "config.html#common-advancedItemCollector-existingItemScanInterval",
+    "keywords": "jdte.advancedItemCollector.existingItemScanInterval"
+  },
+  {
+    "name": "既有掉落物掃描上限",
+    "category": "設定 · COMMON",
+    "key": "existingItemScanLimit",
+    "page": "config.html#common-advancedItemCollector-existingItemScanLimit",
+    "keywords": "jdte.advancedItemCollector.existingItemScanLimit"
+  },
+  {
+    "name": "實體抑制器",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-entitySuppressor",
+    "keywords": "jdte.entitySuppressor"
+  },
+  {
+    "name": "能量容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-entitySuppressor-energyCapacity",
+    "keywords": "jdte.entitySuppressor.energyCapacity"
+  },
+  {
+    "name": "每運作 Tick 耗能",
+    "category": "設定 · COMMON",
+    "key": "energyPerTick",
+    "page": "config.html#common-entitySuppressor-energyPerTick",
+    "keywords": "jdte.entitySuppressor.energyPerTick"
+  },
+  {
+    "name": "保護命名實體",
+    "category": "設定 · COMMON",
+    "key": "protectNamed",
+    "page": "config.html#common-entitySuppressor-protectNamed",
+    "keywords": "jdte.entitySuppressor.protectNamed"
+  },
+  {
+    "name": "保護已馴服實體",
+    "category": "設定 · COMMON",
+    "key": "protectTamed",
+    "page": "config.html#common-entitySuppressor-protectTamed",
+    "keywords": "jdte.entitySuppressor.protectTamed"
+  },
+  {
+    "name": "保護 Boss 實體",
+    "category": "設定 · COMMON",
+    "key": "protectBosses",
+    "page": "config.html#common-entitySuppressor-protectBosses",
+    "keywords": "jdte.entitySuppressor.protectBosses"
+  },
+  {
+    "name": "清除現有相符實體",
+    "category": "設定 · COMMON",
+    "key": "removeExistingEntities",
+    "page": "config.html#common-entitySuppressor-removeExistingEntities",
+    "keywords": "jdte.entitySuppressor.removeExistingEntities"
+  },
+  {
+    "name": "範圍屏蔽器",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-rangeBlocker",
+    "keywords": "jdte.rangeBlocker"
+  },
+  {
+    "name": "能量容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-rangeBlocker-energyCapacity",
+    "keywords": "jdte.rangeBlocker.energyCapacity"
+  },
+  {
+    "name": "圍困模式每個工作刻耗能",
+    "category": "設定 · COMMON",
+    "key": "containmentEnergyPerTick",
+    "page": "config.html#common-rangeBlocker-containmentEnergyPerTick",
+    "keywords": "jdte.rangeBlocker.containmentEnergyPerTick"
+  },
+  {
+    "name": "退磁模式每個工作刻耗能",
+    "category": "設定 · COMMON",
+    "key": "demagnetizationEnergyPerTick",
+    "page": "config.html#common-rangeBlocker-demagnetizationEnergyPerTick",
+    "keywords": "jdte.rangeBlocker.demagnetizationEnergyPerTick"
+  },
+  {
+    "name": "消音模式每刻耗能",
+    "category": "設定 · COMMON",
+    "key": "silenceEnergyPerTick",
+    "page": "config.html#common-rangeBlocker-silenceEnergyPerTick",
+    "keywords": "jdte.rangeBlocker.silenceEnergyPerTick"
+  },
+  {
+    "name": "保護已命名實體",
+    "category": "設定 · COMMON",
+    "key": "protectNamed",
+    "page": "config.html#common-rangeBlocker-protectNamed",
+    "keywords": "jdte.rangeBlocker.protectNamed"
+  },
+  {
+    "name": "保護已馴服實體",
+    "category": "設定 · COMMON",
+    "key": "protectTamed",
+    "page": "config.html#common-rangeBlocker-protectTamed",
+    "keywords": "jdte.rangeBlocker.protectTamed"
+  },
+  {
+    "name": "保護 Boss 實體",
+    "category": "設定 · COMMON",
+    "key": "protectBosses",
+    "page": "config.html#common-rangeBlocker-protectBosses",
+    "keywords": "jdte.rangeBlocker.protectBosses"
+  },
+  {
+    "name": "Mekanism 退磁相容",
+    "category": "設定 · COMMON",
+    "key": "mekanismIntegration",
+    "page": "config.html#common-rangeBlocker-mekanismIntegration",
+    "keywords": "jdte.rangeBlocker.mekanismIntegration"
+  },
+  {
+    "name": "圍困非玩家投射物",
+    "category": "設定 · COMMON",
+    "key": "containProjectiles",
+    "page": "config.html#common-rangeBlocker-containProjectiles",
+    "keywords": "jdte.rangeBlocker.containProjectiles"
+  },
+  {
+    "name": "圍困無主投射物",
+    "category": "設定 · COMMON",
+    "key": "containOwnerlessProjectiles",
+    "page": "config.html#common-rangeBlocker-containOwnerlessProjectiles",
+    "keywords": "jdte.rangeBlocker.containOwnerlessProjectiles"
+  },
+  {
+    "name": "限制投射物爆炸影響範圍",
+    "category": "設定 · COMMON",
+    "key": "containProjectileExplosions",
+    "page": "config.html#common-rangeBlocker-containProjectileExplosions",
+    "keywords": "jdte.rangeBlocker.containProjectileExplosions"
+  },
+  {
+    "name": "修復護符設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-repairTalisman",
+    "keywords": "jdte.repairTalisman"
+  },
+  {
+    "name": "每週期修復耐久",
+    "category": "設定 · COMMON",
+    "key": "amountPerCycle",
+    "page": "config.html#common-repairTalisman-amountPerCycle",
+    "keywords": "jdte.repairTalisman.amountPerCycle"
+  },
+  {
+    "name": "修復週期（刻）",
+    "category": "設定 · COMMON",
+    "key": "cycleInterval",
+    "page": "config.html#common-repairTalisman-cycleInterval",
+    "keywords": "jdte.repairTalisman.cycleInterval"
+  },
+  {
+    "name": "每點耐久度的 FE 費用",
+    "category": "設定 · COMMON",
+    "key": "energyPerDurability",
+    "page": "config.html#common-repairTalisman-energyPerDurability",
+    "keywords": "jdte.repairTalisman.energyPerDurability"
+  },
+  {
+    "name": "AE 返回升級設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-aeOutput",
+    "keywords": "jdte.aeOutput"
+  },
+  {
+    "name": "返回間隔（刻）",
+    "category": "設定 · COMMON",
+    "key": "returnInterval",
+    "page": "config.html#common-aeOutput-returnInterval",
+    "keywords": "jdte.aeOutput.returnInterval"
+  },
+  {
+    "name": "工廠打包機",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-factoryPacker",
+    "keywords": "jdte.factoryPacker"
+  },
+  {
+    "name": "能量容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-factoryPacker-energyCapacity",
+    "keywords": "jdte.factoryPacker.energyCapacity"
+  },
+  {
+    "name": "基礎範圍半徑",
+    "category": "設定 · COMMON",
+    "key": "baseRadius",
+    "page": "config.html#common-factoryPacker-baseRadius",
+    "keywords": "jdte.factoryPacker.baseRadius"
+  },
+  {
+    "name": "每個打包方塊耗能",
+    "category": "設定 · COMMON",
+    "key": "energyPerBlock",
+    "page": "config.html#common-factoryPacker-energyPerBlock",
+    "keywords": "jdte.factoryPacker.energyPerBlock"
+  },
+  {
+    "name": "每 Tick 操作數量",
+    "category": "設定 · COMMON",
+    "key": "blocksPerTick",
+    "page": "config.html#common-factoryPacker-blocksPerTick",
+    "keywords": "jdte.factoryPacker.blocksPerTick"
+  },
+  {
+    "name": "來源區域變化重新捕獲次數",
+    "category": "設定 · COMMON",
+    "key": "sourceChangeRetries",
+    "page": "config.html#common-factoryPacker-sourceChangeRetries",
+    "keywords": "jdte.factoryPacker.sourceChangeRetries"
+  },
+  {
+    "name": "單軸最大長度",
+    "category": "設定 · COMMON",
+    "key": "maxAxis",
+    "page": "config.html#common-factoryPacker-maxAxis",
+    "keywords": "jdte.factoryPacker.maxAxis"
+  },
+  {
+    "name": "最大範圍體積",
+    "category": "設定 · COMMON",
+    "key": "maxVolume",
+    "page": "config.html#common-factoryPacker-maxVolume",
+    "keywords": "jdte.factoryPacker.maxVolume"
+  },
+  {
+    "name": "包裹最大壓縮位元組數",
+    "category": "設定 · COMMON",
+    "key": "maxCompressedBytes",
+    "page": "config.html#common-factoryPacker-maxCompressedBytes",
+    "keywords": "jdte.factoryPacker.maxCompressedBytes"
+  },
+  {
+    "name": "包裹最大載入位元組數",
+    "category": "設定 · COMMON",
+    "key": "maxUncompressedBytes",
+    "page": "config.html#common-factoryPacker-maxUncompressedBytes",
+    "keywords": "jdte.factoryPacker.maxUncompressedBytes"
+  },
+  {
+    "name": "最大預覽方塊數",
+    "category": "設定 · COMMON",
+    "key": "previewMaxBlocks",
+    "page": "config.html#common-factoryPacker-previewMaxBlocks",
+    "keywords": "jdte.factoryPacker.previewMaxBlocks"
+  },
+  {
+    "name": "最大打包根實體數",
+    "category": "設定 · COMMON",
+    "key": "maxEntities",
+    "page": "config.html#common-factoryPacker-maxEntities",
+    "keywords": "jdte.factoryPacker.maxEntities"
+  },
+  {
+    "name": "每個打包實體耗能",
+    "category": "設定 · COMMON",
+    "key": "energyPerEntity",
+    "page": "config.html#common-factoryPacker-energyPerEntity",
+    "keywords": "jdte.factoryPacker.energyPerEntity"
+  },
+  {
+    "name": "搬運實體",
+    "category": "設定 · COMMON",
+    "key": "moveEntities",
+    "page": "config.html#common-factoryPacker-moveEntities",
+    "keywords": "jdte.factoryPacker.moveEntities"
+  },
+  {
+    "name": "搬運排程 Tick",
+    "category": "設定 · COMMON",
+    "key": "moveScheduledTicks",
+    "page": "config.html#common-factoryPacker-moveScheduledTicks",
+    "keywords": "jdte.factoryPacker.moveScheduledTicks"
+  },
+  {
+    "name": "重寫內部座標連結",
+    "category": "設定 · COMMON",
+    "key": "remapInternalLinks",
+    "page": "config.html#common-factoryPacker-remapInternalLinks",
+    "keywords": "jdte.factoryPacker.remapInternalLinks"
+  },
+  {
+    "name": "使用模組移動策略",
+    "category": "設定 · COMMON",
+    "key": "useModMoveStrategies",
+    "page": "config.html#common-factoryPacker-useModMoveStrategies",
+    "keywords": "jdte.factoryPacker.useModMoveStrategies"
+  },
+  {
+    "name": "向聊天欄發送操作訊息",
+    "category": "設定 · COMMON",
+    "key": "chatNotifications",
+    "page": "config.html#common-factoryPacker-chatNotifications",
+    "keywords": "jdte.factoryPacker.chatNotifications"
+  },
+  {
+    "name": "高級煉藥機",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-advancedPotionBrewer",
+    "keywords": "jdte.advancedPotionBrewer"
+  },
+  {
+    "name": "拒絕 ME 樣板供應器向燃料槽輸入",
+    "category": "設定 · COMMON",
+    "key": "rejectPatternProviderFuelInput",
+    "page": "config.html#common-advancedPotionBrewer-rejectPatternProviderFuelInput",
+    "keywords": "jdte.advancedPotionBrewer.rejectPatternProviderFuelInput"
+  },
+  {
+    "name": "能量燃料費用（FE/每份烈焰粉）",
+    "category": "設定 · COMMON",
+    "key": "energyPerBlazePowder",
+    "page": "config.html#common-advancedPotionBrewer-energyPerBlazePowder",
+    "keywords": "jdte.advancedPotionBrewer.energyPerBlazePowder"
+  },
+  {
+    "name": "水晶培育機",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-crystalIncubator",
+    "keywords": "jdte.crystalIncubator"
+  },
+  {
+    "name": "時間流體容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-crystalIncubator-fluidCapacity",
+    "keywords": "jdte.crystalIncubator.fluidCapacity"
+  },
+  {
+    "name": "能量容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-crystalIncubator-energyCapacity",
+    "keywords": "jdte.crystalIncubator.energyCapacity"
+  },
+  {
+    "name": "能量消耗倍率",
+    "category": "設定 · COMMON",
+    "key": "energyCostMultiplier",
+    "page": "config.html#common-crystalIncubator-energyCostMultiplier",
+    "keywords": "jdte.crystalIncubator.energyCostMultiplier"
+  },
+  {
+    "name": "最大可調催生倍率",
+    "category": "設定 · COMMON",
+    "key": "maxMultiplier",
+    "page": "config.html#common-crystalIncubator-maxMultiplier",
+    "keywords": "jdte.crystalIncubator.maxMultiplier"
+  },
+  {
+    "name": "超頻催生倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockMultiplier",
+    "page": "config.html#common-crystalIncubator-overclockMultiplier",
+    "keywords": "jdte.crystalIncubator.overclockMultiplier"
+  },
+  {
+    "name": "時間流體消耗倍率",
+    "category": "設定 · COMMON",
+    "key": "fluidCostMultiplier",
+    "page": "config.html#common-crystalIncubator-fluidCostMultiplier",
+    "keywords": "jdte.crystalIncubator.fluidCostMultiplier"
+  },
+  {
+    "name": "8x 時等效的 AE2 晶體催生器數量",
+    "category": "設定 · COMMON",
+    "key": "regularGrowthAcceleratorsAt8x",
+    "page": "config.html#common-crystalIncubator-regularGrowthAcceleratorsAt8x",
+    "keywords": "jdte.crystalIncubator.regularGrowthAcceleratorsAt8x"
+  },
+  {
+    "name": "範圍掃描批次",
+    "category": "設定 · COMMON",
+    "key": "scanBatchSize",
+    "page": "config.html#common-crystalIncubator-scanBatchSize",
+    "keywords": "jdte.crystalIncubator.scanBatchSize"
+  },
+  {
+    "name": "母岩快取重新整理間隔",
+    "category": "設定 · COMMON",
+    "key": "cacheRefreshInterval",
+    "page": "config.html#common-crystalIncubator-cacheRefreshInterval",
+    "keywords": "jdte.crystalIncubator.cacheRefreshInterval"
+  },
+  {
+    "name": "每刻處理的母岩數量",
+    "category": "設定 · COMMON",
+    "key": "motherBatchSize",
+    "page": "config.html#common-crystalIncubator-motherBatchSize",
+    "keywords": "jdte.crystalIncubator.motherBatchSize"
+  },
+  {
+    "name": "每刻最大催生操作數",
+    "category": "設定 · COMMON",
+    "key": "growthOperationsPerTick",
+    "page": "config.html#common-crystalIncubator-growthOperationsPerTick",
+    "keywords": "jdte.crystalIncubator.growthOperationsPerTick"
+  },
+  {
+    "name": "每刻最大回收操作數",
+    "category": "設定 · COMMON",
+    "key": "harvestOperationsPerTick",
+    "page": "config.html#common-crystalIncubator-harvestOperationsPerTick",
+    "keywords": "jdte.crystalIncubator.harvestOperationsPerTick"
+  },
+  {
+    "name": "每塊 Just Dyna Things 母岩的催生嘗試次數",
+    "category": "設定 · COMMON",
+    "key": "dynaGrowthAttempts",
+    "page": "config.html#common-crystalIncubator-dynaGrowthAttempts",
+    "keywords": "jdte.crystalIncubator.dynaGrowthAttempts"
+  },
+  {
+    "name": "溫室",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-greenhouse",
+    "keywords": "jdte.greenhouse"
+  },
+  {
+    "name": "啟用配方生成",
+    "category": "設定 · COMMON",
+    "key": "recipeGenerationEnabled",
+    "page": "config.html#common-greenhouse-recipeGenerationEnabled",
+    "keywords": "jdte.greenhouse.recipeGenerationEnabled"
+  },
+  {
+    "name": "流體容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-greenhouse-fluidCapacity",
+    "keywords": "jdte.greenhouse.fluidCapacity"
+  },
+  {
+    "name": "能量容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-greenhouse-energyCapacity",
+    "keywords": "jdte.greenhouse.energyCapacity"
+  },
+  {
+    "name": "1 倍速生長工作量",
+    "category": "設定 · COMMON",
+    "key": "baseMultiplier",
+    "page": "config.html#common-greenhouse-baseMultiplier",
+    "keywords": "jdte.greenhouse.baseMultiplier"
+  },
+  {
+    "name": "預設速度倍率",
+    "category": "設定 · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-greenhouse-defaultSpeedMultiplier",
+    "keywords": "jdte.greenhouse.defaultSpeedMultiplier"
+  },
+  {
+    "name": "最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-greenhouse-maxSpeedMultiplier",
+    "keywords": "jdte.greenhouse.maxSpeedMultiplier"
+  },
+  {
+    "name": "超頻最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockMaxSpeedMultiplier",
+    "page": "config.html#common-greenhouse-overclockMaxSpeedMultiplier",
+    "keywords": "jdte.greenhouse.overclockMaxSpeedMultiplier"
+  },
+  {
+    "name": "配方流體消耗除數",
+    "category": "設定 · COMMON",
+    "key": "fluidCostDivisor",
+    "page": "config.html#common-greenhouse-fluidCostDivisor",
+    "keywords": "jdte.greenhouse.fluidCostDivisor"
+  },
+  {
+    "name": "批次結算間隔",
+    "category": "設定 · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-greenhouse-settlementInterval",
+    "keywords": "jdte.greenhouse.settlementInterval"
+  },
+  {
+    "name": "每次收穫的預設生長工作量",
+    "category": "設定 · COMMON",
+    "key": "defaultGrowthWork",
+    "page": "config.html#common-greenhouse-defaultGrowthWork",
+    "keywords": "jdte.greenhouse.defaultGrowthWork"
+  },
+  {
+    "name": "每次收穫能耗",
+    "category": "設定 · COMMON",
+    "key": "energyPerHarvestV2",
+    "page": "config.html#common-greenhouse-energyPerHarvestV2",
+    "keywords": "jdte.greenhouse.energyPerHarvestV2"
+  },
+  {
+    "name": "神秘農業基礎流體成本",
+    "category": "設定 · COMMON",
+    "key": "mysticalBaseFluidCost",
+    "page": "config.html#common-greenhouse-mysticalBaseFluidCost",
+    "keywords": "jdte.greenhouse.mysticalBaseFluidCost"
+  },
+  {
+    "name": "神秘農業各階生長工作量增幅百分比",
+    "category": "設定 · COMMON",
+    "key": "mysticalTierGrowthPercent",
+    "page": "config.html#common-greenhouse-mysticalTierGrowthPercent",
+    "keywords": "jdte.greenhouse.mysticalTierGrowthPercent"
+  },
+  {
+    "name": "通用作物流體成本",
+    "category": "設定 · COMMON",
+    "key": "genericFluidCost",
+    "page": "config.html#common-greenhouse-genericFluidCost",
+    "keywords": "jdte.greenhouse.genericFluidCost"
+  },
+  {
+    "name": "每次結算的最大收穫次數",
+    "category": "設定 · COMMON",
+    "key": "maxHarvestsPerSettlementV2",
+    "page": "config.html#common-greenhouse-maxHarvestsPerSettlementV2",
+    "keywords": "jdte.greenhouse.maxHarvestsPerSettlementV2"
+  },
+  {
+    "name": "每個種子槽位最大待結算工作量",
+    "category": "設定 · COMMON",
+    "key": "maxPendingWork",
+    "page": "config.html#common-greenhouse-maxPendingWork",
+    "keywords": "jdte.greenhouse.maxPendingWork"
+  },
+  {
+    "name": "每個相鄰容器每刻自動輸出物品上限",
+    "category": "設定 · COMMON",
+    "key": "eventOutputItemBudget",
+    "page": "config.html#common-greenhouse-eventOutputItemBudget",
+    "keywords": "jdte.greenhouse.eventOutputItemBudget"
+  },
+  {
+    "name": "每個相鄰容器每刻自動輸出物品種類上限",
+    "category": "設定 · COMMON",
+    "key": "eventOutputTypeBudget",
+    "page": "config.html#common-greenhouse-eventOutputTypeBudget",
+    "keywords": "jdte.greenhouse.eventOutputTypeBudget"
+  },
+  {
+    "name": "每刻動態收穫提供器呼叫上限",
+    "category": "設定 · COMMON",
+    "key": "dynamicHarvestCallsPerTick",
+    "page": "config.html#common-greenhouse-dynamicHarvestCallsPerTick",
+    "keywords": "jdte.greenhouse.dynamicHarvestCallsPerTick"
+  },
+  {
+    "name": "生命合成艙",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-lifeSynthesisVat",
+    "keywords": "jdte.lifeSynthesisVat"
+  },
+  {
+    "name": "能量容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-lifeSynthesisVat-energyCapacity",
+    "keywords": "jdte.lifeSynthesisVat.energyCapacity"
+  },
+  {
+    "name": "流體罐容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-lifeSynthesisVat-fluidCapacity",
+    "keywords": "jdte.lifeSynthesisVat.fluidCapacity"
+  },
+  {
+    "name": "基礎培養速率",
+    "category": "設定 · COMMON",
+    "key": "baseWorkRate",
+    "page": "config.html#common-lifeSynthesisVat-baseWorkRate",
+    "keywords": "jdte.lifeSynthesisVat.baseWorkRate"
+  },
+  {
+    "name": "預設速度倍率",
+    "category": "設定 · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-lifeSynthesisVat-defaultSpeedMultiplier",
+    "keywords": "jdte.lifeSynthesisVat.defaultSpeedMultiplier"
+  },
+  {
+    "name": "最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-lifeSynthesisVat-maxSpeedMultiplier",
+    "keywords": "jdte.lifeSynthesisVat.maxSpeedMultiplier"
+  },
+  {
+    "name": "超頻最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockMaxSpeedMultiplier",
+    "page": "config.html#common-lifeSynthesisVat-overclockMaxSpeedMultiplier",
+    "keywords": "jdte.lifeSynthesisVat.overclockMaxSpeedMultiplier"
+  },
+  {
+    "name": "批次結算間隔",
+    "category": "設定 · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-lifeSynthesisVat-settlementInterval",
+    "keywords": "jdte.lifeSynthesisVat.settlementInterval"
+  },
+  {
+    "name": "加速批次時間流體消耗",
+    "category": "設定 · COMMON",
+    "key": "timeFluidPerBatch",
+    "page": "config.html#common-lifeSynthesisVat-timeFluidPerBatch",
+    "keywords": "jdte.lifeSynthesisVat.timeFluidPerBatch"
+  },
+  {
+    "name": "待蒸餾生命流體上限",
+    "category": "設定 · COMMON",
+    "key": "pendingLifeFluidCap",
+    "page": "config.html#common-lifeSynthesisVat-pendingLifeFluidCap",
+    "keywords": "jdte.lifeSynthesisVat.pendingLifeFluidCap"
+  },
+  {
+    "name": "每次結算最大批次數",
+    "category": "設定 · COMMON",
+    "key": "maxBatchesPerSettlement",
+    "page": "config.html#common-lifeSynthesisVat-maxBatchesPerSettlement",
+    "keywords": "jdte.lifeSynthesisVat.maxBatchesPerSettlement"
+  },
+  {
+    "name": "生物工廠",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-bioFactory",
+    "keywords": "jdte.bioFactory"
+  },
+  {
+    "name": "啟用配方生成",
+    "category": "設定 · COMMON",
+    "key": "recipeGenerationEnabled",
+    "page": "config.html#common-bioFactory-recipeGenerationEnabled",
+    "keywords": "jdte.bioFactory.recipeGenerationEnabled"
+  },
+  {
+    "name": "流體槽容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-bioFactory-fluidCapacity",
+    "keywords": "jdte.bioFactory.fluidCapacity"
+  },
+  {
+    "name": "能量容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-bioFactory-energyCapacity",
+    "keywords": "jdte.bioFactory.energyCapacity"
+  },
+  {
+    "name": "預設單次能耗",
+    "category": "設定 · COMMON",
+    "key": "energyPerCycle",
+    "page": "config.html#common-bioFactory-energyPerCycle",
+    "keywords": "jdte.bioFactory.energyPerCycle"
+  },
+  {
+    "name": "預設生產週期",
+    "category": "設定 · COMMON",
+    "key": "baseProcessTicks",
+    "page": "config.html#common-bioFactory-baseProcessTicks",
+    "keywords": "jdte.bioFactory.baseProcessTicks"
+  },
+  {
+    "name": "批次結算間隔",
+    "category": "設定 · COMMON",
+    "key": "settlementInterval",
+    "page": "config.html#common-bioFactory-settlementInterval",
+    "keywords": "jdte.bioFactory.settlementInterval"
+  },
+  {
+    "name": "加速週期的時間流體消耗",
+    "category": "設定 · COMMON",
+    "key": "timeFluidPerCycle",
+    "page": "config.html#common-bioFactory-timeFluidPerCycle",
+    "keywords": "jdte.bioFactory.timeFluidPerCycle"
+  },
+  {
+    "name": "最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-bioFactory-maxSpeedMultiplier",
+    "keywords": "jdte.bioFactory.maxSpeedMultiplier"
+  },
+  {
+    "name": "預設速度倍率",
+    "category": "設定 · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-bioFactory-defaultSpeedMultiplier",
+    "keywords": "jdte.bioFactory.defaultSpeedMultiplier"
+  },
+  {
+    "name": "超頻最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockMaxSpeedMultiplier",
+    "page": "config.html#common-bioFactory-overclockMaxSpeedMultiplier",
+    "keywords": "jdte.bioFactory.overclockMaxSpeedMultiplier"
+  },
+  {
+    "name": "增產週期的生命流體消耗",
+    "category": "設定 · COMMON",
+    "key": "lifeFluidPerCycle",
+    "page": "config.html#common-bioFactory-lifeFluidPerCycle",
+    "keywords": "jdte.bioFactory.lifeFluidPerCycle"
+  },
+  {
+    "name": "生命流體產量倍率",
+    "category": "設定 · COMMON",
+    "key": "lifeYieldMultiplier",
+    "page": "config.html#common-bioFactory-lifeYieldMultiplier",
+    "keywords": "jdte.bioFactory.lifeYieldMultiplier"
+  },
+  {
+    "name": "資源蜜蜂最低開花流體（不消耗）",
+    "category": "設定 · COMMON",
+    "key": "processFluidPerCycle",
+    "page": "config.html#common-bioFactory-processFluidPerCycle",
+    "keywords": "jdte.bioFactory.processFluidPerCycle"
+  },
+  {
+    "name": "外部配方時間流體消耗倍率",
+    "category": "設定 · COMMON",
+    "key": "externalTimeFluidCostMultiplier",
+    "page": "config.html#common-bioFactory-externalTimeFluidCostMultiplier",
+    "keywords": "jdte.bioFactory.externalTimeFluidCostMultiplier"
+  },
+  {
+    "name": "外部配方生命流體消耗倍率",
+    "category": "設定 · COMMON",
+    "key": "externalLifeFluidCostMultiplier",
+    "page": "config.html#common-bioFactory-externalLifeFluidCostMultiplier",
+    "keywords": "jdte.bioFactory.externalLifeFluidCostMultiplier"
+  },
+  {
+    "name": "生命繁育器",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-lifeBreeder",
+    "keywords": "jdte.lifeBreeder"
+  },
+  {
+    "name": "能量容量",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-lifeBreeder-energyCapacity",
+    "keywords": "jdte.lifeBreeder.energyCapacity"
+  },
+  {
+    "name": "生命流體容量",
+    "category": "設定 · COMMON",
+    "key": "fluidCapacity",
+    "page": "config.html#common-lifeBreeder-fluidCapacity",
+    "keywords": "jdte.lifeBreeder.fluidCapacity"
+  },
+  {
+    "name": "每次繁殖耗能",
+    "category": "設定 · COMMON",
+    "key": "breedEnergyCost",
+    "page": "config.html#common-lifeBreeder-breedEnergyCost",
+    "keywords": "jdte.lifeBreeder.breedEnergyCost"
+  },
+  {
+    "name": "每次繁殖生命流體消耗",
+    "category": "設定 · COMMON",
+    "key": "breedFluidCost",
+    "page": "config.html#common-lifeBreeder-breedFluidCost",
+    "keywords": "jdte.lifeBreeder.breedFluidCost"
+  },
+  {
+    "name": "每個生物刻耗能",
+    "category": "設定 · COMMON",
+    "key": "energyPerGrowthTick",
+    "page": "config.html#common-lifeBreeder-energyPerGrowthTick",
+    "keywords": "jdte.lifeBreeder.energyPerGrowthTick"
+  },
+  {
+    "name": "每 mB 加速的生物刻數",
+    "category": "設定 · COMMON",
+    "key": "growthTicksPerMb",
+    "page": "config.html#common-lifeBreeder-growthTicksPerMb",
+    "keywords": "jdte.lifeBreeder.growthTicksPerMb"
+  },
+  {
+    "name": "生命流體消耗倍率",
+    "category": "設定 · COMMON",
+    "key": "fluidCostMultiplierV3",
+    "page": "config.html#common-lifeBreeder-fluidCostMultiplierV3",
+    "keywords": "jdte.lifeBreeder.fluidCostMultiplierV3"
+  },
+  {
+    "name": "繁殖成本換算時間",
+    "category": "設定 · COMMON",
+    "key": "breedingCooldownTicks",
+    "page": "config.html#common-lifeBreeder-breedingCooldownTicks",
+    "keywords": "jdte.lifeBreeder.breedingCooldownTicks"
+  },
+  {
+    "name": "處理間隔",
+    "category": "設定 · COMMON",
+    "key": "processingInterval",
+    "page": "config.html#common-lifeBreeder-processingInterval",
+    "keywords": "jdte.lifeBreeder.processingInterval"
+  },
+  {
+    "name": "每輪最大檢查實體數",
+    "category": "設定 · COMMON",
+    "key": "maxEntitiesInspected",
+    "page": "config.html#common-lifeBreeder-maxEntitiesInspected",
+    "keywords": "jdte.lifeBreeder.maxEntitiesInspected"
+  },
+  {
+    "name": "每輪最大繁殖對數",
+    "category": "設定 · COMMON",
+    "key": "maxPairsPerCycle",
+    "page": "config.html#common-lifeBreeder-maxPairsPerCycle",
+    "keywords": "jdte.lifeBreeder.maxPairsPerCycle"
+  },
+  {
+    "name": "每輪最大成長加速數量",
+    "category": "設定 · COMMON",
+    "key": "maxAnimalsGrownPerCycle",
+    "page": "config.html#common-lifeBreeder-maxAnimalsGrownPerCycle",
+    "keywords": "jdte.lifeBreeder.maxAnimalsGrownPerCycle"
+  },
+  {
+    "name": "每類生物數量上限",
+    "category": "設定 · COMMON",
+    "key": "maxAnimalsPerType",
+    "page": "config.html#common-lifeBreeder-maxAnimalsPerType",
+    "keywords": "jdte.lifeBreeder.maxAnimalsPerType"
+  },
+  {
+    "name": "每輪最大回收掉落物數",
+    "category": "設定 · COMMON",
+    "key": "maxDropsCollectedPerCycle",
+    "page": "config.html#common-lifeBreeder-maxDropsCollectedPerCycle",
+    "keywords": "jdte.lifeBreeder.maxDropsCollectedPerCycle"
+  },
+  {
+    "name": "預設速度倍率",
+    "category": "設定 · COMMON",
+    "key": "defaultSpeedMultiplier",
+    "page": "config.html#common-lifeBreeder-defaultSpeedMultiplier",
+    "keywords": "jdte.lifeBreeder.defaultSpeedMultiplier"
+  },
+  {
+    "name": "最大速度倍率",
+    "category": "設定 · COMMON",
+    "key": "maxSpeedMultiplier",
+    "page": "config.html#common-lifeBreeder-maxSpeedMultiplier",
+    "keywords": "jdte.lifeBreeder.maxSpeedMultiplier"
+  },
+  {
+    "name": "凝膠產生器設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-gelGenerator",
+    "keywords": "jdte.gelGenerator"
+  },
+  {
+    "name": "輸入槽位",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorInputSlots",
+    "page": "config.html#common-gelGenerator-gelGeneratorInputSlots",
+    "keywords": "jdte.gelGenerator.gelGeneratorInputSlots"
+  },
+  {
+    "name": "輸出槽位",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorOutputSlots",
+    "page": "config.html#common-gelGenerator-gelGeneratorOutputSlots",
+    "keywords": "jdte.gelGenerator.gelGeneratorOutputSlots"
+  },
+  {
+    "name": "流體容量",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorFluidCapacity",
+    "page": "config.html#common-gelGenerator-gelGeneratorFluidCapacity",
+    "keywords": "jdte.gelGenerator.gelGeneratorFluidCapacity"
+  },
+  {
+    "name": "能量容量",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorEnergyCapacity",
+    "page": "config.html#common-gelGenerator-gelGeneratorEnergyCapacity",
+    "keywords": "jdte.gelGenerator.gelGeneratorEnergyCapacity"
+  },
+  {
+    "name": "流體轉換量",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorFluidConversionAmount",
+    "page": "config.html#common-gelGenerator-gelGeneratorFluidConversionAmount",
+    "keywords": "jdte.gelGenerator.gelGeneratorFluidConversionAmount"
+  },
+  {
+    "name": "每物品燃料次數",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorFuelUsesPerItem",
+    "page": "config.html#common-gelGenerator-gelGeneratorFuelUsesPerItem",
+    "keywords": "jdte.gelGenerator.gelGeneratorFuelUsesPerItem"
+  },
+  {
+    "name": "能量消耗",
+    "category": "設定 · COMMON",
+    "key": "gelGeneratorEnergyCost",
+    "page": "config.html#common-gelGenerator-gelGeneratorEnergyCost",
+    "keywords": "jdte.gelGenerator.gelGeneratorEnergyCost"
+  },
+  {
+    "name": "發電機升級設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-generatorUpgrade",
+    "keywords": "jdte.generatorUpgrade"
+  },
+  {
+    "name": "能量倍率",
+    "category": "設定 · COMMON",
+    "key": "generatorUpgradeEnergyMultiplier",
+    "page": "config.html#common-generatorUpgrade-generatorUpgradeEnergyMultiplier",
+    "keywords": "jdte.generatorUpgrade.generatorUpgradeEnergyMultiplier"
+  },
+  {
+    "name": "流體消耗",
+    "category": "設定 · COMMON",
+    "key": "generatorUpgradeFluidCost",
+    "page": "config.html#common-generatorUpgrade-generatorUpgradeFluidCost",
+    "keywords": "jdte.generatorUpgrade.generatorUpgradeFluidCost"
+  },
+  {
+    "name": "升級物品設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-upgradeItems",
+    "keywords": "jdte.upgradeItems"
+  },
+  {
+    "name": "最大鋒利升級數",
+    "category": "設定 · COMMON",
+    "key": "maxSharpnessUpgrades",
+    "page": "config.html#common-upgradeItems-maxSharpnessUpgrades",
+    "keywords": "jdte.upgradeItems.maxSharpnessUpgrades"
+  },
+  {
+    "name": "每升級傷害",
+    "category": "設定 · COMMON",
+    "key": "sharpnessDamagePerUpgrade",
+    "page": "config.html#common-upgradeItems-sharpnessDamagePerUpgrade",
+    "keywords": "jdte.upgradeItems.sharpnessDamagePerUpgrade"
+  },
+  {
+    "name": "最大掠奪升級數",
+    "category": "設定 · COMMON",
+    "key": "maxLootingUpgrades",
+    "page": "config.html#common-upgradeItems-maxLootingUpgrades",
+    "keywords": "jdte.upgradeItems.maxLootingUpgrades"
+  },
+  {
+    "name": "高級能量傳輸器設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-advancedEnergyTransmitter",
+    "keywords": "jdte.advancedEnergyTransmitter"
+  },
+  {
+    "name": "能量容量（FE）",
+    "category": "設定 · COMMON",
+    "key": "energyCapacity",
+    "page": "config.html#common-advancedEnergyTransmitter-energyCapacity",
+    "keywords": "jdte.advancedEnergyTransmitter.energyCapacity"
+  },
+  {
+    "name": "基礎工作間隔",
+    "category": "設定 · COMMON",
+    "key": "baseTickDelay",
+    "page": "config.html#common-advancedEnergyTransmitter-baseTickDelay",
+    "keywords": "jdte.advancedEnergyTransmitter.baseTickDelay"
+  },
+  {
+    "name": "目標快取重新整理間隔",
+    "category": "設定 · COMMON",
+    "key": "targetRefreshInterval",
+    "page": "config.html#common-advancedEnergyTransmitter-targetRefreshInterval",
+    "keywords": "jdte.advancedEnergyTransmitter.targetRefreshInterval"
+  },
+  {
+    "name": "每 tick 掃描方塊數",
+    "category": "設定 · COMMON",
+    "key": "scanBlocksPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-scanBlocksPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.scanBlocksPerTick"
+  },
+  {
+    "name": "每次最大嘗試目標數",
+    "category": "設定 · COMMON",
+    "key": "maxTargetsPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-maxTargetsPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.maxTargetsPerTick"
+  },
+  {
+    "name": "單一目標傳輸上限（FE）",
+    "category": "設定 · COMMON",
+    "key": "maxTransferPerTarget",
+    "page": "config.html#common-advancedEnergyTransmitter-maxTransferPerTarget",
+    "keywords": "jdte.advancedEnergyTransmitter.maxTransferPerTarget"
+  },
+  {
+    "name": "每次總傳輸預算（FE）",
+    "category": "設定 · COMMON",
+    "key": "transferBudgetPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-transferBudgetPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.transferBudgetPerTick"
+  },
+  {
+    "name": "超頻傳輸倍率",
+    "category": "設定 · COMMON",
+    "key": "overclockTransferMultiplier",
+    "page": "config.html#common-advancedEnergyTransmitter-overclockTransferMultiplier",
+    "keywords": "jdte.advancedEnergyTransmitter.overclockTransferMultiplier"
+  },
+  {
+    "name": "每次 ME 取電上限（FE）",
+    "category": "設定 · COMMON",
+    "key": "meExtractionLimitPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-meExtractionLimitPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.meExtractionLimitPerTick"
+  },
+  {
+    "name": "排除其他高級能量傳輸器",
+    "category": "設定 · COMMON",
+    "key": "excludeTransmitters",
+    "page": "config.html#common-advancedEnergyTransmitter-excludeTransmitters",
+    "keywords": "jdte.advancedEnergyTransmitter.excludeTransmitters"
+  },
+  {
+    "name": "預設顯示粒子",
+    "category": "設定 · COMMON",
+    "key": "showParticlesByDefault",
+    "page": "config.html#common-advancedEnergyTransmitter-showParticlesByDefault",
+    "keywords": "jdte.advancedEnergyTransmitter.showParticlesByDefault"
+  },
+  {
+    "name": "每次最大粒子目標數",
+    "category": "設定 · COMMON",
+    "key": "maxParticleTargetsPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-maxParticleTargetsPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.maxParticleTargetsPerTick"
+  },
+  {
+    "name": "每次最大玩家裝備數",
+    "category": "設定 · COMMON",
+    "key": "playerChargeMaxItemsPerTick",
+    "page": "config.html#common-advancedEnergyTransmitter-playerChargeMaxItemsPerTick",
+    "keywords": "jdte.advancedEnergyTransmitter.playerChargeMaxItemsPerTick"
+  },
+  {
+    "name": "每件裝備最大充能呼叫次數",
+    "category": "設定 · COMMON",
+    "key": "playerChargeMaxCallsPerItem",
+    "page": "config.html#common-advancedEnergyTransmitter-playerChargeMaxCallsPerItem",
+    "keywords": "jdte.advancedEnergyTransmitter.playerChargeMaxCallsPerItem"
+  },
+  {
+    "name": "灌注機設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-infusion",
+    "keywords": "jdte.infusion"
+  },
+  {
+    "name": "生怪蛋模組黑名單",
+    "category": "設定 · COMMON",
+    "key": "spawnEggModBlacklist",
+    "page": "config.html#common-infusion-spawnEggModBlacklist",
+    "keywords": "jdte.infusion.spawnEggModBlacklist"
+  },
+  {
+    "name": "分級太陽能板設定",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-solarPanel",
+    "keywords": "jdte.solarPanel"
+  },
+  {
+    "name": "聚能太陽能板發電量",
+    "category": "設定 · COMMON",
+    "key": "concentratedGeneration",
+    "page": "config.html#common-solarPanel-concentratedGeneration",
+    "keywords": "jdte.solarPanel.concentratedGeneration"
+  },
+  {
+    "name": "聚能太陽能板容量",
+    "category": "設定 · COMMON",
+    "key": "concentratedCapacity",
+    "page": "config.html#common-solarPanel-concentratedCapacity",
+    "keywords": "jdte.solarPanel.concentratedCapacity"
+  },
+  {
+    "name": "奇點太陽能板發電量",
+    "category": "設定 · COMMON",
+    "key": "singularityGeneration",
+    "page": "config.html#common-solarPanel-singularityGeneration",
+    "keywords": "jdte.solarPanel.singularityGeneration"
+  },
+  {
+    "name": "奇點太陽能板容量",
+    "category": "設定 · COMMON",
+    "key": "singularityCapacity",
+    "page": "config.html#common-solarPanel-singularityCapacity",
+    "keywords": "jdte.solarPanel.singularityCapacity"
+  },
+  {
+    "name": "恆星核融合太陽能板發電量",
+    "category": "設定 · COMMON",
+    "key": "stellarFusionGeneration",
+    "page": "config.html#common-solarPanel-stellarFusionGeneration",
+    "keywords": "jdte.solarPanel.stellarFusionGeneration"
+  },
+  {
+    "name": "恆星核融合太陽能板容量",
+    "category": "設定 · COMMON",
+    "key": "stellarFusionCapacity",
+    "page": "config.html#common-solarPanel-stellarFusionCapacity",
+    "keywords": "jdte.solarPanel.stellarFusionCapacity"
+  },
+  {
+    "name": "維度坍縮太陽能板發電量",
+    "category": "設定 · COMMON",
+    "key": "dimensionalCollapseGeneration",
+    "page": "config.html#common-solarPanel-dimensionalCollapseGeneration",
+    "keywords": "jdte.solarPanel.dimensionalCollapseGeneration"
+  },
+  {
+    "name": "維度坍縮太陽能板容量",
+    "category": "設定 · COMMON",
+    "key": "dimensionalCollapseCapacity",
+    "page": "config.html#common-solarPanel-dimensionalCollapseCapacity",
+    "keywords": "jdte.solarPanel.dimensionalCollapseCapacity"
+  },
+  {
+    "name": "內容可用性",
+    "category": "設定 · COMMON",
+    "page": "config.html#common-content",
+    "keywords": "jdte.content"
+  },
+  {
+    "name": "停用方塊",
+    "category": "設定 · COMMON",
+    "key": "disabledBlocks",
+    "page": "config.html#common-content-disabledBlocks",
+    "keywords": "jdte.content.disabledBlocks"
+  },
+  {
+    "name": "停用配方",
+    "category": "設定 · COMMON",
+    "key": "disabledRecipes",
+    "page": "config.html#common-content-disabledRecipes",
+    "keywords": "jdte.content.disabledRecipes"
+  },
+  {
+    "name": "啟用時間加速器",
+    "category": "設定 · COMMON",
+    "key": "timeAcceleratorEnabled",
+    "page": "config.html#common-content-timeAcceleratorEnabled",
+    "keywords": "jdte.content.timeAcceleratorEnabled"
+  },
+  {
+    "name": "啟用時間定格器",
+    "category": "設定 · COMMON",
+    "key": "timeFreezerEnabled",
+    "page": "config.html#common-content-timeFreezerEnabled",
+    "keywords": "jdte.content.timeFreezerEnabled"
+  },
+  {
+    "name": "顯示玩偶",
+    "category": "設定 · COMMON",
+    "key": "showFumoDolls",
+    "page": "config.html#common-content-showFumoDolls",
+    "keywords": "jdte.content.showFumoDolls"
+  },
+  {
+    "name": "伺服器時間加速器設定",
+    "category": "設定 · SERVER",
+    "page": "config.html#server-timeAccelerator",
+    "keywords": "jdte.timeAccelerator"
+  },
+  {
+    "name": "一次排程處理所有機器",
+    "category": "設定 · SERVER",
+    "key": "timeAcceleratorAccelerateAllMachines",
+    "page": "config.html#server-timeAccelerator-timeAcceleratorAccelerateAllMachines",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerateAllMachines"
+  },
+  {
+    "name": "加速持續時間（秒）",
+    "category": "設定 · SERVER",
+    "key": "timeAcceleratorAccelerationDurationSeconds",
+    "page": "config.html#server-timeAccelerator-timeAcceleratorAccelerationDurationSeconds",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerationDurationSeconds"
+  },
+  {
+    "name": "本機單人遊戲時間加速器預設值",
+    "category": "設定 · CLIENT",
+    "page": "config.html#local-timeAccelerator",
+    "keywords": "jdte.timeAccelerator"
+  },
+  {
+    "name": "一次排程處理所有機器（單人預設值）",
+    "category": "設定 · CLIENT",
+    "key": "timeAcceleratorAccelerateAllMachines",
+    "page": "config.html#local-timeAccelerator-timeAcceleratorAccelerateAllMachines",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerateAllMachines"
+  },
+  {
+    "name": "加速持續時間（單人預設值）",
+    "category": "設定 · CLIENT",
+    "key": "timeAcceleratorAccelerationDurationSeconds",
+    "page": "config.html#local-timeAccelerator-timeAcceleratorAccelerationDurationSeconds",
+    "keywords": "jdte.timeAccelerator.timeAcceleratorAccelerationDurationSeconds"
+  },
+  {
+    "name": "多功能時間工具輸入設定",
+    "category": "設定 · CLIENT",
+    "page": "config.html#local-timeMultitool",
+    "keywords": "jdte.timeMultitool"
+  },
+  {
+    "name": "連續挖掘長按延遲（毫秒）",
+    "category": "設定 · CLIENT",
+    "key": "continuousMiningHoldDelayMillis",
+    "page": "config.html#local-timeMultitool-continuousMiningHoldDelayMillis",
+    "keywords": "jdte.timeMultitool.continuousMiningHoldDelayMillis"
+  },
+  {
+    "name": "複製體設定",
+    "category": "設定 · SERVER",
+    "page": "config.html#server-clones",
+    "keywords": "jdte.clones"
+  },
+  {
+    "name": "每人複製體總上限",
+    "category": "設定 · SERVER",
+    "key": "maxClones",
+    "page": "config.html#server-clones-maxClones",
+    "keywords": "jdte.clones.maxClones"
+  },
+  {
+    "name": "每人部署上限",
+    "category": "設定 · SERVER",
+    "key": "maxDeployed",
+    "page": "config.html#server-clones-maxDeployed",
+    "keywords": "jdte.clones.maxDeployed"
+  },
+  {
+    "name": "每刻複製體動作預算",
+    "category": "設定 · SERVER",
+    "key": "actionsPerTick",
+    "page": "config.html#server-clones-actionsPerTick",
+    "keywords": "jdte.clones.actionsPerTick"
+  },
+  {
+    "name": "生命流體消耗（mB/秒）",
+    "category": "設定 · SERVER",
+    "key": "lifePerSecond",
+    "page": "config.html#server-clones-lifePerSecond",
+    "keywords": "jdte.clones.lifePerSecond"
+  },
+  {
+    "name": "維生能耗（FE/秒）",
+    "category": "設定 · SERVER",
+    "key": "energyPerSecond",
+    "page": "config.html#server-clones-energyPerSecond",
+    "keywords": "jdte.clones.energyPerSecond"
+  },
+  {
+    "name": "斷供後召回等待秒數",
+    "category": "設定 · SERVER",
+    "key": "recallSeconds",
+    "page": "config.html#server-clones-recallSeconds",
+    "keywords": "jdte.clones.recallSeconds"
+  }
+]

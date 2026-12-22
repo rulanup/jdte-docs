@@ -56,7 +56,7 @@ function settings(s,toc) {
   const rows = Object.entries(s.config.files);
   const paths = rows.map(([key,file])=>`<a href="#${key}"><b>${file.scope}</b><code>${file.path}</code></a>`).join('');
   return `<h1>配置参考</h1><div class="file-list">${paths}</div>${s.intro.config.html}
-    <div class="filter">${svg('search')}<input data-config type="search" aria-label="查找配置项" placeholder="查找配置键或中文名称"><output>${s.config.sections.flatMap(x=>x.options).length} 项</output></div>
+    <div class="filter">${svg('search')}<input data-config type="search" aria-label="查找配置项" placeholder="按配置键或名称查找"><output>${s.config.sections.flatMap(x=>x.options).length} 项</output></div>
     <p class="empty" hidden>没有匹配的配置项。</p>
     ${rows.map(([key,file])=>`<section data-file>${heading(toc,key,file.scope+' · '+({common:'通用配置',local:'本地设置',server:'世界配置'})[key])}
       <code>${file.path}</code>${s.config.sections.filter(sc=>sc.scope===key).map(sc=>configTable(s,sc)).join('')}</section>`).join('')}`;

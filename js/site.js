@@ -3,12 +3,32 @@
   const $ = (q,el=document)=>el.querySelector(q);
   const $$ = (q,el=document)=>[...el.querySelectorAll(q)];
   const root = document.documentElement, base=root.dataset.base;
+  const pages=root.dataset.pages, words=JSON.parse(root.dataset.messages);
+  const selector=$('#locale');
+  selector.onchange=()=>{
+    const options=[...selector.options].slice(0,-1);
+    const ids=$$('link[hreflang]').map(link=>link.hreflang).filter(id=>id!=='x-default');
+    const auto=selector.value==='auto';
+    const id=auto?window.jdteMatch(ids,[...(navigator.languages||[]),navigator.language]):ids[selector.selectedIndex];
+    let stored=true;
+    try {
+      if(auto)localStorage.removeItem('jdte.locale');
+      else localStorage.setItem('jdte.locale',id);
+    }catch{stored=false;}
+    const target=options[ids.indexOf(id)].value;
+    selector.value=options[ids.indexOf(root.lang)].value;
+    const next=new URL(target,location.href);
+    next.search=location.search;next.hash=location.hash;
+    if(next.searchParams.has('jdte-lang'))next.searchParams.delete('jdte-lang');
+    if(!auto&&!stored&&id===ids[0]&&target===base+'index.html')next.searchParams.set('jdte-lang',id);
+    location.assign(next.href);
+  };
   const theme=$('.theme'), menu=$('.hamburger'), sidebar=$('.sidebar');
   const dialog=$('dialog'), input=$('input',dialog), results=$('#results');
   const folded = text=>text.toLowerCase().replace(/[\s_-]/g,'');
 
   function themeLabel() {
-    theme.title = theme.ariaLabel = root.dataset.theme==='dark'?'切换至浅色主题':'切换至深色主题';
+    theme.title = theme.ariaLabel = root.dataset.theme==='dark'?words[0]:words[1];
   }
   themeLabel();
   theme.onclick=()=>{
@@ -20,13 +40,24 @@
     if (!menu) return;
     document.body.classList.toggle('drawer',open);
     menu.setAttribute('aria-expanded',String(open));
-    if (open) $('[data-close]',sidebar).focus();
+    sidebar.inert=compact.matches&&!open;
+    for(const el of document.querySelectorAll('header,main,.toc,.skip'))el.inert=open;
+    if (open) {
+      const close=$('[data-close]',sidebar);
+      close.focus({preventScroll:true});
+      // Firefox may still consider the drawer hidden on its first frame.
+      if(document.activeElement!==close)requestAnimationFrame(()=>{
+        if(document.body.classList.contains('drawer')&&!sidebar.contains(document.activeElement))
+          close.focus({preventScroll:true});
+      });
+    }
   }
   menu?.addEventListener('click',()=>drawer(!document.body.classList.contains('drawer')));
   $$('[data-close]').forEach(btn=>btn.onclick=()=>{drawer(false);menu.focus();});
   sidebar?.addEventListener('click',evt=>{if (evt.target.closest('a')) drawer(false);});
   const compact=matchMedia('(max-width:899px)');
-  compact.addEventListener('change',()=>drawer(false));
+  compact.addEventListener('change',()=>{if(!compact.matches||!document.body.classList.contains('drawer'))drawer(false);});
+  drawer(false);
   document.addEventListener('keydown',evt=>{
     if (evt.key==='Escape' && document.body.classList.contains('drawer')) {
       drawer(false);menu.focus();
@@ -38,13 +69,15 @@
     }
   });
 
+  const route=path=>path.replace(/\/index\.html$/,'/').replace(/\.html$/,'');
+  const samePage=link=>route(link.pathname)===route(location.pathname);
   function syncAnchor() {
     let id;
     try { id=decodeURIComponent(location.hash.slice(1)); } catch { return; }
     const target=document.getElementById(id);
     const setting=target?.closest('details.settings');
     if (setting) setting.open=true;
-    const pick = key=>key && $$('[data-entry]').find(el=>el.dataset.entry===key && new URL(el.href).pathname===location.pathname);
+    const pick = key=>key && $$('[data-entry]').find(el=>el.dataset.entry===key && samePage(el));
     const active=pick(id)||pick(document.body.dataset.entryId);
     if (active) {
       $$('.sidebar [aria-current]').forEach(el=>el.removeAttribute('aria-current'));
@@ -83,12 +116,12 @@
     if (query) hits.sort((a,b)=>rank(a)-rank(b));
     results.replaceChildren();
     input.removeAttribute('aria-activedescendant');
-    const info=document.createElement('small');
-    info.textContent=query ? (hits.length?'找到 '+hits.length+' 项':'没有匹配结果，试试更短的关键词。'):'常用条目';
-    results.append(info);
+    const info=$('#search-status');
+    info.textContent=query ? (hits.length?words[2].replace('{n}',hits.length):words[3]):words[4];
+
     options=hits.map((e,n)=>{
       const a=document.createElement('a');
-      a.id='hit-'+n; a.href=base+e.page; a.tabIndex=-1; a.role='option';
+      a.id='hit-'+n; a.href=pages+e.page; a.tabIndex=-1; a.role='option';
       if (e.icon) {
         const img=new Image(32,32);
         img.src=base+e.icon;img.alt='';img.className='pixel';a.append(img);
@@ -98,7 +131,8 @@
       text.append(name,sub);a.append(text);
       a.addEventListener('click',()=>{
         dialog.close();
-        if (a.pathname===location.pathname) {
+        if (samePage(a)) {
+          a.pathname=location.pathname;
           for (const f of $$('[data-filter],[data-config]')) { f.value='';f.dispatchEvent(new Event('input')); }
           if (a.hash===location.hash) syncAnchor();
         }
@@ -112,22 +146,40 @@
     if (!dialog.open) dialog.showModal();
     input.value='';input.focus();
     if (!index) {
-      results.textContent='正在读取索引…';
+      $('#search-status').textContent=words[5];
       try {
-        const res=await fetch(base+'assets/search-index.json');
+        const res=await fetch(pages+'assets/search-index.json');
         if (!res.ok) throw Error(res.status);
-        index=(await res.json()).map(e=>({...e,match:[folded(e.name),folded(e.id||''),folded(e.key||'')],
-          text:[e.name,e.id,e.summary,e.key,e.key?'':e.category,e.keywords].filter(Boolean).map(folded).join('|')}));
-      } catch {results.textContent='无法读取搜索索引，请检查网络后重新打开搜索。';return;}
+        index=(await res.json()).map(e=>({...e,match:[folded(e.name),folded(e.alias||''),folded(e.id||''),folded(e.key||'')],
+          text:[e.name,e.alias,e.id,e.summary,e.key,e.key?'':e.category,e.keywords].filter(Boolean).map(folded).join('|')}));
+      } catch {$('#search-status').textContent=words[6];return;}
     }
-    search();
+    input.oninput();
   }
   $$('[data-search]').forEach(btn=>btn.onclick=openSearch);
   $('[data-dismiss]').onclick=()=>dialog.close();
   dialog.addEventListener('click',e=>{if (e.target===dialog) dialog.close();});
-  input.oninput=search;
+  let aliases;
+  input.oninput=async()=>{
+    search();
+    if (!index || !/\p{Script=Han}/u.test(input.value) || root.lang==='zh-CN') return;
+    const chinese=document.querySelector('link[hreflang="zh-CN"]');
+    if (!chinese) return;
+    try {
+      aliases ??= fetch(base+'zh-CN/assets/search-index.json').then(r=>r.json())
+        .then(rows=>new Map(rows.filter(e=>e.id).map(e=>[e.id,e.name])));
+      const names=await aliases;
+      for(const hit of index) if(names.has(hit.id)&&!hit.match.includes(folded(names.get(hit.id)))){
+        const name=folded(names.get(hit.id));
+        hit.match.push(name);
+        hit.text+='|'+name;
+      }
+      search();
+    } catch { aliases=undefined; }
+  };
   document.addEventListener('keydown',e=>{
     if (e.isComposing) return;
+    if(e.key==='Escape' && dialog.open){e.preventDefault();dialog.close();return;}
     if ((e.ctrlKey||e.metaKey) && e.key.toLowerCase()==='k' ||
       (e.key==='/' && !e.ctrlKey && !e.metaKey && !e.target.matches('input,textarea,[contenteditable]'))) {
       e.preventDefault();openSearch();return;
@@ -141,13 +193,13 @@
   $$('[data-copy]').forEach(button=>button.onclick=async()=>{
     try {
       await navigator.clipboard.writeText(button.dataset.copy);
-      $('#notice').textContent='已复制 '+button.dataset.copy;
+      $('#notice').textContent=words[7]+' '+button.dataset.copy;
       clearTimeout(noticeTimer);
       noticeTimer=setTimeout(()=>$('#notice').textContent='',1800);
-    } catch { window.prompt('复制 ID',button.dataset.copy); }
+    } catch { window.prompt(words[8],button.dataset.copy); }
   });
   const filter=$('[data-filter]'),config=$('[data-config]');
-  const count=n=>{$('output').textContent=n+' 项';$('.empty').hidden=!!n;};
+  const count=n=>{$('output').textContent=words[9].replace('{n}',n);$('.empty').hidden=!!n;};
   if (filter) filter.oninput=()=>{
     const q=folded(filter.value.replace(/^jdte:/i,''));
     const matches=new Set($$('tr[data-match]').filter(tr=>folded(tr.dataset.match).includes(q)).map(tr=>$('a',tr).hash.slice(1)));
@@ -177,7 +229,7 @@
     $$('th[aria-sort]').forEach(el=>el.removeAttribute('aria-sort'));
     header.setAttribute('aria-sort',dir===1?'ascending':'descending');
     const tbody=$('tbody',btn.closest('table'));
-    const rows=[...tbody.rows].sort((a,b)=>dir*a.cells[col].textContent.localeCompare(b.cells[col].textContent,'zh-CN',{numeric:true}));
+    const rows=[...tbody.rows].sort((a,b)=>dir*a.cells[col].textContent.localeCompare(b.cells[col].textContent,root.lang,{numeric:true}));
     tbody.append(...rows);
   });
 })();

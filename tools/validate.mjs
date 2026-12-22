@@ -5,7 +5,7 @@ import { strict as assert } from 'node:assert';
 import { repoRoot } from './lib/paths.mjs';
 import { readPngSize } from './lib/png.mjs';
 import { readSite } from './lib/site.mjs';
-import { renderSite } from './lib/layout.mjs';
+import { multilingual } from './lib/locales.mjs';
 
 export function validate(site,output) {
   const root = repoRoot(), anchors = new Map(), links = new Map(), files = new Set();
@@ -76,10 +76,10 @@ export function validate(site,output) {
 
 if (process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) {
   const site=readSite();
-  const expected=renderSite(site);
+  const expected=multilingual(site,validate);
   for (const [file,source] of expected) {
     const actual=fs.readFileSync(path.join(repoRoot(),file),'utf8').replaceAll('\r\n','\n');
     assert(actual===source,'请重新构建 '+file);
   }
-  validate(site,expected);
+
 }

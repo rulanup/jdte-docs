@@ -14,6 +14,24 @@ const errors=[];
 let browser;
 
 async function interactions(page) {
+  await page.goto(base);
+  assert.equal(await page.getAttribute('html','lang'),'en');
+  for(const path of ['docs.html?test=1#安装与检查','machines/bio-crusher.html#extended_bio_crusher','config.html#common-content-showFumoDolls']){
+    await page.goto(base+path);
+    for(const [locale,prefix] of [['zh-CN','zh-CN/'],['en','']]){
+      const file=path.split(/[?#]/)[0];
+      await page.selectOption('#locale',site.base+prefix+file);
+      await page.waitForURL(new URL(base+prefix+path).href);
+      assert.equal(await page.getAttribute('html','lang'),locale);
+      assert(await page.evaluate(()=>!!document.getElementById(decodeURIComponent(location.hash.slice(1)))));
+    }
+  }
+  await page.goto(base+'zh-CN/docs.html');
+  await page.keyboard.press('/');
+  await page.fill('dialog input','生命流体桶');
+  await page.waitForSelector('#hit-0[href$="#life_fluid_bucket"]');
+  await page.keyboard.press('Enter');
+  await page.waitForURL(base+'zh-CN/items/life-fluid-bucket.html#life_fluid_bucket');
   await page.goto(base+'fluids.html');
   await page.fill('[data-filter]','jdte:life_fluid_block');
   assert.equal(await page.locator('.card:visible').count(),1);
@@ -22,15 +40,17 @@ async function interactions(page) {
   await page.locator('.variant a[href$="#life_fluid_bucket"]').click();
   await page.waitForURL('**/items/life-fluid-bucket.html#life_fluid_bucket');
   await page.locator('[data-search]').click();
-  for (const q of ['生命流体','jdte:life_fluid_source','life_fluid_flowing','life_fluid_block']) {
+  for (const q of ['Life Fluid','jdte:life_fluid_source','life_fluid_flowing','life_fluid_block']) {
     await page.fill('dialog input',q);
     await page.waitForSelector('#hit-0[href$="#life_fluid_source"]');
   }
   await page.fill('dialog input','生命流体桶');
   await page.waitForSelector('#hit-0[href$="#life_fluid_bucket"]');
+  await page.fill('dialog input','Life Fluid Bucket');
+  await page.waitForSelector('#hit-0[href$="#life_fluid_bucket"]');
   await page.keyboard.press('Escape');
   await page.goto(base+'goo.html');
-  await page.fill('[data-filter]','凝胶网络控制器');
+  await page.fill('[data-filter]','Goo Network Controller');
   await page.locator('.card:visible[href$="#goo_controller"]').click();
   await page.waitForURL('**/goo/network.html#goo_controller');
   await page.goto(base);
@@ -42,9 +62,9 @@ async function interactions(page) {
   // 多条目页默认定位到物品配方。先返回说明，再检查目录高亮。
   await page.locator('#player_clone_module .overview-link').click();
   await page.waitForURL('**/items/player-clone-module.html#main');
-  await page.waitForFunction(()=>document.querySelector('.toc .current')?.textContent==='部署与接管');
+  await page.waitForFunction(()=>document.querySelector('.toc .current')?.textContent==='Deploy and take control');
   await page.locator('.toc a').nth(1).click();
-  await page.waitForFunction(()=>document.querySelector('.toc .current')?.textContent==='录制与播放');
+  await page.waitForFunction(()=>document.querySelector('.toc .current')?.textContent==='Record and replay');
   await page.locator('.theme').click();
   await page.reload();
   assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
@@ -63,7 +83,7 @@ async function interactions(page) {
   await page.fill('[data-config]','');
   assert.equal(await page.locator('details.settings[open]').count(),0);
   await page.goto(base+'upgrades.html');
-  await page.fill('[data-filter]','超频');
+  await page.fill('[data-filter]','Overclock');
   assert.equal(await page.locator('.card:visible').count(),await page.locator('.compare tbody tr:visible').count());
   await page.fill('[data-filter]','');
   await page.click('[data-sort="2"]');
@@ -74,14 +94,14 @@ async function interactions(page) {
   assert.equal(missing.status(),404);
   assert.equal(await page.locator('header').evaluate(el=>getComputedStyle(el).position),'sticky');
   await page.keyboard.press('/');
-  await page.fill('dialog input','生物粉碎机');
+  await page.fill('dialog input','Bio Crusher');
   await page.waitForSelector('#results a');
   await page.keyboard.press('ArrowDown');
   assert.equal(await page.locator('[aria-selected=true]').getAttribute('id'),'hit-1');
   await page.fill('dialog input','extended_bio_crusher');
   await page.keyboard.press('Enter');
   await page.waitForURL('**/machines/bio-crusher.html#extended_bio_crusher');
-  assert.equal(await page.locator('details[data-group=extended] [aria-current]').innerText(),'扩展生物粉碎机');
+  assert.equal(await page.locator('details[data-group=extended] [aria-current]').innerText(),'Extended Bio Crusher');
   await page.setViewportSize({width:390,height:844});
   await page.click('.hamburger');
   await page.waitForSelector('body.drawer');
@@ -112,14 +132,14 @@ async function audit(page,files) {
 }
 
 try {
-  browser=await chromium.launch({channel:process.env.PLAYWRIGHT_CHANNEL});
-  const ctx=await browser.newContext({colorScheme:'light',viewport:{width:1390,height:900}});
+  browser=await chromium.launch({channel:process.env.PLAYWRIGHT_CHANNEL,executablePath:process.env.PLAYWRIGHT_EXECUTABLE_PATH||undefined});
+  const ctx=await browser.newContext({locale:'en-US',colorScheme:'light',viewport:{width:1390,height:900}});
   // 测试复制的内容，不覆盖开发者的系统剪贴板。
   await ctx.addInitScript(()=>{
     Object.defineProperty(navigator,'clipboard',{value:{writeText:async text=>{window.copiedText=text;}}});
   });
   ctx.on('page',page=>{
-    page.setDefaultTimeout(6000);
+    page.setDefaultTimeout(Number(process.env.BROWSER_TIMEOUT||15000));
     page.on('pageerror',err=>errors.push(String(err)));
   });
   const page=await ctx.newPage();
@@ -128,7 +148,7 @@ try {
     await page.goto(base+'machines/'+old+'.html',{waitUntil:'commit'});
     await page.waitForURL(base+site.items[id].url);
   }
-  const files=[...Object.keys(site.titles),...site.details.map(p=>p.slug)];
+  const files=[...Object.keys(site.titles),...site.details.map(p=>p.slug)].flatMap(k=>[k,'zh-CN/'+k]);
   await Promise.all(Array.from({length:3},async(_,i)=>audit(await ctx.newPage(),files.filter((_,n)=>n%3===i))));
   assert.deepEqual(errors,[]);
   console.log(files.length+' 个页面 × 4 种宽度，'+Object.keys(legacy).length+' 个旧链接通过 Chromium 验收');

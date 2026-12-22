@@ -1,0 +1,1162 @@
+{
+  "common/upgrades": {
+    "title": "Configuración del sistema de mejoras",
+    "options": {
+      "filterSlotsPerUpgrade": {
+        "name": "Ranuras de filtro por mejora",
+        "desc": "Número de ranuras de filtro adicionales que añade cada tarjeta de Mejora de filtro"
+      },
+      "underclockEnergyMultiplier": {
+        "name": "Multiplicador de consumo de underclock",
+        "desc": "Multiplicador del consumo energético con underclock (0,2 = 20 % del original)"
+      },
+      "overclockEnergyMultiplier": {
+        "name": "Multiplicador de consumo de overclock",
+        "desc": "Multiplicador del consumo energético con overclock (3 = 3 veces el original)"
+      },
+      "underclockTickSpeed": {
+        "name": "Velocidad de tick con underclock",
+        "desc": "Velocidad de tick del underclock (fija la máquina a este intervalo de ticks)"
+      },
+      "overclockTickSpeed": {
+        "name": "Velocidad de tick con overclock",
+        "desc": "Velocidad de tick del overclock (fija la máquina a este intervalo de ticks)"
+      },
+      "baseAreaRadius": {
+        "name": "Radio base del área",
+        "desc": "Radio del área base de la Mejora de alcance"
+      },
+      "baseAreaOffset": {
+        "name": "Desplazamiento base del área",
+        "desc": "Desplazamiento del área base de la Mejora de alcance"
+      }
+    }
+  },
+  "common/timeAccelerator": {
+    "title": "Configuración del Acelerador temporal",
+    "options": {
+      "timeAcceleratorBaseFluidCapacity": {
+        "name": "Capacidad base de fluido",
+        "desc": "Capacidad base de fluido de los aceleradores temporales (mB)"
+      },
+      "timeAcceleratorFluidCostMultiplier": {
+        "name": "Multiplicador de consumo de fluido",
+        "desc": "Multiplicador base del consumo de fluido temporal antes de aplicar los multiplicadores de coste de 1/2/5 veces de los niveles básico, avanzado y ampliado. Un valor de 1,0 equivale al consumo del Bastón temporal de JDT repartido en 30 segundos."
+      },
+      "basicTimeAcceleratorDefaultMultiplier": {
+        "name": "Multiplicador predeterminado (básico)",
+        "desc": "Multiplicador predeterminado del Acelerador temporal básico"
+      },
+      "basicTimeAcceleratorOverclockMultiplier": {
+        "name": "Multiplicador de overclock (básico)",
+        "desc": "Multiplicador de overclock del Acelerador temporal básico"
+      },
+      "advancedTimeAcceleratorEnergyCapacity": {
+        "name": "Capacidad de energía (avanzado)",
+        "desc": "Capacidad de energía del Acelerador temporal avanzado"
+      },
+      "advancedTimeAcceleratorMaxMultiplier": {
+        "name": "Multiplicador máximo (avanzado)",
+        "desc": "Multiplicador máximo ajustable del Acelerador temporal avanzado"
+      },
+      "advancedTimeAcceleratorOverclockMultiplier": {
+        "name": "Multiplicador de overclock (avanzado)",
+        "desc": "Multiplicador de overclock del Acelerador temporal avanzado"
+      },
+      "advancedTimeAcceleratorDefaultMultiplier": {
+        "name": "Multiplicador predeterminado (avanzado)",
+        "desc": "Multiplicador predeterminado del Acelerador temporal avanzado"
+      },
+      "extendedTimeAcceleratorMaxMultiplier": {
+        "name": "Multiplicador máximo (ampliado)",
+        "desc": "Multiplicador máximo ajustable del Acelerador temporal avanzado ampliado"
+      },
+      "extendedTimeAcceleratorOverclockMultiplier": {
+        "name": "Multiplicador de overclock (ampliado)",
+        "desc": "Multiplicador del Acelerador temporal avanzado ampliado tras instalar una Mejora de overclock o una Mejora creativa"
+      },
+      "timeAcceleratorMaxExecutionsPerTick": {
+        "name": "Máximo de ejecuciones por tick",
+        "desc": "Número máximo de ticks virtuales gestionados que se ejecutan por cada tick del servidor; el trabajo excedente permanece en cola independientemente del MSPT actual"
+      },
+      "timeAcceleratorMaxScannedBlocksPerTick": {
+        "name": "Límite de escaneo por tick",
+        "desc": "Número máximo de posiciones de bloques con tick aleatorio que se escanean por cada tick del servidor"
+      },
+      "timeAcceleratorMaxPendingTicks": {
+        "name": "Límite de ticks pendientes",
+        "desc": "Número máximo de ticks virtuales ya pagados que se conservan para cada objetivo activo"
+      },
+      "timeAcceleratorExecutionBatchSize": {
+        "name": "Lote de ejecución",
+        "desc": "Número de ticks virtuales que se ejecutan para el objetivo actual antes de rotar a otro objetivo"
+      },
+      "timeAcceleratorRandomRefreshInterval": {
+        "name": "Intervalo de actualización de objetivos de tick aleatorio",
+        "desc": "Número de ticks entre actualizaciones de la caché de objetivos de bloques con tick aleatorio"
+      },
+      "timeAcceleratorMachineRefreshInterval": {
+        "name": "Intervalo de actualización de objetivos de máquinas",
+        "desc": "Número de ticks entre actualizaciones de la caché de objetivos de máquinas que son entidades de bloque"
+      },
+      "timeAcceleratorAE2Enabled": {
+        "name": "Aceleración de AE2",
+        "desc": "Permite que los Aceleradores temporales con la Mejora de aceleración AE aceleren AE2; el complemento JDTE-AE habilita el ciclo de vida completo de la Grid"
+      },
+      "timeAcceleratorEffectsEnabled": {
+        "name": "Efectos visuales del Acelerador temporal",
+        "desc": "Habilita las entidades de efecto de superposición visual por encima de los bloques acelerados. Establecerlo en false desactiva por completo las entidades de efectos y reduce el tráfico de paquetes de red."
+      },
+      "ultimateTimeWandFluidCapacity": {
+        "name": "Capacidad de fluido temporal del Bastón temporal supremo",
+        "desc": "Capacidad de fluido temporal del Bastón temporal supremo (mB)"
+      },
+      "ultimateTimeWandEnergyCapacity": {
+        "name": "Capacidad de energía del Bastón temporal supremo",
+        "desc": "Capacidad de FE del Bastón temporal supremo"
+      },
+      "ultimateTimeWandDuration": {
+        "name": "Duración del Bastón temporal supremo",
+        "desc": "Duración del efecto del Bastón temporal supremo (ticks)"
+      },
+      "ultimateTimeWandBaseCostMultiplier": {
+        "name": "Multiplicador de consumo de fluido temporal del Bastón temporal supremo",
+        "desc": "Multiplicador de coste del multiplicador base del Bastón temporal supremo"
+      },
+      "ultimateTimeWandEnergyCostMultiplier": {
+        "name": "Multiplicador de consumo de energía del Bastón temporal supremo",
+        "desc": "Multiplicador de coste base de FE del Bastón temporal supremo"
+      },
+      "ultimateTimeWandFractionalFluidSettlement": {
+        "name": "Conservar el consumo fraccionario de fluido del Bastón temporal supremo",
+        "desc": "Conserva el consumo fraccionario de fluido del Bastón temporal supremo entre liquidaciones"
+      }
+    }
+  },
+  "common/entityAccelerator": {
+    "title": "Configuración del Acelerador de entidades",
+    "options": {
+      "advancedEnergyCapacity": {
+        "name": "Límite de almacenamiento de energía del avanzado (FE)"
+      },
+      "extendedEnergyCapacity": {
+        "name": "Límite de almacenamiento de energía del ampliado (FE)"
+      },
+      "baseFluidCapacity": {
+        "name": "Capacidad base del tanque de fluidos (mB)"
+      },
+      "advancedDefaultMultiplier": {
+        "name": "Multiplicador predeterminado (avanzado)"
+      },
+      "advancedMaxMultiplier": {
+        "name": "Multiplicador máximo (avanzado)"
+      },
+      "advancedOverclockMultiplier": {
+        "name": "Multiplicador de overclock (avanzado)"
+      },
+      "extendedMaxMultiplier": {
+        "name": "Multiplicador máximo (ampliado)"
+      },
+      "extendedOverclockMultiplier": {
+        "name": "Multiplicador de overclock (ampliado)"
+      },
+      "fluidCostMultiplier": {
+        "name": "Multiplicador de consumo de fluido temporal"
+      },
+      "advancedTierFluidCostMultiplier": {
+        "name": "Coeficiente de consumo de fluido (avanzado)"
+      },
+      "extendedTierFluidCostMultiplier": {
+        "name": "Coeficiente de consumo de fluido (ampliado)"
+      },
+      "advancedMaxEntitiesPerTick": {
+        "name": "Máximo de entidades procesadas por tick (avanzado)"
+      },
+      "extendedMaxEntitiesPerTick": {
+        "name": "Máximo de entidades procesadas por tick (ampliado)"
+      }
+    }
+  },
+  "common/timeFreezer": {
+    "title": "Configuración del Congelador temporal",
+    "options": {
+      "fluidCapacity": {
+        "name": "Capacidad de fluido temporal",
+        "desc": "Capacidad del depósito de fluido temporal del Congelador temporal y del Congelador temporal ampliado (mB)"
+      },
+      "fluidPerTick": {
+        "name": "Consumo de fluido temporal por tick",
+        "desc": "Fluido temporal que se consume por cada tick mientras se congelan el tiempo y el clima"
+      },
+      "energyCapacity": {
+        "name": "Capacidad de energía",
+        "desc": "Capacidad de FE del Congelador temporal y del Congelador temporal ampliado"
+      },
+      "energyPerTick": {
+        "name": "Consumo de energía por tick",
+        "desc": "FE que se consumen por cada tick mientras se congelan el tiempo y el clima"
+      }
+    }
+  },
+  "common/ultimatePortalGun": {
+    "title": "Configuración de la Pistola de portales suprema",
+    "options": {
+      "fluidCapacity": {
+        "name": "Capacidad de fluido de portal",
+        "desc": "Capacidad del depósito de fluido de portal (mB, 1000 B de forma predeterminada)"
+      },
+      "energyCapacity": {
+        "name": "Capacidad de energía",
+        "desc": "Capacidad de FE de la Pistola de portales suprema"
+      },
+      "energyCost": {
+        "name": "Consumo de energía por teletransporte",
+        "desc": "FE que se consumen en cada teletransporte"
+      },
+      "teleportDimensionBlacklist": {
+        "name": "Lista negra de dimensiones de teletransporte",
+        "desc": "Dimensiones ocultas en la lista de selección de dimensión de teletransporte (ID de ubicación de recursos)"
+      }
+    }
+  },
+  "common/bioCrusher": {
+    "title": "Configuración de la Trituradora biológica",
+    "options": {
+      "bioCrusherFluidCapacity": {
+        "name": "Capacidad de fluido",
+        "desc": "Capacidad base de fluido de la Trituradora biológica (mB)"
+      },
+      "bioCrusherEnergyCost": {
+        "name": "Consumo de energía",
+        "desc": "Consumo base de energía por operación"
+      },
+      "bioCrusherBaseRadius": {
+        "name": "Radio base",
+        "desc": "Radio de búsqueda base de la Trituradora biológica"
+      },
+      "experienceFluidPerPoint": {
+        "name": "Fluido de experiencia por punto de experiencia",
+        "desc": "Cantidad de fluido de experiencia (mB) que se obtiene por cada punto de experiencia que la entidad suelta realmente"
+      },
+      "bioCrusherOutputSlotsPerCapacityUpgradeMultiplier": {
+        "name": "Multiplicador de ranuras por Mejora de capacidad",
+        "desc": "Multiplicador de la cantidad de ranuras de salida que desbloquea cada Mejora de capacidad (base de 9 ranuras; de forma predeterminada, 2 veces, es decir, +18 ranuras por mejora)"
+      },
+      "bioCrusherBaseDamage": {
+        "name": "Daño base",
+        "desc": "Daño base de la Trituradora biológica"
+      },
+      "bioCrusherProcessTime": {
+        "name": "Tiempo de procesamiento",
+        "desc": "Tiempo de procesamiento (ticks)"
+      },
+      "respectDamageRestrictions": {
+        "name": "Respetar las restricciones de daño",
+        "desc": "No fuerza la muerte de las entidades que siguen vivas tras el ataque del jugador falso. Desactivado de forma predeterminada."
+      },
+      "allowDestroyChaosGuardianCrystals": {
+        "name": "Permitir destruir los cristales del Guardián del Caos",
+        "desc": "Permite que las Trituradoras biológicas destruyan automáticamente los cristales exteriores del Guardián del Caos de Draconic Evolution. Desactivado de forma predeterminada."
+      },
+      "allowInstantKillChaosGuardian": {
+        "name": "Permitir matar al instante al Guardián del Caos",
+        "desc": "Permite que las Trituradoras biológicas maten al instante al Guardián del Caos de Draconic Evolution con daño atribuido al jugador falso. Desactivado de forma predeterminada."
+      },
+      "lootingExtraDropChance": {
+        "name": "Probabilidad de botín adicional por nivel de Botín",
+        "desc": "Probabilidad de obtener botín adicional por cada nivel de Botín (0,5 = 50 %)"
+      },
+      "advancedBioCrusherEnergyCapacity": {
+        "name": "Capacidad de energía (avanzada)",
+        "desc": "Capacidad de energía de la Trituradora biológica avanzada"
+      },
+      "extendedBioCrusherEnergyCapacity": {
+        "name": "Capacidad de energía (ampliada)",
+        "desc": "Capacidad de energía de la Trituradora biológica ampliada"
+      },
+      "advancedBioCrusherMaxEntities": {
+        "name": "Máximo de entidades (avanzada)",
+        "desc": "Número máximo de entidades procesadas por tick (avanzada)"
+      },
+      "extendedBioCrusherMaxEntities": {
+        "name": "Máximo de entidades (ampliada)",
+        "desc": "Número máximo de entidades procesadas por tick (ampliada)"
+      }
+    }
+  },
+  "common/lifeExtractor": {
+    "title": "Configuración del Extractor de vida",
+    "options": {
+      "fluidPerHealth": {
+        "name": "Producción por punto de salud actual",
+        "desc": "Cantidad base de Fluido vital por cada punto de salud actual de la entidad (mB, 0,1 de forma predeterminada; la máquina aplica al final un multiplicador de producción de 5 veces)"
+      },
+      "highHealthLossPercent": {
+        "name": "Pérdida marginal con salud alta",
+        "desc": "Reducción de la tasa de rendimiento por cada tramo de 100 puntos de salud después de los primeros 100 (en %, 10 de forma predeterminada)"
+      }
+    }
+  },
+  "common/lootFabricator": {
+    "title": "Configuración del Fabricador de botín",
+    "options": {
+      "recipeGenerationEnabled": {
+        "name": "Activar la generación de recetas",
+        "desc": "Si se desactiva, dejan de generarse las recetas dinámicas de JEI del Fabricador de botín; la máquina sigue funcionando con normalidad."
+      },
+      "lifeFluidCostV2": {
+        "name": "Consumo de Fluido vital",
+        "desc": "Cantidad de Fluido vital consumida en cada fabricación de botín exitosa (mB)"
+      },
+      "baseTimeFluidCost": {
+        "name": "Consumo base de fluido temporal",
+        "desc": "Unidades de coste base de fluido temporal por cada fabricación de botín exitosa; cada unidad equivale a 0,2 mB. Una velocidad mayor de la máquina multiplica las unidades por un factor entero, y los costes inferiores a 1 mB se acumulan entre lotes."
+      },
+      "lootingFluidCostIncreasePercent": {
+        "name": "Aumento del consumo de fluido por Mejora de botín",
+        "desc": "Porcentaje adicional de consumo de Fluido vital y fluido temporal por cada Mejora de botín instalada en un Fabricador de botín"
+      }
+    }
+  },
+  "common/mineralExtractor": {
+    "title": "Configuración del Extractor de minerales",
+    "options": {
+      "energyCapacity": {
+        "name": "Capacidad de energía"
+      },
+      "fluidCapacity": {
+        "name": "Capacidad de fluido de experiencia y fluido temporal"
+      },
+      "energyPerCycle": {
+        "name": "Consumo de energía por lote"
+      },
+      "experienceFluidPerCycle": {
+        "name": "Consumo de fluido de Fortuna por lote",
+        "desc": "Cantidad opcional de fluido que se consume por cada lote que recibe la bonificación de rendimiento de Fortuna; la producción normal sigue funcionando aunque no se suministre. Si se establece en 0, la bonificación de Fortuna se obtiene gratis."
+      },
+      "timeFluidPerAcceleratedCycle": {
+        "name": "Consumo de fluido temporal por cada lote acelerado adicional",
+        "desc": "Solo se consume este fluido en los lotes adicionales por encima del 1x base; los lotes base no lo consumen. Si se establece en 0, la aceleración no consume fluido."
+      },
+      "fortuneBonusPercent": {
+        "name": "Bonificación de rendimiento por Fortuna"
+      },
+      "processTicks": {
+        "name": "Tiempo de procesamiento base"
+      },
+      "settlementInterval": {
+        "name": "Intervalo de liquidación"
+      },
+      "defaultMultiplier": {
+        "name": "Multiplicador de velocidad predeterminado"
+      },
+      "maxMultiplier": {
+        "name": "Multiplicador de velocidad máximo normal"
+      },
+      "overclockMaxMultiplier": {
+        "name": "Multiplicador de velocidad máximo con overclock"
+      },
+      "maxCyclesPerSettlement": {
+        "name": "Máximo de lotes por liquidación"
+      },
+      "maxPendingWork": {
+        "name": "Trabajo pendiente máximo"
+      }
+    }
+  },
+  "common/senderReceiver": {
+    "title": "Configuración de emisores y receptores",
+    "options": {
+      "senderStorageSlots": {
+        "name": "Ranuras de almacenamiento",
+        "desc": "Número de ranuras de almacenamiento interno de los colocadores y receptores de objetos"
+      },
+      "advancedItemSenderEnergyCapacity": {
+        "name": "Capacidad de energía (Colocador de objetos avanzado)",
+        "desc": "Capacidad de energía del Colocador de objetos avanzado"
+      },
+      "advancedItemSenderEnergyCost": {
+        "name": "Consumo de energía (Colocador de objetos avanzado)",
+        "desc": "Consumo de energía del Colocador de objetos avanzado por operación"
+      },
+      "extendedItemSenderEnergyCapacity": {
+        "name": "Capacidad de energía (Colocador de objetos ampliado)",
+        "desc": "Capacidad de energía del Colocador de objetos ampliado"
+      },
+      "advancedFluidSenderEnergyCapacity": {
+        "name": "Capacidad de energía (Emisor de fluidos avanzado)",
+        "desc": "Capacidad de energía del Emisor de fluidos avanzado"
+      },
+      "advancedFluidSenderEnergyCost": {
+        "name": "Consumo de energía (Emisor de fluidos avanzado)",
+        "desc": "Consumo de energía del Emisor de fluidos avanzado por operación"
+      },
+      "extendedFluidSenderEnergyCapacity": {
+        "name": "Capacidad de energía (Emisor de fluidos ampliado)",
+        "desc": "Capacidad de energía del Emisor de fluidos ampliado"
+      },
+      "fluidSenderFluidCapacity": {
+        "name": "Capacidad de fluido",
+        "desc": "Capacidad base de fluido de los emisores y receptores de fluidos (mB)"
+      },
+      "fluidSenderUnlimitedTransfer": {
+        "name": "Lote ilimitado del Emisor de fluidos",
+        "desc": "El Emisor de fluidos envía en cada operación todo el fluido interno disponible, sin estar sujeto a los límites de lote normales ni de overclock"
+      },
+      "autoIoItemTransferRate": {
+        "name": "Lote de objetos de E/S automática",
+        "desc": "Número máximo de objetos que se transfieren por dirección y por operación de E/S automática"
+      },
+      "autoIoFluidTransferRate": {
+        "name": "Lote de fluido de E/S automática",
+        "desc": "Cantidad máxima de fluido que se transfiere por dirección y por operación de E/S automática (mB)"
+      },
+      "senderReceiverItemTransferRate": {
+        "name": "Lote de transferencia de objetos",
+        "desc": "Número máximo de objetos que se transfieren por operación de un Colocador de objetos o un Receptor de objetos sin la Mejora de overclock instalada"
+      },
+      "senderReceiverOverclockItemTransferRate": {
+        "name": "Lote de objetos con overclock",
+        "desc": "Número máximo de objetos que se transfieren por operación de un Colocador de objetos o un Receptor de objetos con la Mejora de overclock o la Mejora creativa instalada"
+      },
+      "senderReceiverFluidTransferRate": {
+        "name": "Lote de transferencia de fluidos",
+        "desc": "Cantidad máxima de fluido que se transfiere por operación de un Emisor de fluidos o un Receptor de fluidos sin la Mejora de overclock instalada (mB)"
+      },
+      "senderReceiverOverclockFluidTransferRate": {
+        "name": "Lote de fluidos con overclock",
+        "desc": "Cantidad máxima de fluido que se transfiere por operación de un Emisor de fluidos o un Receptor de fluidos con la Mejora de overclock o la Mejora creativa instalada (mB)"
+      },
+      "transferFailureBackoffStart": {
+        "name": "Intervalo inicial de reintento en reposo",
+        "desc": "Intervalo de reintento inicial después de que una transferencia no haya movido nada (ticks)"
+      },
+      "transferFailureBackoffMax": {
+        "name": "Intervalo máximo de reintento en reposo",
+        "desc": "Intervalo máximo de reintento mientras las transferencias siguen sin mover nada (ticks)"
+      }
+    }
+  },
+  "common/advancedItemCollector": {
+    "title": "Configuración del Recolector de objetos avanzado",
+    "options": {
+      "preDrainEnabled": {
+        "name": "Transferencia directa de pilas enormes antes de romper",
+        "desc": "Transfiere directamente las pilas enormes del contenedor antes de que la rotura del bloque cree entidades de objeto soltado"
+      },
+      "preDrainThreshold": {
+        "name": "Umbral de transferencia directa antes de romper",
+        "desc": "Cantidad de objetos en una sola ranura del contenedor de origen a partir de la cual se activa la transferencia directa antes de romper"
+      },
+      "meDirectTransferEnabled": {
+        "name": "Transferencia directa a la red ME",
+        "desc": "Escribe directamente en el almacenamiento ME de AE2 cuando la capacidad de objetos normal de una interfaz ME no puede recibir completa la pila de objetos soltados"
+      },
+      "existingItemScanEnabled": {
+        "name": "Recoger los objetos soltados existentes",
+        "desc": "Recoge periódicamente las entidades de objeto soltado que ya existen dentro de las áreas configuradas"
+      },
+      "existingItemScanInterval": {
+        "name": "Intervalo de escaneo de objetos soltados existentes",
+        "desc": "Número mínimo de ticks entre dos escaneos de objetos soltados existentes para cada recolector"
+      },
+      "existingItemScanLimit": {
+        "name": "Límite de escaneo de objetos soltados existentes",
+        "desc": "Número máximo de entidades de objeto soltado existentes que se procesan en un solo escaneo de cada recolector"
+      }
+    }
+  },
+  "common/entitySuppressor": {
+    "title": "Supresor de entidades",
+    "options": {
+      "energyCapacity": {
+        "name": "Capacidad de energía"
+      },
+      "energyPerTick": {
+        "name": "Consumo de energía por tick de trabajo"
+      },
+      "protectNamed": {
+        "name": "Proteger entidades con nombre"
+      },
+      "protectTamed": {
+        "name": "Proteger entidades domadas"
+      },
+      "protectBosses": {
+        "name": "Proteger entidades jefes"
+      },
+      "removeExistingEntities": {
+        "name": "Eliminar las entidades existentes que coincidan",
+        "desc": "Elimina periódicamente las entidades existentes que coincidan mientras el modo de entidades de bloque esté activo"
+      }
+    }
+  },
+  "common/rangeBlocker": {
+    "title": "Configuración del Bloqueador de alcance",
+    "options": {
+      "energyCapacity": {
+        "name": "Capacidad de energía"
+      },
+      "containmentEnergyPerTick": {
+        "name": "Consumo de energía del modo de contención por tick de trabajo"
+      },
+      "demagnetizationEnergyPerTick": {
+        "name": "Consumo de energía del modo de desmagnetización por tick de trabajo",
+        "desc": "FE que se consumen por cada tick activo de desmagnetización"
+      },
+      "silenceEnergyPerTick": {
+        "name": "Consumo de energía del modo de silencio por tick",
+        "desc": "FE que se consumen en cada tick mientras el modo de silencio está activo"
+      },
+      "protectNamed": {
+        "name": "Proteger entidades con nombre"
+      },
+      "protectTamed": {
+        "name": "Proteger entidades domadas"
+      },
+      "protectBosses": {
+        "name": "Proteger entidades jefes"
+      },
+      "mekanismIntegration": {
+        "name": "Integración de desmagnetización con Mekanism",
+        "desc": "Hace que la atracción magnética del MekaSuit de Mekanism respete los campos de desmagnetización"
+      },
+      "containProjectiles": {
+        "name": "Confinar proyectiles de no jugadores",
+        "desc": "Destruye los proyectiles que no son de jugadores antes de que crucen el límite de un campo de contención"
+      },
+      "containOwnerlessProjectiles": {
+        "name": "Confinar proyectiles sin propietario",
+        "desc": "Confina los proyectiles sin propietario, incluidos los proyectiles de mods que no exponen ninguno"
+      },
+      "containProjectileExplosions": {
+        "name": "Limitar el alcance de las explosiones de proyectiles",
+        "desc": "Impide que las explosiones de proyectiles confinados afecten a bloques y entidades fuera del campo"
+      }
+    }
+  },
+  "common/repairTalisman": {
+    "title": "Configuración del Talismán de reparación",
+    "options": {
+      "amountPerCycle": {
+        "name": "Durabilidad reparada por ciclo",
+        "desc": "Puntos de durabilidad que se reparan por ciclo en cada objeto dañado mientras se lleva un Talismán de reparación en el inventario"
+      },
+      "cycleInterval": {
+        "name": "Intervalo del ciclo de reparación (ticks)",
+        "desc": "Número de ticks entre dos reparaciones; si se establece en 0, el talismán deja de funcionar"
+      },
+      "energyPerDurability": {
+        "name": "Coste en FE por punto de durabilidad",
+        "desc": "FE que se extraen de los objetos con energía cargada del inventario del jugador por cada 1 punto de durabilidad reparado; si se establece en 0, la reparación es gratuita"
+      }
+    }
+  },
+  "common/aeOutput": {
+    "title": "Configuración de la Mejora de salida AE",
+    "options": {
+      "returnInterval": {
+        "name": "Intervalo de retorno (ticks)",
+        "desc": "Número de ticks entre dos retornos consecutivos de productos hacia AE en una máquina con la Mejora de salida AE instalada"
+      }
+    }
+  },
+  "common/factoryPacker": {
+    "title": "Configuración de la Empaquetadora de fábrica",
+    "options": {
+      "energyCapacity": {
+        "name": "Capacidad de energía"
+      },
+      "baseRadius": {
+        "name": "Radio base del área",
+        "desc": "Radio X/Y/Z base de la Empaquetadora de fábrica; las Mejoras de alcance lo multiplican por potencias de dos"
+      },
+      "energyPerBlock": {
+        "name": "Consumo de energía por bloque empaquetado",
+        "desc": "FE que se consumen por cada bloque que no sea aire capturado"
+      },
+      "blocksPerTick": {
+        "name": "Operaciones por tick",
+        "desc": "Número máximo de operaciones de captura, corte, colocación o actualización por tick del servidor; con la Mejora de overclock o la Mejora creativa se usan cuatro veces este presupuesto"
+      },
+      "sourceChangeRetries": {
+        "name": "Reintentos de recaptura por cambios en el origen",
+        "desc": "Número limitado de intentos de recaptura cuando la topología de origen cambia durante el empaquetado"
+      },
+      "maxAxis": {
+        "name": "Longitud máxima por eje",
+        "desc": "Límite de seguridad estricto por eje; los valores antiguos inferiores a 65 se corrigen al nuevo valor predeterminado"
+      },
+      "maxVolume": {
+        "name": "Volumen máximo del área",
+        "desc": "Límite de seguridad estricto para el volumen seleccionado; los valores antiguos inferiores a 65536 se corrigen al nuevo valor predeterminado"
+      },
+      "maxCompressedBytes": {
+        "name": "Bytes máximos del paquete comprimido"
+      },
+      "maxUncompressedBytes": {
+        "name": "Bytes máximos del paquete al cargarse"
+      },
+      "previewMaxBlocks": {
+        "name": "Máximo de bloques en la vista previa",
+        "desc": "Número máximo de posiciones de bloques que se envían a un cliente para la vista previa de la estructura de un paquete sostenido en la mano"
+      },
+      "maxEntities": {
+        "name": "Máximo de entidades raíz empaquetadas",
+        "desc": "Número máximo de entidades raíz, incluidos sus árboles de pasajeros, que se almacenan en un solo paquete"
+      },
+      "energyPerEntity": {
+        "name": "Consumo de energía por entidad empaquetada"
+      },
+      "moveEntities": {
+        "name": "Mover entidades"
+      },
+      "moveScheduledTicks": {
+        "name": "Mover ticks programados"
+      },
+      "remapInternalLinks": {
+        "name": "Reasignar enlaces de coordenadas internos",
+        "desc": "Reubica las posiciones absolutas de bloques reconocidas que apuntan al interior del área empaquetada"
+      },
+      "useModMoveStrategies": {
+        "name": "Usar estrategias de traslado de los mods",
+        "desc": "Usa las estrategias de traslado públicas de los mods, incluidos los ganchos de traslado de entidades de bloque de AE2, cuando estén disponibles"
+      },
+      "chatNotifications": {
+        "name": "Enviar mensajes de operación al chat",
+        "desc": "Envía las fases de la operación, los reintentos, los cambios detallados en el origen y los resultados al chat del jugador que inició la operación"
+      }
+    }
+  },
+  "common/advancedPotionBrewer": {
+    "title": "Elaborador de pociones avanzado",
+    "options": {
+      "rejectPatternProviderFuelInput": {
+        "name": "Rechazar la entrada de combustible de los Proveedores de Patrones ME",
+        "desc": "Rechaza que los proveedores de fabricación de AE2 adyacentes introduzcan Polvo de blaze en la ranura de combustible"
+      },
+      "energyPerBlazePowder": {
+        "name": "Coste de energía del combustible (FE por Polvo de blaze)",
+        "desc": "Cantidad de FE que se cobra por cada compra de una carga de combustible equivalente a un Polvo de blaze (20 elaboraciones) cuando está instalada la Mejora de elaboración energética; si se establece en 0, el combustible energético es gratuito"
+      }
+    }
+  },
+  "common/crystalIncubator": {
+    "title": "Configuración de la Incubadora de cristales",
+    "options": {
+      "fluidCapacity": {
+        "name": "Capacidad de fluido temporal"
+      },
+      "energyCapacity": {
+        "name": "Capacidad de energía"
+      },
+      "energyCostMultiplier": {
+        "name": "Multiplicador de consumo de energía",
+        "desc": "Multiplicador aplicado al consumo de FE equivalente al del Bastón temporal de JDT"
+      },
+      "maxMultiplier": {
+        "name": "Multiplicador de crecimiento máximo ajustable"
+      },
+      "overclockMultiplier": {
+        "name": "Multiplicador de crecimiento con overclock"
+      },
+      "fluidCostMultiplier": {
+        "name": "Multiplicador de consumo de fluido temporal",
+        "desc": "Multiplicador aplicado al consumo de fluido equivalente al del Bastón temporal de JDT"
+      },
+      "regularGrowthAcceleratorsAt8x": {
+        "name": "Número equivalente de Aceleradores de crecimiento de cristales de AE2 a 8x",
+        "desc": "Número equivalente de Aceleradores de crecimiento de cristales de AE2 que se usan para rocas madre normales a 8x; cada uno llama a randomTick una vez cada 10 ticks"
+      },
+      "scanBatchSize": {
+        "name": "Tamaño del lote de escaneo del área"
+      },
+      "cacheRefreshInterval": {
+        "name": "Intervalo de actualización de la caché de rocas madre"
+      },
+      "motherBatchSize": {
+        "name": "Rocas madre procesadas por tick"
+      },
+      "growthOperationsPerTick": {
+        "name": "Máximo de operaciones de crecimiento por tick"
+      },
+      "harvestOperationsPerTick": {
+        "name": "Máximo de operaciones de recolección por tick"
+      },
+      "dynaGrowthAttempts": {
+        "name": "Intentos de crecimiento por roca madre de Just Dyna Things"
+      }
+    }
+  },
+  "common/greenhouse": {
+    "title": "Configuración del Invernadero",
+    "options": {
+      "recipeGenerationEnabled": {
+        "name": "Activar la generación de recetas",
+        "desc": "Si se desactiva, dejan de generarse las recetas dinámicas de JEI del Invernadero y del Gran invernadero; las recetas de paquetes de datos siguen disponibles."
+      },
+      "fluidCapacity": {
+        "name": "Capacidad de fluido"
+      },
+      "energyCapacity": {
+        "name": "Capacidad de energía"
+      },
+      "baseMultiplier": {
+        "name": "Trabajo de crecimiento por 1x"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "Multiplicador de velocidad predeterminado"
+      },
+      "maxSpeedMultiplier": {
+        "name": "Multiplicador de velocidad máximo"
+      },
+      "overclockMaxSpeedMultiplier": {
+        "name": "Multiplicador de velocidad máximo con overclock"
+      },
+      "fluidCostDivisor": {
+        "name": "Divisor del coste de fluido de la receta"
+      },
+      "settlementInterval": {
+        "name": "Intervalo de liquidación por lotes",
+        "desc": "Número de ticks entre liquidaciones de producción por lotes"
+      },
+      "defaultGrowthWork": {
+        "name": "Trabajo de crecimiento predeterminado por cosecha"
+      },
+      "energyPerHarvestV2": {
+        "name": "Consumo de energía por cosecha"
+      },
+      "mysticalBaseFluidCost": {
+        "name": "Coste base de fluido de Mystical Agriculture",
+        "desc": "El coste de fluido temporal de Mystical Agriculture es este valor multiplicado por el nivel del cultivo elevado al cuadrado"
+      },
+      "mysticalTierGrowthPercent": {
+        "name": "Aumento porcentual del trabajo de crecimiento por nivel de Mystical Agriculture",
+        "desc": "Aumento porcentual del trabajo de crecimiento de los cultivos de Mystical Agriculture por cada nivel superior al nivel 1"
+      },
+      "genericFluidCost": {
+        "name": "Coste de fluido para cultivos genéricos"
+      },
+      "maxHarvestsPerSettlementV2": {
+        "name": "Máximo de cosechas por liquidación"
+      },
+      "maxPendingWork": {
+        "name": "Trabajo pendiente máximo por ranura de plantación",
+        "desc": "Deuda de trabajo almacenada máxima por cada ranura de plantación del invernadero"
+      },
+      "eventOutputItemBudget": {
+        "name": "Máximo de objetos de salida automática por contenedor adyacente y tick",
+        "desc": "Número máximo de objetos que un Invernadero puede introducir en un único contenedor de objetos adyacente por cada tick real del servidor"
+      },
+      "eventOutputTypeBudget": {
+        "name": "Máximo de tipos de objeto de salida automática por contenedor adyacente y tick",
+        "desc": "Número máximo de tipos de objeto distintos que un Invernadero puede ofrecer a un único contenedor de objetos adyacente por cada tick real del servidor"
+      },
+      "dynamicHarvestCallsPerTick": {
+        "name": "Máximo de llamadas al proveedor de recolección dinámica por tick",
+        "desc": "Número máximo de llamadas exactas al proveedor de recolección dinámica que comparte un Invernadero por cada tick real del servidor"
+      }
+    }
+  },
+  "common/lifeSynthesisVat": {
+    "title": "Configuración de la Cuba de síntesis de vida",
+    "options": {
+      "energyCapacity": {
+        "name": "Capacidad de energía"
+      },
+      "fluidCapacity": {
+        "name": "Capacidad del tanque de fluidos"
+      },
+      "baseWorkRate": {
+        "name": "Tasa base de trabajo de cultivo",
+        "desc": "Trabajo de cultivo que se acumula por cada tick transcurrido y por cada multiplicador de velocidad"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "Multiplicador de velocidad predeterminado"
+      },
+      "maxSpeedMultiplier": {
+        "name": "Multiplicador de velocidad máximo"
+      },
+      "overclockMaxSpeedMultiplier": {
+        "name": "Multiplicador de velocidad máximo con overclock"
+      },
+      "settlementInterval": {
+        "name": "Intervalo de liquidación por lotes",
+        "desc": "Número de ticks entre liquidaciones de producción por lotes"
+      },
+      "timeFluidPerBatch": {
+        "name": "Consumo de fluido temporal por lote acelerado",
+        "desc": "Fluido temporal que se consume por cada lote completado mientras la producción está acelerada (0 desactiva la aceleración)"
+      },
+      "pendingLifeFluidCap": {
+        "name": "Límite de Fluido vital pendiente",
+        "desc": "Cantidad máxima de Fluido vital pendiente (sin destilar), en milibuckets"
+      },
+      "maxBatchesPerSettlement": {
+        "name": "Máximo de lotes por liquidación",
+        "desc": "Número máximo de lotes completados que se procesan en cada liquidación"
+      }
+    }
+  },
+  "common/bioFactory": {
+    "title": "Fábrica biológica",
+    "options": {
+      "recipeGenerationEnabled": {
+        "name": "Activar la generación de recetas",
+        "desc": "Si se desactiva, dejan de generarse las recetas dinámicas de JEI de la Fábrica biológica; las recetas de paquetes de datos siguen disponibles."
+      },
+      "fluidCapacity": {
+        "name": "Capacidad del depósito de fluidos"
+      },
+      "energyCapacity": {
+        "name": "Capacidad de energía"
+      },
+      "energyPerCycle": {
+        "name": "Consumo de energía predeterminado por ciclo"
+      },
+      "baseProcessTicks": {
+        "name": "Duración predeterminada del ciclo de producción"
+      },
+      "settlementInterval": {
+        "name": "Intervalo de liquidación por lotes",
+        "desc": "Número de ticks entre liquidaciones ligeras de la producción"
+      },
+      "timeFluidPerCycle": {
+        "name": "Consumo de fluido temporal por ciclo acelerado"
+      },
+      "maxSpeedMultiplier": {
+        "name": "Multiplicador de velocidad máximo"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "Multiplicador de velocidad predeterminado"
+      },
+      "overclockMaxSpeedMultiplier": {
+        "name": "Multiplicador de velocidad máximo con overclock"
+      },
+      "lifeFluidPerCycle": {
+        "name": "Consumo de Fluido vital por ciclo con producción aumentada"
+      },
+      "lifeYieldMultiplier": {
+        "name": "Multiplicador de rendimiento de Fluido vital"
+      },
+      "processFluidPerCycle": {
+        "name": "Fluido de floración mínimo para Productive Bees (no se consume)",
+        "desc": "Fluido de floración mínimo necesario para Productive Bees; el fluido actúa como catalizador reutilizable y no se consume"
+      },
+      "externalTimeFluidCostMultiplier": {
+        "name": "Multiplicador de consumo de fluido temporal para recetas externas"
+      },
+      "externalLifeFluidCostMultiplier": {
+        "name": "Multiplicador de consumo de Fluido vital para recetas externas"
+      }
+    }
+  },
+  "common/lifeBreeder": {
+    "title": "Criador de vida",
+    "options": {
+      "energyCapacity": {
+        "name": "Capacidad de energía"
+      },
+      "fluidCapacity": {
+        "name": "Capacidad de Fluido vital"
+      },
+      "breedEnergyCost": {
+        "name": "Consumo de energía por reproducción"
+      },
+      "breedFluidCost": {
+        "name": "Consumo de Fluido vital por reproducción"
+      },
+      "energyPerGrowthTick": {
+        "name": "Consumo de energía por tick biológico",
+        "desc": "FE que se consume por cada tick de edad biológica o de enfriamiento de reproducción que se omite"
+      },
+      "growthTicksPerMb": {
+        "name": "Ticks biológicos por mB",
+        "desc": "Ticks de edad biológica o de enfriamiento de reproducción que se omiten por cada mB de Fluido vital"
+      },
+      "fluidCostMultiplierV3": {
+        "name": "Multiplicador de consumo de Fluido vital",
+        "desc": "Multiplicador que se aplica después de convertir el tiempo biológico en Fluido vital"
+      },
+      "breedingCooldownTicks": {
+        "name": "Tiempo de reproducción para el cálculo del coste",
+        "desc": "Tiempo biológico que se utiliza para calcular el coste de una reproducción completada; los animales y aldeanos vanilla usan 6000 ticks"
+      },
+      "processingInterval": {
+        "name": "Intervalo de procesamiento",
+        "desc": "Número de ticks entre ciclos de procesamiento de áreas delimitadas"
+      },
+      "maxEntitiesInspected": {
+        "name": "Máximo de entidades inspeccionadas por ciclo"
+      },
+      "maxPairsPerCycle": {
+        "name": "Máximo de parejas reproductoras por ciclo"
+      },
+      "maxAnimalsGrownPerCycle": {
+        "name": "Máximo de animales acelerados por ciclo"
+      },
+      "maxAnimalsPerType": {
+        "name": "Límite de población por tipo",
+        "desc": "Pausa la reproducción de un tipo al alcanzar esta población; se establece en 0 para desactivar la protección de densidad"
+      },
+      "maxDropsCollectedPerCycle": {
+        "name": "Máximo de objetos soltados recogidos por ciclo"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "Multiplicador de velocidad predeterminado"
+      },
+      "maxSpeedMultiplier": {
+        "name": "Multiplicador de velocidad máximo"
+      }
+    }
+  },
+  "common/gelGenerator": {
+    "title": "Configuración del Generador de gel",
+    "options": {
+      "gelGeneratorInputSlots": {
+        "name": "Ranuras de entrada",
+        "desc": "Número de ranuras de entrada"
+      },
+      "gelGeneratorOutputSlots": {
+        "name": "Ranuras de salida",
+        "desc": "Número de ranuras de salida"
+      },
+      "gelGeneratorFluidCapacity": {
+        "name": "Capacidad de fluido",
+        "desc": "Capacidad base de fluido (mB)"
+      },
+      "gelGeneratorEnergyCapacity": {
+        "name": "Capacidad de energía",
+        "desc": "Capacidad base de energía"
+      },
+      "gelGeneratorFluidConversionAmount": {
+        "name": "Cantidad de fluido convertida",
+        "desc": "Cantidad de fluido que se convierte por operación (mB)"
+      },
+      "gelGeneratorFuelUsesPerItem": {
+        "name": "Usos de combustible por objeto",
+        "desc": "Número de usos por objeto de comida"
+      },
+      "gelGeneratorEnergyCost": {
+        "name": "Consumo de energía",
+        "desc": "Consumo base de energía por conversión"
+      }
+    }
+  },
+  "common/generatorUpgrade": {
+    "title": "Configuración de la Mejora de generador",
+    "options": {
+      "generatorUpgradeEnergyMultiplier": {
+        "name": "Multiplicador de energía",
+        "desc": "Multiplicador de la producción de energía de la Mejora de generador"
+      },
+      "generatorUpgradeFluidCost": {
+        "name": "Consumo de fluido",
+        "desc": "Consumo de fluido por tick de la Mejora de generador (mB)"
+      }
+    }
+  },
+  "common/upgradeItems": {
+    "title": "Configuración de objetos de mejora",
+    "options": {
+      "maxSharpnessUpgrades": {
+        "name": "Máximo de Mejoras de filo",
+        "desc": "Número máximo de Mejoras de filo acumulables"
+      },
+      "sharpnessDamagePerUpgrade": {
+        "name": "Daño por mejora",
+        "desc": "Daño que añade cada Mejora de filo"
+      },
+      "maxLootingUpgrades": {
+        "name": "Máximo de Mejoras de botín",
+        "desc": "Número máximo de Mejoras de botín acumulables"
+      }
+    }
+  },
+  "common/advancedEnergyTransmitter": {
+    "title": "Configuración del Transmisor de energía avanzado",
+    "options": {
+      "energyCapacity": {
+        "name": "Capacidad de energía (FE)",
+        "desc": "Tamaño del búfer interno de energía (FE)"
+      },
+      "baseTickDelay": {
+        "name": "Intervalo base entre operaciones",
+        "desc": "Intervalo base de ticks entre dos operaciones de transmisión"
+      },
+      "targetRefreshInterval": {
+        "name": "Intervalo de actualización de objetivos",
+        "desc": "Número de ticks entre la finalización de un escaneo de objetivos y el inicio del siguiente escaneo por lotes"
+      },
+      "scanBlocksPerTick": {
+        "name": "Bloques escaneados por tick",
+        "desc": "Número máximo de posiciones de bloques que se inspeccionan por cada tick del servidor al reconstruir la caché de objetivos"
+      },
+      "maxTargetsPerTick": {
+        "name": "Máximo de objetivos intentados por operación",
+        "desc": "Número máximo de objetivos en caché que se comprueban en cada operación de transmisión; los objetivos llenos o no válidos también cuentan para el presupuesto"
+      },
+      "maxTransferPerTarget": {
+        "name": "Límite de transferencia por objetivo (FE)",
+        "desc": "Cantidad máxima de FE que se envía a un solo objetivo por operación; 0 significa sin límite"
+      },
+      "transferBudgetPerTick": {
+        "name": "Presupuesto total de transferencia (FE)",
+        "desc": "Cantidad máxima de FE que se envía a todos los objetivos por operación antes de aplicar el multiplicador de overclock"
+      },
+      "overclockTransferMultiplier": {
+        "name": "Multiplicador de transferencia con overclock",
+        "desc": "Multiplicador que se aplica al presupuesto total de transferencia y al presupuesto de extracción de ME cuando está instalada la Mejora de overclock"
+      },
+      "meExtractionLimitPerTick": {
+        "name": "Límite de extracción de ME por operación (FE)",
+        "desc": "Cantidad máxima de FE que se extrae del almacenamiento de energía ME de Applied Flux por operación antes de aplicar el multiplicador de overclock; 0 desactiva la extracción"
+      },
+      "excludeTransmitters": {
+        "name": "Excluir otros Transmisores de energía avanzados",
+        "desc": "Evita que los Transmisores de energía avanzados se carguen entre sí y formen un bucle"
+      },
+      "showParticlesByDefault": {
+        "name": "Mostrar partículas de forma predeterminada",
+        "desc": "Indica si los transmisores recién colocados muestran partículas de forma predeterminada"
+      },
+      "maxParticleTargetsPerTick": {
+        "name": "Máximo de objetivos con partículas por operación",
+        "desc": "Número máximo de objetivos exitosos para los que se genera una partícula en cada operación de transmisión"
+      },
+      "playerChargeMaxItemsPerTick": {
+        "name": "Máximo de objetos del jugador por operación",
+        "desc": "Número máximo de objetos equipados del jugador vinculado que se inspeccionan por operación: barra rápida, armadura, mano secundaria y accesorios"
+      },
+      "playerChargeMaxCallsPerItem": {
+        "name": "Máximo de llamadas de carga por objeto",
+        "desc": "Número máximo de llamadas de carga por objeto equipado en cada operación para objetos con un límite de recepción por llamada"
+      }
+    }
+  },
+  "common/infusion": {
+    "title": "Configuración de la Máquina de infusión",
+    "options": {
+      "spawnEggModBlacklist": {
+        "name": "Lista negra de mods para huevos de invocación",
+        "desc": "ID de mods (por ejemplo, \"occultism\") cuyos huevos de invocación no participan en la generación dinámica de recetas de huevos de invocación de la Máquina de infusión; también se aceptan ID completos de objetos o entidades"
+      }
+    }
+  },
+  "common/solarPanel": {
+    "title": "Configuración de los paneles solares por niveles",
+    "options": {
+      "concentratedGeneration": {
+        "name": "Generación del Panel solar concentrado"
+      },
+      "concentratedCapacity": {
+        "name": "Capacidad del Panel solar concentrado"
+      },
+      "singularityGeneration": {
+        "name": "Generación del Panel solar de singularidad"
+      },
+      "singularityCapacity": {
+        "name": "Capacidad del Panel solar de singularidad"
+      },
+      "stellarFusionGeneration": {
+        "name": "Generación del Panel solar de fusión estelar"
+      },
+      "stellarFusionCapacity": {
+        "name": "Capacidad del Panel solar de fusión estelar"
+      },
+      "dimensionalCollapseGeneration": {
+        "name": "Generación del Panel solar de colapso dimensional"
+      },
+      "dimensionalCollapseCapacity": {
+        "name": "Capacidad del Panel solar de colapso dimensional"
+      }
+    }
+  },
+  "common/content": {
+    "title": "Disponibilidad de contenido",
+    "options": {
+      "disabledBlocks": {
+        "name": "Bloques deshabilitados",
+        "desc": "Introduce los ID de bloques o prefijos de directorio que quieras deshabilitar; si se omite el espacio de nombres, el valor predeterminado es jdte."
+      },
+      "disabledRecipes": {
+        "name": "Recetas deshabilitadas",
+        "desc": "Introduce los ID de recetas o prefijos de directorio que quieras deshabilitar; si se omite el espacio de nombres, el valor predeterminado es jdte. Al indicar greenhouse también se emparejan recetas descendientes como greenhouse/wheat."
+      },
+      "timeAcceleratorEnabled": {
+        "name": "Activar los Aceleradores temporales",
+        "desc": "Si se desactiva, el Acelerador temporal básico, el Acelerador temporal avanzado y el Acelerador temporal avanzado ampliado conservan su ID de registro para mantener la compatibilidad con las partidas guardadas, pero no se pueden colocar, abrir ni ejecutar."
+      },
+      "timeFreezerEnabled": {
+        "name": "Activar los Congeladores temporales",
+        "desc": "Si se desactiva, el Congelador temporal y el Congelador temporal ampliado conservan su ID de registro para mantener la compatibilidad con las partidas guardadas, pero no se pueden colocar, abrir ni ejecutar."
+      },
+      "showFumoDolls": {
+        "name": "Mostrar los muñecos Fumo",
+        "desc": "Muestra el Fumo de Xingye, el Fumo de Yunyouwan y el Fumo de Maiqilin en las pestañas de creativo, en la búsqueda del modo creativo y en JEI; desactivado de forma predeterminada. Después de cambiar esta opción, debes volver a entrar al mundo."
+      }
+    }
+  },
+  "server/timeAccelerator": {
+    "title": "Configuración del servidor para el Acelerador temporal",
+    "options": {
+      "timeAcceleratorAccelerateAllMachines": {
+        "name": "Procesar todas las máquinas en una ejecución del planificador",
+        "desc": "Opción autoritativa del servidor. Procesar todas las máquinas descubiertas en una sola ejecución del planificador puede causar lag en el servidor; es de solo lectura mientras el mundo está en funcionamiento.",
+        "tooltip": "Opción autoritativa del servidor. Si se activa, se procesan todas las máquinas descubiertas en una sola ejecución del planificador, lo que puede causar lag en el servidor cuando hay muchas máquinas; es de solo lectura mientras el mundo está en funcionamiento. Los administradores de servidores dedicados o remotos deben detener primero el servidor, editar después world/serverconfig/jdte/time-accelerator-server.toml y reiniciarlo para cargar los cambios."
+      },
+      "timeAcceleratorAccelerationDurationSeconds": {
+        "name": "Duración de la aceleración (segundos)",
+        "desc": "Opción autoritativa del servidor: duración de una sola aceleración, con un rango de 1 a 60 segundos; es de solo lectura mientras el mundo está en funcionamiento y se carga desde la configuración del servidor al iniciarse este.",
+        "tooltip": "Opción autoritativa del servidor: duración de una sola aceleración, con un rango de 1 a 60 segundos; es de solo lectura mientras el mundo está en funcionamiento. Los administradores de servidores dedicados o remotos deben detener primero el servidor, editar después world/serverconfig/jdte/time-accelerator-server.toml y reiniciarlo para cargar los cambios."
+      }
+    }
+  },
+  "local/timeAccelerator": {
+    "title": "Valores predeterminados del Acelerador temporal para un jugador local",
+    "options": {
+      "timeAcceleratorAccelerateAllMachines": {
+        "name": "Procesar todas las máquinas en una ejecución del planificador (predeterminado para un jugador)",
+        "desc": "Valor predeterminado local para un jugador de procesar todas las máquinas descubiertas en una sola ejecución del planificador.",
+        "tooltip": "Se puede editar desde el menú principal y solo se aplica cuando se inicia el servidor integrado de un jugador. Procesar todas las máquinas descubiertas puede causar lag en el servidor; es de solo lectura después de entrar en un mundo y nunca modifica servidores dedicados ni servidores multijugador remotos."
+      },
+      "timeAcceleratorAccelerationDurationSeconds": {
+        "name": "Duración de la aceleración (predeterminado para un jugador)",
+        "desc": "Duración predeterminada de la aceleración para un jugador local, con un rango de 1 a 60 segundos.",
+        "tooltip": "Se puede editar desde el menú principal dentro del rango de 1 a 60 segundos y se aplica cuando se inicie el siguiente servidor integrado de un jugador; es de solo lectura después de entrar en un mundo y nunca modifica servidores dedicados ni servidores multijugador remotos."
+      }
+    }
+  },
+  "local/timeMultitool": {
+    "title": "Configuración de entrada de la Multiherramienta temporal",
+    "options": {
+      "continuousMiningHoldDelayMillis": {
+        "name": "Retardo de pulsación para minería continua (ms)",
+        "desc": "Tras mantener pulsada la tecla de ataque durante este tiempo, se permite seguir minando otros bloques; 250 ms de forma predeterminada.",
+        "tooltip": "Un clic breve permanece en el bloque al que se apunta por primera vez. Puede ajustarse a 200 o 300 ms, o a 0 para desactivar el retardo; se restablece al soltar la tecla de ataque."
+      }
+    }
+  },
+  "server/clones": {
+    "title": "Configuración de los clones",
+    "options": {
+      "maxClones": {
+        "name": "Límite total de clones por persona"
+      },
+      "maxDeployed": {
+        "name": "Límite de clones desplegados por persona"
+      },
+      "actionsPerTick": {
+        "name": "Presupuesto de acciones de clones por tick"
+      },
+      "lifePerSecond": {
+        "name": "Consumo de Fluido vital (mB/s)"
+      },
+      "energyPerSecond": {
+        "name": "Consumo de energía (FE/s)"
+      },
+      "recallSeconds": {
+        "name": "Segundos de espera antes de recuperar por falta de suministro"
+      }
+    }
+  }
+}

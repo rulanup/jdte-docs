@@ -1,7 +1,7 @@
 ae2:calculation_processor: 运算处理器
-ae2:export_bus: ME 输出总线
-ae2:import_bus: ME 输入总线
-ae2:pattern_provider: 样板供应器
+ae2:export_bus: ME输出总线
+ae2:import_bus: ME输入总线
+ae2:pattern_provider: ME样板供应器
 ae2:speed_card: 加速卡
 ae2:wireless_receiver: 无线接收器
 justdirethings:blazegold_ingot: 烈焰金锭
@@ -55,7 +55,7 @@ minecraft:blaze_rod: 烈焰棒
 minecraft:blue_ice: 蓝冰
 minecraft:book: 书
 minecraft:brewing_stand: 酿造台
-minecraft:bucket: 桶
+minecraft:bucket: 铁桶
 minecraft:cauldron: 炼药锅
 minecraft:chest: 箱子
 minecraft:clay_ball: 黏土球

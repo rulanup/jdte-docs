@@ -1,0 +1,8 @@
+# fr — pages-03 review notes
+
+- Output: `.i18n/out/fr/pages-03.json` (13 pages). Required check: PASS pages-03, 0 errors, 0 warnings.
+- Own fluid renderings in `fluids/fuel`: `Fluide polymorphe` (多态流体), `Carburant liquide de braise de Blaze` (烈焰燃液), `Carburant liquide de flamme du vide` (虚炎燃液), `Carburant liquide de braise d'éclipse` (蚀空燃液). They are built from the JDT material stems already used in `fr-terms.md` / earlier units, but are not official French strings. All four JDTE refined fuels and unrefined names use the glossary targets exactly.
+- Own JDT fluid rendering: `Fluide d'expérience` for Experience Fluid throughout `machines/bio-crusher`. The human-readable formula span was localized as `fluide d'expérience = points d'expérience finaux × experienceFluidPerPoint`, keeping the backticks, `=`, `×` and the config key unchanged.
+- Cross-mod proper terms needing a native/terminology check: `Gardien du chaos`, `Cœur du dragon`, `Cristal du chaos central` for Draconic Evolution; `Apotheosis` retained for 神化 and `Écho` used for its echoing attribute. `porte-armure` follows the official vanilla French item name for armor stand.
+- `Améthyste à bourgeons` is used for 紫水晶母岩 (budding amethyst), and `Toucher de soie`, `Butin`, `Tranchant`, `Étoile du Nether`, `Wither`, `Grand gardien`, `Ender Dragon` follow official vanilla French names recorded in `fr-terms.md` or standard fr_fr terminology.
+- Generic family titles `Broyeur biologique`, `Générateur de gel`, `Récepteur d'objets`, `Émetteur de fluides` and `Suppresseur d'entités` are used alongside the exact glossary names for every advanced/extended/basic variant. The `Apotheosis` / `Écho` and Draconic Evolution wordings are the highest-risk items for review in this unit.

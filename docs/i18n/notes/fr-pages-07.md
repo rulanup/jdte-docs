@@ -1,0 +1,8 @@
+# fr — pages-07 review notes
+
+- Output: `.i18n/out/fr/pages-07.json` (12 pages). Required check: PASS pages-07, exit 0, no errors or warnings.
+- `goo/alloys`: `Bloc de ferronoyau` and `Bloc d'or de Blaze` are constructed from the glossary ingot names and prior French pages; `Bloc d'alliage d'éclipse` and `Bloc de gemme céleste` follow prior output. The short gel names in the table (`Moelle-roche`, `Calice de braise`, `Étoile pendante`, `Marée sombre`) follow the shorthand already used in earlier French goo pages.
+- `machines/greenhouse`: `Matrice de serres` (Greenhouse Matrix) and `Fleurs de spores` are contextual renderings not present in the supplied glossary. `Croissance`/`récolte` wording for the crop categories is also contextual.
+- `goo/morph-goo`: `Fluide de portail de JDT` for JDT Portal Fluid and `Mélangeur de fluides` for the generic fluid mixer are own renderings; confirm the official JDT French fluid name if one exists.
+- `items/player-clone-module`: clone-terminal UI labels and action names are contextual French renderings: `Prendre le contrôle`, `Retour au corps`, `Enregistrer`, `Lecture`, `Boucle`, `Boucle de la puce mémoire`, `Actions continues`, `Arrêter`, `Exécuter les modules de travail`, `Rappeler`. Key names were localized to `Maj` (Shift), while the default clone-terminal key `J` and `Ctrl` are unchanged. The three body tiers are called `corps de départ`, `corps ordinaire` and `corps avancé`.
+- `fluids/life`: `Productive Bees`, `abeille Fluide de vie`, `rayons de miel au Fluide de vie` and `centrifugeuse` follow prior French units; `Émetteur de fluides` is the generic form of the glossary's tiered emitters. `écoulements secondaires` for 支流 is a contextual rendering of the secondary goo flows.

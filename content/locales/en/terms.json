@@ -1,0 +1,33 @@
+{
+  "names": {
+    "life_fluid_source": "Life Fluid",
+    "engineering_journal": "Goo Field Notes",
+    "greenhouse": "Greenhouse",
+    "player_clone_module": "Clone Module",
+    "goo_controller": "Goo Network Controller",
+    "goo_terminal": "Goo Terminal",
+    "time_fluid_catalyst": "Time Fluid Catalyst",
+    "life_fluid_bucket": "Life Fluid Bucket",
+    "large_greenhouse": "Large Greenhouse",
+    "bio_factory": "Bio Factory",
+    "ultimate_time_wand": "Ultimate Time Wand",
+    "rockmarrow_goo": "Rockmarrow Goo",
+    "dusktide_goo": "Dusktide Goo",
+    "creative_energy_cell": "Creative Energy Cell",
+    "loot_fabricator": "Loot Fabricator",
+    "advanced_bio_crusher": "Advanced Bio Crusher",
+    "advanced_bio_extractor": "Advanced Bio Extractor",
+    "life_synthesis_vat": "Life Synthesis Vat",
+    "crafting_pattern": "Crafting Pattern"
+  },
+  "forbidden": [
+    "Life Liquid",
+    "Rock Marrow Goo",
+    "Life Water",
+    "Life Fluid Extractor",
+    "Rockmarrow Gel",
+    "Dusk Tide Goo",
+    "Goo Network Manager",
+    "Blood Fluid"
+  ]
+}

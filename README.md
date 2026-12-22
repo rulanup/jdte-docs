@@ -1,4 +1,16 @@
-# JDT Extras 中文文档
+# JDT Extras 多语言文档
+
+默认语言为英语。原页面路径提供英文版，简体中文位于 `zh-CN/`；其余语言各位于以语言代码命名的目录：`ja/`（日本語）、`zh-TW/`（繁體中文）、`ko/`（한국어）、`pt-BR/`（Português do Brasil）、`ru/`（Русский）、`de/`（Deutsch）、`es/`（Español）、`fr/`（Français）。顶部语言选择器保留当前页面、查询参数和 URL 片段。所有版本共用条目 ID、配置、配方、章节顺序、锚点、图片和代码示例，各自拥有本地化的界面文字和独立搜索索引。切换后，站内导航和搜索继续使用所选语言。
+
+## 添加语言
+
+1. 在 `content/locales/index.json` 的 `languages` 中注册语言代码和显示名，例如 `"ja": "日本語"`。保留 `source` 指定的中文内容源。将 `content/locales/en/` 复制到新语言目录。
+2. 翻译 `pages.json` 中的标题、摘要、引言和小节。小节对象的键是共享锚点，每个值包含小节标题和 Markdown 正文。保留 `{{example0}}` 等代码示例以及机器参数占位符。章节增删在 `content/pages/` 中进行，随后同步各语言包。
+3. 在 `names.json`、`materials.json`、`config.json`、`releases.json`、`ui.json` 中分别维护条目名、外部材料、配置、更新说明与界面用语。`summaries.json` 用于覆盖同一家族下个别条目的摘要。`terms.json` 记录标准名称和禁用译法。英文名称和正文参考 JDTE 1.0.0.0 的 `en_us.json` 与 `journal/_en_us/`。
+4. 运行 `npm run check` 构建并测试，或使用 `npm run check:i18n` 校验现有产物。检查覆盖缺失键、章节和锚点、参数及示例占位符、术语表、各语言页面和索引中的遗漏回退。原有中文 URL 锚点、章节锚点及语言选择器里的中文名称有意保留。
+5. 新语言的翻译工作单元、合并与审计工具位于 `tools/i18n/`：`prepare.mjs` 生成中文源包与分块，`checks.mjs` 校验占位符、数值与 Markdown 结构，`assemble.mjs` 合并并生成术语对照，`status.mjs` 记录进度，`audit.mjs` 检查渲染后的强调/术语回退，`report.mjs` 输出覆盖率与人工复核清单。`tools/i18n-browser-check.mjs` 逐语言验证切换语言保留页面/查询参数/锚点、独立搜索索引以及 1440/900/390/320 像素下的布局溢出。
+
+发布时需要包含 `zh-CN/` 及其他已注册语言目录、各自的搜索索引和根目录共享资源。旧的单语言 Workers 部署副本不包含这些变更。
 
 本站面向 Minecraft 1.21.1 的 JDT Extras 玩家。当前文档对应 [JDTE 1.0.0.0](https://github.com/rulanup/JDTE/releases/tag/v1.0.0.0)，基于本地源码、配方、配置、物品注册表和凝胶工程手记整理。首页下载按钮指向对应版本的 GitHub 发布页。旧版设计记录保留在 `docs/superpowers/`。
 

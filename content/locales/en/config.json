@@ -1,0 +1,1162 @@
+{
+  "common/upgrades": {
+    "title": "Upgrade System Settings",
+    "options": {
+      "filterSlotsPerUpgrade": {
+        "name": "Filter Slots Per Upgrade",
+        "desc": "Number of extra filter slots per filter upgrade card"
+      },
+      "underclockEnergyMultiplier": {
+        "name": "Underclock Energy Multiplier",
+        "desc": "Underclock energy cost multiplier (0.2 = 20% of original)"
+      },
+      "overclockEnergyMultiplier": {
+        "name": "Overclock Energy Multiplier",
+        "desc": "Overclock energy cost multiplier (3 = 3x original)"
+      },
+      "underclockTickSpeed": {
+        "name": "Underclock Tick Speed",
+        "desc": "Underclock tick speed (locks machine to this tick interval)"
+      },
+      "overclockTickSpeed": {
+        "name": "Overclock Tick Speed",
+        "desc": "Overclock tick speed (locks machine to this tick interval)"
+      },
+      "baseAreaRadius": {
+        "name": "Base Area Radius",
+        "desc": "Base area radius for range upgrade"
+      },
+      "baseAreaOffset": {
+        "name": "Base Area Offset",
+        "desc": "Base area offset for range upgrade"
+      }
+    }
+  },
+  "common/timeAccelerator": {
+    "title": "Time Accelerator Settings",
+    "options": {
+      "timeAcceleratorBaseFluidCapacity": {
+        "name": "Base Fluid Capacity",
+        "desc": "Base fluid capacity for time accelerators (mB)"
+      },
+      "timeAcceleratorFluidCostMultiplier": {
+        "name": "Fluid Cost Multiplier",
+        "desc": "Base Time Fluid cost multiplier before the Basic/Advanced/Extended tier multipliers of 1x/2x/5x. A value of 1.0 matches the JDT Time Wand cost spread over 30 seconds."
+      },
+      "basicTimeAcceleratorDefaultMultiplier": {
+        "name": "Basic Default Multiplier",
+        "desc": "Basic time accelerator default multiplier"
+      },
+      "basicTimeAcceleratorOverclockMultiplier": {
+        "name": "Basic Overclock Multiplier",
+        "desc": "Basic time accelerator overclock multiplier"
+      },
+      "advancedTimeAcceleratorEnergyCapacity": {
+        "name": "Advanced Energy Capacity",
+        "desc": "Advanced time accelerator energy capacity"
+      },
+      "advancedTimeAcceleratorMaxMultiplier": {
+        "name": "Advanced Max Multiplier",
+        "desc": "Advanced time accelerator max adjustable multiplier"
+      },
+      "advancedTimeAcceleratorOverclockMultiplier": {
+        "name": "Advanced Overclock Multiplier",
+        "desc": "Advanced time accelerator overclock multiplier"
+      },
+      "advancedTimeAcceleratorDefaultMultiplier": {
+        "name": "Advanced Default Multiplier",
+        "desc": "Advanced time accelerator default multiplier"
+      },
+      "extendedTimeAcceleratorMaxMultiplier": {
+        "name": "Extended Max Multiplier",
+        "desc": "Maximum adjustable multiplier for the Extended Time Accelerator"
+      },
+      "extendedTimeAcceleratorOverclockMultiplier": {
+        "name": "Extended Overclock Multiplier",
+        "desc": "Extended Time Accelerator multiplier with an Overclock or Creative Upgrade"
+      },
+      "timeAcceleratorMaxExecutionsPerTick": {
+        "name": "Executions per Tick",
+        "desc": "Maximum managed virtual ticks executed per server tick; excess work remains queued regardless of current MSPT"
+      },
+      "timeAcceleratorMaxScannedBlocksPerTick": {
+        "name": "Scans per Tick",
+        "desc": "Maximum random-ticking block positions scanned per server tick"
+      },
+      "timeAcceleratorMaxPendingTicks": {
+        "name": "Pending Tick Limit",
+        "desc": "Maximum paid virtual ticks retained for each active target"
+      },
+      "timeAcceleratorExecutionBatchSize": {
+        "name": "Execution Batch",
+        "desc": "Virtual ticks processed for one target before rotating to another target"
+      },
+      "timeAcceleratorRandomRefreshInterval": {
+        "name": "Random Target Refresh Interval",
+        "desc": "Ticks between random-ticking block target cache refreshes"
+      },
+      "timeAcceleratorMachineRefreshInterval": {
+        "name": "Machine Target Refresh Interval",
+        "desc": "Ticks between block entity machine target cache refreshes"
+      },
+      "timeAcceleratorAE2Enabled": {
+        "name": "AE2 Acceleration",
+        "desc": "Allow Time Accelerators with an AE Acceleration Upgrade to accelerate AE2; JDTE-AE enables full Grid lifecycles"
+      },
+      "timeAcceleratorEffectsEnabled": {
+        "name": "Time Accelerator Visual Effects",
+        "desc": "Enable visual overlay effect entities on accelerated blocks. Set to false to disable effect entities and reduce network packet traffic."
+      },
+      "ultimateTimeWandFluidCapacity": {
+        "name": "Ultimate Time Wand Time Fluid Capacity",
+        "desc": "Ultimate Time Wand Time Fluid capacity (mB)"
+      },
+      "ultimateTimeWandEnergyCapacity": {
+        "name": "Ultimate Time Wand FE Capacity",
+        "desc": "Ultimate Time Wand FE capacity"
+      },
+      "ultimateTimeWandDuration": {
+        "name": "Ultimate Time Wand Duration",
+        "desc": "Ultimate Time Wand effect duration (ticks)"
+      },
+      "ultimateTimeWandBaseCostMultiplier": {
+        "name": "Ultimate Time Wand Time Fluid Cost Multiplier",
+        "desc": "Ultimate Time Wand base multiplier cost multiplier"
+      },
+      "ultimateTimeWandEnergyCostMultiplier": {
+        "name": "Ultimate Time Wand FE Cost Multiplier",
+        "desc": "Ultimate Time Wand FE base cost multiplier"
+      },
+      "ultimateTimeWandFractionalFluidSettlement": {
+        "name": "Keep Fractional Ultimate Time Wand Fluid Cost",
+        "desc": "Keep fractional Ultimate Time Wand fluid cost between settlements"
+      }
+    }
+  },
+  "common/entityAccelerator": {
+    "title": "Entity Accelerator Settings",
+    "options": {
+      "advancedEnergyCapacity": {
+        "name": "Advanced energy capacity (FE)"
+      },
+      "extendedEnergyCapacity": {
+        "name": "Extended energy capacity (FE)"
+      },
+      "baseFluidCapacity": {
+        "name": "Base fluid capacity (mB)"
+      },
+      "advancedDefaultMultiplier": {
+        "name": "Advanced default speed multiplier"
+      },
+      "advancedMaxMultiplier": {
+        "name": "Advanced maximum speed multiplier"
+      },
+      "advancedOverclockMultiplier": {
+        "name": "Advanced overclocked speed multiplier"
+      },
+      "extendedMaxMultiplier": {
+        "name": "Extended maximum speed multiplier"
+      },
+      "extendedOverclockMultiplier": {
+        "name": "Extended overclocked speed multiplier"
+      },
+      "fluidCostMultiplier": {
+        "name": "Time Fluid cost multiplier"
+      },
+      "advancedTierFluidCostMultiplier": {
+        "name": "Advanced tier fluid cost multiplier"
+      },
+      "extendedTierFluidCostMultiplier": {
+        "name": "Extended tier fluid cost multiplier"
+      },
+      "advancedMaxEntitiesPerTick": {
+        "name": "Advanced maximum entities per tick"
+      },
+      "extendedMaxEntitiesPerTick": {
+        "name": "Extended maximum entities per tick"
+      }
+    }
+  },
+  "common/timeFreezer": {
+    "title": "Time Freezer Settings",
+    "options": {
+      "fluidCapacity": {
+        "name": "Time Fluid Capacity",
+        "desc": "Time Fluid tank capacity of the Time Freezer and Extended Time Freezer (mB)"
+      },
+      "fluidPerTick": {
+        "name": "Time Fluid per Tick",
+        "desc": "Time Fluid consumed per tick while freezing time and weather"
+      },
+      "energyCapacity": {
+        "name": "Energy Capacity",
+        "desc": "FE capacity of the Time Freezer and Extended Time Freezer"
+      },
+      "energyPerTick": {
+        "name": "FE per Tick",
+        "desc": "FE consumed per tick while freezing time and weather"
+      }
+    }
+  },
+  "common/ultimatePortalGun": {
+    "title": "Ultimate Portal Gun Settings",
+    "options": {
+      "fluidCapacity": {
+        "name": "Portal Fluid Capacity",
+        "desc": "Portal Fluid tank capacity in mB (1000 B default)"
+      },
+      "energyCapacity": {
+        "name": "Energy Capacity",
+        "desc": "FE capacity of the Ultimate Portal Gun"
+      },
+      "energyCost": {
+        "name": "FE per Teleport",
+        "desc": "FE consumed per teleport"
+      },
+      "teleportDimensionBlacklist": {
+        "name": "Teleport Dimension Blacklist",
+        "desc": "Dimensions hidden from the teleport dimension picker (resource location ids)"
+      }
+    }
+  },
+  "common/bioCrusher": {
+    "title": "Bio Crusher Settings",
+    "options": {
+      "bioCrusherFluidCapacity": {
+        "name": "Fluid Capacity",
+        "desc": "Base fluid capacity for bio crusher (mB)"
+      },
+      "bioCrusherEnergyCost": {
+        "name": "Energy Cost",
+        "desc": "Base energy cost per operation"
+      },
+      "bioCrusherBaseRadius": {
+        "name": "Base Radius",
+        "desc": "Base search radius for bio crusher"
+      },
+      "experienceFluidPerPoint": {
+        "name": "Experience Fluid per XP",
+        "desc": "Experience fluid produced per actual experience point dropped by the entity (mB)"
+      },
+      "bioCrusherOutputSlotsPerCapacityUpgradeMultiplier": {
+        "name": "Capacity Upgrade Slot Multiplier",
+        "desc": "Multiplier for the 9 base output slots. The default of 2 unlocks 18 extra slots per Capacity Upgrade."
+      },
+      "bioCrusherBaseDamage": {
+        "name": "Base Damage",
+        "desc": "Base damage dealt by bio crusher"
+      },
+      "bioCrusherProcessTime": {
+        "name": "Process Time",
+        "desc": "Process time in ticks"
+      },
+      "respectDamageRestrictions": {
+        "name": "Respect Damage Restrictions",
+        "desc": "Do not force-kill entities that survive the FakePlayer attack. Disabled by default."
+      },
+      "allowDestroyChaosGuardianCrystals": {
+        "name": "Destroy Chaos Guardian Crystals",
+        "desc": "Allow Bio Crushers to automatically destroy Draconic Evolution Chaos Guardian Crystals. Disabled by default."
+      },
+      "allowInstantKillChaosGuardian": {
+        "name": "Instantly Kill Chaos Guardian",
+        "desc": "Allow Bio Crushers to instantly kill the Draconic Evolution Chaos Guardian with FakePlayer attribution. Disabled by default."
+      },
+      "lootingExtraDropChance": {
+        "name": "Looting Extra Drop Chance",
+        "desc": "Looting extra drop chance per level (0.5 = 50%)"
+      },
+      "advancedBioCrusherEnergyCapacity": {
+        "name": "Advanced Energy Capacity",
+        "desc": "Advanced bio crusher energy capacity"
+      },
+      "extendedBioCrusherEnergyCapacity": {
+        "name": "Extended Energy Capacity",
+        "desc": "Extended bio crusher energy capacity"
+      },
+      "advancedBioCrusherMaxEntities": {
+        "name": "Advanced Max Entities",
+        "desc": "Max entities processed per tick (advanced)"
+      },
+      "extendedBioCrusherMaxEntities": {
+        "name": "Extended Max Entities",
+        "desc": "Max entities processed per tick (extended)"
+      }
+    }
+  },
+  "common/lifeExtractor": {
+    "title": "Life Extractor Settings",
+    "options": {
+      "fluidPerHealth": {
+        "name": "Fluid per Current Health",
+        "desc": "Base Life Fluid per point of current health (mB, default 0.1; the machine applies a final 5x output multiplier)"
+      },
+      "highHealthLossPercent": {
+        "name": "High-Health Marginal Loss",
+        "desc": "Yield-rate reduction for each 100-health band after the first 100 health (%, default 10)"
+      }
+    }
+  },
+  "common/lootFabricator": {
+    "title": "Loot Fabricator Settings",
+    "options": {
+      "recipeGenerationEnabled": {
+        "name": "Enable Recipe Generation",
+        "desc": "When disabled, dynamic Loot Fabricator JEI recipes are not generated; the machine remains usable."
+      },
+      "lifeFluidCostV2": {
+        "name": "Life Fluid Cost",
+        "desc": "Life Fluid consumed per successful loot fabrication operation (mB)"
+      },
+      "baseTimeFluidCost": {
+        "name": "Base Time Fluid Cost",
+        "desc": "Base Time Fluid cost units per successful operation; each unit is 0.2 mB. Faster speeds multiply the units, and sub-mB costs carry across batches."
+      },
+      "lootingFluidCostIncreasePercent": {
+        "name": "Looting Fluid Cost Increase",
+        "desc": "Additional Life Fluid and Time Fluid cost percent per Looting Upgrade installed in a Loot Fabricator"
+      }
+    }
+  },
+  "common/mineralExtractor": {
+    "title": "Mineral Extractor Settings",
+    "options": {
+      "energyCapacity": {
+        "name": "Energy Capacity"
+      },
+      "fluidCapacity": {
+        "name": "Experience/Time Fluid Capacity"
+      },
+      "energyPerCycle": {
+        "name": "Energy Cost per Batch"
+      },
+      "experienceFluidPerCycle": {
+        "name": "Fortune Fluid Cost per Batch",
+        "desc": "Optional fluid consumed per bonus-yield batch. Normal production works without it; 0 makes the fortune bonus free."
+      },
+      "timeFluidPerAcceleratedCycle": {
+        "name": "Time Fluid per Accelerated Batch",
+        "desc": "Consumed only by extra batches above base 1x; base batches do not consume it. Set to 0 for fluid-free acceleration."
+      },
+      "fortuneBonusPercent": {
+        "name": "Fortune Yield Bonus"
+      },
+      "processTicks": {
+        "name": "Base Process Time"
+      },
+      "settlementInterval": {
+        "name": "Settlement Interval"
+      },
+      "defaultMultiplier": {
+        "name": "Default Speed Multiplier"
+      },
+      "maxMultiplier": {
+        "name": "Normal Maximum Speed Multiplier"
+      },
+      "overclockMaxMultiplier": {
+        "name": "Overclock Maximum Speed Multiplier"
+      },
+      "maxCyclesPerSettlement": {
+        "name": "Maximum Settlement Batches"
+      },
+      "maxPendingWork": {
+        "name": "Maximum Pending Work"
+      }
+    }
+  },
+  "common/senderReceiver": {
+    "title": "Sender/Receiver Settings",
+    "options": {
+      "senderStorageSlots": {
+        "name": "Storage Slots",
+        "desc": "Internal storage slots for item sender/receiver"
+      },
+      "advancedItemSenderEnergyCapacity": {
+        "name": "Advanced Item Energy Capacity",
+        "desc": "Advanced item sender energy capacity"
+      },
+      "advancedItemSenderEnergyCost": {
+        "name": "Advanced Item Energy Cost",
+        "desc": "Advanced item sender energy cost per cycle"
+      },
+      "extendedItemSenderEnergyCapacity": {
+        "name": "Extended Item Energy Capacity",
+        "desc": "Extended item sender energy capacity"
+      },
+      "advancedFluidSenderEnergyCapacity": {
+        "name": "Advanced Fluid Energy Capacity",
+        "desc": "Advanced fluid sender energy capacity"
+      },
+      "advancedFluidSenderEnergyCost": {
+        "name": "Advanced Fluid Energy Cost",
+        "desc": "Advanced fluid sender energy cost per cycle"
+      },
+      "extendedFluidSenderEnergyCapacity": {
+        "name": "Extended Fluid Energy Capacity",
+        "desc": "Extended fluid sender energy capacity"
+      },
+      "fluidSenderFluidCapacity": {
+        "name": "Fluid Capacity",
+        "desc": "Fluid sender/receiver base fluid capacity (mB)"
+      },
+      "fluidSenderUnlimitedTransfer": {
+        "name": "Unlimited Fluid Sender Batch",
+        "desc": "Move all available internal fluid per Fluid Sender operation instead of applying the configured batch limits"
+      },
+      "autoIoItemTransferRate": {
+        "name": "Auto I/O Item Batch",
+        "desc": "Maximum items transferred per side and auto I/O operation"
+      },
+      "autoIoFluidTransferRate": {
+        "name": "Auto I/O Fluid Batch",
+        "desc": "Maximum fluid transferred per side and auto I/O operation (mB)"
+      },
+      "senderReceiverItemTransferRate": {
+        "name": "Item Transfer Batch",
+        "desc": "Maximum items moved per sender/receiver operation without Overclock"
+      },
+      "senderReceiverOverclockItemTransferRate": {
+        "name": "Overclocked Item Batch",
+        "desc": "Maximum items moved per sender/receiver operation with Overclock or Creative"
+      },
+      "senderReceiverFluidTransferRate": {
+        "name": "Fluid Transfer Batch",
+        "desc": "Maximum fluid moved per sender/receiver operation without Overclock (mB)"
+      },
+      "senderReceiverOverclockFluidTransferRate": {
+        "name": "Overclocked Fluid Batch",
+        "desc": "Maximum fluid moved per sender/receiver operation with Overclock or Creative (mB)"
+      },
+      "transferFailureBackoffStart": {
+        "name": "Idle Retry Start",
+        "desc": "Initial retry delay after a transfer moves nothing (ticks)"
+      },
+      "transferFailureBackoffMax": {
+        "name": "Idle Retry Maximum",
+        "desc": "Maximum retry delay while transfers remain idle (ticks)"
+      }
+    }
+  },
+  "common/advancedItemCollector": {
+    "title": "Advanced Item Collector Settings",
+    "options": {
+      "preDrainEnabled": {
+        "name": "Pre-break Oversized Transfer",
+        "desc": "Directly transfer oversized container slots before block breaking creates item entities"
+      },
+      "preDrainThreshold": {
+        "name": "Pre-break Transfer Threshold",
+        "desc": "Minimum item count in one source slot that enables pre-break direct transfer"
+      },
+      "meDirectTransferEnabled": {
+        "name": "Direct ME Network Transfer",
+        "desc": "Write directly to AE2 ME storage when an ME Interface item handler cannot accept the complete collected stack"
+      },
+      "existingItemScanEnabled": {
+        "name": "Collect Existing Drops",
+        "desc": "Periodically collect item entities that already exist inside configured areas"
+      },
+      "existingItemScanInterval": {
+        "name": "Existing Drop Scan Interval",
+        "desc": "Minimum ticks between existing-drop scans for each collector"
+      },
+      "existingItemScanLimit": {
+        "name": "Existing Drop Scan Limit",
+        "desc": "Maximum existing item entities processed in one collector scan"
+      }
+    }
+  },
+  "common/entitySuppressor": {
+    "title": "Entity Suppressor",
+    "options": {
+      "energyCapacity": {
+        "name": "Energy Capacity"
+      },
+      "energyPerTick": {
+        "name": "Energy per Active Tick"
+      },
+      "protectNamed": {
+        "name": "Protect Named Entities"
+      },
+      "protectTamed": {
+        "name": "Protect Tamed Entities"
+      },
+      "protectBosses": {
+        "name": "Protect Boss Entities"
+      },
+      "removeExistingEntities": {
+        "name": "Remove Existing Matching Entities",
+        "desc": "Periodically remove matching existing entities while Block Entities mode is active"
+      }
+    }
+  },
+  "common/rangeBlocker": {
+    "title": "Range Blocker",
+    "options": {
+      "energyCapacity": {
+        "name": "Energy Capacity"
+      },
+      "containmentEnergyPerTick": {
+        "name": "Containment Energy per Active Tick"
+      },
+      "demagnetizationEnergyPerTick": {
+        "name": "Demagnetization Energy per Active Tick",
+        "desc": "FE consumed per active Demagnetization tick"
+      },
+      "silenceEnergyPerTick": {
+        "name": "Silence Energy per Tick",
+        "desc": "FE consumed every tick while Silence mode is active"
+      },
+      "protectNamed": {
+        "name": "Protect Named Entities"
+      },
+      "protectTamed": {
+        "name": "Protect Tamed Entities"
+      },
+      "protectBosses": {
+        "name": "Protect Boss Entities"
+      },
+      "mekanismIntegration": {
+        "name": "Mekanism Demagnetization Integration",
+        "desc": "Make Mekanism's MekaSuit magnetic attraction respect demagnetization fields"
+      },
+      "containProjectiles": {
+        "name": "Contain Non-player Projectiles",
+        "desc": "Destroy non-player projectiles before they cross a Containment field boundary"
+      },
+      "containOwnerlessProjectiles": {
+        "name": "Contain Ownerless Projectiles",
+        "desc": "Contain projectiles with no owner, including modded projectiles that do not expose one"
+      },
+      "containProjectileExplosions": {
+        "name": "Contain Projectile Explosion Effects",
+        "desc": "Prevent explosions from contained projectiles from affecting blocks and entities outside the field"
+      }
+    }
+  },
+  "common/repairTalisman": {
+    "title": "Repair Talisman Settings",
+    "options": {
+      "amountPerCycle": {
+        "name": "Durability Repaired Per Cycle",
+        "desc": "Durability points repaired per cycle for every damaged item while a Repair Talisman is in the inventory"
+      },
+      "cycleInterval": {
+        "name": "Repair Cycle Interval (ticks)",
+        "desc": "Ticks between repair cycles; 0 disables the talisman"
+      },
+      "energyPerDurability": {
+        "name": "FE Cost Per Durability Point",
+        "desc": "FE consumed per durability point repaired, drawn from charged energy items in the player's inventory; 0 makes repairs free"
+      }
+    }
+  },
+  "common/aeOutput": {
+    "title": "AE Output Upgrade Settings",
+    "options": {
+      "returnInterval": {
+        "name": "Return Interval (ticks)",
+        "desc": "Ticks between AE return flushes on machines with the AE Output Upgrade installed"
+      }
+    }
+  },
+  "common/factoryPacker": {
+    "title": "Factory Packer",
+    "options": {
+      "energyCapacity": {
+        "name": "Energy Capacity"
+      },
+      "baseRadius": {
+        "name": "Base Area Radius",
+        "desc": "Base X/Y/Z radius of the Factory Packer; Range Upgrades multiply it by powers of two"
+      },
+      "energyPerBlock": {
+        "name": "Energy per Packed Block",
+        "desc": "FE consumed for every non-air block captured"
+      },
+      "blocksPerTick": {
+        "name": "Operations per Tick",
+        "desc": "Maximum capture, cut, placement, or update operations per server tick; Overclock and Creative use four times this budget"
+      },
+      "sourceChangeRetries": {
+        "name": "Source Change Recapture Attempts",
+        "desc": "Number of bounded recapture attempts when the source topology changes during packing"
+      },
+      "maxAxis": {
+        "name": "Maximum Axis Length",
+        "desc": "Hard per-axis safety limit; legacy values below 65 are corrected to the new default"
+      },
+      "maxVolume": {
+        "name": "Maximum Area Volume",
+        "desc": "Hard selected-volume safety limit; legacy values below 65536 are corrected to the new default"
+      },
+      "maxCompressedBytes": {
+        "name": "Maximum Compressed Package Bytes"
+      },
+      "maxUncompressedBytes": {
+        "name": "Maximum Loaded Package Bytes"
+      },
+      "previewMaxBlocks": {
+        "name": "Maximum Preview Blocks",
+        "desc": "Maximum block positions sent to one client for a held package structure preview"
+      },
+      "maxEntities": {
+        "name": "Maximum Packed Root Entities",
+        "desc": "Maximum root entities, including their passenger trees, stored in one package"
+      },
+      "energyPerEntity": {
+        "name": "Energy per Packed Entity"
+      },
+      "moveEntities": {
+        "name": "Move Entities"
+      },
+      "moveScheduledTicks": {
+        "name": "Move Scheduled Ticks"
+      },
+      "remapInternalLinks": {
+        "name": "Remap Internal Coordinate Links",
+        "desc": "Relocate recognized absolute block positions that point inside the packed area"
+      },
+      "useModMoveStrategies": {
+        "name": "Use Mod Move Strategies",
+        "desc": "Use public mod move strategies, including AE2 block entity move hooks, when available"
+      },
+      "chatNotifications": {
+        "name": "Send Operation Messages to Chat",
+        "desc": "Send operation phases, retries, detailed source changes, and results to the initiating player's chat"
+      }
+    }
+  },
+  "common/advancedPotionBrewer": {
+    "title": "Advanced Potion Brewer",
+    "options": {
+      "rejectPatternProviderFuelInput": {
+        "name": "Reject Pattern Provider Fuel Input",
+        "desc": "Reject Blaze Powder insertion into the fuel slot from adjacent AE2 crafting providers"
+      },
+      "energyPerBlazePowder": {
+        "name": "Energy Fuel Cost (FE per Blaze Powder)",
+        "desc": "FE charged per blaze-powder-equivalent fuel charge (20 brews) when the Energy Brewing Upgrade is installed; 0 makes the energy fuel free"
+      }
+    }
+  },
+  "common/crystalIncubator": {
+    "title": "Crystal Incubator",
+    "options": {
+      "fluidCapacity": {
+        "name": "Time Fluid Capacity"
+      },
+      "energyCapacity": {
+        "name": "Energy Capacity"
+      },
+      "energyCostMultiplier": {
+        "name": "Energy Cost Multiplier",
+        "desc": "Multiplier applied to JDT Time Wand-equivalent FE usage"
+      },
+      "maxMultiplier": {
+        "name": "Maximum Adjustable Growth Multiplier"
+      },
+      "overclockMultiplier": {
+        "name": "Overclock Growth Multiplier"
+      },
+      "fluidCostMultiplier": {
+        "name": "Time Fluid Cost Multiplier",
+        "desc": "Multiplier applied to JDT Time Wand-equivalent fluid usage"
+      },
+      "regularGrowthAcceleratorsAt8x": {
+        "name": "Equivalent AE2 Growth Accelerators at 8x",
+        "desc": "Equivalent AE2 Growth Accelerators used for ordinary budding blocks at 8x; each calls randomTick once every 10 ticks"
+      },
+      "scanBatchSize": {
+        "name": "Range Scan Batch Size"
+      },
+      "cacheRefreshInterval": {
+        "name": "Budding Cache Refresh Interval"
+      },
+      "motherBatchSize": {
+        "name": "Budding Blocks Processed per Tick"
+      },
+      "growthOperationsPerTick": {
+        "name": "Maximum Growth Operations per Tick"
+      },
+      "harvestOperationsPerTick": {
+        "name": "Maximum Harvest Operations per Tick"
+      },
+      "dynaGrowthAttempts": {
+        "name": "Just Dyna Things Growth Attempts per Budding Block"
+      }
+    }
+  },
+  "common/greenhouse": {
+    "title": "Greenhouse",
+    "options": {
+      "recipeGenerationEnabled": {
+        "name": "Enable Recipe Generation",
+        "desc": "When disabled, dynamic Greenhouse and Large Greenhouse JEI recipes are not generated; data-pack recipes remain available."
+      },
+      "fluidCapacity": {
+        "name": "Fluid Capacity"
+      },
+      "energyCapacity": {
+        "name": "Energy Capacity"
+      },
+      "baseMultiplier": {
+        "name": "Growth Work per 1x"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "Default Speed Multiplier"
+      },
+      "maxSpeedMultiplier": {
+        "name": "Maximum Speed Multiplier"
+      },
+      "overclockMaxSpeedMultiplier": {
+        "name": "Overclock Maximum Speed Multiplier"
+      },
+      "fluidCostDivisor": {
+        "name": "Recipe Fluid Cost Divisor"
+      },
+      "settlementInterval": {
+        "name": "Batch Settlement Interval",
+        "desc": "Ticks between batched production settlements"
+      },
+      "defaultGrowthWork": {
+        "name": "Default Growth Work per Harvest"
+      },
+      "energyPerHarvestV2": {
+        "name": "Energy per Harvest"
+      },
+      "mysticalBaseFluidCost": {
+        "name": "Mystical Agriculture Base Fluid Cost",
+        "desc": "Mystical Agriculture Time Fluid cost is this value multiplied by crop tier squared"
+      },
+      "mysticalTierGrowthPercent": {
+        "name": "Mystical Agriculture Tier Growth Work Increase %",
+        "desc": "Mystical Agriculture crop growth work percentage increase per tier above Tier 1"
+      },
+      "genericFluidCost": {
+        "name": "Generic Crop Fluid Cost"
+      },
+      "maxHarvestsPerSettlementV2": {
+        "name": "Maximum Harvests per Settlement"
+      },
+      "maxPendingWork": {
+        "name": "Maximum Pending Work per Planting Slot",
+        "desc": "Maximum stored work debt per greenhouse planting slot"
+      },
+      "eventOutputItemBudget": {
+        "name": "Auto-output Items per Target per Tick",
+        "desc": "Maximum items one Greenhouse may push into one adjacent item handler per real server tick"
+      },
+      "eventOutputTypeBudget": {
+        "name": "Auto-output Item Types per Target per Tick",
+        "desc": "Maximum distinct item types one Greenhouse may offer to one adjacent item handler per real server tick"
+      },
+      "dynamicHarvestCallsPerTick": {
+        "name": "Dynamic Harvest-provider Calls per Tick",
+        "desc": "Maximum exact dynamic harvest-provider calls shared by one Greenhouse per real server tick"
+      }
+    }
+  },
+  "common/lifeSynthesisVat": {
+    "title": "Life Synthesis Vat",
+    "options": {
+      "energyCapacity": {
+        "name": "Energy Capacity"
+      },
+      "fluidCapacity": {
+        "name": "Fluid Tank Capacity"
+      },
+      "baseWorkRate": {
+        "name": "Base Culture Work Rate",
+        "desc": "Culture work accumulated per elapsed tick per speed multiplier"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "Default Speed Multiplier"
+      },
+      "maxSpeedMultiplier": {
+        "name": "Maximum Speed Multiplier"
+      },
+      "overclockMaxSpeedMultiplier": {
+        "name": "Overclock Maximum Speed Multiplier"
+      },
+      "settlementInterval": {
+        "name": "Batch Settlement Interval",
+        "desc": "Ticks between batched production settlements"
+      },
+      "timeFluidPerBatch": {
+        "name": "Time Fluid per Boosted Batch",
+        "desc": "Time Fluid drained per completed batch while boosted (0 disables the boost)"
+      },
+      "pendingLifeFluidCap": {
+        "name": "Maximum Pending Life Fluid",
+        "desc": "Maximum pending (undistilled) Life Fluid backlog in millibuckets"
+      },
+      "maxBatchesPerSettlement": {
+        "name": "Maximum Batches per Settlement",
+        "desc": "Maximum completed batches processed per settlement"
+      }
+    }
+  },
+  "common/bioFactory": {
+    "title": "Bio Factory",
+    "options": {
+      "recipeGenerationEnabled": {
+        "name": "Enable Recipe Generation",
+        "desc": "When disabled, dynamic Bio Factory JEI recipes are not generated; data-pack recipes remain available."
+      },
+      "fluidCapacity": {
+        "name": "Fluid Tank Capacity"
+      },
+      "energyCapacity": {
+        "name": "Energy Capacity"
+      },
+      "energyPerCycle": {
+        "name": "Default Energy per Cycle"
+      },
+      "baseProcessTicks": {
+        "name": "Default Process Ticks"
+      },
+      "settlementInterval": {
+        "name": "Settlement Interval",
+        "desc": "Ticks between lightweight production settlements"
+      },
+      "timeFluidPerCycle": {
+        "name": "Time Fluid per Accelerated Cycle"
+      },
+      "maxSpeedMultiplier": {
+        "name": "Maximum Speed Multiplier"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "Default Speed Multiplier"
+      },
+      "overclockMaxSpeedMultiplier": {
+        "name": "Overclock Maximum Speed Multiplier"
+      },
+      "lifeFluidPerCycle": {
+        "name": "Life Fluid per Boosted Cycle"
+      },
+      "lifeYieldMultiplier": {
+        "name": "Life Fluid Yield Multiplier"
+      },
+      "processFluidPerCycle": {
+        "name": "Productive Bees minimum flowering fluid (not consumed)",
+        "desc": "Minimum flowering fluid required for Productive Bees; the fluid is a reusable catalyst and is not consumed"
+      },
+      "externalTimeFluidCostMultiplier": {
+        "name": "External Recipe Time Fluid Cost Multiplier"
+      },
+      "externalLifeFluidCostMultiplier": {
+        "name": "External Recipe Life Fluid Cost Multiplier"
+      }
+    }
+  },
+  "common/lifeBreeder": {
+    "title": "Life Breeder",
+    "options": {
+      "energyCapacity": {
+        "name": "Energy Capacity"
+      },
+      "fluidCapacity": {
+        "name": "Life Fluid Capacity"
+      },
+      "breedEnergyCost": {
+        "name": "Energy per Breeding"
+      },
+      "breedFluidCost": {
+        "name": "Life Fluid per Breeding"
+      },
+      "energyPerGrowthTick": {
+        "name": "Energy per Biological Tick",
+        "desc": "FE consumed per biological age or breeding-cooldown tick skipped"
+      },
+      "growthTicksPerMb": {
+        "name": "Biological Ticks per mB",
+        "desc": "Biological age or cooldown ticks skipped per mB of Life Fluid"
+      },
+      "fluidCostMultiplierV3": {
+        "name": "Life Fluid Cost Multiplier",
+        "desc": "Multiplier applied after converting biological time into Life Fluid"
+      },
+      "breedingCooldownTicks": {
+        "name": "Breeding Time for Cost Calculation",
+        "desc": "Biological time used to price one completed breeding operation; vanilla animals and villagers use 6000 ticks"
+      },
+      "processingInterval": {
+        "name": "Processing Interval",
+        "desc": "Ticks between bounded area processing cycles"
+      },
+      "maxEntitiesInspected": {
+        "name": "Maximum Entities Inspected per Cycle"
+      },
+      "maxPairsPerCycle": {
+        "name": "Maximum Pairs per Cycle"
+      },
+      "maxAnimalsGrownPerCycle": {
+        "name": "Maximum Animals Accelerated per Cycle"
+      },
+      "maxAnimalsPerType": {
+        "name": "Population Limit per Type",
+        "desc": "Pause breeding a type at this population; set to 0 to disable the density guard"
+      },
+      "maxDropsCollectedPerCycle": {
+        "name": "Maximum Drops Collected per Cycle"
+      },
+      "defaultSpeedMultiplier": {
+        "name": "Default Speed Multiplier"
+      },
+      "maxSpeedMultiplier": {
+        "name": "Maximum Speed Multiplier"
+      }
+    }
+  },
+  "common/gelGenerator": {
+    "title": "Gel Generator Settings",
+    "options": {
+      "gelGeneratorInputSlots": {
+        "name": "Input Slots",
+        "desc": "Number of input slots"
+      },
+      "gelGeneratorOutputSlots": {
+        "name": "Output Slots",
+        "desc": "Number of output slots"
+      },
+      "gelGeneratorFluidCapacity": {
+        "name": "Fluid Capacity",
+        "desc": "Base fluid capacity (mB)"
+      },
+      "gelGeneratorEnergyCapacity": {
+        "name": "Energy Capacity",
+        "desc": "Base energy capacity"
+      },
+      "gelGeneratorFluidConversionAmount": {
+        "name": "Fluid Conversion Amount",
+        "desc": "Fluid conversion amount per operation (mB)"
+      },
+      "gelGeneratorFuelUsesPerItem": {
+        "name": "Fuel Uses Per Item",
+        "desc": "Number of uses per food item"
+      },
+      "gelGeneratorEnergyCost": {
+        "name": "Energy Cost",
+        "desc": "Base energy cost per conversion"
+      }
+    }
+  },
+  "common/generatorUpgrade": {
+    "title": "Generator Upgrade Settings",
+    "options": {
+      "generatorUpgradeEnergyMultiplier": {
+        "name": "Energy Multiplier",
+        "desc": "Generator upgrade energy output multiplier"
+      },
+      "generatorUpgradeFluidCost": {
+        "name": "Fluid Cost",
+        "desc": "Generator upgrade fluid cost per tick (mB)"
+      }
+    }
+  },
+  "common/upgradeItems": {
+    "title": "Upgrade Item Settings",
+    "options": {
+      "maxSharpnessUpgrades": {
+        "name": "Max Sharpness Upgrades",
+        "desc": "Max sharpness upgrades stackable"
+      },
+      "sharpnessDamagePerUpgrade": {
+        "name": "Sharpness Damage Per Upgrade",
+        "desc": "Damage added per sharpness upgrade"
+      },
+      "maxLootingUpgrades": {
+        "name": "Max Looting Upgrades",
+        "desc": "Max looting upgrades stackable"
+      }
+    }
+  },
+  "common/advancedEnergyTransmitter": {
+    "title": "Advanced Energy Transmitter Settings",
+    "options": {
+      "energyCapacity": {
+        "name": "Energy Capacity (FE)",
+        "desc": "Internal energy buffer size in FE"
+      },
+      "baseTickDelay": {
+        "name": "Base Tick Delay",
+        "desc": "Base tick interval between transmit operations"
+      },
+      "targetRefreshInterval": {
+        "name": "Target Refresh Interval",
+        "desc": "Ticks between finishing one target scan and starting the next batched scan"
+      },
+      "scanBlocksPerTick": {
+        "name": "Scan Blocks Per Tick",
+        "desc": "Maximum block positions inspected per server tick while rebuilding the target cache"
+      },
+      "maxTargetsPerTick": {
+        "name": "Max Attempted Targets Per Operation",
+        "desc": "Maximum cached targets checked per transmit operation; full and invalid targets count toward the budget"
+      },
+      "maxTransferPerTarget": {
+        "name": "Max Transfer Per Target (FE)",
+        "desc": "Maximum FE sent to one target per operation; 0 removes the cap"
+      },
+      "transferBudgetPerTick": {
+        "name": "Total Transfer Budget (FE)",
+        "desc": "Maximum FE delivered to all targets per operation before overclock scaling"
+      },
+      "overclockTransferMultiplier": {
+        "name": "Overclock Transfer Multiplier",
+        "desc": "Multiplier applied to total transfer and ME extraction budgets while overclocked"
+      },
+      "meExtractionLimitPerTick": {
+        "name": "ME Extraction Limit (FE)",
+        "desc": "Maximum FE extracted from Applied Flux ME storage per operation before overclock scaling; 0 disables extraction"
+      },
+      "excludeTransmitters": {
+        "name": "Exclude Other Advanced Energy Transmitters",
+        "desc": "Prevents energy loops between Advanced Energy Transmitters"
+      },
+      "showParticlesByDefault": {
+        "name": "Show Particles By Default",
+        "desc": "Whether newly placed transmitters show particles by default"
+      },
+      "maxParticleTargetsPerTick": {
+        "name": "Max Particle Targets Per Operation",
+        "desc": "Maximum successful targets that emit one particle per transmit operation"
+      },
+      "playerChargeMaxItemsPerTick": {
+        "name": "Max Player Items Per Operation",
+        "desc": "Maximum bound-player hotbar, armor, offhand, and accessory items inspected per operation"
+      },
+      "playerChargeMaxCallsPerItem": {
+        "name": "Max Charge Calls Per Item",
+        "desc": "Maximum charge calls per equipped item per operation for items with per-call receive limits"
+      }
+    }
+  },
+  "common/infusion": {
+    "title": "Infusion Machine Settings",
+    "options": {
+      "spawnEggModBlacklist": {
+        "name": "Spawn Egg Mod Blacklist",
+        "desc": "Mod ids (e.g. \"occultism\") whose spawn eggs are excluded from the Infusion Machine's dynamic spawn egg recipes; full item/entity ids are also accepted"
+      }
+    }
+  },
+  "common/solarPanel": {
+    "title": "Tiered Solar Panel Settings",
+    "options": {
+      "concentratedGeneration": {
+        "name": "Concentrated Generation"
+      },
+      "concentratedCapacity": {
+        "name": "Concentrated Capacity"
+      },
+      "singularityGeneration": {
+        "name": "Singularity Generation"
+      },
+      "singularityCapacity": {
+        "name": "Singularity Capacity"
+      },
+      "stellarFusionGeneration": {
+        "name": "Stellar Fusion Generation"
+      },
+      "stellarFusionCapacity": {
+        "name": "Stellar Fusion Capacity"
+      },
+      "dimensionalCollapseGeneration": {
+        "name": "Dimensional Collapse Generation"
+      },
+      "dimensionalCollapseCapacity": {
+        "name": "Dimensional Collapse Capacity"
+      }
+    }
+  },
+  "common/content": {
+    "title": "Content Availability",
+    "options": {
+      "disabledBlocks": {
+        "name": "Disabled Blocks",
+        "desc": "Block ids or directory prefixes to disable. A missing namespace means jdte; for example, time_accelerator disables that exact block family only when listed explicitly."
+      },
+      "disabledRecipes": {
+        "name": "Disabled Recipes",
+        "desc": "Recipe ids or directory prefixes to disable. A missing namespace means jdte; greenhouse also matches greenhouse/wheat and other descendants."
+      },
+      "timeAcceleratorEnabled": {
+        "name": "Enable Time Accelerators",
+        "desc": "When disabled, Basic, Advanced, and Extended Time Accelerators remain registered for save compatibility but cannot be placed, opened, or run."
+      },
+      "timeFreezerEnabled": {
+        "name": "Enable Time Freezers",
+        "desc": "When disabled, Time Freezer and Extended Time Freezer remain registered for save compatibility but cannot be placed, opened, or run."
+      },
+      "showFumoDolls": {
+        "name": "Show Fumo Dolls",
+        "desc": "Show Xingye, Yunyouwan and Maiqilin dolls in creative tabs, creative search and JEI. Disabled by default. Reopen the world after changing this option."
+      }
+    }
+  },
+  "server/timeAccelerator": {
+    "title": "Server Time Accelerator Settings",
+    "options": {
+      "timeAcceleratorAccelerateAllMachines": {
+        "name": "Process All Machines Per Scheduler Run",
+        "desc": "Server-authoritative option. Processing every discovered machine in one scheduler run may cause server lag; the value is read-only while a world is active.",
+        "tooltip": "Server-authoritative option. When enabled, one scheduler run processes every discovered machine and large machine counts may cause server lag. It is read-only while a world is active. Dedicated or remote server administrators must stop the server, edit world/serverconfig/jdte/time-accelerator-server.toml, and restart the server to load the change."
+      },
+      "timeAcceleratorAccelerationDurationSeconds": {
+        "name": "Acceleration Duration (Seconds)",
+        "desc": "Server-authoritative acceleration duration from 1 to 60 seconds. It is read-only while a world is active and is loaded from the server config when the server starts.",
+        "tooltip": "Server-authoritative acceleration duration from 1 to 60 seconds per submission. It is read-only while a world is active. Dedicated or remote server administrators must stop the server, edit world/serverconfig/jdte/time-accelerator-server.toml, and restart the server to load the change."
+      }
+    }
+  },
+  "local/timeAccelerator": {
+    "title": "Local Singleplayer Time Accelerator Defaults",
+    "options": {
+      "timeAcceleratorAccelerateAllMachines": {
+        "name": "Process All Machines (Singleplayer Default)",
+        "desc": "Local singleplayer default for processing all discovered machines in one scheduler run.",
+        "tooltip": "Editable from the main menu and applied only when an integrated singleplayer server starts. Processing every discovered machine may cause server lag. It is read-only after entering a world and never changes dedicated or remote multiplayer servers."
+      },
+      "timeAcceleratorAccelerationDurationSeconds": {
+        "name": "Acceleration Duration (Singleplayer Default)",
+        "desc": "Local singleplayer default acceleration duration from 1 to 60 seconds.",
+        "tooltip": "Editable from the main menu from 1 to 60 seconds and applied when the next integrated singleplayer server starts. It is read-only after entering a world and never changes dedicated or remote multiplayer servers."
+      }
+    }
+  },
+  "local/timeMultitool": {
+    "title": "Time Multitool Input",
+    "options": {
+      "continuousMiningHoldDelayMillis": {
+        "name": "Continuous Mining Hold Delay (ms)",
+        "desc": "Hold attack this long before switching to additional blocks. Default: 250 ms.",
+        "tooltip": "Short clicks stay on the initial block. Set to 200 or 300 ms to adjust the delay, or 0 to disable it. Release attack to reset."
+      }
+    }
+  },
+  "server/clones": {
+    "title": "Player clones",
+    "options": {
+      "maxClones": {
+        "name": "Clones per player"
+      },
+      "maxDeployed": {
+        "name": "Deployed clones per player"
+      },
+      "actionsPerTick": {
+        "name": "Clone actions per tick"
+      },
+      "lifePerSecond": {
+        "name": "Life Fluid per second (mB)"
+      },
+      "energyPerSecond": {
+        "name": "Energy per second (FE)"
+      },
+      "recallSeconds": {
+        "name": "Seconds without supply before recall"
+      }
+    }
+  }
+}

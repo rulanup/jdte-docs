@@ -1,0 +1,1841 @@
+{
+  "upgrades/capacity-upgrade": {
+    "title": "Capacity Upgrade",
+    "intro": "",
+    "sections": {
+      "储量变化": [
+        "Storage multipliers",
+        "Each card doubles the energy buffer and tank capacity. Install up to 3 cards. Here’s how that changes an [Advanced Infusion Machine](/machines/infusion-machine.html).\n\n| Cards | Energy | Tank |\n|---|---|---|\n| 0 | 50,000 FE | 8,000 mB |\n| 1 | 100,000 FE | 16,000 mB |\n| 2 | 200,000 FE | 32,000 mB |\n| 3 | 400,000 FE | 64,000 mB |\n\nAt the third upgrade, the tank can hold an entire boss spawn egg recipe."
+      ],
+      "解锁输出槽": [
+        "Unlocking output slots",
+        "Each card also unlocks 16 output slots in a Greenhouse or Loot Fabricator.\n\nUse a [Fluid Upgrade](/upgrades/fluid-upgrade.html) if you only need more tank space."
+      ]
+    },
+    "summary": "Double the machine’s energy and fluid capacity with each card."
+  },
+  "upgrades/ultimate-capacity-upgrade": {
+    "title": "Ultimate Capacity Upgrade",
+    "intro": "",
+    "sections": {
+      "储量如何计算": [
+        "Storage multipliers",
+        "Install at most 1 per machine. Multiply base energy and fluid capacity by 50 before applying regular upgrades. An 8,000 mB tank holds 400,000 mB with this card, or 800,000 mB with one additional Capacity Upgrade."
+      ],
+      "输出槽": [
+        "Output slots",
+        "Unlock every output tier. The [Greenhouse](/machines/greenhouse.html), [Large Greenhouse](/machines/large-greenhouse.html) and [Bio Factory](/machines/bio-factory.html) can stack up to 6,400,000 items per slot."
+      ]
+    },
+    "summary": "Unlock every output tier and multiply base storage by 50."
+  },
+  "upgrades/overclock-upgrade": {
+    "title": "Overclock Upgrade",
+    "intro": "",
+    "sections": {
+      "运行间隔与耗电": [
+        "Speed and power",
+        "The standard interval locks to 1 tick. The machine attempts 2 operations per tick at 3× the usual cost per operation. A 500 FE recipe costs 1,500 FE each time, or 3,000 FE if both operations succeed.\n\nRemove [Underclock](/upgrades/underclock-upgrade.html) or [Ultimate Overclock](/upgrades/ultimate-overclock-upgrade.html) first. Time Accelerators, Greenhouses and Charged Lightning Rods have their own speed rules."
+      ]
+    },
+    "summary": "Run most machines twice per tick at triple the FE per operation."
+  },
+  "upgrades/ultimate-overclock-upgrade": {
+    "title": "Ultimate Overclock Upgrade",
+    "intro": "Install at most 1 card. Remove regular Overclock or Underclock first.",
+    "sections": {
+      "机器与供电": [
+        "Power requirements",
+        "Machines using standard timing run at a 1 tick interval, up to 10 operations per tick at 50× the base cost **per operation**. At 500 FE per recipe, budget 250,000 FE/t at full load and make sure the output can keep up.\n\nThe [Charged Lightning Rod](/machines/charged-lightning-rod.html) uses its own batch limit. Do not multiply its rate again."
+      ],
+      "强化手杖": [
+        "Upgrading a wand",
+        "Craft the card with an [Ultimate Time Wand](/items/ultimate-time-wand.html), or pick up the card and right-click the wand in your inventory. This raises the cap from 1,024× (level 10) to 32,768× (level 15)."
+      ]
+    },
+    "summary": "Run up to ten operations per tick or raise your wand’s speed cap."
+  },
+  "upgrades/underclock-upgrade": {
+    "title": "Underclock Upgrade",
+    "intro": "",
+    "sections": {
+      "节能运行": [
+        "Saving power",
+        "By default, the machine runs once every 40 ticks (2 seconds at 20 TPS). Each operation costs 20% of its usual energy, so a 500 FE recipe costs 100 FE. Install at most 1 per machine. Both Overclock tiers conflict with this card. The server can change the interval and cost multiplier."
+      ]
+    },
+    "summary": "Run once every 40 ticks by default to reduce energy use per operation."
+  },
+  "upgrades/fluid-upgrade": {
+    "title": "Fluid Upgrade",
+    "intro": "Install up to 3 cards. Each doubles tank capacity without increasing energy storage. Combine 1 [Capacity Upgrade](/upgrades/capacity-upgrade.html) with 2 Fluid Upgrades to expand an 8,000 mB tank to 64,000 mB while increasing energy storage to 2× its base capacity. A Clicker without a tank needs a [Fluid Storage Upgrade](/upgrades/fluid-storage-upgrade.html) first.",
+    "sections": {},
+    "summary": "Double tank capacity without changing the energy buffer."
+  },
+  "upgrades/fluid-storage-upgrade": {
+    "title": "Fluid Storage Upgrade",
+    "intro": "",
+    "sections": {
+      "自动补液": [
+        "Refilling containers",
+        "Fit this card to a Clicker and pipe fluid into its new tank. The Clicker refills compatible containers in its slots.\n\nTo expand an existing tank, use a [Fluid Upgrade](/upgrades/fluid-upgrade.html)."
+      ]
+    },
+    "summary": "Give a Clicker an internal tank to refill containers."
+  },
+  "upgrades/generator-upgrade": {
+    "title": "Generator Upgrade",
+    "intro": "Burn twice as much fuel for three times the power. With a steady fuel supply, you get 50% more energy per item. Fluid generators use 2 mB per tick by default.\n\nThat yields 1.5× as much energy per unit of solid fuel. The server can adjust power output and fluid consumption independently.",
+    "sections": {},
+    "summary": "Burn twice the fuel for three times the power."
+  },
+  "upgrades/range-upgrade": {
+    "title": "Range Upgrade",
+    "intro": "Each card doubles the maximum radius and offset. Install up to two, then adjust the work area and check the preview. The [Factory Packer](/logistics/factory-packer.html) also has a volume limit.\n\nWith 0, 1 or 2 cards, the standard maximum radius is 5, 10 or 20 blocks respectively. The maximum offset rises from 9 to 18 to 36 blocks. The Factory Packer has its own base radius.",
+    "sections": {},
+    "summary": "Expand the area a machine can cover."
+  },
+  "upgrades/filter-upgrade": {
+    "title": "Filter Upgrade",
+    "intro": "Adds extra filter slots to the machine. Each upgrade adds one row (9 slots). Stacks up to 2 times.\n\nCompatible machines include the Clicker T2 and Sensor T2.\n\nTwo cards add 18 slots by default. The [Advanced Item Collector](/logistics/item-collector.html) also accepts these cards.",
+    "sections": {},
+    "summary": "Add nine filter slots per card."
+  },
+  "upgrades/creative-upgrade": {
+    "title": "Creative Upgrade",
+    "intro": "",
+    "sections": {
+      "适用范围": [
+        "What it covers",
+        "Skip FE costs and run at overclock speed. [Time Accelerators](/time/time-accelerator.html) also stop consuming Time Fluid. You still need the recipe ingredients."
+      ],
+      "生存获取": [
+        "Survival sources",
+        "Place an Extended Time Accelerator next to active [Dusktide Goo](/goo/rockmarrow-goo.html#dusktide_goo) for 720 ticks. The chance of getting the card is **1%**. Failure destroys the machine.\n\nEach hidden chest in the [ruins](/ruins.html#宝箱) has a 5% chance to contain a Creative Upgrade and a 1% chance to contain a [Creative Energy Cell](/logistics/creative-energy-cell.html). These rewards are mutually exclusive."
+      ]
+    },
+    "summary": "Run without FE and gain the benefits of overclocking."
+  },
+  "upgrades/fortune-upgrade": {
+    "title": "Fortune Upgrade",
+    "intro": "",
+    "sections": {
+      "各机器的效果": [
+        "Harvest bonuses",
+        "- A [Crystal Incubator](/machines/crystal-incubator.html) applies Fortune to its harvesting tool. Install up to 8 cards. Fortune and Precision are mutually exclusive.\n- A [Gel Generator](/machines/gel-generator.html) accepts up to 8 cards. Each adds one level of vanilla Fortune to eligible ore drops.\n- A [Greenhouse](/machines/greenhouse.html) or [Large Greenhouse](/machines/large-greenhouse.html) accepts up to 3 cards. Each increases average yield by 10% by default.\n\n[Mineral Extractors](/machines/mineral-extractor.html#生产与资源) use a separate fortune fluid bonus."
+      ]
+    },
+    "summary": "Increase yields from eligible ores, crystals and crops."
+  },
+  "upgrades/precision-upgrade": {
+    "title": "Precision Upgrade",
+    "intro": "Fit one card to a Crystal Incubator to harvest with Silk Touch. The block’s loot table determines what drops. Remove any Fortune Upgrades first.",
+    "sections": {},
+    "summary": "Harvest crystals with Silk Touch."
+  },
+  "upgrades/ae-acceleration-upgrade": {
+    "title": "AE Acceleration Upgrade",
+    "intro": "Install Applied Energistics 2 (AE2) to unlock this recipe.\n\nBasic, Advanced, and Extended Time Accelerators only, limited to one per machine. AE2 remains optional for the main `jdte` mod; without the JDTE-AE addon, this card retains per-device acceleration through `IGridTickable`.\n\nFull Grid acceleration requires matching versions of JDTE-AE (`jdte-ae`) and JDTE plus AE2 19.2.17+ on both client and server. Reaching any online, fully booted node accelerates its entire Grid, while multiple covered nodes on that Grid do not duplicate one accelerator's contribution. Nominal `X` includes the native tick, so one accelerator contributes `X - 1` and overlaps produce `1 + Σ(Xᵢ - 1)`; nominal 1024x runs 1023 additional complete Grid lifecycles per real tick. Grid work bypasses the ordinary 4096-execution budget and can raise MSPT substantially; insufficient resources reject the whole batch without execution or charge.",
+    "sections": {},
+    "summary": "Speed up AE2 devices or an entire ME network."
+  },
+  "upgrades/ae-crafting-read-upgrade": {
+    "title": "AE Crafting Read Upgrade",
+    "intro": "Link the card at an AE2 Wireless Access Point and install it in a machine. The machine runs only while the network has an active crafting job. If it stays idle, check that the access point is loaded, online and connected to the right network.\n\nOnly 1 card fits per machine. Without AE2 the card is inactive. An unbound card, an unloaded access point or a network still booting pauses the machine. It resumes when the link is live and a job is running.",
+    "sections": {},
+    "summary": "Run a machine only while its linked network is crafting."
+  },
+  "upgrades/ae-output-upgrade": {
+    "title": "AE Output Upgrade",
+    "intro": "",
+    "sections": {
+      "绑定与输出": [
+        "Linking a network",
+        "Link the card at an AE2 Wireless Access Point, then install it in the machine. By default, it exports every five ticks. Keep the access point loaded, online and connected to a channel and leave room in ME storage.\n\nLimit 1 per machine. On production machines this disables normal auto-output. If ME storage is full or offline, the machine keeps its products. The interval is controlled by `jdte.aeOutput.returnInterval`. [Advanced Item Collectors](/logistics/item-collector.html) can export drops directly. Item and Fluid Receivers only support regular auto-output. The JDTE-Matrix controller can export products from every greenhouse it manages.\n\nFor more frequent exports, see the [Advanced AE Output Upgrade](/upgrades/advanced-ae-output-upgrade.html)."
+      ]
+    },
+    "summary": "Send products directly to ME storage."
+  },
+  "upgrades/advanced-ae-output-upgrade": {
+    "title": "Advanced AE Output Upgrade",
+    "intro": "",
+    "sections": {
+      "绑定与安装": [
+        "Linking the card",
+        "Bind the card at a Wireless Access Point. Remove the standard [AE Output Upgrade](/upgrades/ae-output-upgrade.html) before installing it.\n\nLimit 1 per machine. Bind it at an AE2 Wireless Access Point before use."
+      ],
+      "传输速度": [
+        "Transfer rate",
+        "The machine makes up to 10 export passes per tick. It groups items by type and transfers as many as the ME network can accept. Each pass can extract up to 2,147,483,647 mB of fluid. With Ultimate Overclock, exports can run between production cycles. If outputs back up, check the access point and available ME storage."
+      ]
+    },
+    "summary": "Export items and fluids up to ten times per tick."
+  },
+  "upgrades/ae-extraction-upgrade": {
+    "title": "AE Extraction Upgrade",
+    "intro": "",
+    "sections": {
+      "绑定与锻造": [
+        "Smithing",
+        "Bind the card at a Wireless Access Point. Put it in the smithing template slot and the tool in the middle. Leave the last slot empty. The tool keeps its stored energy and fluids.\n\nUse a compatible JDT or JDTE item as the base. It keeps its energy, fluids and other components. Carry the upgraded item and keep the AE2 access point loaded, online and connected to storage."
+      ],
+      "补给规则": [
+        "Refill rules",
+        "A tank with fluid in it requests more of the same. If an empty tank accepts several fluids, prime it by hand. Energy refills require Applied Flux.\n\nAE2 alone supports fluid refills."
+      ]
+    },
+    "summary": "Refill portable equipment from an ME network."
+  },
+  "upgrades/entity-acceleration-upgrade": {
+    "title": "Entity Acceleration Upgrade",
+    "intro": "Exclusive to the Ultimate Time Wand. Once installed, the wand can accelerate entities in addition to blocks. Install it in a smithing table with this upgrade as the template, the Ultimate Time Wand as the base, and a Time Fluid Catalyst as the addition, or right-click the upgrade onto the wand in the inventory.\n\nWhile accelerated, the entity's AI is not accelerated, preventing excessive pathfinding lag, erratic movement, or rapid attacks. Entity life timers, growth (baby to adult), breeding cooldowns, potion effects, and production timers advance at the full accelerated rate.",
+    "sections": {},
+    "summary": "Use the Ultimate Time Wand on living entities."
+  },
+  "upgrades/essence-conversion-upgrade": {
+    "title": "Essence Conversion Upgrade",
+    "intro": "The basic Essence Conversion and Seed Conversion recipes require Mystical Agriculture.\n\nGreenhouse and Large Greenhouse only. For each harvested essence, the machine checks every crafting-table recipe that uses it. Conversion occurs only when exactly one such recipe exists and every non-empty ingredient in that recipe is that essence. The original ingredient and result counts are preserved; an incomplete recipe batch remains as essence and combines with later harvests. Essences with multiple recipes or recipes that need another ingredient remain unchanged.\n\nBind Crafting Patterns to select recipes: one pattern on the normal card, three on the advanced card, 2,147,483,647 on the ultimate card. See [Crafting Patterns and Essence Conversion](/items/crafting-pattern.html).",
+    "sections": {},
+    "summary": "Craft harvested essences into finished products."
+  },
+  "upgrades/seed-conversion-upgrade": {
+    "title": "Seed-to-Essence Upgrade",
+    "intro": "Greenhouse and Large Greenhouse only. When harvesting a Mystical Agriculture crop, seed drops matching the planted template are replaced 1:1 with that crop's essence. If an Essence Conversion Upgrade is also installed, the added essence continues through its unique-recipe check and is converted to the final product when eligible. Other byproducts remain unchanged.",
+    "sections": {},
+    "summary": "Turn surplus seeds into the crop’s essence."
+  },
+  "upgrades/looting-upgrade": {
+    "title": "Looting Upgrade",
+    "intro": "",
+    "sections": {
+      "选择机器": [
+        "Choosing a machine",
+        "Install up to six cards in a [Bio Crusher](/machines/bio-crusher.html) or three in a [Loot Fabricator](/machines/loot-fabricator.html). Each level in a Bio Crusher has a 50% chance to add loot. In a Loot Fabricator, each level has a 50% chance to duplicate the base loot list and increases both fluid costs by 50%.\n\nFor Wither and Ender Dragon Essences, Looting increases the amount only after a successful drop. It does not raise the initial drop chance."
+      ]
+    },
+    "summary": "Roll for extra drops from mobs or spawn egg templates."
+  },
+  "upgrades/sharpness-upgrade": {
+    "title": "Sharpness Upgrade",
+    "intro": "Install up to 6 cards in the dedicated slot of a [Bio Crusher](/machines/bio-crusher.html). The default base damage is 5. Each card adds 5 damage, for a maximum of 35.\n\nSharpness only increases damage. Use the other dedicated slot for a [Looting Upgrade](/upgrades/looting-upgrade.html) to increase drops.",
+    "sections": {},
+    "summary": "Increase Bio Crusher attack damage."
+  },
+  "upgrades/energy-brewing-upgrade": {
+    "title": "Energy Brewing Upgrade",
+    "intro": "Install one card in an Advanced Potion Brewer to replace blaze powder with FE. The `energyPerBlazePowder` setting controls the cost of 20 brews, equivalent to one blaze powder. The default is 5,000 FE. The blaze powder slot is disabled while the card is installed. A Creative Upgrade waives this cost.",
+    "sections": {},
+    "summary": "Power the brewer with FE instead of blaze powder."
+  },
+  "upgrades/energy-overload-upgrade": {
+    "title": "Energy Overload Upgrade",
+    "intro": "Energy Transmitters only, limited to 1. Once installed, removes all single-batch and per-tick transfer limits from the Energy Transmitter: including per-target limits, per-tick transfer budgets, and ME extraction limits, directly attempting all targets in range and fully charging bound player equipment in a single tick.",
+    "sections": {},
+    "summary": "Remove transfer limits from an Energy Transmitter."
+  },
+  "upgrades/upgrade-storage": {
+    "title": "Upgrade Storage",
+    "intro": "",
+    "sections": {
+      "升级存储器": [
+        "Upgrade Storage",
+        "A portable case dedicated to storing JDTE and JDT upgrades. Right-click to open a 4×5 grid of 20 upgrade slots. Upgrades stored inside can stack up to 64, bypassing the normal single-item stack limitation. Supports Shift-click fast transfer and automatically persists stored contents."
+      ],
+      "高级升级存储器": [
+        "Advanced Upgrade Storage",
+        "An advanced portable case for JDTE and JDT upgrades. Right-click to open a 6×6 grid of 36 upgrade slots, each supporting stacking up to 64. When carried by the player, opening any JDT or JDTE machine interface displays a dedicated side panel showing all stored upgrades. Players can directly transfer upgrades into the machine with a single click, pick them up to the cursor, or withdraw them to inventory, seamlessly managing machine upgrades without leaving the machine interface."
+      ]
+    },
+    "summary": "Carry upgrade cards and install them from the machine screen."
+  },
+  "upgrades/thunderstorm-upgrade": {
+    "title": "Thunderstorm Upgrade",
+    "intro": "",
+    "sections": {
+      "安装": [
+        "Installation",
+        "Fit one card to a [Charged Lightning Rod](/machines/charged-lightning-rod.html) to strike in clear weather or another dimension. Keep the space above the machine clear."
+      ]
+    },
+    "summary": "Let a Charged Lightning Rod work in clear weather."
+  },
+  "upgrades/mixing-upgrade": {
+    "title": "Mixing Parallel Upgrade",
+    "intro": "",
+    "sections": {
+      "安装与供料": [
+        "Parallel batches",
+        "Fit this card in the dedicated [Fluid Mixer](/machines/fluid-mixer.html) slot. The limit is 8 batches. Available ingredients, FE and output space determine how many can run together."
+      ]
+    },
+    "summary": "Process up to eight batches at once."
+  },
+  "upgrades/ultimate-mixing-parallel-upgrade": {
+    "title": "Ultimate Mixing Parallel Upgrade",
+    "intro": "",
+    "sections": {
+      "安装与供料": [
+        "Parallel batches",
+        "Fit this card in the dedicated [Fluid Mixer](/machines/fluid-mixer.html) slot. The limit is 2,147,483,647 batches. Available ingredients, FE and output space determine how many can run together."
+      ]
+    },
+    "summary": "Run as many batches as your resources and output space allow."
+  },
+  "upgrades/advanced-essence-conversion-upgrade": {
+    "title": "Advanced Essence Conversion Upgrade",
+    "intro": "",
+    "sections": {
+      "升级与绑定": [
+        "Binding patterns",
+        "At a smithing table, combine the Celestigem smithing template, the Essence Conversion Upgrade and Celestigem. The new card keeps its existing patterns and can hold **3 patterns**.\n\nRecord a recipe with a [Crafting Pattern](/items/crafting-pattern.html). At an anvil, put the card on the left and the pattern on the right. Each binding consumes one pattern and 1 experience level."
+      ],
+      "在温室中使用": [
+        "Greenhouse setup",
+        "Bind each Crafting Pattern at an anvil for one level. Install one conversion card per Greenhouse. Recipes sharing an ingredient take turns.\n\nThe three tiers share a limit of 1 card per machine, and only the Greenhouse and Large Greenhouse accept them. Each binding costs 1 pattern and 1 XP level. The machine retains ingredients when a recipe is incomplete or its output will not fit."
+      ]
+    },
+    "summary": "Bind up to three recipes to a single conversion card."
+  },
+  "upgrades/ultimate-essence-conversion-upgrade": {
+    "title": "Ultimate Essence Conversion Upgrade",
+    "intro": "",
+    "sections": {
+      "升级与绑定": [
+        "Binding patterns",
+        "At a smithing table, combine the Eclipse Alloy smithing template, the Advanced Essence Conversion Upgrade and a Time Crystal. The new card keeps its existing patterns and can hold **2,147,483,647 patterns**.\n\nRecord a recipe with a [Crafting Pattern](/items/crafting-pattern.html). At an anvil, put the card on the left and the pattern on the right. Each binding consumes one pattern and 1 experience level."
+      ],
+      "在温室中使用": [
+        "Greenhouse setup",
+        "Bind each Crafting Pattern at an anvil for one level. Install one conversion card per Greenhouse. Recipes sharing an ingredient take turns.\n\nThe three tiers share a limit of 1 card per machine, and only the Greenhouse and Large Greenhouse accept them. Each binding costs 1 pattern and 1 XP level. The machine retains ingredients when a recipe is incomplete or its output will not fit."
+      ]
+    },
+    "summary": "Keep a large library of patterns on one card."
+  },
+  "time/time-accelerator": {
+    "title": "Time Accelerator",
+    "intro": "Place the accelerator near the blocks you want to speed up, then adjust the work area until the preview covers them. Start with a low multiplier and check your fluid supply.",
+    "sections": {
+      "初级时间加速器": [
+        "Basic Time Accelerator",
+        "A simple accelerator that only consumes time fluid.\n\n- Default acceleration multiplier: 16x\n- With Overclock or Creative Upgrade: 32x\n- Uses the base Time Fluid cost rate"
+      ],
+      "高级时间加速器": [
+        "Advanced Time Accelerator",
+        "An advanced accelerator that consumes both time fluid and FE energy.\n\n- Adjustable multiplier: 1x - 64x\n- With Overclock or Creative Upgrade: 128x\n- Time Fluid cost: 2× the basic rate"
+      ],
+      "扩展高级时间加速器": [
+        "Extended Time Accelerator",
+        "The extended tier has eight upgrade slots. Remove items and cards from the original machine before using it in the recipe below.\n\n- Adjustable multiplier: 1x - 512x\n- With Overclock or Creative Upgrade: 1024x\n- Time Fluid cost: 5× the basic rate\n- Supports 8 upgrade slots for more upgrade cards"
+      ],
+      "调度与倍率": [
+        "Scheduling and Multipliers",
+        "All three tiers use the same managed scheduler. A nominal multiplier includes the target's native tick: one nominal `X` accelerator contributes `X - 1` additional cycles, and overlaps produce `1 + Σ(Xᵢ - 1)`. For example, two 16x accelerators covering one target produce 31x, not 32x.\n\nOrdinary block entities and random-tick targets are discovered by chunk and use a paid virtual-tick queue with fixed per-tick execution and scan budgets. High server MSPT does not stop acceleration; ordinary work above the budget remains queued while its contributing accelerator stays active. If FE or Time Fluid is insufficient, the whole request for that tick is rejected without execution or charge instead of silently using a lower multiplier."
+      ],
+      "AE2-Grid-加速": [
+        "AE2 Grid Acceleration",
+        "AE2 remains optional for the main `jdte` mod. Without the JDTE-AE addon, the AE Acceleration Upgrade retains its per-device fallback through `IGridTickable`, including public Grid Tick service targets such as Molecular Assemblers.\n\nFull Grid acceleration requires matching versions of JDTE-AE (`jdte-ae`) and JDTE plus AE2 19.2.17+ on both client and server. When the accelerator reaches any online, fully booted AE node, that node's entire Grid receives the full multiplier. Crafting CPUs, ME Pattern Providers, Molecular Assemblers, and addon devices that follow the AE lifecycle advance together even when they are outside the accelerator's area. Covering several nodes on the same Grid counts one accelerator's contribution only once.\n\nFull Grid mode synchronously runs Server Start, Level Start, Level End, and Server End for every additional cycle. Nominal 1024x therefore runs 1023 additional complete Grid lifecycles per real tick. This work bypasses the ordinary target budget of 4096 executions and can raise server MSPT substantially, so reserve sufficient server headroom before using high multipliers."
+      ]
+    },
+    "summary": "Speed up blocks inside a configurable area."
+  },
+  "time/entity-accelerator": {
+    "title": "Entity Accelerator",
+    "intro": "Supply FE and Time Fluid, then mark the area where your mobs live. The accelerator advances growth and breeding timers while keeping movement and pathfinding at normal speed.\n\nOnly living entities (`LivingEntity`) are eligible. Players are always excluded.",
+    "sections": {
+      "高级实体加速器": [
+        "Advanced Entity Accelerator",
+        "The advanced tier entity accelerator powered by Time Fluid and FE energy.\n\n- Adjustable multiplier: 1x - 64x\n- With Overclock or Creative Upgrade: 128x\n- Upgrade slots: 4 standard slots\n- Supports ghost spawn egg filtering and automatically excludes players"
+      ],
+      "扩展实体加速器": [
+        "Extended Entity Accelerator",
+        "The extended tier has eight upgrade slots. Remove items and cards from the original machine before using it in the recipe below.\n\n- Adjustable multiplier: 1x - 512x\n- With Overclock or Creative Upgrade: 1024x\n- Supports 8 upgrade slots for additional upgrade cards\n- Higher entity throughput per tick"
+      ],
+      "工作机制": [
+        "Mechanics",
+        "- **AI and Movement Suppression**: During accelerated extra ticks, entity AI pathfinding, travel physics, and mob pushing collisions are automatically suppressed. This prevents glitchy high-speed movement while allowing biological and internal ticking (such as growth, breeding cooldowns, potion effects, etc.) to progress rapidly.\n- **Entity Filtering**: Configure allowed or denied entity types by placing ghost spawn eggs in the filter slot. Supports allowlist and denylist toggles. Players are automatically excluded from acceleration.\n- **Resource Consumption**: Consumes JDT Time Fluid and FE energy. If resources are insufficient to cover the whole batch, work is rejected without consumption.\n- **Supported Upgrades**:\n  - **Capacity Upgrade**: Increases energy and fluid capacity.\n  - **Fluid Upgrade**: Multiplies Time Fluid storage.\n  - **Range Upgrade**: Expands the operational bounding area.\n  - **Filter Upgrade**: Adds extra filter pages for more entity types.\n  - **Overclock / Creative Upgrade**: Unlocks peak acceleration multipliers; Creative waives both FE and Time Fluid costs.\n  - **Underclock Upgrade**: Locks to low speed with reduced energy cost.\n  - **AE Crafting Read Upgrade**: Operates only when the linked AE2 network has active crafting jobs."
+      ]
+    },
+    "summary": "Accelerate growth and cooldowns without speeding up mob AI."
+  },
+  "time/time-freezer": {
+    "title": "Time Freezer",
+    "intro": "Supply FE and Time Fluid, then choose whether to hold the current time, weather or both. Each dimension keeps its own time setting. For a continuous freeze, keep the machine powered and supply 100 mB of Time Fluid per tick by default.",
+    "sections": {
+      "功能": [
+        "Features",
+        "- **Freeze time**: While active, the dimension's day time is pinned to the moment it was activated; the sun and moon stop moving.\n- **Freeze weather**: When active in the Overworld, the current weather state (clear/rain/thunder) is pinned and can no longer change naturally.\n- **Operating cost**: Consumes 100 FE and 100 mB of Time Fluid per tick (configurable). Freezing stops automatically once the tank runs dry.\n- **Redstone control**: Supports Ignored, Low, High, and Pulse modes; defaults to Ignored (always active).\n- **Upgrade slots**: The Time Freezer has 4 standard upgrade slots; the Extended Time Freezer has 8. Capacity and Fluid upgrades enlarge the tank; the Creative upgrade waives both energy and fluid costs."
+      ],
+      "使用方式": [
+        "Usage",
+        "- Feed Time Fluid through pipes or buckets (only Time Fluid is accepted).\n- Multiple Time Freezers can run at once and share a single freeze target, so they never fight each other; every dimension has its own independent frozen time.\n- Breaking the machine keeps its fluid (block entity data)."
+      ],
+      "管理指令": [
+        "Admin Command",
+        "Server operators (permission level 4) can run:\n\n```\n/jdte timefreezer list\n```\n\nThis lists every loaded Time Freezer on the server: dimension, coordinates, whether it is currently freezing, and its remaining Time Fluid. The coordinates are clickable to teleport, which makes forgotten machines easy to track down.\n\nCraft the eight-slot Extended Time Freezer at a crafting table. An existing Extended Upgrade can also convert a placed Time Freezer."
+      ]
+    },
+    "summary": "Lock the time of day or weather in a dimension."
+  },
+  "time/solar-panels": {
+    "title": "Tiered Solar Panels",
+    "intro": "All four survival recipes require Just Dyna Things. Start with its Eclipse Alloy Solar Panel. By default each successive JDTE tier quadruples base generation and storage capacity. Servers can change these values.",
+    "sections": {
+      "等级比较": [
+        "Tier comparison",
+        "| Tier | Default base generation | Internal capacity |\n|---|---:|---:|\n| Concentrated Solar Panel | 46,080 FE/t | 4,608,000 FE |\n| Singularity Solar Panel | 184,320 FE/t | 18,432,000 FE |\n| Stellar Fusion Solar Panel | 737,280 FE/t | 73,728,000 FE |\n| Dimensional Collapse Solar Panel | 2,949,120 FE/t | 294,912,000 FE |\n| Creative Solar Panel | Inexhaustible source | `Integer.MAX_VALUE` FE capability view |\n\nThe Creative Solar Panel never runs out. NeoForge's FE capability uses a 32-bit amount for each request, so it can supply up to **2,147,483,647 FE per capability request** and continue supplying later requests."
+      ],
+      "发电条件与阵列": [
+        "Generation conditions and arrays",
+        "Survival tiers generate only during daytime when the block directly above is air and the panel can see the sky. Height also changes actual production: generation approaches its full multiplier farther from the world's vertical midpoint and is lowest near that midpoint.\n\nIf at least seven panels of the same tier occupy the surrounding positions in the same-height 3×3 area, the adjacency multiplier becomes 2x. Different tiers do not boost one another.\n\nEvery panel actively rotates output across all six directions and sends energy to adjacent blocks that can receive FE. The Creative Solar Panel ignores daylight, sky, and height conditions."
+      ]
+    },
+    "summary": "Generate FE from sunlight and boost output with adjacent panels."
+  },
+  "machines/bio-crusher": {
+    "title": "Bio Crusher",
+    "intro": "A Bio Crusher attacks mobs on your behalf. It collects the drops after other mods have applied their loot rules and turns XP into fluid. Both tiers resist explosions. You can still pick them up with a tool.",
+    "sections": {
+      "变体": [
+        "Variants",
+        "| Machine | Standard Upgrade Slots | Dedicated Upgrade Slots | Drop Destination |\n|---------|----------------------|------------------------|------------------|\n| Advanced Bio Crusher | 4 | 2 | Drops at the killed mob's position |\n| Extended Bio Crusher | 8 | 2 | Uses dynamic paged output slots first, then spills above the machine when full |"
+      ],
+      "功能": [
+        "Features",
+        ""
+      ],
+      "击杀与掉落": [
+        "Kills and Drops",
+        "- Attacks with a cached FakePlayer and a Looting-enchanted weapon, preserving player-kill conditions and mod death events\n- Captures final drops after other mods finish modifying them, including loot tables, equipment, and mod-added drops\n- Force-kills surviving targets by default when Sharpness damage is insufficient, allowing protected bosses to be processed\n- Drops, Experience Fluid, and energy cost are settled only after a successful kill"
+      ],
+      "经验流体": [
+        "Experience Fluid",
+        "- Uses the final actual experience reward after NeoForge and mod event adjustments\n- Formula: `Experience Fluid = final XP × experienceFluidPerPoint`\n- `experienceFluidPerPoint` defaults to `1.0`, so the default conversion is `1 XP = 1 mB`\n- Experience is converted directly without spawning additional experience orbs\n- Fluid is stored in the internal tank"
+      ],
+      "专用升级槽": [
+        "Dedicated Upgrade Slots",
+        "The Bio Crusher has 2 dedicated upgrade slots supporting:\n\n#### Looting Upgrade\n\n- Max level: 6\n- Each level performs one independent bonus-drop roll\n- A successful roll copies the complete final drop set after mod adjustments\n- The default chance is 50% per level and can be changed with `lootingExtraDropChance`\n\n#### Sharpness Upgrade\n\n- Max quantity: 6\n- Base damage: 5 points\n- Each upgrade adds 5 damage points\n- Max damage: 35 points"
+      ],
+      "刷怪笼集成": [
+        "Spawner Integration",
+        "Placing a Bio Crusher directly above a monster spawner will:\n\n- Take over a spawn cycle before entities are added to the world\n- Load complete `SpawnData`, run spawner finalization and equipment setup, then simulate a player kill\n- Preserve SpawnPotentials, spawn count, and spawn delay behavior\n- Cancel the spawn cycle only after successful processing; without power or on failure, the spawner continues normally\n- Drop Advanced-tier output at the spawner position while the Extended tier still uses its output inventory first\n\nVanilla and Apothic Spawners are supported. Apothic compatibility reads modified spawn count, initial health, silent, no-AI, youthful, burning, and echoing stats; Echoing bonus drops and XP are included in the final result."
+      ],
+      "龙之研究混沌守卫兼容": [
+        "Draconic Evolution Chaos Guardian Compatibility",
+        "- This compatibility is controlled by two independent server settings, both disabled by default\n- Enabling `allowDestroyChaosGuardianCrystals` destroys one outer crystal per operation when targeting the guardian and also makes nearby outer crystals hostile targets\n- Enabling `allowInstantKillChaosGuardian` clears the remaining shield and performs a lethal FakePlayer-attributed head attack\n- If the current fight phase rejects the instant-kill attack, the same FakePlayer damage source triggers death without raw entity removal\n- Draconic Evolution's native death phase clears the boss bar, creates the Dragon Heart and experience, and unlocks the central Chaos Crystal\n\nThe Dragon Heart and delayed experience are spawned in the arena by Draconic Evolution and are not moved into the Extended Bio Crusher inventory by the synchronous drop capture."
+      ],
+      "安全与服务器配置": [
+        "Safety and Server Configuration",
+        "- `jdte.bioCrusher.respectDamageRestrictions` defaults to `false`, so targets surviving the FakePlayer attack are force-killed\n- `jdte.bioCrusher.allowDestroyChaosGuardianCrystals` defaults to `false` and controls automatic outer-crystal destruction\n- `jdte.bioCrusher.allowInstantKillChaosGuardian` defaults to `false` and controls the FakePlayer-attributed guardian instant kill\n- Set `respectDamageRestrictions` to `true` to respect entity or server FakePlayer/damage restrictions; failed kills do not consume operation energy\n- `#jdte:bio_crusher_blacklist` completely excludes entity types and contains armor stands by default\n- `#jdte:bio_crusher_force_kill_blacklist` allows normal attacks but prevents forced killing\n- Modpacks can extend both entity-type tags with data packs without code changes"
+      ],
+      "模式": [
+        "Modes",
+        "The Bio Crusher supports 3 modes:\n\n- **Hostile**: Only attacks hostile mobs (default)\n- **Passive**: Only attacks passive mobs\n- **All**: Attacks all mobs\n\nPlayers, spectators, and blacklisted entities are never targeted."
+      ],
+      "能量": [
+        "Energy",
+        "- Base energy consumption: 300 FE per successful operation, scaled by configured area\n- Advanced Bio Crusher: 100,000 FE capacity\n- Extended Bio Crusher: 200,000 FE capacity"
+      ]
+    },
+    "summary": "Collect mob drops and turn experience into fluid."
+  },
+  "machines/bio-extractor": {
+    "title": "Bio Extractor",
+    "intro": "",
+    "sections": {
+      "采集流程": [
+        "Collecting products",
+        "Supply FE and set the work area. Use spawn eggs to filter mobs. Pipe liquids out of the tank and extract items from the output slots.\n\nUse ghost spawn eggs as an allowlist or denylist. Each mob has its own cooldown. Data packs control the products, cooldown and damage. Use a Life Extractor if you want Life Fluid instead."
+      ],
+      "选择机型": [
+        "Choosing a tier",
+        "The Advanced Bio Extractor has {{AdvancedBioExtractor.OUTPUT_SLOTS}} slots and a {{AdvancedBioExtractor.BASE_FLUID_CAPACITY}} mB tank. The extended model has {{ExtendedBioExtractor.OUTPUT_SLOTS}} slots and holds {{ExtendedBioExtractor.BASE_FLUID_CAPACITY}} mB. The advanced model stores {{AdvancedBioExtractor.BASE_ENERGY_CAPACITY}} FE and starts at a radius of {{AdvancedBioExtractor.BASE_RADIUS}} blocks. The extended model stores {{ExtendedBioExtractor.BASE_ENERGY_CAPACITY}} FE and starts at {{ExtendedBioExtractor.BASE_RADIUS}} blocks, subject to the configured range limit.\n\nThe advanced and extended models have 4 and 8 upgrade slots respectively. The default area cap is 5 blocks. Install a [Range Upgrade](/upgrades/range-upgrade.html) to use the larger radius and confirm the preview. An existing Extended Upgrade converts the advanced machine in place.\n\nCheck the [base radius setting](/config.html#common-upgrades-baseAreaRadius) before expanding the area. For Life Fluid, use a [Life Extractor](/machines/life-extractor.html)."
+      ],
+      "常见采集目标": [
+        "Common targets",
+        "For chickens, the default recipe rolls two feathers at 75% and one egg at 50% independently. Both can drop together. Both miss 12.5% of the time. An empty roll starts the cooldown without spending FE, applying damage or playing the production sound.\n\nThe default cooldown is 1,200 ticks (60 seconds). A successful extraction costs 2,000 FE before upgrades. Leave room for both items so the machine can store the entire batch.\n\n| Mob | Output | Energy | Cooldown |\n|---|---|---|---|\n| Cow | 1,000 mB milk | 5,000 FE | 600 ticks |\n| Sheep | 2 wool matching its color | 3,000 FE | 1,200 ticks |\n| Chicken | 2 feathers (75%) and 1 egg (50%), rolled independently | 2,000 FE on success | 1,200 ticks |\n\nThe default scan interval is 20 ticks. Overclock or Creative reduces it to 5 ticks. Underclock raises it to 40 ticks. Faster scans do not reset individual cooldowns."
+      ]
+    },
+    "summary": "Gather wool, milk and other products from live mobs."
+  },
+  "machines/gel-generator": {
+    "title": "Gel Generator",
+    "intro": "The Gel Generator consumes input items to produce gel-related results, supporting fluid and energy capabilities.",
+    "sections": {
+      "变体": [
+        "Variants",
+        "| Machine | Upgrade Slots | Energy Capacity | Fluid Capacity |\n|---------|--------------|-----------------|----------------|\n| Advanced Gel Generator | 4 | 100,000 FE | 4,000 mB |\n| Extended Gel Generator | 8 | 200,000 FE | 4,000 mB |"
+      ],
+      "扩展机型的新配方": [
+        "Refining fuel",
+        "Supply [mineral goo](/goo/rockmarrow-goo.html), food and the corresponding storage block, ore or lower-tier goo to produce raw minerals, sampled mother rocks or higher-tier goo. A [matching coal block](/goo/catalyzed-coal.html) produces 3 units of fuel before Fortune. To [refine liquid fuel](/fluids/fuel.html), supply unrefined fuel, matching goo and food. Leave room for the full volume in the output tank. Creative item conversions still require a machine placed in the world."
+      ],
+      "功能": [
+        "Features",
+        "- Consumes fuel items to produce gel fluid\n- Use redstone control and Filter cards. The generator processes its own slots and does not accept Range cards.\n- Supports Overclock, Underclock, Capacity, Fluid, Creative, Ultimate Overclock, Ultimate Capacity, AE Crafting Read and both AE Output tiers.\n- The extended tier also accepts Rockmarrow, Embercalyx, Starpendant and Dusktide Goo. The two chance recipes for creative items require world placement.\n- Supports up to 8 Fortune Upgrades. Each adds one vanilla ore Fortune level to JDT raw ore recipes such as Ferricore, Blazegold, Celestigem, Eclipse Alloy, and raw coal\n- Each Fortune Upgrade increases the current operation energy cost by 5%, up to 40% with eight\n- Food items provide 2 uses"
+      ]
+    },
+    "summary": "Process materials with goo and refine liquid fuel."
+  },
+  "machines/glue-activator": {
+    "title": "Glue Activator",
+    "intro": "Place the Glue Activator within reach of your [goo](/goo/rockmarrow-goo.html) and stock it with the food that tier accepts. It wakes dormant goo so the next conversion can start without a player nearby.",
+    "sections": {
+      "变体": [
+        "Variants",
+        "| Machine | Upgrade Slots | Requires FE |\n|---------|--------------|-------------|\n| Basic Glue Activator | 4 | No |\n| Advanced Glue Activator | 4 | Yes |\n| Extended Glue Activator | 8 | Yes |"
+      ],
+      "功能": [
+        "Features",
+        "- Automatically detects and activates glue blocks within range\n- Supports redstone control, Range Upgrade, and Filter Upgrade\n- Advanced and Extended versions support Overclock, Underclock, and Capacity Upgrades"
+      ]
+    },
+    "summary": "Keep goo active by feeding it automatically."
+  },
+  "machines/fluid-stabilizer": {
+    "title": "Fluid Stabilizer",
+    "intro": "The Fluid Stabilizer scans source fluid blocks within its configured range and matches them against the JDT FluidDrop recipes using the item in the catalyst slot.\n\n- Converts up to 1 source fluid block per operation.\n- Consumes 1 catalyst per successful conversion.\n- Creative Upgrade waives both FE and catalyst consumption.\n- Filter slots use fluid buckets as filter items.\n- Supports redstone control, Range Upgrade, Filter Upgrade, Overclock, Underclock, and Capacity Upgrades.\n\nFor example, placing JDT's Polymorph Catalyst converts water sources to polymorph fluid; placing JDTE's Time Fluid Catalyst converts water sources to time fluid.",
+    "sections": {
+      "初级流体稳定器": [
+        "Basic Fluid Stabilizer",
+        "Does not require FE and only consumes catalysts. Longer operation interval (40 ticks)."
+      ],
+      "高级流体稳定器": [
+        "Advanced Fluid Stabilizer",
+        "Requires both FE and catalysts. Operation interval is 20 ticks, with FE consumption scaling with configured range."
+      ],
+      "扩展流体稳定器": [
+        "Extended Fluid Stabilizer",
+        "The extended tier has eight upgrade slots. Remove items and cards from the original machine before using it in the recipe below."
+      ]
+    },
+    "summary": "Use catalysts to convert nearby fluid sources."
+  },
+  "machines/fluid-mixer": {
+    "title": "Fluid Mixer",
+    "intro": "The Fluid Mixer consumes FE to mix one or two input fluids (Tank A and Tank B) along with an optional item catalyst, outputting a new target fluid.\n\nUse the `jdte:fluid_mixer` recipe type. Supply input A and an output fluid. The second fluid and item catalyst depend on the recipe.\n\nSee [KubeJS examples](/kubejs.html) for recipe customization.",
+    "sections": {
+      "变体": [
+        "Variants",
+        "| Machine | Upgrade slots | Parallel card limit | Energy Capacity | Fluid Tank Capacity |\n|---------|------------------------|-------------------------|-----------------|---------------------|\n| Advanced Fluid Mixer | 4 | 1 total | 100,000 FE | 3 × 8,000 mB |\n| Extended Fluid Mixer | 8 | 1 total | 200,000 FE | 3 × 8,000 mB |"
+      ],
+      "功能与布局": [
+        "Features & Layout",
+        ""
+      ],
+      "储罐与槽位结构": [
+        "Tank & Slot Structure",
+        "- **Input Tank A (Left)**: Base capacity of 8,000 mB for the first recipe fluid.\n- **Input Tank B (Right)**: Base capacity of 8,000 mB for the second recipe fluid.\n- **Catalyst slot** holds the item required by the recipe. One batch of Time Fluid uses one Time Fluid Catalyst.\n- **Output Tank (Bottom Center)**: Base capacity of 8,000 mB for the mixed output fluid. Does not accept external insertion; fluids can only be extracted or sent via Auto I/O."
+      ],
+      "处理流程": [
+        "Workflow",
+        "1. The machine constantly monitors Tank A, Tank B, and the catalyst slot to match a valid fluid mixing recipe.\n2. When ingredients and FE requirements are satisfied, processing begins. Upon completion, ingredients are consumed and output fluid is deposited.\n3. Supports absolute-direction Auto I/O to pull fluids/items from or push fluids to adjacent inventories.\n4. Supports redstone control (Ignored, Low, High)."
+      ],
+      "混合升级与并行": [
+        "Mixing Upgrade & Parallel Processing",
+        "Put a [Mixing Parallel](/upgrades/mixing-upgrade.html) or [Ultimate Mixing Parallel](/upgrades/ultimate-mixing-parallel-upgrade.html) card in a standard upgrade slot. Install only one card across both tiers.\n\n- **Uninstalled**: Processes 1 standard recipe batch per cycle.\n- **Mixing Parallel Upgrade**: Processes at most 8 batches in parallel.\n- **Ultimate Mixing Parallel Upgrade**: Raises the parallel limit to 2,147,483,647. Both upgrades still respect available ingredients, output space, and FE."
+      ],
+      "升级效果": [
+        "Upgrade Effects",
+        "| Upgrade | Effect |\n|---------|--------|\n| Capacity | Doubles FE energy capacity and all 3 fluid tanks' capacity (max 3) |\n| Fluid | Doubles all 3 fluid tanks' capacity only (max 3) |\n| Overclock | Locks speed to 1 tick, runs twice per tick, costs 3× as much energy per operation |\n| Underclock | Locks speed to 40 ticks, reduces energy cost to 20% |\n| Creative | Eliminates FE cost and applies Overclock speed |\n| Mixing Parallel | One card, up to 8 parallel batches |\n| Ultimate Mixing Parallel | Mutually exclusive with the regular card, up to 2,147,483,647 parallel batches |\n| AE Crafting Read | Only operates when a bound AE2 network has active crafting jobs |\n| AE Output | Automatically exports outputs to a bound AE2 network |"
+      ],
+      "原生配方示例时间流体": [
+        "Built-in Recipe Example: Time Fluid",
+        "| Input Fluid A | Input Fluid B | Item Catalyst | Output Fluid | Process Ticks | Energy |\n|---------------|---------------|---------------|--------------|---------------|--------|\n| Water 1,000 mB | — | Time Fluid Catalyst ×1 | Time Fluid 250 mB | 100 ticks (5s) | 5,000 FE |"
+      ],
+      "凝胶流体与燃液": [
+        "Goo fluids and fuel",
+        "Mix one goo with 1 B of Polymorphic Fluid to make 1 B of [goo fluid](/fluids/goo.html). For power generation, mix solid fuel with its base fluid and refine the [liquid fuel](/fluids/fuel.html) in an Extended Gel Generator."
+      ],
+      "Mekanism-联动": [
+        "Mekanism integration",
+        "The mixer imports Chemical Infuser recipes only when both chemical inputs and the result map to registered fluids. Pigment Mixer recipes are outside this integration."
+      ]
+    },
+    "summary": "Mix fluids and catalysts in a closed tank."
+  },
+  "machines/infusion-machine": {
+    "title": "Infusion Machine",
+    "intro": "The Infusion Machine consumes items and fluids to produce new items according to infusion recipes. It is the primary consumer of Life Fluid, combining ordinary items with Life Fluid to create special products.",
+    "sections": {
+      "变体": [
+        "Variants",
+        "| Machine | Upgrade Slots | Energy Capacity | Fluid Capacity |\n|---------|---------------|-----------------|----------------|\n| Advanced Infusion Machine | 4 | 50,000 FE | 8,000 mB |\n| Extended Infusion Machine | 8 | 100,000 FE | 8,000 mB |"
+      ],
+      "功能": [
+        "Features",
+        ""
+      ],
+      "工作流程": [
+        "Workflow",
+        "1. Put the ingredient in the input slot.\n2. Fill the tank with the fluid shown in JEI.\n3. Supply enough FE for the entire recipe. Processing starts automatically.\n4. Take the product from the output slot below the progress display."
+      ],
+      "槽位": [
+        "Slots",
+        "- Input slot: 1, for the item to be infused\n- Output slot: 1, for the infusion product\n\n::: tip Before you make a boss spawn egg\nYou need 64,000 mB of Life Fluid and 100,000 FE in one operation. Both tiers start with an 8,000 mB tank. Three [Capacity Upgrades](/upgrades/capacity-upgrade.html) bring it to 64,000 mB and raise the energy buffer as well. Check the actual energy cost if you use Overclock. Dynamic [spawn egg recipes](/items/spawn-eggs.html) exclude `occultism` by default. Set `spawnEggModBlacklist` to change that list.\n:::"
+      ],
+      "处理参数": [
+        "Processing Parameters",
+        "- Processing time: 20 ticks (1 second)\n- Base energy cost: 500 FE per operation\n- Accepts any fluid type; the recipe determines the required fluid"
+      ],
+      "灌注配方示例": [
+        "Example Infusion Recipe",
+        "| Input | Fluid | Output | Energy |\n|-------|-------|--------|--------|\n| Apple | Life Fluid 1000 mB | Life Apple | 500 FE |\n| Egg (with Productive Bees) | Life Fluid 64,000 mB | Life Fluid Bee Spawn Egg | 100,000 FE |\n| Wither Essence | Life Fluid 64,000 mB | Wither Spawn Egg | 100,000 FE |\n| Ender Dragon Essence | Life Fluid 64,000 mB | Ender Dragon Spawn Egg | 100,000 FE |\n| Elder Guardian Essence | Life Fluid 64,000 mB | Elder Guardian Spawn Egg | 100,000 FE |"
+      ],
+      "生命流体蜜蜂": [
+        "Life Fluid Bee",
+        "With Productive Bees installed, infusing one Egg with 64,000 mB of Life Fluid and 100,000 FE creates a non-self-breeding Life Fluid Bee Spawn Egg. The bee uses an Advanced or Extended Life Extractor as its flowering block and produces Life Fluid Honeycombs in Productive Bees hives or the Bio Factory. Centrifuging each comb yields 250 mB of Life Fluid and Wax. Configurable Productive Bees spawn eggs have no entity loot and are rejected by the Loot Fabricator."
+      ],
+      "升级效果": [
+        "Upgrade Effects",
+        "| Upgrade | Effect |\n|---------|--------|\n| Overclock | Locks to 1 tick operation, 3x energy cost |\n| Underclock | Locks to 40 tick operation, 20% energy cost |\n| Creative | No energy cost, includes overclock effect |\n| Capacity | Increases FE and fluid capacity |\n| Fluid | Increases fluid capacity only |"
+      ]
+    },
+    "summary": "Infuse items with fluids to make apples, spawn eggs and more."
+  },
+  "machines/potion-brewer": {
+    "title": "Advanced Potion Brewer",
+    "intro": "The Advanced Potion Brewer is an automated version of the vanilla brewing stand. It uses the current `PotionBrewing` registry directly for bottle inputs, brewing ingredients, and potion conversions, so brewing recipes added by other mods can be detected automatically.",
+    "sections": {
+      "机器定位": [
+        "Role",
+        "- Designed for batch brewing multi-step potions.\n- Can automatically fill glass bottles with water.\n- Can consume Time Fluid to brew faster, falling back to vanilla speed when Time Fluid is missing.\n- Supports auto input/output, with products extracted only from the three output slots."
+      ],
+      "界面结构": [
+        "Layout",
+        ""
+      ],
+      "物品槽": [
+        "Item Slots",
+        "- Bottle input slots: 3 slots, each capped to 1 glass bottle or potion.\n- Ingredient slots: 6 slots, representing brewing steps 1-6 in order.\n- Blaze powder slot: 1 slot, accepts blaze powder only; disabled while an Energy Brewing Upgrade is installed.\n- Product output slots: 3 slots, each capped to 1 final potion.\n\nIngredient order:\n\n1. The vanilla-style ingredient slot is step 1.\n2. The 5 top horizontal ingredient slots are steps 2-6 from left to right."
+      ],
+      "流体槽": [
+        "Fluid Tanks",
+        "- Left water tank: accepts water.\n- Right Time Fluid tank: accepts JDT Time Fluid.\n\nThe water tank can automatically fill glass bottles in the bottle input slots into water bottles, consuming 250 mB water per bottle."
+      ],
+      "控制按钮": [
+        "Controls",
+        "- Speed button: sets the tick duration for each ingredient step.\n- Redstone button: controls whether the machine obeys redstone.\n- Input lock button: locks the current non-empty ingredient slots to their captured items.\n- Auto I/O button: configures which world directions the machine uses for automatic input/output."
+      ],
+      "酿造流程": [
+        "Brewing Flow",
+        "1. Place glass bottles or potions in the three bottle input slots.\n2. Place blaze powder in the blaze powder slot (skippable with an Energy Brewing Upgrade, which pays the fuel with FE).\n3. Place ingredients in order across ingredient steps 1-6.\n4. The machine checks ingredients starting from step 1.\n5. Empty ingredient slots are skipped; ingredients that do not apply to the current potion are skipped.\n6. Valid ingredients continue transforming the intermediate potions in the bottle slots.\n7. After all usable ingredients have been checked, final potions move to the three output slots on the right."
+      ],
+      "锁定输入": [
+        "Input Lock",
+        "Input lock records the items currently present in non-empty ingredient slots. While locked:\n\n- Captured ingredient slots only accept their captured item.\n- Empty locked ingredient slots show a dim ghost item.\n- Hovering a locked ingredient slot shows the locked item name.\n- Bottle slots, output slots, and the blaze powder slot are not locked.\n\nThis is useful for fixed brewing chains, such as \"water bottle -> awkward potion -> upgraded potion -> extended potion\"."
+      ],
+      "自动化": [
+        "Automation",
+        ""
+      ],
+      "物品自动化": [
+        "Item Automation",
+        "- Auto input recognizes bottle slots, the blaze powder slot, and ingredient slots.\n- New machines enable external Blaze Powder fuel input by default. Disabling the fuel toggle rejects further insertion while retaining stored fuel. Existing saved toggle settings remain authoritative.\n- The fuel slot keeps index `4` for all six sides and unspecified-side access. Bulk Blaze Powder input fills fuel without spilling into empty ingredient steps.\n- To automate a Strength potion ingredient, place Blaze Powder in the intended ingredient step and lock the recipe first. Powder remains an ordinary brewing ingredient when fuel input is disabled or an Energy Brewing Upgrade is installed.\n- Built-in auto input follows the same fuel toggle and recipe-lock rules. When AE2 pattern-provider fuel protection is enabled, adjacent pattern providers still cannot supply fuel.\n- Auto output extracts only from the three product output slots. It will not extract bottles, ingredients, or blaze powder."
+      ],
+      "流体自动化": [
+        "Fluid Automation",
+        "- The water tank can receive water automatically.\n- The Time Fluid tank can receive Time Fluid automatically.\n- Both tanks also support right-click fluid container transfer."
+      ],
+      "速度与时间流体": [
+        "Speed And Time Fluid",
+        ""
+      ],
+      "与原版速度的关系": [
+        "Vanilla Speed Relation",
+        "A vanilla brewing stand takes 400 ticks per ingredient step. The Advanced Potion Brewer speed button is the tick duration for each ingredient step:\n\n- `1`: fastest setting.\n- `400`: vanilla speed.\n- Above `400`: treated as vanilla speed.\n\nTime Fluid is charged only for ticks saved relative to vanilla speed. Without enough Time Fluid, the machine falls back to vanilla 400-tick speed."
+      ],
+      "费用折算": [
+        "Cost Derivation",
+        "The cost is derived from a JDT Time Wand accelerating a vanilla brewing stand:\n\n- A 256x JDT Time Wand effect lasts 600 ticks.\n- 256x adds 256 extra block-entity ticks per tick.\n- Total extra ticks: 600 × 256 = 153,600.\n- One vanilla brewing step takes 400 ticks.\n- 153,600 extra ticks are equivalent to 384 full brewing steps.\n\nOther Time Wand rates have the same efficiency:\n\n| Time Wand rate | Extra ticks in 30 seconds | Theoretical full brewing steps | Time Fluid cost |\n|----------------|---------------------------|--------------------------------|-----------------|\n| 2x | 1,200 | 3 | 2 × JDT Time Wand fluid cost |\n| 4x | 2,400 | 6 | 4 × JDT Time Wand fluid cost |\n| 8x | 4,800 | 12 | 8 × JDT Time Wand fluid cost |\n| 16x | 9,600 | 24 | 16 × JDT Time Wand fluid cost |\n| 32x | 19,200 | 48 | 32 × JDT Time Wand fluid cost |\n| 64x | 38,400 | 96 | 64 × JDT Time Wand fluid cost |\n| 128x | 76,800 | 192 | 128 × JDT Time Wand fluid cost |\n| 256x | 153,600 | 384 | 256 × JDT Time Wand fluid cost |\n\nTherefore each full 400-tick brewing step costs:\n\n`JDT Time Wand fluid cost × 2 ÷ 3`\n\nThe machine then charges only for ticks saved by the current speed:\n\n`cost = full 400-tick cost × saved ticks ÷ 400`\n\nAt `1 tick`, the machine treats all 400 ticks as saved, equivalent to:\n\n`256 × JDT Time Wand fluid cost ÷ 384`"
+      ],
+      "升级效果": [
+        "Upgrade Effects",
+        "| Upgrade | Effect |\n|---------|--------|\n| Creative | Removes FE and Time Fluid cost |\n| Capacity | Increases FE and fluid capacity |\n| Fluid | Increases fluid capacity only |"
+      ]
+    },
+    "summary": "Brew potions in a sequence of up to six steps."
+  },
+  "machines/loot-fabricator": {
+    "title": "Loot Fabricator",
+    "intro": "The Loot Fabricator uses spawn eggs as reusable entity templates. It consumes Life Fluid, Time Fluid, and energy, then rolls the entity's currently loaded vanilla or modded loot table. Spawn eggs are not consumed and each of the four input slots holds at most one egg.\n\n| Property | Base value |\n|----------|------------|\n| Template slots | Four spawn egg slots processed in parallel |\n| Output slots | 16; each Capacity Upgrade unlocks another 16 |\n| Cost per successful roll | 20 mB Life Fluid, 5,000 FE, and 0.2 mB Time Fluid on average |\n| Boss multiplier | Wither/Elder Guardian 10x, Ender Dragon 100x |\n\nThe screen shows all outputs together. Start with 16 slots and unlock 16 per Capacity card, up to 64. The eight upgrade slots accept Capacity, Fluid, Overclock, Underclock, Creative, Ultimate Capacity, Ultimate Overclock, AE Crafting Read, either AE Output tier and up to three Looting cards.\n\nLooting Upgrades affect fabrication results like they do for Bio Crushers: each level uses the `lootingExtraDropChance` config to try one extra copy of the base drop list for that roll, defaulting to 50% per level. Installed Looting Upgrades also increase Life Fluid and Time Fluid costs by 50% per card by default, configurable with `lootingFluidCostIncreasePercent`.\n\nAll four spawn-egg inputs run in parallel on the same progress bar. When multiple eggs are present, the machine first checks that Life Fluid, Time Fluid, and FE can cover every participating input slot. On completion, each successful loot output consumes one full cost share, so two successful eggs consume 2x fluid and FE, and four consume 4x.\n\nBy default, each successful roll costs 20 mB of Life Fluid, 5,000 FE, and 0.2 mB of Time Fluid on average. Reducing the processing time below 20 ticks with the speed button increases Time Fluid consumption proportionally, reaching 4 mB per successful roll at one tick. Time Fluid costs below 1 mB carry across fabrication batches and settle exactly instead of being rounded up. Life Fluid is configured in mB, while each base Time Fluid config unit represents 0.2 mB. If a loot-table roll produces no items, that share does not consume fluid or FE; if every roll is empty, the machine resets progress.\n\n[Boss spawn eggs](/items/spawn-eggs.html) have higher fluid costs: Wither and Elder Guardian eggs consume 10x Life Fluid and Time Fluid, while Ender Dragon eggs consume 100x Life Fluid and Time Fluid. Wither eggs fabricate the Wither's core loot, including the Nether Star.\n\nRedstone control and automatic I/O are supported. Automation inserts only spawn eggs and matching fluids and extracts only from unlocked output slots.",
+    "sections": {
+      "JEI-与脚本重载": [
+        "JEI and script reloads",
+        "JEI previews read the server's current loot tables. After editing loot-table entries with LootJS, `/reload` resynchronizes the preview, including nested tables and removed entries.\n\nPreviews show entries that can be identified statically. Arbitrary callbacks or global loot modifiers that execute when loot is rolled cannot be fully represented by this preview."
+      ]
+    },
+    "summary": "Generate loot from reusable spawn egg templates."
+  },
+  "machines/life-extractor": {
+    "title": "Life Extractor",
+    "intro": "A Life Extractor converts a mob’s remaining health into Life Fluid. It leaves no drops or XP. If you need loot instead, use a [Bio Crusher](/machines/bio-crusher.html). Both tiers resist explosions.",
+    "sections": {
+      "变体": [
+        "Variants",
+        "| Machine | Upgrade Slots | Energy Capacity | Fluid Capacity |\n|---------|---------------|-----------------|----------------|\n| Advanced Life Extractor | 4 | 100,000 FE | 16,000 mB |\n| Extended Life Extractor | 8 | 200,000 FE | 16,000 mB |"
+      ],
+      "功能": [
+        "Features",
+        ""
+      ],
+      "生命流体生成": [
+        "Life Fluid Generation",
+        "- Kills mobs within the configured range\n- Produces [Life Fluid](/fluids/life.html) from current remaining health: 0.5 mB per HP by default after the global output multiplier\n- The server config `jdte.lifeExtractor.fluidPerHealth` controls the base amount (0.1 mB by default), and the machine applies a fixed 5x output multiplier\n- The first 100 HP yield the full amount. For each additional 100 HP, the yield per point falls by 10% of the previous rate. For example, the next 100 HP yield 0.45 mB each, then 0.405 mB each.\n- `jdte.lifeExtractor.highHealthLossPercent` controls this marginal loss. Piecewise calculation prevents total output from dropping at a band boundary\n- Targets are removed directly without normal death drops, experience, or loot events\n- Fractional output from entity health and upgrade multipliers accumulates in the machine until it reaches 1 mB"
+      ],
+      "低卡顿批处理": [
+        "Low-Lag Batch Processing",
+        "| Machine / Mode | Scan Interval | Maximum Batch | Theoretical Throughput |\n|----------------|---------------|---------------|------------------------|\n| Advanced Normal | 20 ticks | 4 | 4 entities/s |\n| Extended Normal | 20 ticks | 8 | 8 entities/s |\n| Advanced Overclock/Creative | 5 ticks | 8 | 32 entities/s |\n| Extended Overclock/Creative | 5 ticks | 16 | 64 entities/s |\n\nEach range query processes several targets at once. Overclock scanning is limited to four queries per second instead of scanning a large area every tick. Underclock uses the normal batch size with a 40-tick interval.\n- Fluid is stored in the internal tank and can be extracted with a bucket"
+      ],
+      "模式": [
+        "Modes",
+        "The Life Extractor supports 3 modes:\n\n- **Hostile**: Only attacks hostile mobs (default)\n- **Passive**: Only attacks passive mobs\n- **All**: Attacks all mobs\n\nWhen a Filter Upgrade is installed, the mode setting is ignored and the filter slots are used to select target entities instead."
+      ],
+      "范围": [
+        "Range",
+        "- Base radius: 5 blocks (X/Y/Z each)\n- Adjustable via the GUI\n- Range Upgrade increases the configurable maximum\n- Energy cost scales with the configured range"
+      ],
+      "升级效果": [
+        "Upgrade Effects",
+        "| Upgrade | Effect |\n|---------|--------|\n| Overclock | Processes a mob batch every 5 ticks, with 10% fluid loss |\n| Underclock | Fluid yield increased to 1.5x |\n| Creative | Uses the overclock batch rate, with no fluid loss or energy cost |\n| Range | Increases configurable range maximum |\n| Filter | Enables filter slots to select target entities by type |\n| Capacity | Increases FE and fluid capacity |"
+      ],
+      "能量": [
+        "Energy",
+        "- Base energy cost: 300 FE x range scale factor\n- Advanced Life Extractor: 100,000 FE capacity\n- Extended Life Extractor: 200,000 FE capacity"
+      ]
+    },
+    "summary": "Convert a mob’s remaining health into Life Fluid."
+  },
+  "machines/life-breeder": {
+    "title": "Life Breeder",
+    "intro": "The Life Breeder breeds animals or Villagers in its configured area and directly advances baby growth and adult breeding cooldowns. It uses each creature's native breeding path, never copies parent NBT, and does not repeat complete entity AI ticks.",
+    "sections": {
+      "快速使用": [
+        "Quick Start",
+        "1. Configure the work area and mode.\n2. Put breeding food for creatures in the area into the 2x2 input.\n3. Supply FE and Life Fluid, then select a `1-32x` speed.\n4. Existing item entities such as eggs are collected into the 4x2 output. Items that do not fit remain in the world."
+      ],
+      "模式": [
+        "Modes",
+        "| Mode | Behavior |\n|------|----------|\n| Breeding and Growth | Pairs creatures while advancing babies and adult cooldowns |\n| Breeding Only | Breeds only adults that can currently mate |\n| Growth Only | Advances growth and cooldowns without consuming feed to breed |\n\nA Villager pair needs 24 food points, such as six Bread or 24 Carrots, Potatoes, or Beetroot; mixed food works. No additional empty bed is required."
+      ],
+      "消耗与升级": [
+        "Costs and Upgrades",
+        "- Life Fluid follows the biological ticks actually skipped. Defaults charge 10 mB per 20 growth ticks and about 3000 mB per breeding pair.\n- Overclock completes the remaining baby age or adult cooldown for each processed creature and charges for the time actually skipped.\n- Creative includes Overclock and removes FE and Life Fluid costs.\n- Capacity, Fluid, Range, Filter, Overclock, and Creative Upgrades are supported, together with redstone control and absolute-side auto I/O.\n- Filter slots use spawn eggs: allowlist processes only listed types, denylist excludes them, and an empty filter allows every compatible creature."
+      ],
+      "兼容与限制": [
+        "Compatibility and Limits",
+        "- Modded creatures using Minecraft's standard `Animal` and `AgeableMob` breeding/growth APIs work automatically; their own sex, breed, and genetics rules remain authoritative.\n- Villagers use a dedicated public-API adapter. Fully custom entities outside the standard systems are not force-bred.\n- Only loaded chunks are queried, with separate budgets for scanning, pairing, growth, and item collection.\n- Breeding pauses at 64 creatures of one type by default to prevent unbounded growth. Costs and budgets are server-configurable."
+      ]
+    },
+    "summary": "Feed animals and speed up breeding and growth."
+  },
+  "machines/life-synthesis-vat": {
+    "title": "Life Synthesis Vat",
+    "intro": "Clear a **3×3×2** space before placing the vat. Feed it organic material from a greenhouse and nutrient fluid to grow tissue, then distill the tissue into Life Fluid.",
+    "sections": {
+      "快速使用": [
+        "Quick Start",
+        "1. Clear a complete 3×3×2 area and place the machine.\n2. The controller with the front viewport opens the main screen: insert culture media (wheat, carrots, meat, eggs, golden apples) and supply Water and FE.\n3. When the culture progress fills up, batches are distilled automatically: direct neighbors with fluid capability get priority, the rest goes into the internal Life Fluid tank.\n4. Attach pipes to any controller face or configure Auto I/O in the screen."
+      ],
+      "配方档位": [
+        "Recipe Tiers",
+        "| Tier | Culture media examples | Per batch | Nutrient | Time | Energy |\n|------|------------------------|-----------|----------|------|--------|\n| Plant | Wheat, beetroot, carrot, potato, melon slice, saplings, flowers, pumpkin/melon | 8 items (2 for pumpkin/melon) → 250 mB | 1000 mB Water | 200 ticks | 2000 FE |\n| Protein | Raw/cooked meat, eggs, fish, milk bucket, honey bottle | 4 items (1 for milk/honey) → 500 mB | 1000 mB Water | 400 ticks | 5000 FE |\n| Enriched | Golden apple, enchanted golden apple, nether star, wither skeleton skull, boss essences | 1 item → 1250 mB | 1000 mB Water | 800 ticks | 12000 FE |\n\n- Every batch consumes 1000 mB of Water (or the recipe's nutrient fluid).\n- While Time Fluid is available, each batch drains an extra 100 mB (configurable) and culture speed doubles.\n- Life Fluid and Life Apple items can never be used as media, preventing feedback loops."
+      ],
+      "核心参数": [
+        "Core Values",
+        "| Property | Value |\n|----------|-------|\n| Speed | 1–32x by default, 64x with Overclock or Creative and 640x with Ultimate Overclock. Time Fluid can double the rate again |\n| Energy capacity | 20,000,000 FE (configurable) |\n| Fluid tanks | Nutrient / Time / Life, 64,000 mB each by default (configurable) |\n| Pending (undistilled) queue | Up to 262,144 mB (configurable); production stops when full |\n| Settlement | Batched every 20 ticks, up to 1,024 batches per settlement |\n\nProgress is only reset when the recipe disappears (media swapped out or nutrient type no longer matches); missing FE, water, or Time Fluid only pauses production and never loses progress."
+      ],
+      "升级": [
+        "Upgrades",
+        "- Supports Capacity, Fluid, Overclock, Creative, Ultimate Capacity, Ultimate Overclock, AE Crafting Read and both tiers of AE Output.\n- Not supported: Range, Filter, Underclock, Precision, Fortune.\n- Creative removes FE and Time Fluid costs, but media and nutrient are still consumed."
+      ],
+      "输出策略": [
+        "Output Strategy",
+        "Distillation fills adjacent fluid handlers on the 3×3×2 boundary in \"most recently successful neighbor first\" order; whatever cannot be exported goes into the internal Life Fluid tank, which pipes or Auto I/O can extract."
+      ],
+      "放置与拆除": [
+        "Placement and Removal",
+        "Allow a 3×3×2 space for the Life Synthesis Vat. Place it once to assemble the entire structure. Right-click any part to open the interface. In Survival, breaking any part drops a single vat that retains its data."
+      ]
+    },
+    "summary": "Grow tissue and distill it into Life Fluid."
+  },
+  "machines/greenhouse": {
+    "title": "Greenhouse",
+    "intro": "Put a crop, flower or sapling in a planting slot. The Greenhouse keeps it as a template and spends FE and fluid to produce harvests. Most recipes use Time Fluid. The plants under the glass are a preview, so you can build indoors without clearing space for a farm.",
+    "sections": {
+      "快速使用": [
+        "Quick Start",
+        "1. Put up to four plant templates in the left slots. Templates are not consumed; stack size represents parallel plants.\n2. Supply FE and the recipe's required fluid (Time Fluid by default), then select a `1-32x` speed.\n3. Products enter the output store (all slots on one screen; locked tiers unlock with Capacity Upgrades) and can be sent through auto I/O or directly into adjacent inventories."
+      ],
+      "生产与容量": [
+        "Production and Capacity",
+        "| Property | Behavior |\n|----------|----------|\n| Base speed | 512 growth work per tick at 1x; settles in 20-tick batches by default |\n| Per harvest | 10 FE; recipe fluid cost divided by 100 and rounded up, minimum 1 mB |\n| Template stacks | Up to half the item's stack limit uses 1x fluid; larger stacks use 2x |\n| Outputs | 16 slots by default; each Capacity Upgrade adds 16, up to 64 |\n| Per-slot limit | 64 by default, then 2,048, 4,096 or 8,192 with one to three Capacity cards. Ultimate Capacity raises it to 6,400,000 |\n\nProduction pauses safely when outputs are blocked. Horizontally adjacent Greenhouses connect visually but keep separate inventories and upgrades."
+      ],
+      "植物兼容": [
+        "Plant Compatibility",
+        "Resolution order is: JDTE data recipe → dedicated Mystical Agriculture integration → Botany Pots → generic plant detection.\n\n- Built-in recipes cover common vanilla crops, Nether Wart, Cocoa Beans, and saplings.\n- Mystical Agriculture and Mystical Agradditions use the public Crop Registry and their mature crop drops.\n- Every loaded Botany Pots crop recipe is enumerated directly, including Spore Blossoms and plants added by mods or datapacks.\n- Other crops with an `age` property and common flowers, saplings, or mushrooms are detected when possible.\n- Modpacks can add `jdte:greenhouse` data recipes with explicit templates, products, and fluid costs.\n\nJEI shows the template, base costs, and preview products. Click the growing-bed progress area to open the category."
+      ],
+      "KubeJS可配置流体": [
+        "KubeJS: Configured Fluids",
+        "Use a `jdte:greenhouse` recipe to replace a plant's recipe. This same recipe format is used by the Greenhouse, Large Greenhouse, and the Greenhouse Matrix (from the standalone JDTE-Matrix mod).\n\n{{example0}}\n\n`fluid` is optional and defaults to `justdirethings:time_fluid_source`. `time_fluid` remains the amount consumed per harvest; it is not a fluid ID. A Greenhouse has one tank, so it never mixes fluids. After `/reload`, its previous fluid can still be extracted, but it powers only recipes that still require that fluid."
+      ],
+      "升级与自动化": [
+        "Upgrades and Automation",
+        "- Supports Capacity, Fluid, Overclock, Creative, Fortune, Ultimate Capacity and Ultimate Overclock.\n- Bind [crafting patterns](/items/crafting-pattern.html) on an anvil to choose recipes. Install one Essence Conversion card across all three tiers. Seed Conversion can turn Mystical Agriculture seeds into essences first.\n- Supports AE Crafting Read and either AE Output tier. Conversion runs before export. Incomplete batches stay in the machine.\n- Each of up to three Fortune Upgrades adds 10% to average final output.\n- Overclock and Creative each set production to 64x. Creative also waives resource costs. Ultimate Overclock sets production to 640x.\n- Auto I/O accepts templates and recipe-required fluid (Time Fluid by default) and exports products. High-volume output is grouped and pushed to adjacent inventories at the end of the tick."
+      ]
+    },
+    "summary": "Grow crops from reusable plant templates."
+  },
+  "machines/large-greenhouse": {
+    "title": "Large Greenhouse",
+    "intro": "The **3×3×2** Large Greenhouse assembles on placement. It runs {{LargeGreenhouse.INPUT_SLOTS}} independent template slots. The glass chamber displays the first nine plants. Slots 10–12 also produce crops. Templates are reusable and production requires FE and the recipe fluid.",
+    "sections": {
+      "快速使用": [
+        "Quick Start",
+        "1. Clear a complete 3×3×2 area and place the machine.\n2. Insert up to {{LargeGreenhouse.INPUT_SLOTS}} types of seeds, flowers or saplings. Stack size determines the number of parallel plants in each slot.\n3. Supply FE and the recipe's required fluid (Time Fluid by default), then select a speed from 1-32x.\n4. Attach pipes to any base-layer face or configure Auto I/O in the screen."
+      ],
+      "核心参数": [
+        "Core Values",
+        "| Property | Value |\n|----------|-------|\n| Speed | 1-32x; Overclock or Creative locks it to 64x / 640x with Ultimate Overclock |\n| Base cost | 10 FE per harvest; fluid depends on the plant recipe |\n| Large-structure bonus | Each lane runs at {{LargeGreenhouse.STRUCTURE_WORK_MULTIPLIER}}x production speed; batched recipe-fluid cost is divided by nine |\n| Output inventory | 16 slots by default; +16 per Capacity Upgrade, up to 64 |\n| Per-slot limit | 64 by default, then 2,048, 4,096 or 8,192 with one to three Capacity cards. Ultimate Capacity raises it to 6,400,000 |\n| Fortune | Up to three cards; each adds 10% long-run average output |\n\nEvery batch costs at least 1 mB, so very small or slow batches may not receive the full 9× fluid efficiency. Removing a Capacity Upgrade never deletes an oversized stack, but the slot cannot accept more until it falls below its current limit."
+      ],
+      "升级": [
+        "Upgrades",
+        "- Supports Capacity, Fluid, Overclock, Creative, Fortune, Ultimate Capacity and Ultimate Overclock.\n- Bind [crafting patterns](/items/crafting-pattern.html) on an anvil to choose recipes. Install one Essence Conversion card across all three tiers. Seed Conversion can turn Mystical Agriculture seeds into essences first.\n- Supports AE Crafting Read and either AE Output tier. Conversion runs before export. Incomplete batches stay in the machine.\n- Unsupported: Range, Filter, Underclock, and Precision."
+      ],
+      "植物与配方": [
+        "Plants and Recipes",
+        "- Includes common vanilla crops, saplings, flowers, and similar plants.\n- Automatically discovers Mystical Agriculture, Mystical Agradditions, and Botany Pots crops.\n- Generically recognizes mod crops with a mature age and preserves secondary mature-block drops.\n- Modpacks can add shared `jdte:greenhouse` data recipes.\n\nJEI shows the template, base FE, required recipe fluid, and preview outputs. Clicking the growing-bed progress area also opens the category."
+      ],
+      "KubeJS可配置流体": [
+        "KubeJS: Configured Fluids",
+        "Large Greenhouses use the shared `jdte:greenhouse` recipe format. For example, this custom carrot recipe consumes water rather than the default Time Fluid:\n\n{{example0}}\n\nOmit `fluid` to use `justdirethings:time_fluid_source`. `time_fluid` is still the per-harvest amount. The machine's one tank does not mix fluids; after `/reload`, old contents remain extractable but can operate only a recipe whose required fluid still matches."
+      ],
+      "自动化与加速": [
+        "Automation and Acceleration",
+        "Products go into internal storage first. The machine exports them in one batch at the end of each real server tick. If the destination fills up, production slows down. Extra ticks from Time Accelerators are combined to avoid repeated inventory transfers. For dynamic harvests such as Botany Pots, each greenhouse makes up to 128 calls per real tick by default. Any remaining work carries over."
+      ],
+      "放置与拆除": [
+        "Placement and Removal",
+        "Clear a 3×3×2 space. The controller occupies the center of the bottom front row. Connect items, recipe fluid and FE to any side of the base layer. Right-click any part to open the screen. Breaking any part in survival returns one Large Greenhouse with its data intact. Creative mode drops nothing."
+      ]
+    },
+    "summary": "Grow up to twelve sets of plants in one structure."
+  },
+  "machines/mineral-extractor": {
+    "title": "Mineral Extractor",
+    "intro": "The Mineral Extractor produces ore blocks using the ore distribution of a biome. It reads an index built when the server loads data packs, so it never needs to load or generate distant chunks.",
+    "sections": {
+      "第一次开机": [
+        "Starting the machine",
+        "Connect FE and insert a recorded [Mineral Survey](/items/mineral-survey.html), or leave the slot empty to use the local biome. At 20 TPS, the base rate is 64 batches per second. You only need fluids for bonus yields or acceleration.\n\nAt 20 TPS, the [Large Mineral Extractor](/machines/large-mineral-extractor.html) processes 256 batches per second at base speed. Both rates assume enough power and output space. Check the output store before increasing speed."
+      ],
+      "生产与资源": [
+        "Production and Resources",
+        "Base 1x production needs only FE; both fluids are optional. Without fortune fluid (Experience Fluid by default), yield stays normal. Without acceleration fluid (Time Fluid by default), production stays at base 1x. Creative upgrades and zero-cost fluid settings waive the corresponding costs. These rules apply to both extractor sizes.\n\n| Property | Default behavior |\n|----------|------------------|\n| Base processing | At 1x the standard machine gains 64 work points per tick. Each 20 points completes one batch |\n| Energy | 5,000 FE per batch; 10,000 FE per batch with JDT's Smelter Upgrade installed |\n| Smelting | Accepts at most one JDT Smelter Upgrade; ores with furnace recipes become their smelted results, while ores without recipes remain unchanged |\n| Fortune role fluid (default: JDT Experience Fluid) | Raises that batch's yield by 100%; its amount remains configured by `experienceFluidPerCycle` (25 mB by default) |\n| Acceleration role fluid (default: JDT Time Fluid) | Used only for accelerated batches; its amount remains configured by `timeFluidPerAcceleratedCycle` (5 mB by default), and the base 1x batch is free |\n| Speed | Up to 32x by default, 64x with Overclock or Creative, and 640x with Ultimate Overclock. Base production works without acceleration fluid |\n| Outputs | 16 slots by default; each Capacity Upgrade adds 16, up to 64 |\n| Per-slot limit | 64, then 2048/4096/8192 with one/two/three Capacity Upgrades |\n\nThe machine settles as much queued work as the current output space can hold and preserves the remainder. Completely full outputs, insufficient energy, no candidates, or stale surveys do not charge resources or spill items. High multipliers use weighted batch settlement whose cost scales with mineral types instead of executing each production cycle separately."
+      ],
+      "KubeJS-资源流体与重载": [
+        "KubeJS Resource Fluids and Reloads",
+        "The standard and Large Mineral Extractors share one fixed resource recipe: `jdte:mineral_extractor_resources`. A KubeJS replacement must remove and recreate that same ID and use the same custom recipe type:\n\n{{example0}}\n\n- `fortune_fluid` and `acceleration_fluid` must name different fluids.\n- Fluid amounts still come from the existing `experienceFluidPerCycle` and `timeFluidPerAcceleratedCycle` config keys; changing the recipe changes roles, not those costs.\n- Keep the fixed recipe ID. If it is absent, JDTE falls back to the old default fluids and writes a warning to the log.\n- `/reload` does not delete fluid already in a machine. The old role fluid can still be extracted, but it no longer produces; after the tank is emptied, the machine accepts the newly configured role fluid."
+      ],
+      "过滤与自动化": [
+        "Filtering and Automation",
+        "- Supports Capacity, Fluid, Filter, Overclock, Creative, Ultimate Overclock, Ultimate Capacity, AE Crafting Read, either AE Output tier and a single JDT Smelter Upgrade.\n- Smelting results are cached when the mineral source, filters, or upgrade state changes; settlements do not query recipes per cycle.\n- Allowlist and denylist entries match final ore blocks; remaining mineral weights are normalized again after filtering.\n- Auto I/O and pipes can supply Mineral Surveys, the two role fluids (default: JDT Experience Fluid and JDT Time Fluid), and FE, and extract products from the output store.\n- Modpacks can describe custom world-generation features through `data/<namespace>/jdte/mineral_sources/*.json` when automatic analysis cannot recognize them.\n\nRecord a different biome with a [Mineral Survey](/items/mineral-survey.html). Use a [Large Mineral Extractor](/machines/large-mineral-extractor.html) to combine several surveys."
+      ]
+    },
+    "summary": "Produce ores from biome data without mining chunks."
+  },
+  "machines/large-mineral-extractor": {
+    "title": "Large Mineral Extractor",
+    "intro": "Clear a 3×3×2 space and place the controller in the center of the bottom front row. Before placement, all 18 positions must be loaded, inside the world bounds, and replaceable except for the controller position.\n\n- It provides four Mineral Survey slots and merges candidates from every inserted survey. Weights for the same mineral are added together across surveys.\n- The machine uses its local biome only when all four survey slots are empty. Any inserted stale survey stops the entire machine.\n- Base work accumulation is 4× that of the standard Mineral Extractor; multiplier, resource, filtering, smelting, and output-store rules are otherwise shared.\n- Pipes can connect to the exposed faces of the controller or any structure part. Auto I/O only checks adjacent containers along the outer boundary.\n- In survival, breaking the controller or any structure part dismantles the whole machine and returns one Large Mineral Extractor.\n\nBase production at 1× needs only FE. Fortune fluid increases yields and acceleration fluid pays for extra batches only. See [Mineral Extractor](/machines/mineral-extractor.html) for costs and speed limits.",
+    "sections": {},
+    "summary": "Combine four surveys in a single production line."
+  },
+  "machines/bio-factory": {
+    "title": "Bio Factory",
+    "intro": "The Bio Factory uses a reusable spawn egg or Productive Bees cage as a specimen and converts materials, fluids, and FE into biological products. The displayed creature is client-only; no real entity is spawned or ticked.",
+    "sections": {
+      "快速使用": [
+        "Quick Start",
+        "1. Put a spawn egg or filled bee cage in the specimen slot.\n2. Follow JEI and place food, flowering inputs, or consumed materials in the three unordered material slots.\n3. Supply FE. Life Fluid raises yield, Time Fluid enables speed control, and culture fluid serves fluid-flowering recipes.\n4. Extract item products and product fluid through their separate outputs."
+      ],
+      "槽位与资源": [
+        "Slots and Resources",
+        "| Area | Purpose |\n|------|---------|\n| One specimen slot | Reusable spawn egg or bee cage |\n| Three material slots | Unordered; each recipe decides whether an input is consumed |\n| Eight output slots | Each Capacity Upgrade adds eight, up to 32 |\n| Life Fluid | Doubles cycle yield by default when sufficient |\n| Time Fluid | Enables `1-32x`; Overclock or Creative uses 64x / 640x with Ultimate Overclock |\n| Culture fluid | Built-in fluid recipes consume it by recipe amount; Productive Bees flowering fluid is a reusable catalyst and is not consumed |\n\nThe machine has a fixed 5x base work rate without increasing cycle costs. FE, fluids, and consumed materials are charged only when every product fits. It still runs at base yield and speed without Life or Time Fluid.\n\nEnough Life Fluid doubles the default yield (2×). All 16 wool colors have built-in recipes."
+      ],
+      "配方兼容": [
+        "Recipe Compatibility",
+        "- Built-in recipes cover common animal products, all wool colors, Honeycomb, Snowballs, Froglights, Goat Horns, Suspicious Stew, Cat gifts, Panda Slimeballs, and more.\n- Modpacks can add `jdte:bio_factory` recipes with up to three unordered inputs. `count: 0` is reusable; a positive count is consumed.\n- Productive Bees specimens use the loaded Advanced Beehive products, exact flowering item or fluid, environmental conditions, and Productivity gene.\n- Alpha, Beta, Gamma, and Omega Productivity Upgrades share a four-card limit; Omega can produce comb blocks.\n- JDTE's Life Fluid Bee flowers on an Advanced or Extended Life Extractor, and its comb centrifuges into Life Fluid plus Wax.\n\nJEI displays exact inputs, chance products, fluids, FE, and processing time."
+      ],
+      "升级与自动化": [
+        "Upgrades and Automation",
+        "- Supports Capacity, Fluid, Overclock, Creative, Ultimate Capacity, Ultimate Overclock, AE Crafting Read and both tiers of AE Output. Ultimate Capacity unlocks 32 item outputs with a limit of 6,400,000 per slot.\n- Built-in JDTE recipes accept up to four Looting Upgrades; dynamic Productive Bees recipes do not use Looting.\n- Creative includes Overclock and removes machine resource costs.\n- Auto I/O keeps all three input fluids separate from product fluid so input pipes cannot drain fluid products."
+      ]
+    },
+    "summary": "Produce resources from animal and bee specimens."
+  },
+  "machines/crystal-incubator": {
+    "title": "Crystal Incubator",
+    "intro": "The Crystal Incubator finds budding blocks inside its configured area, consumes Time Fluid and FE to accelerate their growth, and automatically collects mature clusters into nine internal output slots.",
+    "sections": {
+      "培育矿物母岩": [
+        "Grow ore clusters",
+        "Place a [Mineral Mother Rock](/goo/rockmarrow-goo.html) inside the work area with room for clusters to grow. Supply FE and Time Fluid for faster harvests."
+      ],
+      "运行参数": [
+        "Operating Parameters",
+        "| Property | Behavior |\n|----------|----------|\n| Rate | Adjustable from 1–512x by default, 1,024x with Overclock or Creative and 10,240x with Ultimate Overclock |\n| Base resources | Uses JDT Time Wand-equivalent Time Fluid and FE costs with configurable multipliers |\n| Output | Nine product slots; clusters remain intact when all drops cannot fit |\n| Auto I/O | Accepts Time Fluid and exports products through configured sides |\n| Scanning | Builds the budding cache in batches and visits only six neighboring positions |\n\nOrdinary budding blocks use AE2 Growth Accelerator-style random ticking: each equivalent accelerator calls the budding block's own `randomTick()` once every 10 ticks. By default, the 8x setting equals six AE2 Growth Accelerators and other rates scale proportionally. Calls accrue evenly and remain bounded by the per-tick operation budget to avoid concentrated work at high rates over large areas.\n\nGrowth stops without Time Fluid or FE. Creative follows the standard rule and removes the Incubator's own resource costs. For Just Dyna Things Echoing Budding, the Incubator reserves its current-tick operating cost and transfers the exact missing standard FE and Time Fluid into the target. The budding block still applies its own post-growth costs and configured probabilities."
+      ],
+      "采收升级": [
+        "Harvest Upgrades",
+        "| Upgrade | Limit | Harvest behavior |\n|---------|------:|------------------|\n| Fortune | 8 | Applies the matching vanilla Fortune level to the simulated harvesting tool |\n| Precision | 1 | Applies vanilla Silk Touch and lets the target loot table choose the drop |\n\nFortune and Precision cannot be installed together."
+      ],
+      "兼容范围": [
+        "Compatibility",
+        "- Common `c:budding_blocks` and `c:clusters` tags cover vanilla, JDT, AE2, Data Energistics, AE2 add-ons, and Just Dyna Things Echoing Budding.\n- Modpacks can add custom budding and mature blocks to `jdte:crystal_incubator_budding_blocks` and `jdte:crystal_incubator_harvestable_crystals`.\n\nBatched range scans and a budding-block cache limit server work to the six neighbors of known budding blocks. Clusters are left intact when all drops cannot fit."
+      ]
+    },
+    "summary": "Grow and harvest clusters on budding blocks and mother rocks."
+  },
+  "machines/charged-lightning-rod": {
+    "title": "Charged Lightning Rod",
+    "intro": "",
+    "sections": {
+      "放置与启动": [
+        "Placement",
+        "Supply FE and leave room for a lightning rod on top. Wait for a thunderstorm or install a [Thunderstorm Upgrade](/upgrades/thunderstorm-upgrade.html).\n\n::: warning Keep a safe distance\nReal lightning can hurt mobs and start fires, even with visual and sound effects turned off.\n:::\n\nYou can also place a vanilla lightning rod on top. A Thunderstorm Upgrade bypasses the weather check in other dimensions too.\n\nOnly a vanilla lightning rod or an empty block directly above the machine will work."
+      ],
+      "供电预算": [
+        "Power budget",
+        "| Mode | Frequency | FE per bolt |\n|---|---|---|\n| Normal | Once every 200 ticks | 10,000 FE |\n| Overclock | Up to 5 per tick | 40,000 FE |\n| Ultimate Overclock | Up to 50 per tick | 100,000 FE |\n\nChoose one overclock tier. Capacity and Ultimate Capacity increase the buffer. The screen has separate lightning visibility and sound switches. Bolts still affect entities near the strike, so keep the area clear.\n\nThe base buffer holds 10,000,000 FE. Full Ultimate Overclock needs 5,000,000 FE/t. Low power reduces the strike count. Only successfully spawned bolts cost FE. If entities cannot tick in the strike chunk, both generation and energy use pause. Existing bolts remain until entity ticking resumes. Hiding the flashes or muting the sound does not prevent damage or fire.\n\nThe bolts carry the natural weather tag used by AE2 Lightning Tech."
+      ]
+    },
+    "summary": "Generate real lightning strikes using FE."
+  },
+  "extended/extended-machines": {
+    "title": "Extended Advanced Machines",
+    "intro": "Extended advanced machines have 8 upgrade slots, with other functionality identical to the original T2 machines.\n\nThey can be crafted directly from the matching T2/previous-tier machine with Starprism Ingots, Celestigems, and functional parts.\n\nAn [Extended Upgrade](/extended/extended-upgrade.html) from an older world can still convert a compatible machine.",
+    "sections": {
+      "扩展煤炭发电器": [
+        "Extended Coal Generator",
+        "Retains JDT's solid-fuel generation behavior with eight upgrade slots. The Generator Upgrade consumes double fuel for triple energy production."
+      ],
+      "扩展燃液发电器": [
+        "Extended Fluid Generator",
+        "Retains JDT's fluid-fuel generation behavior with eight upgrade slots."
+      ],
+      "扩展经验存储器": [
+        "Extended Experience Holder",
+        "Collects experience in its area and supplies players according to the target-level and owner settings. Supports experience-fluid interaction."
+      ]
+    },
+    "summary": "Fit eight upgrade slots into familiar JDT machines."
+  },
+  "extended/extended-upgrade": {
+    "title": "Extended Upgrade",
+    "intro": "::: tip Crafting in survival\nAs of 1.0.0.0, the Extended Upgrade has no crafting recipe. Craft an [extended machine](/extended.html) from the previous tier, Starprism Ingots and the other ingredients in its recipe to get 8 upgrade slots. Existing cards still work.\n:::",
+    "sections": {
+      "使用方法": [
+        "Using an existing card",
+        "Use the card on a compatible machine to convert it in place. The advanced JDT machines listed below are tier 2 (T2).\n\n- The machine becomes its extended counterpart.\n- It keeps its inventory and settings.\n- The conversion consumes the card."
+      ],
+      "支持的机器": [
+        "In-place conversion",
+        "Item and Fluid Senders and Receivers, Glue Activators, Entity Accelerators and Bio Crushers require crafting instead.\n\n| Source | Machines supporting conversion |\n|---|---|\n| JDT advanced | Clicker, Block Breaker, Block Placer, Block Swapper, Dropper, Sensor, Fluid Collector and Fluid Placer |\n| Other JDT | Solid Fuel Generator, Fluid Generator and Experience Holder |\n| JDTE time | Advanced Time Accelerator and Time Freezer |\n| JDTE production | Advanced Fluid Stabilizer, Advanced Life Extractor, Advanced Infusion Machine, Advanced Gel Generator, Advanced Fluid Mixer and Advanced Bio Extractor |\n\nFor example, an existing card converts a placed Advanced Time Accelerator. Without a card, follow the extended recipe in [Time Accelerators](/time/time-accelerator.html).\n\nFor example, crafting an [Extended Entity Accelerator](/time/entity-accelerator.html#extended_entity_accelerator) also requires Celestigems, Starprism Ingots and a lead."
+      ]
+    },
+    "summary": "Convert a compatible machine in place using a legacy card."
+  },
+  "logistics/item-sender": {
+    "title": "Item Sender",
+    "intro": "Load the sender with items and select the inventories you want to fill. Use filters to keep each supply line dedicated to the right materials.",
+    "sections": {
+      "变体": [
+        "Variants",
+        "| Machine | Upgrade Slots | Send Amount | Requires FE |\n|---------|--------------|-------------|-------------|\n| Basic Item Sender | 4 | 64 | No |\n| Advanced Item Sender | 4 | 64 | Yes |\n| Extended Item Sender | 8 | 64 | Yes |"
+      ],
+      "功能": [
+        "Features",
+        "- Sends items from internal storage to containers within range\n- Supports redstone control, Range Upgrade, and Filter Upgrade\n- With an Overclock or Creative Upgrade and Auto Input enabled, items move directly from Auto Input containers to ranged targets, up to 10,000 items per operation by default, without using internal slot capacity\n- Speed controls and Underclock adjust the operation interval; batches are configurable"
+      ]
+    },
+    "summary": "Push items into nearby inventories."
+  },
+  "logistics/item-receiver": {
+    "title": "Item Receiver",
+    "intro": "Place the source inventories inside the work area. The receiver pulls matching items into its own inventory for you to collect or pipe out.",
+    "sections": {
+      "变体": [
+        "Variants",
+        "| Machine | Upgrade Slots | Receive Amount | Requires FE |\n|---------|--------------|----------------|-------------|\n| Basic Item Receiver | 4 | 64 | No |\n| Advanced Item Receiver | 4 | 64 | Yes |\n| Extended Item Receiver | 8 | 64 | Yes |"
+      ],
+      "功能": [
+        "Features",
+        "- Receives items from containers within range into internal storage\n- Supports redstone control, Range Upgrade, and Filter Upgrade\n- With an Overclock or Creative Upgrade and Auto Output enabled, items move directly from ranged sources to Auto Output containers, up to 10,000 items per operation by default, without using internal slot capacity\n- Speed controls and Underclock adjust the operation interval; batches are configurable"
+      ]
+    },
+    "summary": "Pull items from nearby inventories."
+  },
+  "logistics/fluid-sender": {
+    "title": "Fluid Sender",
+    "intro": "Pipe fluid into the sender and select the tanks you want to fill. To place source blocks in the world, use a Fluid Placer instead.",
+    "sections": {
+      "变体": [
+        "Variants",
+        "| Machine | Upgrade Slots | Send Amount | Requires FE |\n|---------|--------------|-------------|-------------|\n| Basic Fluid Sender | 4 | All available fluid | No |\n| Advanced Fluid Sender | 4 | All available fluid | Yes |\n| Extended Fluid Sender | 8 | All available fluid | Yes |"
+      ],
+      "功能": [
+        "Features",
+        "- Sends fluids from the internal tank to fluid containers within range\n- Distributes transfers across in-range containers in round-robin order so the nearest or front target cannot monopolize output\n- Supports redstone control, Range Upgrade, and Filter Upgrade\n- Unlimited batching is enabled by default and moves all available tank contents per operation; it can be disabled to use normal/overclock batch limits\n- With an Overclock or Creative Upgrade and Auto Input enabled, fluid moves directly from Auto Input containers to ranged targets without using internal tank capacity\n- Speed controls and Underclock adjust the operation interval, while Capacity Upgrades increase internal tank capacity"
+      ]
+    },
+    "summary": "Fill nearby tanks without placing fluid in the world."
+  },
+  "logistics/fluid-receiver": {
+    "title": "Fluid Receiver",
+    "intro": "Select the tanks you want to drain. The receiver collects their fluid in its own tank. Connect an output pipe to keep it running.",
+    "sections": {
+      "变体": [
+        "Variants",
+        "| Machine | Upgrade Slots | Receive Amount | Requires FE |\n|---------|--------------|----------------|-------------|\n| Basic Fluid Receiver | 4 | 20,000 mB | No |\n| Advanced Fluid Receiver | 4 | 20,000 mB | Yes |\n| Extended Fluid Receiver | 8 | 20,000 mB | Yes |"
+      ],
+      "功能": [
+        "Features",
+        "- Receives fluids from fluid containers within range into the internal tank\n- Supports redstone control, Range Upgrade, and Filter Upgrade\n- With an Overclock or Creative Upgrade and Auto Output enabled, fluid moves directly from ranged sources to Auto Output containers without using internal tank capacity\n- Speed controls and Underclock adjust the operation interval; normal and overclock batches are configurable"
+      ]
+    },
+    "summary": "Collect fluid from nearby tanks."
+  },
+  "logistics/item-collector": {
+    "title": "Advanced Item Collector",
+    "intro": "The Advanced Item Collector uses JDT's Item Collector model and machine interface and provides eight standard upgrade slots.\n\n| Property | Behavior |\n|----------|----------|\n| Collection point | Before world insertion, plus bounded existing-drop scans |\n| Destination | Adjacent inventory on the machine's facing side |\n| Internal buffer | None |\n| Supported upgrades | Range, Filter, AE Crafting Read, AE Output and Advanced AE Output |\n| Oversized threshold | 10,000,000 by default; configurable |\n\nNew drops use an event-driven path rather than an area scan. The server checks only collectors indexed for the drop's chunk, and matching drops created during one tick are aggregated into one insertion. Existing drops are handled by a separate bounded round-robin scan: at most one due collector is scanned per server tick, every collector waits at least 10 ticks by default, and one scan processes at most 256 item entities. All three limits are configurable.",
+    "sections": {
+      "使用方法": [
+        "Usage",
+        "1. Point the Advanced Item Collector at an inventory that exposes an item capability.\n2. Configure its X/Y/Z area, offsets, filter, and redstone mode in the machine interface.\n3. New and already existing drops inside the area are inserted into the adjacent inventory.\n4. If the inventory cannot accept the complete stack, only the accepted portion is collected and the remainder spawns normally.\n\nWhen a player breaks a container inside the configured area, any slot at or above the configured threshold (10,000,000 items by default) is transferred directly through item capabilities before drop entities are created. Every triggered slot must transfer completely; if the destination or filter cannot accept all of it, the break is cancelled and the player is notified. This protection is enabled by default and can be disabled or adjusted under `jdte.advancedItemCollector`.\n\nThe oversized threshold applies only to pre-break container protection. For an AE2 ME Interface or an ExtendedAE Extended/Oversize Interface, ordinary and oversized collection first simulates the normal item handler. If that handler cannot accept the complete stack, the collector checks `ME_STORAGE` once and performs one atomic long-count direct insertion when the network has enough capacity. If direct insertion cannot accept everything, normal partial insertion is used and the remainder stays in the world. This path is independent of item count and can be disabled with `meDirectTransferEnabled`.\n\nThere is no internal item buffer. Place a receiving inventory against the output face or link writable AE storage. [AE Crafting Read](/upgrades/ae-crafting-read-upgrade.html) restricts collection to active crafting jobs. Capacity, fluid, speed and Creative cards cannot be installed.\n\nAn AE Output Upgrade bound in a Wireless Access Point UI makes the collector send each collected stack straight to that network: when the network accepts the complete stack it is used first and no facing container is needed; when the network rejects the stack or accepts only part of it, collection falls back to the facing container and the existing ME direct-insertion path. Both output tiers behave the same here, and only one card of either tier can be installed."
+      ]
+    },
+    "summary": "Catch drops and route them into storage."
+  },
+  "logistics/energy-transmitter": {
+    "title": "Advanced Energy Transmitter",
+    "intro": "The Advanced Energy Transmitter supplies every FE receiver in its configured area and provides eight standard upgrade slots.\n\n| Property | Default behavior |\n|----------|------------------|\n| Internal capacity | 2,000,000,000 FE |\n| Initial area | One block above the transmitter (zero X/Y/Z radius and Y offset 1) |\n| Target refresh | Wait 20 ticks after a scan completes before starting the next one |\n| Scan budget | Inspect 512 block positions per server tick |\n| Target budget | Attempt at most 512 cached targets per operation |\n| Base transfer budget | 268,435,456 FE per operation; 8x while overclocked, capped by the integer limit |\n| Supported upgrades | Range, Filter, Capacity, Overclock, Creative, Ultimate Capacity, Ultimate Overclock, AE Crafting Read and Energy Overload |",
+    "sections": {
+      "工作方式": [
+        "Operation",
+        "Target discovery and energy delivery are separate stages. The area is scanned in fixed-size batches while the previous complete target cache remains active. A newly discovered target list replaces the old list only after the scan finishes. Enlarging the area therefore cannot cause a full-area scan in one tick, and refreshing does not interrupt delivery to existing targets.\n\nDelivery rotates through cached targets with a fair round-robin cursor. Full, invalid, and temporarily unavailable receivers still count toward the attempt budget, preventing large groups of bad targets from creating unbounded server work. The transmitter first tries the target side facing the transmitter, then checks the remaining sides. Other Advanced Energy Transmitters are excluded by default to prevent charging loops.\n\nFilters match the target block item. Changing allowlist, denylist, or NBT comparison settings immediately discards the old cache and begins a new scan. Area and machine-facing changes also rebuild the cache. Unloaded chunks are never force-loaded; targets become discoverable during a later refresh after their chunks load.\n\nThe initial target is the block directly above the transmitter (X/Y/Z radii 0, Y offset 1). With AE2 and Applied Flux, the transmitter uses one channel. An internal buffer of 0 FE can be normal because ME power is drawn on demand.\n\nWith Draconic Evolution installed, the transmitter uses `IFusionInjector` to supply fusion energy in batches. It sends only what the current fusion job needs. This does not increase the scan frequency or the number of targets attempted."
+      ],
+      "升级与界面": [
+        "Upgrades And Interface",
+        "- **Range** raises radius and offset limits.\n- **Filter** adds active filter slots.\n- **Capacity** expands the internal FE buffer.\n- **Overclock** shortens the interval between delivery operations and scales total transfer and ME extraction budgets by the configured multiplier.\n- **Creative** supplies energy without an internal FE reserve and includes Overclock behavior.\n\nEach operation simulates and aggregates real demand within the fixed target budget, batch-refills from the energy-item slot and available ME energy, then performs only one actual receive call per target. This does not increase area scan frequency or target attempts.\n\nWhen AE2 and Applied Flux are installed, a normal ME cable can connect to any transmitter side. The transmitter consumes one channel and uses the public ME storage API to pull FE from energy disks on demand. It performs at most one batched ME extraction per regular block-delivery operation and never scans disks or storage cells. ME extraction fails fast when the grid is unpowered, lacks a channel, or either mod is absent; regular FE input remains available. Both the GUI and Jade show the ME integration state. A zero internal buffer does not mean the transmitter is offline because ME energy can be supplied on demand.\n\nThe player button to the right of Match NBT binds the transmitter to the current operator. While the transmitter chunk is loaded and that player is online, it can prioritize FE equipment in the player's hotbar, hands, armor, and Curios accessory slots across any distance or dimension. Player charging does not consume block scan or target-attempt budgets and has separate limits for inspected items and receive calls per item. After the first binding, only the bound player or a creative administrator can remove it.\n\nThe particle button controls visible energy flow from the transmitter to successful block targets and does not affect delivery. Particle targets have a separate server-side budget.\n\nEnergy capacity, operation delay, refresh interval, scan and target budgets, total transfer budget, overclock multiplier, ME extraction budget, per-target throughput, player equipment/call limits, transmitter-loop exclusion, and particle defaults/budget are configurable under `jdte.advancedEnergyTransmitter`."
+      ]
+    },
+    "summary": "Charge machines and player equipment across dimensions."
+  },
+  "logistics/factory-packer": {
+    "title": "Factory Packer",
+    "intro": "The Factory Packer stores selected blocks, block entities, non-player entities, and scheduled ticks in a portable package and restores them elsewhere. Inventories, energy, fluids, and most modded state travel with their block entities.",
+    "sections": {
+      "打包": [
+        "Pack",
+        "1. Select an area with the range controls or Eclipse Alloy Wrench. The packer must remain outside it.\n2. Insert an empty Factory Package and press Start.\n3. Wait for scanning, persistence, permission checks, and bounded cutting to finish.\n4. The filled package shows its dimensions, block count, and root entity count."
+      ],
+      "放置": [
+        "Place",
+        "1. Hold the package to preview its real blocks. Use it on a block to anchor it; sneak-use to clear the anchor.\n2. Hold the area modifier key (Left Alt by default) and scroll to rotate in 90° steps.\n3. Make sure the entire destination is empty, insert the package into the destination packer, and start.\n4. The package is consumed only after blocks, entities, and scheduled ticks are restored successfully.\n\nAn unanchored package uses the packer's area origin. The package, area, rotation, and machine block are locked during an operation. Failures roll back, and safely persisted jobs resume after a server restart."
+      ],
+      "限制与安全": [
+        "Limits and Safety",
+        "- Blacklisted blocks, unloaded chunks, and selections above configured limits are rejected with useful block names and coordinates.\n- A Mekanism fission reactor must be selected completely. It is stopped before cutting and remains off after restoration until coolant and waste routes are checked.\n- Internal absolute positions, block facing, entity transforms, and JDT area offsets rotate with the structure.\n- Public move integrations cover AE2, Mekanism, Logistics Networks, and other known systems. Private state held only by unknown global managers cannot be guaranteed.\n- Players and cross-dimension chunk tickets are never packed."
+      ],
+      "范围与升级": [
+        "Range and Upgrades",
+        "| Property | Default |\n|----------|---------|\n| X/Y/Z radius | 10; Range Upgrades raise it to 20/40 |\n| Axis/volume limit | 128 blocks / 1,000,000 blocks |\n| Work budget | 512 entries per tick; Overclock or Creative uses 4x |\n\nRange, Capacity, Overclock, and Creative Upgrades are supported. Creative also removes FE costs. Compression and preview reads run on the I/O pool to avoid long server-tick stalls."
+      ]
+    },
+    "summary": "Move a factory with its inventories and machine settings."
+  },
+  "logistics/entity-suppressor": {
+    "title": "Entity Suppressor",
+    "intro": "The Entity Suppressor uses an Advanced Sensor-style interface and eight upgrade slots to control entities, dynamic block entity rendering, or particles in its configured area through event-driven indexes.",
+    "sections": {
+      "主要模式": [
+        "Modes",
+        "- **Suppress Entities** cancels matching entity ticks, stopping AI, movement, projectiles, and entity timers.\n- **Prevent Entity Spawns** rejects matching entities during spawn checks or before they join the level.\n- **Disable Particles** rejects particles on the client before they enter the particle engine.\n- **Disable Entity Rendering** skips rendering matching entities in the area without changing their ticks, collisions, or server behavior.\n- **Disable Block Entity Rendering** skips dynamic block entity renderers in the area for mods using the standard dispatcher while leaving ordinary baked block models visible.\n\nEntity modes support hostile mobs, passive mobs, all living entities, selected entity types, non-living entities, and all entity types. Put spawn eggs in filter slots to select entity types and choose allowlist or blacklist behavior. Particles and block entities have no entity type, so the target and list controls are unavailable in those two modes.\n\nPlayers and entities in vehicle/passenger relationships are always protected. Named, tamed, and boss entities are protected by default and can be configured. The machine supports Range, Filter, Capacity, and Creative Upgrades.\n\nSuppress Entities freezes matching ticks on both logical sides and prevents frozen item entities from being picked up. Prevent Entity Spawns can also remove already existing matches every 20 ticks through the `removeExistingEntities` option, which is disabled by default.\n\nRendering modes reduce client rendering cost only; they do not stop server-side entity, block entity, or mod-network updates. Disabling block entity rendering suppresses the complete dynamic renderer, so chests, sign text, or machines whose full model is dynamic may look incomplete. Entity Suppressors themselves always remain rendered."
+      ]
+    },
+    "summary": "Control spawning, entity updates and rendering."
+  },
+  "logistics/range-blocker": {
+    "title": "Range Blocker",
+    "intro": "The Range Blocker reuses the Advanced Sensor-style interface and eight upgrade slots. It handles its configured area through chunk-indexed entity events instead of scanning the complete area every machine tick.",
+    "sections": {
+      "主要模式": [
+        "Modes",
+        "- **Containment** keeps matching targets inside after they enter the configured area. Target modes cover hostile mobs, passive mobs, all living entities, selected entity types, non-living entities, and all entity types. The server and client correct only boundary crossings after the entity's own tick and preserve velocity on axes that did not cross the boundary. Players and vehicle chains are always protected; named, tamed, and boss protection is configurable. Non-player projectiles, including Wither Skulls, Dragon Fireballs, and most modded projectiles, match their owner's target category and are discarded before their next bounding box crosses the boundary; Non-living and All Types can also match projectiles directly. Player-fired projectiles remain unaffected.\n- **Demagnetization** applies the conventional remote-movement prevention flags to item entities in range. Player magnets cannot attract them, while machine collectors remain allowed. Flags owned by JDTE are removed after an item leaves the area or the machine stops.\n- **Silence** blocks positional sounds whose source is inside the configured area. Standard world sounds are cancelled on the server, sounds submitted directly by mods are rejected at the client sound engine, and a bounded rotating check stops loops that were already playing or move into the field. Relative sounds without a world position, including UI sounds and background music, remain unaffected.\n\nContainment shares the Entity Suppressor's category and list semantics and interprets spawn eggs in filter slots as entity-type filters. Demagnetization interprets regular items as exact item filters; its target button is disabled while the allowlist/blacklist button remains available. Both controls are disabled in Silence mode. An empty filter matches every target in the selected category.\n\nSimple Magnets and Sophisticated integrations use the `PreventRemoteMovement` and `AllowMachineRemoteMovement` flags. Mekanism's Magnetic Attraction Unit uses an optional narrow compatibility hook, enabled by default, that removes demagnetized items from its existing candidate list.\n\nProjectile containment, ownerless-projectile containment, and projectile explosion clipping are independently configurable and enabled by default. When a contained projectile explodes inside the field, blocks and entities outside the field are removed from that explosion's affected lists. These checks run only during projectile ticks or actual explosions and never scan the complete area.\n\nThe machine supports Range, Filter, Capacity, and Creative Upgrades. Containment defaults to 250 FE per active tick and Demagnetization to 1 FE per active tick. Silence continuously consumes 1 FE/tick while enabled so client-only sounds are also paid for. All three costs are independently configurable, and Creative removes the energy cost."
+      ]
+    },
+    "summary": "Contain entities or suppress magnets and sounds."
+  },
+  "logistics/creative-energy-cell": {
+    "title": "Creative Energy Cell",
+    "intro": "",
+    "sections": {
+      "生存获取": [
+        "Survival sources",
+        "Place an Advanced Energy Transmitter next to active [Dusktide Goo](/goo/rockmarrow-goo.html#dusktide_goo) for 720 ticks. Each attempt has a **0.1%** chance to produce a cell and consumes the transmitter even on failure.\n\nEach hidden chest in the [ruins](/ruins.html#宝箱) has a 5% chance to contain a Creative Upgrade and a 1% chance to contain a Creative Energy Cell. These rewards are mutually exclusive."
+      ],
+      "供电": [
+        "Power output",
+        "The Creative Energy Cell has unlimited FE and needs no energy input. Its energy bar stays full. It has no upgrade slots. Use the control panel to change the transfer mode. By default, the cell pushes up to 64,000 FE per side per tick to adjacent receivers on all six sides."
+      ],
+      "界面开关": [
+        "Screen toggles",
+        "- **Per-second transfer**: Every 20 ticks, the cell sends energy on all sides without its usual per-side cap. Each device still limits how much it accepts.\n- **Ignore transfer limit**: removes the 64,000 FE/t per-side limit so a single push can deliver up to the integer maximum.\n\nThe display shows the transfer mode. The FE/s reading totals the energy accepted across all sides in the last transfer cycle, even when the cell runs every tick."
+      ]
+    },
+    "summary": "Supply unlimited FE to all six adjacent blocks."
+  },
+  "items/eclipsealloy-wrench": {
+    "title": "Eclipse Alloy Wrench",
+    "intro": "The Eclipse Alloy Wrench is a multi-purpose tool for working with JDTE and JDT machines.",
+    "sections": {
+      "高级机器设置复制器": [
+        "Advanced Machine Settings Copier",
+        "The Advanced Machine Settings Copier inherits JDT's machine-settings copy and paste behavior and additionally saves and loads the six absolute-face auto-I/O settings of JDTE machines."
+      ],
+      "使用方法": [
+        "Usage",
+        ""
+      ],
+      "调节方向": [
+        "Rotate Machine",
+        "Right-click any JDTE or JDT machine to rotate it by 90 degrees."
+      ],
+      "拆下搬运": [
+        "Pickup Machine",
+        "Sneak + right-click a JDTE or JDT machine to pick it up as a block item, preserving stored items, energy, fluids, upgrades, and configuration.\n\nThe Eclipse Alloy Wrench is included in the conventional wrench tags. For blocks from AE2 and other mods that support standard wrench hooks, normal and sneak use are delegated to that mod for rotation or quick dismantling, including its own permission and data-preservation rules."
+      ],
+      "调节作用范围": [
+        "Adjust Machine Area",
+        "Hold the Eclipse Alloy Wrench, hold the **Wrench Area Modifier** key (default Left Alt, configurable in key bindings), and scroll the mouse wheel while looking at a JDTE or JDT machine with an adjustable area to increase or decrease the X/Y/Z range radius at the same time.\n\nWhen FTB Ultimine is installed, the scroll adjustment only applies to the active Ultimine selection while holding the Eclipse Alloy Wrench, holding the Wrench Area Modifier key, holding the Ultimine key, and having a valid selection. If the Ultimine key is not held, only the machine under the crosshair is adjusted."
+      ],
+      "框选作用范围": [
+        "Select an Area",
+        "Left-click a block with the Eclipse Alloy Wrench to set the first corner, then left-click another block to set the second corner; each corner plays a selection sound. The selection uses JDT's area preview effect and continuously shows its X/Y/Z dimensions below the crosshair. Once both corners are set, the selection is locked against choosing new corners. Look at one of its six faces, hold Ctrl, and scroll to move only that boundary inward or outward; no dimension can shrink below one block. Scroll direction reverses automatically while the player is inside the selection, matching Create's area-selection behavior.\n\nLeft-click adjustable-area machines to copy the exact selection into each one. Selections exceeding a machine's current radius or offset limits are rejected. Applying the selection does not clear it, allowing reuse across multiple machines; only Shift-left-click clears it and enables a new selection.\n\nWhile held in Creative mode, the Eclipse Alloy Wrench cannot break blocks, preventing corner targets from being removed instantly during selection."
+      ]
+    },
+    "summary": "Rotate, pick up and configure machines."
+  },
+  "items/ultimate-time-wand": {
+    "title": "Ultimate Time Wand",
+    "intro": "Right-click a target to speed it up for a limited time. The wand holds **800,000 mB of Time Fluid** and **10,000,000 FE** by default. Server settings control the storage limits, duration and cost.",
+    "sections": {
+      "模式与叠加": [
+        "Modes and stacking",
+        "Sneak-right-click air or a block to cycle through four modes:\n\n| Mode | Exponent added per use |\n|---|---:|\n| Normal | 1 |\n| 2x | 2 |\n| 4x | 4 |\n| Max | 10 |\n\nNormal right-click on a valid target creates a request; right-clicking a target with an existing request adds its exponent. By default, the effect is capped at **1024×**; when upgraded with the **Ultimate Overclock Upgrade**, the acceleration ceiling increases up to **32768×** (Max mode instantly selects the current ceiling). Reaching the cap does not consume resources. The wand accelerates JDT-approved tickable blocks and directly accelerates AE2 devices that expose the `IGridTickable` service."
+      ],
+      "强化升级": [
+        "Upgrades",
+        "The Ultimate Time Wand supports two dedicated upgrades that can be applied by right-clicking the upgrade onto the wand in the inventory, or through a crafting table or smithing table:\n\n- **Entity Acceleration Upgrade** (`jdte:entity_acceleration_upgrade`): Apply it in a smithing table with the upgrade as the template, the Ultimate Time Wand as the base, and a Time Fluid Catalyst as the addition, or right-click to install it directly. The wand can then accelerate living entities. Entity AI and navigation physics are suppressed during accelerated extra ticks to eliminate lag, while lifecycles, growth, breeding cooldowns, and status effect timers progress at full accelerated speed.\n- **[Ultimate Overclock Upgrade](/upgrades/ultimate-overclock-upgrade.html)** (`jdte:ultimate_overclock_upgrade`): Unlocks ultimate acceleration potential, raising the wand's maximum acceleration multiplier from 1024X (exponent 10) up to **32768X** (exponent 15)."
+      ],
+      "资源与服务端安全": [
+        "Resources and server safety",
+        "For each stack, the server validates the target and calculates resource costs before it writes the new request state. Insufficient Time Fluid or FE, an invalid target, a target already at the maximum multiplier, or a failed server commit never consumes resources.\n\nRequests execute only on the server and are bounded by the per-target batch limit. AE2 targets take the direct acceleration route and never also receive an ordinary block-entity or random-tick execution from the same request. Time accelerators themselves are excluded as targets to prevent recursive acceleration."
+      ]
+    },
+    "summary": "Accelerate a single target for a limited time."
+  },
+  "items/time-multitool": {
+    "title": "Time Multitool",
+    "intro": "The Time Multitool is based on the Eclipse Alloy Paxel. Without changing tool forms, it performs pickaxe, shovel, axe, and hoe work and accepts compatible original JDT tool upgrades.",
+    "sections": {
+      "能源与工具动作": [
+        "Power and tool actions",
+        "The tool stores **500,000 FE**. Breaking blocks and performing tool actions require enough FE for one break. With insufficient power, mining falls back to hand speed and actions such as tilling or stripping do not run.\n\nNormal right-click chooses the appropriate action for the target, such as tilling dirt or grass and stripping logs. Sneak-right-click a block to open JDT's tool ability settings."
+      ],
+      "点击与连续挖掘": [
+        "Clicks and continuous mining",
+        "Short attacks stay on the initial block. Hold attack for **250 ms** by default to continue onto additional blocks. Releasing the bound mouse button or keyboard key stops mining and resets the next click.\n\nAdjust `jdte.timeMultitool.continuousMiningHoldDelayMillis` in the client config `jdte/time-accelerator-local.toml`, accessible from the main menu. Use `200` or `300` to tune the delay, or `0` to allow continuous mining immediately. Explicitly enabled JDT area-mining abilities retain their normal behavior.\n\nThe tool is eligible for vanilla **Fortune** and **Silk Touch** enchanted books through the mining-loot tag. Their vanilla mutual exclusion still applies."
+      ],
+      "时间流体速度": [
+        "Time Fluid speed",
+        "The tool also stores **1000 B (1,000,000 mB) of Time Fluid**. Sneak-right-click air to cycle through six speed modes:\n\n| Mode | Time Fluid per successfully broken block |\n|---|---:|\n| 1x | 0 mB |\n| 2x | 2 mB |\n| 4x | 4 mB |\n| 16x | 16 mB |\n| 256x | 256 mB |\n| 1024x | 1024 mB |\n\nFor multi-block abilities such as Hammer or Tree Feller, the tool checks Time Fluid for the whole target batch before it starts. Insufficient fluid makes the entire batch fall back to 1x instead of accelerating the first block for free. FE is still checked through JDT's normal tool rules, and Time Fluid is settled only for blocks that were actually removed."
+      ]
+    },
+    "summary": "Mine, dig, chop and till with one powered tool."
+  },
+  "items/ultimate-portal-gun": {
+    "title": "Ultimate Portal Gun",
+    "intro": "The Ultimate Portal Gun retains the projectiles, FE cost, and normal destination rules of JDT's Advanced Portal Gun while expanding its fluid storage and destination management for long-term use.",
+    "sections": {
+      "储罐与消耗": [
+        "Tank and costs",
+        "The gun has one **1000 B (1,000,000 mB) Portal Fluid tank**. Right-click a Portal Fluid source to collect it. Firing also consumes the FE configured for JDT's Advanced Portal Gun. No projectile is created when either resource is insufficient.\n\nDestinations captured directly from the world continue to use JDT's distance and cross-dimensional pricing. Manually edited coordinate slots use fixed rules:\n\n- Same dimension: 25 mB per block, capped at 25,000 mB per shot.\n- Different dimension: a fixed 500 mB."
+      ],
+      "传送点菜单": [
+        "Destination menu",
+        "Hold the gun and press **V** to open its paged radial menu. Each page contains 12 slots, and more pages can be added, so there is no fixed destination limit.\n\nThe menu can select a destination, save the current position, clear a slot, or manually enter X/Y/Z coordinates and choose from the server's currently available dimensions. Normal left/right-click and sneaking portal controls remain consistent with the JDT portal gun."
+      ]
+    },
+    "summary": "Save destinations and travel between dimensions."
+  },
+  "items/big-fluid-tank": {
+    "title": "Big Fluid Tank",
+    "intro": "The Big Fluid Tank is a 1000 B version of JDT's Fluid Canister. It stores one fluid up to **1,000,000 mB**, works while held, and can also be equipped in the dedicated Curios `big_fluid_tank` slot.",
+    "sections": {
+      "世界交互": [
+        "World interaction",
+        "- Normal right-click on a fluid source: collect 1000 mB first; if collection is impossible, try placing the stored fluid.\n- Sneak-right-click a block: directly try to place 1000 mB.\n- Sneak-right-click air: cycle the automatic filling mode.\n\nThe tank can only contain one fluid type at a time and respects vanilla placement, container, and dimension rules."
+      ],
+      "自动填充模式": [
+        "Automatic filling modes",
+        "While the tank is in the player's inventory or Curios slot, it can feed its fluid into other compatible fluid items. Each inventory check transfers at most 100 mB to one item.\n\n- **None**: do not fill items automatically.\n- **JDT**: fill Just Dire Things items only.\n- **JDTE**: fill JDT Extras items only.\n- **All**: fill every item with a compatible fluid capability."
+      ]
+    },
+    "summary": "Carry fluid and refill equipment automatically."
+  },
+  "items/large-fuel-canister": {
+    "title": "Large Fuel Canister",
+    "intro": "The Large Fuel Canister expands the JDT fuel canister to a **40,000,000** fuel cap while preserving the same general handling pattern.\n\nCraft the original container with 4 Eclipse Alloy Ingots and 1 Time Fluid Catalyst. The upgrade preserves the original item data.",
+    "sections": {
+      "燃烧规则": [
+        "Burn rules",
+        "- Minimum single-use fuel consumption is scaled up by **10x**.\n- Burn speed multiplier is scaled up by **10x** from the base resolved fuel-canister value.\n- Both the normal JDT generator and the large pocket generator use that resolved large-canister multiplier."
+      ]
+    },
+    "summary": "Store up to 40 million units of fuel."
+  },
+  "items/large-pocket-generator": {
+    "title": "Large Pocket Generator",
+    "intro": "The Large Pocket Generator extends JDT's pocket generator with **4x** internal FE capacity while keeping its fuel slot, toggle state, and generation behavior.\n\nCraft the original container with 4 Eclipse Alloy Ingots and 1 Time Fluid Catalyst. The upgrade preserves the original item data.",
+    "sections": {
+      "特性": [
+        "Features",
+        "- Equips in the dedicated Curios `large_pocket_generator` slot.\n- Opens through its dedicated hotkey.\n- Continues charging compatible items in both inventory and Curios using JDT's existing charging behavior.\n- Uses the resolved large fuel canister burn multiplier when one is inserted as fuel."
+      ]
+    },
+    "summary": "Generate power on the go with four times the usual storage."
+  },
+  "items/large-potion-canister": {
+    "title": "Large Potion Canister",
+    "intro": "The Large Potion Canister is an expanded JDT potion canister with **4,000 mB** of storage.\n\nCraft the original container with 4 Eclipse Alloy Ingots and 1 Time Fluid Catalyst. The upgrade preserves the original item data.",
+    "sections": {
+      "批量灌装规则": [
+        "Batch filling rules",
+        "- Each fill requires **4 matching potions**.\n- A successful batch adds **1,000 mB**.\n- With only 3 bottles or a mix of potions, the machine leaves the inputs untouched."
+      ]
+    },
+    "summary": "Carry up to four buckets of potion."
+  },
+  "items/mineral-survey": {
+    "title": "Mineral Survey",
+    "intro": "1. Hold a blank Mineral Survey and right-click in a target biome to record its mineral distribution.\n2. Right-click a recorded survey to inspect minerals, estimated probabilities, heights, vein sizes, and recognition confidence.\n3. Insert it into the left machine slot to use its recorded biome. Without a recorded survey, the machine uses its current biome.\n\nA data-pack reload that changes the mineral index makes old surveys stale and stops production. Record the target biome again so changed generation settings cannot continue using outdated weights.",
+    "sections": {},
+    "summary": "Record a biome’s ore distribution for a Mineral Extractor."
+  },
+  "items/crafting-pattern": {
+    "title": "Crafting Pattern",
+    "intro": "Right-click a Crafting Pattern to open its **3×3 ingredient grid and result preview**. Click a ghost slot with a carried ingredient, or shift-click an inventory item, to copy a sample. Shift-click a ghost slot to clear it. Samples are not consumed and preview results cannot be taken.\n\nThe screen indicates recipe validity. **Save Recipe** validates the current ordinary crafting-table recipe on the server before writing the pattern. **Clear Pattern** removes the stored recipe.",
+    "sections": {
+      "在铁砧中绑定": [
+        "Binding in an anvil",
+        "Place **one Essence Conversion Upgrade** on the left and **one recorded Crafting Pattern** on the right. Binding consumes the pattern and **one experience level**. Duplicate recipes, invalid patterns and full cards produce no result.\n\n- Normal Essence Conversion Upgrade: **one pattern**.\n- Advanced Essence Conversion Upgrade: **three patterns**.\n- Ultimate Essence Conversion Upgrade: **2,147,483,647 patterns**.\n- All three tiers share the **one card per machine** limit and support the Greenhouse and Large Greenhouse.\n\nSmith a **Celestigem Template + normal Essence Conversion Upgrade + Celestigem** to obtain the advanced card. Existing bound patterns are retained.\n\nSmith an **Eclipse Alloy Template + Advanced Essence Conversion Upgrade + Time Crystal** to obtain the ultimate card. Existing bound patterns are retained."
+      ],
+      "合成和输出": [
+        "Crafting and export",
+        "Recipes sharing ingredients run round-robin by craft count; independent ingredient groups craft separately. Rotation persists with the machine. Other essences retain unambiguous essence-only conversion. Ingredients match the recorded items and components; all ingredients must be present in the output buffer. Crafting respects input/output counts and crafting remainders. Insufficient output space leaves inputs untouched.\n\nConversion runs before every AE export. Incomplete ingredient batches remain buffered for later harvests; completed products export normally. Recipes are revalidated after reload and invalid patterns stop crafting.\n\nItem tooltips list pattern counts, ingredients and results. Jade shows installed cards, pattern counts, each result and its recipe validity.\n\nRemove the conversion card to withdraw reserved ingredients manually."
+      ]
+    },
+    "summary": "Save a crafting recipe and bind it to an upgrade at an anvil."
+  },
+  "items/time-fluid-catalyst": {
+    "title": "Time Fluid Catalyst",
+    "intro": "Use the catalyst on a water source to make JDT Time Fluid, or place it in the catalyst slot of a Fluid Stabilizer. For production inside a machine, supply water and the catalyst to a [Fluid Mixer](/machines/fluid-mixer.html).",
+    "sections": {},
+    "summary": "Turn water into Time Fluid."
+  },
+  "items/life-apple": {
+    "title": "Life Apple",
+    "intro": "Use an [Infusion Machine](/machines/infusion-machine.html) to infuse 1 apple with 1,000 mB of Life Fluid and 500 FE.",
+    "sections": {
+      "成长规则": [
+        "Permanent bonuses",
+        "Life Apples immediately heal 20 health and permanently strengthen the player with no consumption cap. Progress survives death, relogging, and dimension changes.\n\n| Condition | Maximum Health | Armor | Armor Toughness |\n|-----------|----------------|-------|-----------------|\n| Each apple | +0.01% | +0.01 | +0.01 |\n| Every 10 | — | Extra +0.05 | Extra +0.05 |\n| Every 50 | Extra +0.1% | — | — |\n| Every 100 | Extra +0.2% | — | — |\n| Every 1000 | Extra +100% | — | — |\n\nAll milestones repeat at every multiple, so 2000 apples grant the 1000-apple reward twice.\n\n| Apples | Max health | Armor | Toughness |\n|---|---|---|---|\n| 670 | +9.2% | +10.05 | +10.05 |\n| 1000 | +114% | +15 | +15 |\n| 6670 | +693.2% | +100.05 | +100.05 |\n\n| Apples | Life Fluid | Energy |\n|---|---|---|\n| 670 | 670 B | 335,000 FE |\n| 1000 | 1000 B | 500,000 FE |\n| 6670 | 6670 B | 3,335,000 FE |"
+      ]
+    },
+    "summary": "Gain permanent health and armor bonuses."
+  },
+  "items/life-fluid-bucket": {
+    "title": "Life Fluid Bucket",
+    "intro": "",
+    "sections": {
+      "获取与使用": [
+        "Filling a bucket",
+        "Click a tank with an empty bucket to take 1,000 mB of [Life Fluid](/fluids/life.html). Use a [Life Extractor](/machines/life-extractor.html) or [Life Synthesis Vat](/machines/life-synthesis-vat.html) for a steady supply.\n\nAn [Infusion Machine](/machines/infusion-machine.html) uses one bucket per Life Apple. A [Loot Fabricator](/machines/loot-fabricator.html) also needs Time Fluid and FE. [Life Goo](/goo/bio-mother-rock.html) consumption depends on the mob’s base attributes. A [Clone Chamber](/items/player-clone-module.html#培育和维生) takes 1 bucket for a normal body and 2 for an advanced one."
+      ]
+    },
+    "summary": "Move Life Fluid between tanks by hand."
+  },
+  "items/boss-essences": {
+    "title": "BOSS Essences",
+    "intro": "BOSS essences are unique items obtained by killing BOSS mobs with a Bio Crusher.",
+    "sections": {
+      "精华类型": [
+        "Essence Types",
+        ""
+      ],
+      "凋灵精华": [
+        "Wither Essence",
+        "Has a 5% base chance to drop when a Wither is killed by a Bio Crusher. Looting Upgrades can increase the amount after a successful roll, but do not increase the 5% trigger chance."
+      ],
+      "末影龙精华": [
+        "Ender Dragon Essence",
+        "Has a 10% base chance to drop when an Ender Dragon is killed by a Bio Crusher. Looting Upgrades can increase the amount after a successful roll, but do not increase the 10% trigger chance."
+      ],
+      "远古守卫者精华": [
+        "Elder Guardian Essence",
+        "Obtained when a Bio Crusher kills an Elder Guardian. Looting Upgrades may increase the essence amount."
+      ],
+      "获取方式": [
+        "Acquisition",
+        "To obtain BOSS essences:\n\n1. Build a Bio Crusher (Advanced or Extended)\n2. Place it near a BOSS mob\n3. The Bio Crusher will kill the BOSS and generate the corresponding essence\n\nNote: The Bio Crusher must be powerful enough to kill BOSS mobs. It is recommended to use the Sharpness Upgrade to increase damage."
+      ],
+      "合成用途": [
+        "Crafting Uses",
+        "BOSS essences can be used to craft advanced items and machines, serving as important late-game materials.\n\n- Wither Essence: Infuse with 64,000 mB of Life Fluid and 100,000 FE to create a Wither Spawn Egg\n- Ender Dragon Essence: Infuse with 64,000 mB of Life Fluid and 100,000 FE to create an Ender Dragon Spawn Egg\n- Elder Guardian Essence: Infuse with 64,000 mB of Life Fluid and 100,000 FE to create an Elder Guardian Spawn Egg"
+      ]
+    },
+    "summary": "Collect rare drops from bosses with a Bio Crusher."
+  },
+  "items/spawn-eggs": {
+    "title": "Boss Spawn Eggs",
+    "intro": "",
+    "sections": {
+      "首领刷怪蛋": [
+        "Boss spawn eggs",
+        "Use an [Infusion Machine](/machines/infusion-machine.html) to infuse a [Wither or Ender Dragon Essence](/items/boss-essences.html) with 64 B of Life Fluid and 100,000 FE. Reuse the egg as a [Loot Fabricator](/machines/loot-fabricator.html) template."
+      ],
+      "通用配方": [
+        "Universal Spawn Egg Infusion",
+        "The machine automatically discovers registered spawn eggs and entity loot tables from Minecraft and other mods. Infusing one full stack of a stackable mob drop with 64,000 mB (64 B) of Life Fluid and 100,000 FE creates the matching mob's spawn egg.\n\n- The input count is the item's own maximum stack size, usually 64\n- A recipe is available only when the drop uniquely identifies one spawn egg; shared drops are not guessed\n- The tank must hold at least 64,000 mB, requiring at least three combined Capacity or Fluid Upgrade doublings\n- Overclock, Underclock, and Creative Upgrades still modify or remove the 100,000 FE base cost\n- JEI lists recipes discovered from the current resource packs, data packs, and loaded mods"
+      ]
+    },
+    "summary": "Infuse boss essences to make reusable loot templates."
+  },
+  "items/repair-talisman": {
+    "title": "Repair Talisman",
+    "intro": "",
+    "sections": {
+      "随身修复": [
+        "Repair on the go",
+        "The Repair Talisman works from anywhere in your inventory: as long as it sits in the main inventory, the armor slots, or the offhand, every damaged tool, weapon, and piece of armor on the player is continuously repaired — 5 durability per item per cycle by default (a cycle every 4 ticks, which is 25 durability per second, far faster than the Equivalent Exchange repair talisman). Repairs consume FE: every durability point costs 10,000 FE by default, drawn in slot order from charged energy items in the inventory (batteries, portable generators, and the like). When the available energy runs dry, repairs simply pause — nothing is ever repaired on credit. A fully charged Pocket Generator or large energy cell keeps the talisman running for a long time.\n\nEverything is configurable under `jdte.repairTalisman`: `amountPerCycle` controls the durability repaired per item per cycle, `cycleInterval` the interval in ticks (0 disables the talisman), and `energyPerDurability` the FE cost per durability point (0 makes repairs free). Items with the Unbreakable component are left untouched.\n\nThe talisman carries an enchant glint so it is easy to spot in the inventory.\n\nRestoring 5 durability to one item costs 50,000 FE at the default rate."
+      ]
+    },
+    "summary": "Repair damaged gear with energy from your inventory."
+  },
+  "items/factory-package": {
+    "title": "Factory Package",
+    "intro": "",
+    "sections": {
+      "从选区到包裹": [
+        "Packing",
+        "Insert an empty package in a [Factory Packer](/logistics/factory-packer.html) outside the selection. Start the job and wait for it to finish. The package refers to data in this world."
+      ],
+      "恢复工厂": [
+        "Unpacking",
+        "Right-click to set the target. Hold Left Alt and scroll to rotate in 90° steps. Clear the destination, place the package in the receiving machine and start it."
+      ]
+    },
+    "summary": "Preview and place a packed factory."
+  },
+  "items/guide": {
+    "title": "Goo Field Notes",
+    "intro": "",
+    "sections": {
+      "查一台机器": [
+        "Look up an item",
+        "Craft Goo Field Notes with a book and a slimeball. Hover over an item and hold H, or sneak and right-click a machine with the journal.\n\nOpen the book to search articles, preview recipes, bookmark pages and take notes. Hold H until the progress bar fills when hovering over an item. In the world, press H to inspect the targeted block. If it has no entry, the journal checks your main hand and then your offhand. You can rebind the key in Controls."
+      ],
+      "跟着演示做一次": [
+        "Follow a demonstration",
+        "Start with the [Rockmarrow Goo](/goo/rockmarrow-goo.html) demonstration. Leave a face of the mother rock exposed and mine only the mature cluster to keep harvesting.\n\nInteractive lessons ask for confirmation before moving you to a temporary training dimension. Follow the demonstration or take over with the practice inventory. Press F8 to restore your original position and inventory."
+      ]
+    },
+    "summary": "Look up recipes and machine instructions in game."
+  },
+  "goo/rockmarrow-goo": {
+    "title": "Rockmarrow Goo",
+    "intro": "",
+    "sections": {
+      "第一次催化": [
+        "Wake the goo",
+        "Placed goo starts dormant. Right-click it with sugar or rotten flesh, or supply food automatically with a [Glue Activator](/machines/glue-activator.html). The goo spreads over neighboring materials as it catalyzes them. JDT's settings determine whether it goes dormant after each completed conversion.\n\nPlace Rockmarrow Goo next to a Ferricore Block. After about 20 seconds, the block becomes a Raw Rockvein Iron Cluster. Use a stone pickaxe or better to collect 3–4 pieces of raw Rockvein Iron and smelt each piece into an ingot. The Basic Item Sender uses Rockvein Iron."
+      ],
+      "选择原料": [
+        "Higher Tiers",
+        "- **Rockmarrow Goo** feeds on sugar or rotten flesh. Use a Ferricore Block for the alloy cluster, or coal, copper or iron ore for mineral mother rocks.\n- **Embercalyx Goo** feeds on nether wart or blaze powder. It turns Blazegold Blocks into Raw Ashbloom Gold Clusters and accepts gold, redstone, lapis, and nether quartz ores. Ashbloom Gold Ingots go into the Advanced Item Sender.\n- **Starpendant Goo** feeds on chorus fruit or ender pearls. It turns Celestigem Blocks into Raw Starprism Clusters and accepts diamond and emerald ores. Starprism Ingots go into the Extended Item Sender.\n- **Dusktide Goo** feeds on sculk or sculk catalysts. It turns Eclipse Alloy Blocks into Raw Tide-Etched Alloy Clusters and accepts ancient debris. Tide-Etched Alloy Ingots go into the Ultimate Capacity Upgrade.\n\nMine each fixed cluster for 3–4 raw minerals, or use Silk Touch to collect the cluster. Smelt each raw mineral into one ingot. Mine the three higher-tier clusters with an iron pickaxe or better. Higher tiers can process lower-tier ores. Each JDT storage block requires its matching tier of goo.\n\nDusktide Goo also recognizes common ore tags and ores in supported modded world-generation features, including Mekanism's osmium ore. The clusters retain the source ore's tool requirements. A data pack can declare a source with a `jdte:gel_catalysis` recipe, including its minimum `tier` and optional fixed `harvest`. The `jdte:excluded_mineral_samples` block tag disables automatic detection for selected blocks.\n\nEmbercalyx Goo also accepts Nether Gold Ore. Higher tiers can process lower-tier ores, but alloy [clusters](/goo/alloys.html) and [goo soils](/goo/soil.html) require a matching tier. Place lower-tier mineral goo next to active higher-tier goo to convert it to the higher tier."
+      ],
+      "重复采矿": [
+        "Growing a Mineral Mother Rock",
+        "Place regular or deepslate coal, copper, or iron ore beside the goo to turn it into a Mineral Mother Rock. Leave a face open to air for a crystal to grow there. Coal, copper, and iron have distinct colors, and mature clusters have the shape of JDT raw ore clusters.\n\nMature clusters use the original ore's drops, including Fortune and Silk Touch. Harvested clusters grow back, and a Mother Rock keeps its sample when mined and placed again. A [Crystal Incubator](/machines/crystal-incubator.html) can accelerate growth and harvest mature clusters."
+      ],
+      "自动化与稀有产物": [
+        "Automate harvesting",
+        "Use a Crystal Incubator to grow and harvest clusters. Keep the host block in place.\n\nAn Extended [Gel Generator](/machines/gel-generator.html) can process all four tiers, mother rocks and raw materials.\n\n::: danger Empty the machine first\nThese two conversions only work in the world. Remove inventory contents and upgrade cards before placing a machine beside active Dusktide Goo. An Extended Time Accelerator has a 1% chance to become a [Creative Upgrade](/upgrades/creative-upgrade.html). An Advanced Energy Transmitter has a 0.1% chance to become a [Creative Energy Cell](/logistics/creative-energy-cell.html). Both consume the machine on failure. Hidden chests in the [ruins](/ruins.html) offer another route.\n:::\n\nFor fuel instead of ore, use [coal blocks](/goo/catalyzed-coal.html)."
+      ]
+    },
+    "summary": "Grow renewable ore clusters with four tiers of goo."
+  },
+  "goo/alloys": {
+    "title": "Goo Alloys",
+    "intro": "Place the material block beside the matching [mineral goo](/goo/rockmarrow-goo.html) and feed the goo. At 20 TPS the following conversions produce clusters.\n\n| Goo and input block | Time | Smelted ingot | Example use |\n|---|---:|---|---|\n| Rockmarrow + Ferricore | 20 seconds | Rockvein Iron | [Basic Fluid Stabilizer](/machines/fluid-stabilizer.html) |\n| Embercalyx + Blazegold | 26 seconds | Ashbloom Gold | [Greenhouse](/machines/greenhouse.html), Basic Time Accelerator |\n| Starpendant + Celestigem | 31 seconds | Starprism | [Advanced Time Accelerator](/time/time-accelerator.html), Large Greenhouse |\n| Dusktide + Eclipse Alloy | 36 seconds | Tide-Etched Alloy | [Ultimate Overclock Upgrade](/upgrades/ultimate-overclock-upgrade.html), Player Clone Module |\n\nUse a stone pickaxe or better for Rockvein Iron and an iron pickaxe or better for the other tiers. A cluster normally drops 3–4 raw minerals. Silk Touch preserves the cluster. Smelt each raw mineral into one ingot in a furnace or blast furnace. Craft nine matching ingots into a block or unpack it to recover all nine.",
+    "sections": {
+      "从矿簇到机器": [
+        "From cluster to ingot",
+        "Rockvein Iron makes basic item and fluid endpoints, Goo Activators, Capacity Upgrades and Upgrade Storage. The basic fluid receiver has a hopper at the top. Ashbloom Gold is used by advanced endpoints, the Crystal Incubator, Greenhouse and Life Breeder. Build the Greenhouse from the incubator, and the breeder before large biological machines.\n\nUse Starprism Ingots for the Advanced Time Accelerator, Advanced Energy Transmitter and Large Greenhouse. Save Tide-Etched Alloy Ingots for the Large Mineral Extractor and the Ultimate Overclock, Ultimate Capacity, Ultimate Mixing Parallel and Energy Overload upgrades.\n\nGrowth follows budding amethyst: one chance in five per random tick, one random face and four stages. Higher mineral goo converts any lower mineral goo to its own tier. The Extended Gel Generator accepts all four mineral goos to make imprinted rocks, raw minerals and upgraded goo.\n\nCraft nine matching ingots into a block. Place the block in a crafting grid to recover all nine ingots."
+      ]
+    },
+    "summary": "Convert JDT storage blocks into raw clusters and smelt the drops."
+  },
+  "goo/soil": {
+    "title": "Goo Soil",
+    "intro": "",
+    "sections": {
+      "催化耕地": [
+        "Goo soil",
+        "Place JDT Goo Soil next to active [mineral goo](/goo/rockmarrow-goo.html) of the same tier. Conversion takes about 10, 13, 16 or 20 seconds for tiers 1 through 4, respectively. All four soils stay hydrated without water and resist trampling.\n\n| Goo | Stages per soil random tick |\n|---|---|\n| Rockmarrow | 2 |\n| Embercalyx | 4 |\n| Starpendant | 8 |\n| Dusktide | 16 |\n\nEach soil random tick advances ordinary crops by the listed stages. Wheat takes seven stages to mature. Starting with a fresh seed, Dusktide can harvest twice and advance the next planting to stage two in one pulse.\n\nPlaced soil automatically harvests and reserves a seed from the drops for replanting. Sneak and right-click the side with an empty hand to toggle harvesting on that block. With harvesting off, mature crops stay in place. Newly generated JDTE soils in ruin plots start in this mode.\n\nNether wart and sweet berries also advance by age. Cane, cactus and bamboo keep their bottom section. Leave space beside melon and pumpkin stems for fruit. Only the attached fruit is picked. Special plants follow their own growth rules."
+      ],
+      "整片田地共用容器": [
+        "Shared storage",
+        "Put a chest, barrel or another inventory beside or directly below any soil block. Its input face must point toward the soil. A single container can serve the entire field without binding or a hopper under each crop.\n\nMix all four JDTE tiers freely. Connected faces carry produce around corners and through branches, even across blocks with harvesting off. Diagonals, vanilla farmland and JDT soil do not bridge fields. Across chunk boundaries, the entire route must stay loaded.\n\nIf an inventory fills up or rejects an item, the field tries the other inventories. Anything left drops at the harvest site."
+      ]
+    },
+    "summary": "Harvest a connected field into a shared chest."
+  },
+  "goo/catalyzed-coal": {
+    "title": "Catalyzed Coal",
+    "intro": "",
+    "sections": {
+      "原料与产量": [
+        "Fuel tiers",
+        "Feed the goo and place a fuel block against it. Mining the resulting cluster yields 3–4 pieces of fuel directly. Silk Touch preserves the cluster. An Extended Gel Generator produces three pieces per block before Fortune upgrades.\n\n- Rockmarrow Goo + Primal Coal Block → Flintvein Coal\n- Embercalyx Goo + Blaze Ember Block or Flintvein Coal Block → Scarlet Ember\n- Starpendant Goo + Voidflame Coal Block or Scarlet Ember Block → Starcrown Coal\n- Dusktide Goo + Eclipse Ember Block or Starcrown Coal Block → Dusk Eclipse Ember\n\nPack nine pieces into a block or unpack it into nine pieces. Burning the block provides ten pieces worth of heat. One piece smelts 72, 216, 648 or 1944 items in a furnace. JDT solid fuel generators use the matching 2×, 4×, 8× or 16× burn speed.\n\nFor liquid fuels, see [fuel refining](/fluids/fuel.html)."
+      ]
+    },
+    "summary": "Turn coal into higher tiers of solid fuel."
+  },
+  "goo/fuel": {
+    "title": "Fuel Buckets",
+    "intro": "",
+    "sections": {
+      "使用方法": [
+        "Refining fuel",
+        "Drop one piece of fuel into a source block to make one bucket of [unrefined fuel](/fluids/fuel.html). Feed the matching goo beside the source or let its liquid form touch the source. The refined fuel powers JDT fluid generators and Extended Fluid Generators.\n\n- Flintvein Coal + Polymorphic Fluid → Rockmarrow Goo → Flintvein Fuel (450 FE/mB)\n- Scarlet Ember + Flintvein or Blaze Ember Fuel → Embercalyx Goo → Scarlet Fuel (1,350 FE/mB)\n- Starcrown Coal + Scarlet or Voidflame Fuel → Starpendant Goo → Starcrown Fuel (4,050 FE/mB)\n- Dusk Eclipse Ember + Starcrown or Eclipse Ember Fuel → Dusktide Goo → Dusk Eclipse Fuel (12,150 FE/mB)\n\nFor automation, supply a Fluid Mixer with 1 B of liquid and one piece of fuel. Pipe the 1 B of unrefined fuel into an Extended Gel Generator with the matching goo and food. Send the same volume of refined fuel to a generator or the next mixer.\n\nOne bucket holds 1,000 mB. Generators only accept the refined product."
+      ]
+    },
+    "summary": "Move raw and refined fuels between machines."
+  },
+  "goo/bio-mother-rock": {
+    "title": "Life Goo and Bio Mother Rock",
+    "intro": "Pipe [Life Fluid](/fluids/life.html) into Life Goo or use a fluid container. Bring a mob within three blocks for five seconds with replaceable space at its feet. On conversion it becomes a mother rock and the goo pays 25 mB per point of base maximum health plus 100 mB per point of base attack damage. A sheep with 8 health and no attack attribute costs 200 mB.\n\nThe rock develops wings, fins, horns or plates according to the creature. Pods grow through four stages on random ticks like budding amethyst. Harvest a mature pod to roll the species’ entity loot table. Player harvesting satisfies player-kill conditions. Sheep retain their wool color.\n\nData packs may override a species’ pod loot with a `jdte:bio_growth` recipe.\n\nUse a [Player Clone Module](/items/player-clone-module.html) on the mother rock to save the mob’s appearance.",
+    "sections": {},
+    "summary": "Grow biological samples with Life Goo."
+  },
+  "goo/pattern-goo": {
+    "title": "Pattern Goo",
+    "intro": "Sneak-use the sampler on a block, then use it on Pattern Goo. Feed nether wart or blaze powder. The six adjacent hosts take on the sampled material after about eight seconds. Stairs retain their orientation, chests retain inventory and machines keep working. Apply another sample to recoat. Removing a host clears its coating.\n\nBaked models resolve connected textures using the painted neighborhood. Separately rendered moving parts still use their original renderer.",
+    "sections": {
+      "恢复原貌": [
+        "Restore a surface",
+        "Remove active Pattern Goo first. Combine Pattern Goo with a clay ball. Place the result next to the disguised blocks and feed Nether Wart. After about eight seconds, all six adjacent blocks regain their original appearance.\n\nFor a wall, mix the restoring goo with 1 B of Polymorphic Fluid and pour from above. The flow clears every surface it touches, including corners and floors."
+      ]
+    },
+    "summary": "Copy a surface finish or restore the original blocks."
+  },
+  "goo/morph-goo": {
+    "title": "Morph Goo",
+    "intro": "Feed sculk or a sculk catalyst, then place tinted glass against the goo for five seconds to make a Phase Block. The Extended Gel Generator also accepts this combination. Mix Morph Goo with one bucket of Polymorphic Fluid in the Fluid Mixer to convert blocks on contact.",
+    "sections": {
+      "折相方块": [
+        "Phase Block",
+        "Phase Blocks and Tide Gates form separate groups through touching faces. Right-click an empty hand to toggle the group. Sneak or hold the same block to keep building. The next redstone change takes control. Power any member to open the group and remove all signals to close it. Occupied Phase Blocks wait for the passage to clear. Use Pattern Goo to disguise the door."
+      ],
+      "潮幕水闸": [
+        "Tide Gate",
+        "Place a bucket of JDT Portal Fluid beside the goo. After eight seconds the source becomes a Tide Gate. Power it to pass water, lava and modded flowing fluids. Cut power to block all fluids. Entities can always pass. Seal an underwater entrance with gates and use sponges to drain existing water inside."
+      ]
+    },
+    "summary": "Build phase blocks and control fluid flow."
+  },
+  "goo/terrain-goo": {
+    "title": "Terrain Goo",
+    "intro": "Sneak-use in any registered biome, then place the goo at the destination. It processes eight columns every eight ticks. After about thirteen seconds the entire 16×16 chunk, from bottom to top, records the sampled biome. Mining the carrier interrupts pending conversion. Completed changes persist. Weather, tint and natural spawning use the actual biome.\n\nParticles follow the advancing surface. Each column has a one-in-four chance to replace suitable natural ground with a sampled local material. Packs may add custom terrain to `jdte:terrain_materials`.\n\nA glowing wave spreads from the chunk center over the surface, taking on the target biome’s color.\n\nPress F3 + G to check chunk borders before placing the goo. Buildings, containers and adjacent chunks are not rebuilt. Breaking the goo stops unfinished work, but does not undo completed changes.",
+    "sections": {},
+    "summary": "Change a biome using a stored sample."
+  },
+  "goo/glow-goo": {
+    "title": "Glow Goo",
+    "intro": "Attach Glow Goo to stone bricks and watch the glow spread across matching faces. Right-click to adjust intensity. One colony covers up to 32 blocks within four steps.",
+    "sections": {
+      "精确涂刷": [
+        "Paint a wall",
+        "Left-click air with the brush to set intensity. Right-click opposite corners of the wall. The gold outline shows the selection. Put the brush away to hide the marks and keep the light.\n\nSneak-use in air to change modes. Repaint to adjust, or sneak while painting to erase. Zero also erases."
+      ],
+      "临时照明": [
+        "Temporary lighting",
+        "Mix a bucket of Polymorphic Fluid with Glow Goo. Blocks light up on contact until the fluid evaporates after ten minutes."
+      ]
+    },
+    "summary": "Paint light onto blocks or illuminate an area temporarily."
+  },
+  "goo/warm-light-torch": {
+    "title": "Warm Light Torch",
+    "intro": "Place the torch on a floor or wall to provide a default of at least 14 block light throughout a box, including rooms behind walls. Sneak and scroll with it in your main hand to select a horizontal radius of 32, 64, 128 or 256 blocks. The vertical radius is half that. Redstone disables the light. The dropped torch remembers its range.\n\nRight-click a torch to set its range, brightness (0–15) and mode. Level 0 turns it off. Done saves changes and Esc cancels. Distance fade reaches level 1 at the boundary. Overlaps use the brightest value.",
+    "sections": {},
+    "summary": "Light up a build with warm torchlight."
+  },
+  "goo/fluids": {
+    "title": "Goo Fluid Buckets",
+    "intro": "",
+    "sections": {
+      "使用方法": [
+        "Moving goo",
+        "Scoop up a source with a bucket to preserve the remaining time, stored sample and any Life Fluid. Right-click to pour it back out or use a dispenser.\n\nDispensers can pour these buckets too. Check the stored sample before moving a bucket. Pattern Goo can carry a block finish, Terrain Goo carries a biome, and Life Goo retains its remaining Life Fluid.\n\nSee [mineral goo fluids](/fluids/goo.html) for ore processing and [special goo fluids](/fluids/special.html) for sampling and restoration."
+      ]
+    },
+    "summary": "Carry goo samples without losing their remaining lifetime."
+  },
+  "goo/parasitic-goo": {
+    "title": "Parasitic Goo",
+    "intro": "",
+    "sections": {
+      "寄生加速": [
+        "Acceleration",
+        "Attach goo to the outside of a tickable machine. Sneak-place against machines with a menu. Every second it spreads one step along touching faces to matching machines, up to four blocks on each axis from the first host and 32 machines per colony. Each host receives one extra tick and still requires its normal supplies.\n\nUse an empty hand to show the boundary. Sneak-use to toggle the colony or apply redstone to pause. Furnaces, JDT solid fuel generators and compatible modded machines are supported. Block tags under jdte:parasite_families/ group related variants. Overlapping colonies give one bonus tick per machine; time accelerators add their own work.\n\nGoo spreads across each new host. Pulsing edges mark active hosts and disappear when the last colony pauses or loses contact.\n\nUse block tags under `jdte:parasite_families/` to group machine variants into the same family."
+      ],
+      "铺设涂层": [
+        "Painting a route",
+        "Sneak-use Parasitic Goo to coat one ordinary block. Click two corners with the brush to coat a box, sneaking on the second click to erase. Use in air to cancel. Limit 512 blocks, 64 per side. Hold the brush to see cyan links. Coatings connect face to face and disappear on block removal.\n\nSneak-use in air to cycle modes. Hold use in Stroke mode to paint along the crosshair. Auto link finds a short route between two clicks along exposed surfaces, favoring existing links. The sum of distances along each axis is limited to 48 blocks. Split long detours into shorter runs.\n\nCoat the machines and the blocks between them with a Goo Brush. Place one controller against the coating. See [Goo networks](/goo/network.html)."
+      ]
+    },
+    "summary": "Coat machines to speed them up and connect them."
+  },
+  "goo/network": {
+    "title": "Goo Networks",
+    "intro": "",
+    "sections": {
+      "先连通两个木桶": [
+        "Connect two barrels",
+        "Use a [Parasitic Goo Brush](/goo/parasitic-goo.html) to coat two barrels and a path between them. Place a controller against the coating. Open it and drag from the dot on the right of the first barrel’s item row onto the second barrel. Put an item in the first barrel to test the link."
+      ],
+      "凝胶网络控制器": [
+        "Goo Network Controller",
+        "Place one controller next to a coated block or active host. Coat your source chest, furnaces and output chest and connect them along the floor. The network visits loaded chunks and supports 1024 blocks including the controller. Multiple controllers pause the network.\n\nA connection enables logistics. Select a machine and toggle Boost on the right for one extra tick, with or without logistics. Inherit applies device settings to new blocks of the same type. Change redstone control at the bottom.\n\nTo feed several furnaces, drag the general item output of a supply chest into empty space to create a hub. Drag from the right side of that hub to each furnace. Collect their outputs through a second hub feeding a storage chest.\n\nSelect a hub to change its senders’ output strategy together. This also affects their other outputs. Select a link to change its machine faces on the right. Auto tries the six external faces."
+      ],
+      "设备编号与定位": [
+        "Device labels",
+        "Press Ctrl+F to search by number, name, position or material. Click a match to center it. Ctrl-click to toggle, Shift-click to add matching blocks or Ctrl+A for all results. Rename and color on the right. Clear a name to restore it."
+      ],
+      "网络透视": [
+        "Network view",
+        "Select a device and use Pin on the right to locate it. Right-click empty space to highlight all devices, show item channel paths or clear highlights. Aim at a device to see directions. Red indicates an unmatched port."
+      ],
+      "输出策略": [
+        "Output strategy",
+        "Choose a strategy on the sender. Round robin rotates per batch. Even split divides the current batch. Nearest fills the closest first. Balance tops up receivers holding fewer matching items."
+      ],
+      "接收设置": [
+        "Receiver settings",
+        "In order fills lower numbers first. Zero uses the device number. Priority fills higher values first and rotates ties. Select a receiver, edit either value on the right and press Enter."
+      ],
+      "四种线路": [
+        "Four resources",
+        "Items, FE, fluids and Mekanism chemicals can run side by side. Enable the corresponding ports on each machine first. Each resource type has up to 8 hubs, corresponding to the former 8 channels. For each type, a device can join only one input hub and one output hub."
+      ],
+      "高速锯木工厂": [
+        "Fast sawing",
+        "Send logs on item 1. Configure the factory to receive on 1 and send on 2. Collect planks and sawdust on 2. Connect power supply and factory on FE 1. Enable Mekanism item auto-eject. Point an output into air and use Auto or that face on the goo route. Existing adjacent inventories take precedence for ejection. Normal pulls continue. Full storage or an exhausted tick budget can leave items in the machine."
+      ],
+      "库存与配料": [
+        "Stock targets",
+        "Choose **Stock in** on the receiver and select up to 4 item types from your inventory. For example, set a batch of 3 iron ingots and 2 coal, then request 4 batches. The network keeps 12 ingots and 8 coal in stock. Enter 0 to remove an ingredient. Only inventory visible from the input face counts. Direct-link filters still apply. Clear the hub input filter before configuring stock."
+      ],
+      "节点编辑": [
+        "Node editor",
+        "Box-select devices, right-drag to pan and scroll to zoom. Drag from a selection to share a filter. Delete cuts a selected link. Right-click a device or use Ctrl+C and Ctrl+V to copy settings and direct links. Delete removes a device. Right-click empty space to restore devices."
+      ],
+      "按材料连线": [
+        "Drag a material",
+        "Drag a material row to a machine to filter the direct link and add a matching input on the left. Links use material colors. General ports allow any material. There is one direct link per resource and direction between two devices. Dragging another material replaces its filter.\n\nSelect a link to edit item filters or cycle through available source fluids or chemicals. Use general ports before production starts."
+      ],
+      "故障定位": [
+        "Locate faults",
+        "Click an entry under Faults to locate a power shortage, unmatched port or blocked delivery. Select a line for transfers during the last complete 20 ticks. Hub branches show the hub total. Idle machines alone do not trigger blockage warnings."
+      ],
+      "找到设备": [
+        "Find a device",
+        "Sneak-use a bound terminal on a connected machine. Hold Alt over a node to locate it. Double-click the header for a local preview and scroll to rotate. Blue marks inputs and orange marks outputs in world directions. Auto probe means the side permissions are unknown."
+      ],
+      "整理画布": [
+        "Layout",
+        "| Key | Action |\n|---|---|\n| R | Arrange by processing stage |\n| Shift + R | Arrange by world position |\n| P | Pin or unpin selection |\n| F | Cycle upstream, downstream, neighbors and all |"
+      ],
+      "便携凝胶终端": [
+        "Goo Terminal",
+        "Sneak-use the terminal on a controller. Use in air to open its network while the controller is loaded in the same dimension. Keep holding the terminal during use."
+      ]
+    },
+    "summary": "Route resources and control stock levels from one screen."
+  },
+  "items/player-clone-module": {
+    "title": "Player Clones",
+    "intro": "",
+    "sections": {
+      "部署与接管": [
+        "Deploy and take control",
+        "Sneak and right-click a clear floor with the Clone Module. Press J to choose a body. Shift-click to transfer items, then select Enter. Return leaves the clone in place.\n\n::: danger Shared damage\nHalf the damage a clone takes passes through to you, bypassing armor and shields. This can kill you.\n:::\n\nThe starter body is available on your first deployment. Shift-click to move items between inventories. Equipped Curios stay with the body wearing them. If a clone dies, it is recalled with its gear. Damage passed to your original body also bypasses status effects."
+      ],
+      "录制与播放": [
+        "Record and replay",
+        "Choose Record, perform the steps yourself and reopen the terminal to save up to five minutes. Test a single playback before looping. Unloaded chunks or failed interactions stop the action.\n\nYou can trigger use, attack, jump, move, turn, mount and drop actions once, continuously or on a timer. The terminal reports why playback stopped. Passive equipment still ticks while the clone is idle."
+      ],
+      "读取生物外观": [
+        "Copy a mob’s appearance",
+        "Use the clone module on a [biological mother rock](/goo/bio-mother-rock.html) to sample its appearance. Select a clone and choose Apply form or Restore skin in Recordings. Other players see the form during possession. Returning to your original body restores your skin. Interactions and collision use the player body.\n\nUse the arrows at the top of the terminal to select a clone. Hover over its number to check deployment and work status. Each clone keeps its own equipment, inventory, accessories and four recordings. Stop affects the selected clone. While in control, select another deployed clone to switch bodies."
+      ],
+      "培育和维生": [
+        "Growth and life support",
+        "Right-click air in your original body with a core to sample yourself. Fill the chamber and use the core on it with four ingots in your inventory. A normal core needs 1 B of Life Fluid and four Ashbloom Gold ingots. An advanced core needs 2 B and four Tide-Etched Alloy ingots. The default limits are eight clones and four deployed at once.\n\nSelect a clone and use the clone module on a station to link it. Pipe in energy and Life Fluid. Right-click empty-handed to check levels. A station can supply several clones. The first clone runs independently until linked. Each deployed worker uses 200 FE and 5 mB per second by default. Fluid containers in its inventory can refill the station. Supply failure pauses work and triggers recall after 60 seconds. Redstone pauses work and consumption. Link before deployment."
+      ],
+      "接管时回放": [
+        "Playback while in control",
+        "Enter a clone and select Play, Loop or Loop chip in Recordings. Playback uses your current heading, hotbar and reach. You can also set basic movement and timed actions in Actions. Closing the screen starts or resumes playback. Opening a screen pauses it. Use Shift plus the terminal key (default J) or the Stop button to stop. Switching bodies, death, dimension changes and disconnects end playback."
+      ],
+      "记忆芯片": [
+        "Memory chips",
+        "Select the source clone. Use the chip to copy its four recordings in order. Rename it at an anvil. Sneak-use to select a loop delay of 0, 1, 5, 10, 30 or 60 seconds. Put the chip in the destination inventory and choose Loop chip in Recordings. The first recorded chip takes priority."
+      ],
+      "劳工模块": [
+        "Labor modules",
+        "Putting a bound Harvest or Recovery Module in an idle deployed clone starts work. Use Stop or Run modules in Recordings to pause or restart work. Use Run modules for unbound modules. Entry, normal and advanced bodies enable the first one, two or three distinct modules. Life Support drains 25 mB per second from a partial-drain container to heal one health point.\n\nIn standalone mode the clone walks to drops and crops, routes around obstacles and retries unreachable targets later. Without a selection it searches eight blocks horizontally from its starting point. Recovery also collects up to eight nearby drops per second. Harvest replants mature crops with matching seeds and sows vacant farmland. Supply spare seeds. During playback, modules assist locally while the recording controls movement and aim.\n\nHold a Harvest or Recovery Module in your main hand and left-click two corners. Ctrl + scroll resizes the highlighted face. Sneak + left-click clears the area. Each module stores its own dimension and up to 32×9×32 blocks. Selecting just the floor includes crops and drops on it. Incomplete or other-dimension selections pause that module."
+      ],
+      "回收": [
+        "Recall",
+        "Return to your body first. Use Store in the terminal or sneak and right-click the clone with the module. Its inventory and equipment stay with it."
+      ]
+    },
+    "summary": "Deploy a second body, record actions and automate tasks."
+  },
+  "fluids/life": {
+    "title": "Life Fluid",
+    "intro": "",
+    "sections": {
+      "怎样获得": [
+        "Getting Life Fluid",
+        "- **Mob farms:** Power a [Life Extractor](/machines/life-extractor.html). The first 100 points of current health yield 0.5 mB per point by default. Extraction consumes the mob and gives no regular drops.\n- **Crop farms:** Supply wheat or another medium, water and FE to a [Life Synthesis Vat](/machines/life-synthesis-vat.html). Distillation fills adjacent tanks first and keeps any excess in the vat.\n- **Productive Bees:** Centrifuge a Life Comb from a Life Fluid Bee for 250 mB of Life Fluid and beeswax."
+      ],
+      "一桶能做什么": [
+        "What one bucket buys",
+        "Infuse an [apple](/items/life-apple.html) with 1 B and 500 FE, or use 1 B to [grow a clone](/items/player-clone-module.html#培育和维生) with a sampled core and four Ashbloom Gold Ingots. Advanced clones need a sampled Advanced Consciousness Core, 2 B of Life Fluid and four Tide-Etched Alloy Ingots.\n\nOne bucket holds 1,000 mB. Converting a normal sheep with [Life Goo](/goo/bio-mother-rock.html) costs 200 mB, based on 8 base HP and no attack damage attribute. Supply the [fluid source](/fluids/special.html#life_goo_fluid_source) even when the mob touches only flowing goo. A [Loot Fabricator](/machines/loot-fabricator.html) also requires FE and Time Fluid."
+      ],
+      "持续供液": [
+        "Continuous supply",
+        "Use pipes or a [Fluid Sender](/logistics/fluid-sender.html). Life Fluid does not form infinite sources. A [linked clone](/items/player-clone-module.html#clone_life_support) uses 5 mB and 200 FE per second by default."
+      ]
+    },
+    "summary": "Supply infusion recipes and keep clones running."
+  },
+  "fluids/goo": {
+    "title": "Mineral and JDT Goo Fluids",
+    "intro": "",
+    "sections": {
+      "制作第一桶": [
+        "Mix your first bucket",
+        "Combine Rockmarrow Goo and 1 B of Polymorphic Fluid in a [Fluid Mixer](/machines/fluid-mixer.html) to make 1 B of Rockmarrow Goo Fluid. A batch takes 100 ticks and 5,000 FE."
+      ],
+      "布置催化槽": [
+        "Build a channel",
+        "Line a shallow trench with iron ore. Pour the fluid at one end and leave space for clusters to grow. Pick up the source before it evaporates after 12,000 ticks.\n\nAt 20 TPS the source lasts about 10 minutes. Fresh materials placed next to the stream can react too. For raw ores, use the [matching JDT storage block](/goo/alloys.html) instead."
+      ],
+      "选对凝胶": [
+        "Choose a tier",
+        "Use [JDTE goo](/goo/rockmarrow-goo.html) to grow mother rocks or [refine fuels](/fluids/fuel.html). JDT fluids follow their own recipes. Use Dusktide Goo Fluid for ancient debris.\n\nSee [special goo fluids](/fluids/special.html) for other effects."
+      ]
+    },
+    "summary": "Use flowing goo to treat a row of blocks."
+  },
+  "fluids/special": {
+    "title": "Special Goo Fluids",
+    "intro": "",
+    "sections": {
+      "制作与回收": [
+        "Mixing and recovery",
+        "Mix one goo with 1 B of Polymorphic Fluid in a [Fluid Mixer](/machines/fluid-mixer.html) to produce 1 B of the corresponding goo fluid for 5,000 FE over 100 ticks. Scoop the source back up to preserve its remaining lifetime.\n\nA placed source evaporates after about 10 minutes. Collecting and pouring it again resumes the timer."
+      ],
+      "给生命凝胶流体补液": [
+        "Supply Life Goo Fluid",
+        "Pipe [Life Fluid](/fluids/life.html) into the [Life Goo](/goo/bio-mother-rock.html) source or right-click it with a full bucket. Mobs touching the stream draw from the same supply."
+      ],
+      "保存样本与控制流向": [
+        "Samples and flow",
+        "Sample a block for [Pattern Goo](/goo/pattern-goo.html) or a biome for [Terrain Goo](/goo/terrain-goo.html). Check chunk borders with F3 + G and contain the flow. Biome changes persist after evaporation.\n\nGlow Goo Fluid provides temporary light. Use a [Glow Goo Brush](/goo/glow-goo.html) to keep a wall lit."
+      ]
+    },
+    "summary": "Apply samples, transform mobs or light up a build."
+  },
+  "fluids/fuel": {
+    "title": "Liquid Fuels",
+    "intro": "",
+    "sections": {
+      "从原液到发电": [
+        "Refining liquid fuel",
+        "Drop one piece of [solid fuel](/goo/catalyzed-coal.html) into a source block to make one bucket of unrefined fuel. Feed the [matching goo](/fluids/goo.html) beside the source or let its liquid form touch the source. The refined fuel powers JDT fluid generators and [Extended Fluid Generators](/extended/extended-machines.html#extended_fluid_generator).\n\n- Flintvein Coal + Polymorphic Fluid → Rockmarrow Goo → Flintvein Fuel (450 FE/mB)\n- Scarlet Ember + Flintvein or Blaze Ember Fuel → Embercalyx Goo → Scarlet Fuel (1,350 FE/mB)\n- Starcrown Coal + Scarlet or Voidflame Fuel → Starpendant Goo → Starcrown Fuel (4,050 FE/mB)\n- Dusk Eclipse Ember + Starcrown or Eclipse Ember Fuel → Dusktide Goo → Dusk Eclipse Fuel (12,150 FE/mB)\n\nFor automation, supply a Fluid Mixer with 1 B of liquid and one piece of fuel. Pipe the 1 B of unrefined fuel into an Extended Gel Generator with the matching goo and food. Send the same volume of refined fuel to a generator or the next mixer."
+      ],
+      "连续生产": [
+        "Continuous production",
+        "Split the refined output between the generator and the next mixer. If the generator rejects fuel, check that it has already been refined.\n\nThe [Fluid Mixer](/machines/fluid-mixer.html) spends 5,000 FE over 100 ticks per batch of 1 B of liquid and 1 solid fuel item. It produces 1 B of unrefined fuel. Refine it with matching goo and food in an Extended [Gel Generator](/machines/gel-generator.html). For Scarlet Fuel, split the Flintvein Fuel line between power generation and the next mixer."
+      ]
+    },
+    "summary": "Refine fuel for fluid generators."
+  },
+  "docs": {
+    "sections": {
+      "安装与检查": [
+        "Installation",
+        "Launch Minecraft 1.21.1 with NeoForge and Java 21. Install [Just Dire Things](https://www.curseforge.com/minecraft/mc-mods/just-dire-things) and put the matching [JDT Extras release](https://github.com/rulanup/JDTE/releases/tag/v1.0.0.0) in the `mods` folder on both sides. Skip the `-sources` JAR. Search for `@jdte` in JEI to check the installation. For full ME network acceleration, add AE2 19.2.17 or later and the matching JDTE-AE add-on to both sides.\n\nFor this release, use `jdte-1.0.0.0.jar` and, for network-wide acceleration, `jdte-ae-1.0.0.0.jar`. The main mod works without AE2. Without the add-on, the [AE Acceleration Upgrade](/upgrades/ae-acceleration-upgrade.html) can still accelerate individual compatible devices."
+      ],
+      "升级旧存档": [
+        "Upgrading an existing world",
+        "Back up your world first. Remove the cards and dismantle any Extended Energy Transmitters before updating. The old machines do not convert automatically. Craft the [Advanced Energy Transmitter](/logistics/energy-transmitter.html) with Starprism Ingots, a JDT Energy Transmitter and Time Crystal Blocks. Pack authors should check the [KubeJS examples](/kubejs.html) before reloading recipes."
+      ],
+      "从一块矿石开始": [
+        "Start with iron ore",
+        "Craft [Goo Field Notes](/items/guide.html) from a book and a slimeball. Place [Rockmarrow Goo](/goo/rockmarrow-goo.html) next to iron ore and feed it sugar or rotten flesh. Leave one face of the resulting mother rock exposed. Harvest mature clusters and leave the rock in place to grow more."
+      ],
+      "第一条生产线": [
+        "Your first production line",
+        "For machine parts, place a Ferricore Block next to active Rockmarrow Goo. Mine the resulting [alloy cluster](/goo/alloys.html) and smelt its drops into Rockvein Iron Ingots."
+      ],
+      "制造时间流体": [
+        "Make Time Fluid",
+        "Craft a [Time Fluid Catalyst](/items/time-fluid-catalyst.html) with a Polymorphic Catalyst and a Time Crystal. Supply water and the catalyst to a [Fluid Mixer](/machines/fluid-mixer.html), or use a [Fluid Stabilizer](/machines/fluid-stabilizer.html) on water sources."
+      ],
+      "加快机器运行": [
+        "Speed up machines",
+        "Fill a [Basic Time Accelerator](/time/time-accelerator.html#basic_time_accelerator) and position its work area over your machines. The default speed is 16×. Two overlapping 16× accelerators give 31× total speed because the original tick counts once.\n\nSee [fluids](/fluids.html) for Life Fluid, goo fluids and generator fuels."
+      ],
+      "调整产能": [
+        "Balance throughput",
+        "Check power, inputs and free output slots first. If outputs back up, add an [Item Receiver](/logistics/item-receiver.html) or enable auto-output. Once supplies are steady, install an [Overclock Upgrade](/upgrades/overclock-upgrade.html) for more speed."
+      ],
+      "连接生产线": [
+        "Connect machines",
+        "Coat the floor between two barrels with [Parasitic Goo](/goo/parasitic-goo.html), then add a [Goo Network Controller](/goo/network.html). Drag an item connection from one barrel to the other and send a test stack."
+      ],
+      "继续探索": [
+        "Where to go next",
+        "Explore [the ruins](/ruins.html), grow crops in a [Greenhouse](/machines/greenhouse.html) or try [player clones](/items/player-clone-module.html).\n\nGrow crops on [goo soil](/goo/soil.html), change machine textures with [Pattern Goo](/goo/pattern-goo.html) or build hidden doors with [Morph Goo](/goo/morph-goo.html). In existing worlds, look for ruins in newly generated chunks."
+      ],
+      "新版机器界面": [
+        "Read a machine screen",
+        "Check energy and fluids on the left, progress in the middle and controls on the right. Capacity Upgrades unlock grayed-out output slots. Click a tank with a compatible container to move fluid."
+      ],
+      "找不到配方时": [
+        "Missing a recipe?",
+        "- Check that the optional mods listed beside the recipe are installed.\n- Use JEI to check machine recipes and drop chances. With EMI installed, click the scrollbar beside the output grid to browse large result sets for the Greenhouse, Bio Factory, Mineral Extractor and Loot Fabricator.\n- Check [Content](/config.html#common-content) for blocks or recipes disabled on the server."
+      ]
+    }
+  },
+  "config": {
+    "sections": {
+      "修改前先确认文件": [
+        "Choose the right file",
+        "The same key can exist in several files. COMMON controls machine defaults. CLIENT contains local controls and singleplayer defaults applied when the integrated server starts. SERVER settings belong to the active world and are read-only while it runs.\n\nReplace `world` in the path with the save directory. Local defaults do not change a remote multiplayer server.\n\nCOMMON covers costs, capacities, ranges and feature switches. SERVER also sets clone limits and life support consumption. Check the file before editing a repeated section such as `jdte.timeAccelerator`. Packs and servers may override these defaults. See the [KubeJS examples](/kubejs.html) for recipe changes."
+      ]
+    }
+  },
+  "kubejs": {
+    "sections": {
+      "选择修改方式": [
+        "Choosing a recipe type",
+        "| Goal | Action |\n|---|---|\n| Disable specific blocks or recipes | Edit `disabledBlocks` or `disabledRecipes` in [content settings](/config.html#common-content). The default namespace is `jdte`. |\n| Disable dynamic JEI recipes | Set the machine’s `recipeGenerationEnabled` to `false`. |\n| Replace a static recipe | Remove the old ID before registering its replacement with the same ID. |\n| Add a recipe | Use a pack namespace such as `my_pack`. |\n\nThe [Greenhouse](/config.html#common-greenhouse), [Loot Fabricator](/config.html#common-lootFabricator) and [Bio Factory](/config.html#common-bioFactory) generate some JEI entries at runtime. Disabling generation preserves static recipes from data packs and scripts."
+      ],
+      "修改晦潮凝胶的成功率": [
+        "Adjust Dusktide Goo odds",
+        "This doubles the [Creative Upgrade](/upgrades/creative-upgrade.html) chance from 1% to 2% and keeps the [Creative Energy Cell](/logistics/creative-energy-cell.html) at 0.1%. Set `one_in` to a positive integer. The probability is 1 divided by that integer. `tier: 4` means Dusktide Goo and `ticks: 720` lasts 36 seconds at 20 TPS.\n\n{{example0}}\n\nSpecify exactly one output. Use `item_output` for a dropped item or `output` for a block placed in the world. These two chance recipes only run in the world and consume the machine on failure. Recipe changes do not affect [hidden chest rewards](/ruins.html#宝箱)."
+      ],
+      "让温室用水种小麦": [
+        "Grow wheat with water",
+        "The [Greenhouse](/machines/greenhouse.html) and [Large Greenhouse](/machines/large-greenhouse.html) share this recipe. Set the source fluid with `fluid` and the amount with `time_fluid`. With loot tables disabled, the machine uses the fixed `outputs`. Drain the old tank before switching fluids.\n\n{{example1}}"
+      ],
+      "用标签匹配灌注原料": [
+        "Use tags in infusion recipes",
+        "For the [Infusion Machine](/machines/infusion-machine.html), set the tag in `input.ingredient` and the amount in `input.count`. This example uses four iron ingots, 500 mB of Life Fluid and 10,000 FE to produce an echo shard.\n\n{{example2}}"
+      ],
+      "按生物指定提取流体": [
+        "Choose a fluid for each mob",
+        "The [Life Extractor](/machines/life-extractor.html) uses `entity` and `output_fluid`. The `energy` field defaults to 300 FE. This recipe ignores `damage` and `process_ticks`.\n\n{{example3}}"
+      ]
+    }
+  },
+  "ruins": {
+    "intro": "Follow the green spill between two settling tanks into the 144×144 Shattered Conservatory in the Overworld. Look up through the broken copper hoops for the suspended drop. Explore the damaged glasshouses, rear gallery and crypt. The giant drop and spill are solid scenery. Glow Goo in the workshop spreads across matching blocks.\n\nFour stacks feed the central blast furnace of the Nether Gel Foundry. Follow the frozen orange spill to the preheaters and Tide Gate test channel.\n\nFour tilted rings surround a suspended gel core at the End Phase Orrery. Follow the dial markings past the broken arches to the crystal formations and observation platforms. In both ruins, the long stairs on the left as you enter lead to the rear gallery.",
+    "sections": {
+      "去哪里找": [
+        "Finding ruins",
+        "Look in plains, sunflower plains, savannas, meadows, forests and birch forests, Nether wastes and soul sand valleys, or End highlands and midlands. Broad terrain is required. End ruins stay at least 1200 blocks from the origin.\n\nThe target distance between neighboring ruins is about 5,000 blocks in each dimension. Biomes and terrain affect actual distances. Explore new chunks in existing saves."
+      ],
+      "地下泵房": [
+        "Underground pump hall",
+        "Follow the lit stairs down from the hall and trace the return channels beneath the floor to the central tank. Filter columns, records shelves and workbenches flank the tank. Copper lines, shelves and weathered masonry use Pattern Goo finishes. Restore Goo reveals the stone bricks underneath. Mining yields the underlying block.\n\nFloor coatings, pendant lamps and wall lights illuminate the rooms. The structure suppresses ordinary natural monster spawns inside its bounds. Monsters can still wander in."
+      ],
+      "手动检修": [
+        "Manual maintenance",
+        "- Dormant Pattern Goo can be sampled and fed Nether Wart using supplies from the maintenance chest. Coated stairs keep their shape. Restore Goo removes coatings.\n- Repair the gap in the Glow Goo demonstration with matching blocks to observe actual spread. Most architectural lighting uses permanent brush coatings.\n- Empty-hand right-click toggles connected Phase Blocks. Dim frames hint at hidden rooms.\n- Tide Gates always let creatures pass and toggle fluid passage. A lever controls the inlet and the outlet can be toggled manually. The short channel confines the fluid. Nether channels use lava."
+      ],
+      "宝箱": [
+        "Chests",
+        "Each complex contains 8 ordinary chests, 1 maintenance chest and 3–5 hidden chests. Supplies include JDTE and JDT materials, upgrades and tools, alongside vanilla provisions.\n\nEach hidden chest also provides a tool and one exclusive bonus roll. The [Creative Upgrade](/upgrades/creative-upgrade.html) has a **5%** chance, the [Creative Energy Cell](/logistics/creative-energy-cell.html) has a **1%** chance, and ordinary valuables receive the remaining **94%**. Both creative rewards cannot appear in the same bonus roll. Hidden chests roll individually, so the whole complex has a greater chance of yielding a creative reward than one chest."
+      ],
+      "母岩与试验田": [
+        "Specimens and crops",
+        "Six mineral and two biological mother rocks retain their real growth behavior. Coal, copper, iron and common animals appear more often. Diamonds, emeralds, ancient debris and rare creatures appear less often. Glass leaves one growth face exposed per specimen.\n\nFour 4×4 beds are separated by service aisles. Complete farms contain 64 crops and partial farms contain 16. Unplanted bays hold abandoned nursery racks. Complete / partial / absent chances are 55% / 30% / 15% in the Overworld, 25% / 35% / 40% in the Nether, and 35% / 35% / 30% in the End.\n\nBeds select from four JDT Goo Soils and four JDTE soils. High-tier selections provide at most eight high-tier soil blocks, with basic soil filling the rest. Newly generated JDTE soils start with automatic harvesting off. Sneak and right-click the soil with an empty hand to enable it. See [Goo soil](/goo/soil.html)."
+      ],
+      "性能与调整": [
+        "Performance and customization",
+        "Generation is split into chunk-sized pieces. There is no persistent structure controller, running production line or redstone clock. A few mother rocks, crops and one Glow Goo retain their existing updates. Initial generation of a large structure still has a world-generation cost.\n\nDatapacks can override `worldgen/structure_set/gel_ruins_*.json`, biome tags and `loot_table/chests/gel_ruins/` to customize density, location and loot. Administrators can locate the variants using `/locate structure jdte:gel_ruins_overworld`, `jdte:gel_ruins_nether` or `jdte:gel_ruins_end` in the matching dimension."
+      ]
+    }
+  },
+  "goo": {
+    "intro": "Place [Rockmarrow Goo](/goo/rockmarrow-goo.html) next to iron ore for a renewable mother rock or use a Ferricore Block to make [alloy clusters](/goo/alloys.html). Connect machines with a [Goo Brush](/goo/parasitic-goo.html) and [Goo Network Controller](/goo/network.html).\n\n[Liquid goo](/fluids.html) can treat a whole channel or refinish a wall. Explore [the ruins](/ruins.html) to try phase blocks, gates and lighting, or open [Goo Field Notes](/items/guide.html) for a hands-on lesson.",
+    "sections": {}
+  },
+  "fluids": {
+    "intro": "Browse [Life Fluid](/fluids/life.html), [mineral goo fluids](/fluids/goo.html), [special goo fluids](/fluids/special.html) and [liquid fuels](/fluids/fuel.html). Each bucket holds 1,000 mB. Recipes use the source ID. Open an entry to find its bucket.\n\nGoo fluids require JDT Polymorphic Fluid. For time machines, see the [Time Fluid Catalyst](/items/time-fluid-catalyst.html).",
+    "sections": {}
+  },
+  "upgrades": {
+    "intro": "Sneak and right-click a compatible machine with a card to install it. The limit depends on the machine. Looting allows six cards in a Bio Crusher or three in a Loot Fabricator.\n\nHold the FTB Ultimine key while sneak-using a card to install it across a selection. The machine checks compatibility, available slots and card limits. Regular Overclock, Ultimate Overclock and Underclock are mutually exclusive.",
+    "sections": {}
+  },
+  "time": {
+    "intro": "Speed up machines and mobs, control the weather or generate solar power.",
+    "sections": {}
+  },
+  "machines": {
+    "intro": "Find machines by name, purpose or registry ID. Compare tiers on the same page.",
+    "sections": {}
+  },
+  "extended": {
+    "intro": "Craft extended machines directly for eight upgrade slots. Existing cards can convert selected machines in place.\n\nSince 1.0.0.0 the card has no crafting recipe. Check the [conversion list](/extended/extended-upgrade.html) before using a card from an older save.\n\nUse the previous machine tier and [Starprism Ingots](/goo/alloys.html#starprism_ingot) where the recipe calls for them. Empty the machine and remove its upgrades before crafting. The extended tier provides 8 standard upgrade slots.",
+    "sections": {}
+  },
+  "logistics": {
+    "intro": "Send items, distribute energy or move a factory. Senders push resources and receivers pull them.",
+    "sections": {}
+  },
+  "items": {
+    "intro": "Browse tools, materials and rare drops. Decorative dolls are hidden by default. Enable `showFumoDolls` in [content settings](/config.html#common-content) and reenter the world to see them in the Creative inventory and JEI.",
+    "sections": {}
+  }
+}

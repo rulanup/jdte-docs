@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jdte.xingyea.xyz/sitemap.xml

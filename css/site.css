@@ -376,3 +376,50 @@ main :is(p,li,td,blockquote) a:not(.card,.hash,.primary,.item-link){
   text-decoration:underline;text-underline-offset:.17em;text-decoration-thickness:from-font
 }
 @media(forced-colors:active){#results [aria-selected=true]{outline:2px solid Highlight}}
+
+/* CurseForge distribution links */
+.cf-nav,.release-links a,.backup-download a{display:inline-flex;align-items:center;gap:5px}
+.cf-mark{width:22px;height:22px;flex:none}
+.cf-nav .cf-mark{color:#dc451c}
+[data-theme=dark] .cf-nav .cf-mark{color:#ff825d}
+.buttons{flex-wrap:wrap}
+.buttons a{min-height:44px}
+.buttons a.cf-download{
+  background:#f16436;border-color:transparent;color:#24150f;
+  box-shadow:0 4px 12px #dc451c27
+}
+.buttons a.cf-download:hover{background:#ff784a;color:#24150f;box-shadow:0 5px 15px #dc451c42}
+.backup-download{margin-top:12px;font-size:13px}
+.backup-download a{color:var(--muted);min-height:28px}
+.backup-download a:hover,footer .cf-nav:hover{color:var(--link);text-decoration:underline}
+.release-links{display:flex;gap:6px 18px;flex-wrap:wrap;margin-top:6px;font-size:14px}
+.release-links a{min-height:28px}
+.release-links a:first-child{font-weight:600}
+.topnav{gap:16px}
+.bar .search-button{min-width:38px}
+@media(max-width:1350px){
+  .bar .search-button{width:160px;margin-left:0}
+  .bar .search-button span{overflow:hidden;text-overflow:ellipsis}
+  .bar .search-button kbd{display:none}
+  .bar .version{display:none}
+}
+@media(max-width:1150px){
+  .bar .search-button{width:36px;justify-content:center;padding:0}
+  .bar .search-button span{display:none}
+}
+@media(max-width:1000px){
+  .bar .topnav{display:flex;margin-left:0}
+  .bar .topnav a:not(.cf-nav){display:none}
+  .bar .search-button{margin-left:auto}
+}
+@media(max-width:560px){
+  .bar .topnav .cf-nav{font-size:0;gap:0;min-width:28px;min-height:36px;justify-content:center}
+  .bar .search-button{min-width:28px;width:28px}
+  .bar .brand{flex-shrink:0}
+  .buttons{flex-direction:column;align-items:stretch;max-width:330px;margin-inline:auto;gap:10px}
+  .buttons a{min-height:44px;line-height:1.4;overflow-wrap:normal}
+}
+@media(max-width:400px){
+  .document .brand img{display:none}
+  .document .bar{padding-inline:8px}
+}

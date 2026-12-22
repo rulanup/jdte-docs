@@ -1,18 +1,21 @@
+import { downloadLinks } from './downloads.mjs';
 import { esc } from './markdown.mjs';
 import { categories } from './site.mjs';
-import { icon, svg, heading, chip, recipeGrid, configTable, updateList, link } from './components.mjs';
+import { curseIcon, icon, svg, heading, chip, recipeGrid, configTable, updateList, link } from './components.mjs';
 
 const categoryGrid = s => `<div class="categories">${Object.entries(s.groups).map(([key,name])=>`
   <a href="${s.base}${key}.html"><div>${icon(s,categories[key][0],50)}<span>${s.byCategory[key].length} 项</span></div>
   <h3>${name} ${svg('arrow')}</h3><p>${categories[key][1]}</p></a>`).join('')}</div>`;
 
 export function home(s) {
+  const links=downloadLinks(s.site);
   return `<section class="hero"><div class="hero-copy">
     <a class="release" href="${s.base}changelog.html"><span></span>${s.versionLabel}　凝胶工程 ${svg('next')}</a>
     <h1>JDT <em>Extras</em></h1>
     <p>Just Dire Things 扩展模组文档</p>
     <div class="hero-deps">Minecraft ${s.meta.minecraftVersion}<i></i>NeoForge ${s.meta.neoVersionRange.slice(1,-2)}+<i></i>JDT ${s.meta.jdtModVersion}+</div>
-    <div class="buttons"><a class="primary" href="${s.base}docs.html">阅读文档 ${svg('arrow')}</a><a href="${s.site.repository}/releases${s.site.preview?'':'/tag/v'+s.site.version}">${svg('download')}${s.site.preview?'已发布版本':'下载 v'+s.site.version}</a></div>
+    <div class="buttons"><a class="cf-download" href="${links.curseforge}">${curseIcon}${links.exact?'从 CurseForge 下载':'CurseForge 项目'}</a><a class="primary" href="${s.base}docs.html">阅读文档 ${svg('arrow')}</a></div>
+    <div class="backup-download"><a href="${links.github}">备用下载 · GitHub Releases ${svg('external')}</a></div>
     </div><div class="cover"><img src="${s.base}assets/factory.png" alt="由大型矿物提取机、大型温室和自动化设备组成的像素工厂"></div>
   </section>
   <section class="browse"><div class="section-bar"><h2>浏览分类</h2><span>${Object.keys(s.items).length-s.byCategory.fluids.length} 个物品 · ${s.byCategory.fluids.length} 种流体</span></div>${categoryGrid(s)}</section>

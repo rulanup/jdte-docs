@@ -8,7 +8,7 @@ export function local(base, href) {
   return href.startsWith(base) ? href : base + href.replace(/^\//,'');
 }
 
-export function markdown(source, base, anchors=[]) {
+export function markdown(source, base, anchors=[], downloads=null) {
   const ids = new Set(), toc = [];
   const parser = new Marked({
     extensions: [{
@@ -36,6 +36,8 @@ export function markdown(source, base, anchors=[]) {
         return '<'+tag+' id="'+id+'">'+text+'<a class="hash" aria-label="本节链接" href="#'+id+'">#</a></'+tag+'>\n';
       },
       link({href,tokens}) {
+        if(downloads && href==='@curseforge')href=downloads.curseforge;
+        if(downloads && href==='@github-releases')href=downloads.github;
         return '<a href="'+esc(local(base,href))+'">'+this.parser.parseInline(tokens)+'</a>';
       },
       html({text}) { return esc(text); },

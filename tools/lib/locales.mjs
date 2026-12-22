@@ -1,3 +1,4 @@
+import { downloadLinks } from './downloads.mjs';
 import {discover,domain,url} from './discovery.mjs';
 import fs from 'node:fs';
 import { compareMechanics } from './mechanics.mjs';
@@ -42,7 +43,7 @@ function load(locale){
   return pack;
 }
 
-function translatePage(page,slug,pack,base,locale){
+function translatePage(page,slug,pack,base,locale,downloads){
   const data=pack.pages[slug];
   assert(data,'Missing page: '+slug);
   const examples=[];
@@ -67,7 +68,7 @@ function translatePage(page,slug,pack,base,locale){
     const resolveFacts=text=>text.replace(/\{\{([\w.]+)\}\}/g,(_,key)=>facts[key]??'');
     compareMechanics(slug,resolveFacts(source),resolveFacts(raw));
   }
-  const rendered=markdown(expanded,base,[...page.html.matchAll(/<h[2-6] id="([^"]+)"/g)].map(m=>m[1]));
+  const rendered=markdown(expanded,base,[...page.html.matchAll(/<h[2-6] id="([^"]+)"/g)].map(m=>m[1]),downloads);
   assert.deepEqual(rendered.toc.map(t=>t.id),ids,slug+' heading structure');
   Object.assign(page,rendered);
   if(page.slug){
@@ -85,10 +86,10 @@ function translateModel(s,pack,locale){
   for(const k in s.titles) s.titles[k]=s.groups[k]||tr(s.titles[k]);
   const titles=new Map();
   for(const p of s.details){
-    translatePage(p,p.slug,pack,s.base,locale);
+    translatePage(p,p.slug,pack,s.base,locale,downloadLinks(s.site));
     titles.set(p.slug+'.html',p);
   }
-  for(const k in s.intro) translatePage(s.intro[k],k,pack,s.base,locale);
+  for(const k in s.intro) translatePage(s.intro[k],k,pack,s.base,locale,downloadLinks(s.site));
   for(const e of Object.values(s.items)){
     e.name=required(pack.names[e.id],e.id);
     const p=titles.get(e.page+'.html');

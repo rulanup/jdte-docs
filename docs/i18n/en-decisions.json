@@ -5634,8 +5634,8 @@
           "reason": "补充可选模组、JEI、EMI 产物滚动条和禁用清单。"
         }
       ],
-      "source": "1caaa586ccca7204dce5e30109857402077d1858dcbae84d4bd44dee3d58e7f1",
-      "target": "04da1816eb975a9599a8e30e27212793eebe34f861ea4573cf9f46df3a0f87cc",
+      "source": "ae7df003db3bed83ae0dd1ce45a4abe900747522b0bc450b10fea9b0b2a99d09",
+      "target": "fb7aaff9f27c1377bc8bfba7f8d60fea38684351e4472bfe4b8f1845a3138a80",
       "expected": [
         {
           "level": "error",
@@ -6709,8 +6709,8 @@
           "reason": "原英文只给出两个 16× 重叠后 31×，遗漏单机默认档。已补默认 16× 及初级机锚点。共用原生更新，1+15+15=31。"
         }
       ],
-      "source": "2d62d6f08712595566029091b710b8ca199ea1fe76b0e6d7140aaf939b171dcc",
-      "target": "04da1816eb975a9599a8e30e27212793eebe34f861ea4573cf9f46df3a0f87cc",
+      "source": "edd95f3305cf4bc28f4377f6e2c986f170de350163335e1a7b91644eaebb72bd",
+      "target": "fb7aaff9f27c1377bc8bfba7f8d60fea38684351e4472bfe4b8f1845a3138a80",
       "expected": []
     },
     "pages/kubejs": {

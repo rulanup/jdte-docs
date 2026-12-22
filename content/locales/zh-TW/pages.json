@@ -1701,7 +1701,7 @@
     "sections": {
       "安装与检查": [
         "安裝與檢查",
-        "1. 使用 Java 21 啟動 Minecraft 1.21.1，並選擇 NeoForge 遊戲實例。\n2. 先安裝 [Just Dire Things](https://www.curseforge.com/minecraft/mc-mods/just-dire-things)，再從 [JDTE 發布頁](https://github.com/rulanup/JDTE/releases/tag/v1.0.0.0)下載 `jdte-1.0.0.0.jar`。將兩個模組放進該實例的 `mods` 目錄。檔名帶 `-sources` 的套件只含原始碼。\n3. 多人遊戲的用戶端與伺服器端要安裝相同版本。啟動後在模組清單中尋找 **JDT Extras**。若有安裝 JEI，可搜尋 `@jdte` 來查找物品與配方。\n\n::: tip 關於 AE2 加速\n主模組可以獨立於 AE2 運作。若要加速整個 ME 網路，需要在用戶端與伺服器端額外安裝 AE2 19.2.17 或更高版本，以及 `jdte-ae-1.0.0.0.jar`。只安裝主模組時，[AE 加速升級](/upgrades/ae-acceleration-upgrade.html)仍能加速相容的單一裝置。\n:::"
+        "1. 使用 Java 21 啟動 Minecraft 1.21.1，並選擇 NeoForge 遊戲實例。\n2. 先安裝 [Just Dire Things](https://www.curseforge.com/minecraft/mc-mods/just-dire-things)，再從 [CurseForge](@curseforge) 下載 `jdte-1.0.0.0.jar`。將兩個模組放進該實例的 `mods` 目錄。檔名帶 `-sources` 的套件只含原始碼。也可從 [GitHub Releases](@github-releases) 下載相同版本。\n3. 多人遊戲的用戶端與伺服器端要安裝相同版本。啟動後在模組清單中尋找 **JDT Extras**。若有安裝 JEI，可搜尋 `@jdte` 來查找物品與配方。\n\n::: tip 關於 AE2 加速\n主模組可以獨立於 AE2 運作。若要加速整個 ME 網路，需要在用戶端與伺服器端額外安裝 AE2 19.2.17 或更高版本，以及 `jdte-ae-1.0.0.0.jar`。只安裝主模組時，[AE 加速升級](/upgrades/ae-acceleration-upgrade.html)仍能加速相容的單一裝置。\n:::"
       ],
       "升级旧存档": [
         "升級舊存檔",

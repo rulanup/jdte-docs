@@ -1,3 +1,4 @@
+import { downloadLinks } from '../lib/downloads.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { checkText, multilingual, registry } from '../lib/locales.mjs';
@@ -101,6 +102,46 @@ test('Every locale ships localized metadata, language menu and its own search in
         const bad=html.match(/.{0,30}\p{Script=Han}.{0,50}/u);
         assert(!bad,code+' '+file+' residual Han: '+bad?.[0]);
       }
+    }
+  }
+});
+test('CurseForge files require an exact match and never replace development URLs',()=>{
+  const {site:{site,releases},built}=getBuilt();
+  const {curseforge,files}=site.downloads;
+  assert.equal(curseforge,'https://www.curseforge.com/minecraft/mc-mods/jdte');
+  assert.equal(files['1.0.0.0'],10506564);
+  assert.equal(new Set(Object.values(files)).size,Object.keys(files).length);
+  for(const version of Object.keys(files))assert(releases.some(([v])=>v===version),version);
+  assert.equal(downloadLinks(site,'0.6.0.2-fix1').curseforge,curseforge);
+  assert.equal(downloadLinks(site,'0.6.0.2').curseforge,curseforge+'/files/8987578');
+  const preview=downloadLinks({...site,preview:true});
+  assert.equal(preview.curseforge,curseforge);
+  assert.equal(preview.github,site.repository+'/releases');
+  assert.throws(()=>downloadLinks({...site,downloads:{curseforge,files:{invalid:'oops'}}},'invalid'));
+  for(const code of Object.keys(registry.languages)){
+    const prefix=code===registry.default?'':code+'/';
+    const home=built.get(prefix+'index.html'),docs=built.get(prefix+'docs.html'),log=built.get(prefix+'changelog.html');
+    const current=downloadLinks(site);
+    assert(home.includes('class="cf-download" href="'+current.curseforge+'"'),code);
+    assert(home.includes('href="'+site.repository+'">GitHub'),code);
+    assert(home.includes('class="primary" href="'+site.basePath+prefix+'docs.html"'),code);
+    for(const html of [home,docs,log]){
+      assert(!/@curseforge|@github-releases|forgecdn\.net|curseforge\.com[^"]*\/download\//.test(html));
+      assert.match(html,/<footer>.*?class="cf-nav"/);
+      assert.match(html,/<nav class="topnav">.*?class="cf-nav"/);
+    }
+    for(const html of [home,docs]){
+      const main=html.split('<main id="main"')[1].split('<footer>')[0];
+      assert(main.includes(current.curseforge)&&main.includes(current.github),code);
+      assert(main.indexOf(current.curseforge)<main.indexOf(current.github));
+    }
+    for(const [v] of releases){
+      if(site.preview&&v===site.version)continue;
+      const section=log.split('id="v'+v+'"')[1].split('</section>')[0];
+      const expected=files[v]?curseforge+'/files/'+files[v]:curseforge;
+      assert(section.includes('href="'+expected+'"'),code+' '+v);
+      assert(section.includes('href="'+site.repository+'/releases/tag/v'+v+'"'),code+' '+v);
+      assert(section.includes('/docs/releases/'+v+'.md'),code+' '+v);
     }
   }
 });

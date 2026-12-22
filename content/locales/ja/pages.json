@@ -1701,7 +1701,7 @@
     "sections": {
       "安装与检查": [
         "インストールと確認",
-        "1. Java 21でMinecraft 1.21.1を起動し、NeoForgeのインスタンスを選択します。\n2. 先に[Just Dire Things](https://www.curseforge.com/minecraft/mc-mods/just-dire-things)をインストールし、次に[JDTEのリリースページ](https://github.com/rulanup/JDTE/releases/tag/v1.0.0.0)から `jdte-1.0.0.0.jar` をダウンロードします。二つのMODをインスタンスの `mods` ディレクトリに配置します。ファイル名に `-sources` が付いたパッケージはソースコードのみを含みます。\n3. マルチプレイのクライアントとサーバーには同じバージョンをインストールしてください。起動後、MODリストで **JDT Extras** を探します。JEIが導入されていれば、`@jdte` で検索してアイテムやレシピを見つけられます。\n\n::: tip AE2加速について\nメインMODはAE2なしで単独動作します。MEネットワーク全体を加速するには、両方にAE2 19.2.17以降と `jdte-ae-1.0.0.0.jar` を追加でインストールする必要があります。メインMODのみの場合は、[AE加速アップグレード](/upgrades/ae-acceleration-upgrade.html)でも互換性のある個々のデバイスを加速できます。\n:::"
+        "1. Java 21でMinecraft 1.21.1を起動し、NeoForgeのインスタンスを選択します。\n2. 先に[Just Dire Things](https://www.curseforge.com/minecraft/mc-mods/just-dire-things)をインストールし、次に[CurseForge](@curseforge)から `jdte-1.0.0.0.jar` をダウンロードします。二つのMODをインスタンスの `mods` ディレクトリに配置します。ファイル名に `-sources` が付いたパッケージはソースコードのみを含みます。同じバージョンは[GitHub Releases](@github-releases)からもダウンロードできます。\n3. マルチプレイのクライアントとサーバーには同じバージョンをインストールしてください。起動後、MODリストで **JDT Extras** を探します。JEIが導入されていれば、`@jdte` で検索してアイテムやレシピを見つけられます。\n\n::: tip AE2加速について\nメインMODはAE2なしで単独動作します。MEネットワーク全体を加速するには、両方にAE2 19.2.17以降と `jdte-ae-1.0.0.0.jar` を追加でインストールする必要があります。メインMODのみの場合は、[AE加速アップグレード](/upgrades/ae-acceleration-upgrade.html)でも互換性のある個々のデバイスを加速できます。\n:::"
       ],
       "升级旧存档": [
         "旧ワールドのアップグレード",

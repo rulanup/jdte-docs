@@ -1,6 +1,6 @@
 import { esc } from './markdown.mjs';
 import { categories, legacy } from './site.mjs';
-import { icon, svg } from './components.mjs';
+import { curseIcon, icon, svg } from './components.mjs';
 import { general, detail } from './pages.mjs';
 
 function sidebar(s,slug,category) {
@@ -42,12 +42,12 @@ ${landing?'':`<button class="hamburger" aria-label="打开导航" aria-expanded=
 <a class="brand" href="${base}index.html">${icon(s,'advanced_time_accelerator',36)}JDT Extras</a>
 <a class="version" href="${base}changelog.html">${s.versionLabel}</a>
 <button class="search-button" data-search aria-labelledby="search-caption search-shortcut" aria-keyshortcuts="Control+k Meta+k" aria-haspopup="dialog">${svg('search')}<span id="search-caption">搜索文档</span> <kbd id="search-shortcut">Ctrl K</kbd></button>
-<nav class="topnav">${shortcut('index','首页')}${shortcut('docs','文档')}${shortcut('changelog','更新日志')}<a href="${s.site.repository}">GitHub ${svg('external')}</a></nav>
+<nav class="topnav">${shortcut('index','首页')}${shortcut('docs','文档')}${shortcut('changelog','更新日志')}<a class="cf-nav" aria-label="CurseForge" href="${s.site.downloads.curseforge}">${curseIcon}CurseForge</a><a href="${s.site.repository}">GitHub ${svg('external')}</a></nav>
 <button class="theme" aria-label="切换主题">${svg('sun')}${svg('moon')}</button>
 </div></header>
 <div class="layout">${landing?'':sidebar(s,key,category)}
 <main id="main" tabindex="-1">${nav}${html}
-<footer><span>JDT Extras · ${s.versionLabel}</span><a href="${s.site.repository}${s.site.preview?'':'/tree/'+s.site.revision}">${s.site.preview?'项目主页':'源码 '+s.site.revision.slice(0,8)} ${svg('external')}</a></footer>
+<footer><span>JDT Extras · ${s.versionLabel}</span><a class="cf-nav" href="${s.site.downloads.curseforge}">${curseIcon}CurseForge</a><a href="${s.site.repository}${s.site.preview?'':'/tree/'+s.site.revision}">${s.site.preview?'项目主页':'源码 '+s.site.revision.slice(0,8)} ${svg('external')}</a></footer>
 </main>${contents}</div>
 <dialog aria-label="搜索文档"><div class="search-line">${svg('search')}<input type="search" role="combobox" aria-label="搜索关键词" aria-controls="results" aria-expanded="true" autocomplete="off" placeholder="输入名称、注册 ID 或配置键"><button data-dismiss aria-label="关闭搜索">${svg('close')}</button></div>
 <small id="search-status" role="status" aria-live="polite"></small><div role="listbox" aria-label="搜索文档" id="results"></div><div class="tips">↑ ↓ 选择　 Enter 打开　 Esc 关闭</div></dialog>

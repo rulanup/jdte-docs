@@ -1701,7 +1701,7 @@
     "sections": {
       "安装与检查": [
         "Installation",
-        "Launch Minecraft 1.21.1 with NeoForge and Java 21. Install [Just Dire Things](https://www.curseforge.com/minecraft/mc-mods/just-dire-things) and put the matching [JDT Extras release](https://github.com/rulanup/JDTE/releases/tag/v1.0.0.0) in the `mods` folder on both sides. Skip the `-sources` JAR. Search for `@jdte` in JEI to check the installation. For full ME network acceleration, add AE2 19.2.17 or later and the matching JDTE-AE add-on to both sides.\n\nFor this release, use `jdte-1.0.0.0.jar` and, for network-wide acceleration, `jdte-ae-1.0.0.0.jar`. The main mod works without AE2. Without the add-on, the [AE Acceleration Upgrade](/upgrades/ae-acceleration-upgrade.html) can still accelerate individual compatible devices."
+        "Launch Minecraft 1.21.1 with NeoForge and Java 21. Install [Just Dire Things](https://www.curseforge.com/minecraft/mc-mods/just-dire-things) and download JDT Extras from [CurseForge](@curseforge). Put both JARs in the `mods` folder on both sides. Skip the `-sources` JAR. Search for `@jdte` in JEI to check the installation. For full ME network acceleration, add AE2 19.2.17 or later and the matching JDTE-AE add-on to both sides. You can also download the same version from [GitHub Releases](@github-releases).\n\nFor this release, use `jdte-1.0.0.0.jar` and, for network-wide acceleration, `jdte-ae-1.0.0.0.jar`. The main mod works without AE2. Without the add-on, the [AE Acceleration Upgrade](/upgrades/ae-acceleration-upgrade.html) can still accelerate individual compatible devices."
       ],
       "升级旧存档": [
         "Upgrading an existing world",

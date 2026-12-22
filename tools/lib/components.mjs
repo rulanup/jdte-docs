@@ -1,4 +1,8 @@
+import { downloadLinks } from './downloads.mjs';
 import { esc } from './markdown.mjs';
+
+// Official mark: https://static-beta.curseforge.com/images/sprite.svg#site-logo-mobile
+export const curseIcon = '<svg class="i cf-mark" aria-hidden="true" viewBox="0 0 32 32" fill="currentColor"><path d="M23.9074 12.0181C23.9074 12.0181 30.0327 11.0522 31 8.23523H21.6168V6H1L3.53975 8.94699V11.9664C3.53975 11.9664 9.94812 11.6332 12.427 13.5129C15.8202 16.6579 8.61065 20.9092 8.61065 20.9092L7.37439 25C9.30758 23.1593 12.9921 20.7781 19.7474 20.8929C17.1767 21.7053 14.5917 22.9743 12.5794 25H26.2354L24.9494 20.9092C24.9494 20.9092 15.0519 15.0732 23.9074 12.0184V12.0181Z"/></svg>';
 
 const paths = {
   search:'M20.5 20.5 16 16 M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0',
@@ -75,8 +79,10 @@ export function updateList(s,limit) {
     const preview = s.site.preview && version===s.site.version;
     const rev = s.site.preview ? s.site.publishedRevision : s.site.revision;
     const title = preview ? 'v'+version : `<a href="${s.site.repository}/blob/${rev}/docs/releases/${version}.md">v${version} ${svg('external')}</a>`;
+    const links = downloadLinks(s.site,version);
+    const channels = preview ? '' : `<div class="release-links"><a href="${links.curseforge}">${links.exact?'CurseForge':'CurseForge 项目'} ${svg('external')}</a><a href="${links.github}">GitHub Releases ${svg('external')}</a></div>`;
     const migration = version===s.site.version ? `<a href="${s.base}docs.html#升级旧存档">升级旧存档前请先阅读迁移说明 →</a>` : '';
     const stamp = preview ? '<span>未发布</span>' : `<time datetime="${date}">${date}${datedByCommit?' · 说明提交':''}</time>`;
-    return `<section class="update" id="v${version}"><div><h3>${title}</h3>${stamp}</div><div><p>${esc(summary)} ${migration}</p>${ids.map(id=>link(s,id)).join(' ')}</div></section>`;
+    return `<section class="update" id="v${version}"><div><h3>${title}</h3>${stamp}</div><div><p>${esc(summary)} ${migration}</p>${channels}${ids.map(id=>link(s,id)).join(' ')}</div></section>`;
   }).join('');
 }

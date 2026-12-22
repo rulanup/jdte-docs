@@ -1,7 +1,7 @@
 ## 安装与检查
 
 1. 使用 Java 21 启动 Minecraft 1.21.1，选择 NeoForge 实例。
-2. 先安装 [Just Dire Things](https://www.curseforge.com/minecraft/mc-mods/just-dire-things)，再从 [JDTE 发布页](https://github.com/rulanup/JDTE/releases/tag/v1.0.0.0)下载 `jdte-1.0.0.0.jar`。将两个模组放进实例的 `mods` 目录。文件名带 `-sources` 的包只含源码。
+2. 先安装 [Just Dire Things](https://www.curseforge.com/minecraft/mc-mods/just-dire-things)，再从 [CurseForge](@curseforge) 下载 `jdte-1.0.0.0.jar`。将两个模组放进实例的 `mods` 目录。文件名带 `-sources` 的包只含源码。也可从 [GitHub Releases](@github-releases) 下载同一版本。
 3. 多人游戏的客户端和服务端要安装同一版本。启动后在模组列表中查找 **JDT Extras**。若装有 JEI，可搜索 `@jdte` 查找物品和配方。
 
 ::: tip 关于 AE2 加速

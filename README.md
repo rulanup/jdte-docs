@@ -12,7 +12,7 @@
 
 发布时需要包含 `zh-CN/` 及其他已注册语言目录、各自的搜索索引和根目录共享资源。旧的单语言 Workers 部署副本不包含这些变更。
 
-本站面向 Minecraft 1.21.1 的 JDT Extras 玩家。当前文档对应 [JDTE 1.0.0.0](https://github.com/rulanup/JDTE/releases/tag/v1.0.0.0)，基于本地源码、配方、配置、物品注册表和凝胶工程手记整理。首页下载按钮指向对应版本的 GitHub 发布页。旧版设计记录保留在 `docs/superpowers/`。
+本站面向 Minecraft 1.21.1 的 JDT Extras 玩家。当前文档对应 [JDTE 1.0.0.0](https://github.com/rulanup/JDTE/releases/tag/v1.0.0.0)，基于本地源码、配方、配置、物品注册表和凝胶工程手记整理。首页优先通过 CurseForge 分发，GitHub Releases 提供备用下载。详见[版本映射与维护说明](docs/i18n/CURSEFORGE.md)。旧版设计记录保留在 `docs/superpowers/`。
 
 ## 本地运行
 

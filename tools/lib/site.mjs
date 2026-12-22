@@ -1,3 +1,4 @@
+import { downloadLinks } from './downloads.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'yaml';
@@ -85,7 +86,7 @@ export function readSite(site = readSiteConfig()) {
   const releases = parse(content('releases.yaml'));
   if (releases[0][0] !== site.version) throw Error('缺少最新版本说明');
   const intro = {};
-  for (const key of ['docs','config','ruins','kubejs',...Object.keys(groups)]) intro[key] = markdown(content('pages/'+key+'.md'),base);
+  for (const key of ['docs','config','ruins','kubejs',...Object.keys(groups)]) intro[key] = markdown(content('pages/'+key+'.md'),base,[],downloadLinks(site));
   const list = Object.values(items);
   const byCategory = Object.groupBy(list,e=>e.category);
   const titles = {index:'首页',docs:'入门指南',ruins:'凝胶工程遗城',kubejs:'KubeJS 配方',...groups,config:'配置参考',changelog:'更新日志','404':'未找到页面'};
